@@ -160,7 +160,7 @@ const localizedPlatformCopy = {
     },
     n64: {
       title: '在线玩 N64 游戏 | 免下载 | POKOPIE',
-      description: '在 POKOPIE 查找 Nintendo 64 游戏，从 3D 平台跳跃、赛车和体育作品中挑选想玩的经典。打开详情查看键盘和手柄操作建议，了解模拟摇杆等控制差异，再启动支持的浏览器版本。',
+      description: '在 POKOPIE 查找 Nintendo 64 经典游戏，从 3D 平台跳跃、赛车和体育作品中选择想玩的版本。与早期主机的方向键不同，部分 N64 作品需要模拟摇杆或独立的镜头控制。进入详情页后，先核对键盘和手柄的按键映射，再启动支持的浏览器版本。',
       schemaName: '在线玩 N64 游戏',
       breadcrumbName: 'N64 游戏',
       heroTitle: '在线玩 N64 游戏',
@@ -175,7 +175,7 @@ const localizedPlatformCopy = {
     nes: {
       ...chineseCollectionEditorials.nes,
       title: '红白机（NES）游戏在线玩｜魂斗罗、超级马里奥等经典免下载',
-      description: '在线玩红白机（NES）游戏。浏览魂斗罗、超级马里奥、赤色要塞和沙罗曼蛇，从横版动作、平台跳跃和射击作品中找回想玩的经典。进入相应游戏页查看操作和设备支持，支持的游戏可在浏览器中启动。',
+      description: '在 POKOPIE 浏览红白机（NES）游戏，从《魂斗罗》《超级马里奥兄弟》《赤色要塞》和《沙罗曼蛇》等作品中挑选想玩的经典。目录覆盖横版动作、平台跳跃和射击游戏，详情页可查版本、方向键和动作键。准备双人玩时，先核对对应版本和第二位玩家的输入设置，再启动支持的浏览器版本。',
       schemaName: '红白机（NES）游戏在线玩',
       breadcrumbName: 'NES 游戏',
       heroTitle: '红白机（NES）游戏在线玩',
@@ -204,7 +204,7 @@ const localizedPlatformCopy = {
     snes: {
       ...chineseCollectionEditorials.snes,
       title: '在线玩 SNES 游戏 | 免下载 | POKOPIE',
-      description: '在 POKOPIE 查找超级任天堂（SNES）经典游戏，从 16 位角色扮演、平台跳跃、动作冒险和赛车作品中挑选。打开详情页查看玩法、操作和设备支持，支持的游戏可直接在浏览器中启动。',
+      description: '在 POKOPIE 浏览超级任天堂（SNES）的 16 位经典游戏，从平台跳跃、角色扮演、清版动作和赛车作品中挑选。可以从《超级马里奥兄弟：失落的关卡》等推荐作品进入详情，查看版本与按键说明。开始游戏前先确认当前设备支持，长流程作品则建议先测试存档能否读取。',
       schemaName: '在线玩 SNES 游戏',
       breadcrumbName: 'SNES 游戏',
       heroTitle: '在线玩 SNES 游戏',

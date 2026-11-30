@@ -120,7 +120,7 @@ const localizedArcadeCopy = {
   },
   'zh-CN': {
     ...chineseCollectionEditorials.arcade,
-    title: '在线玩经典街机游戏 | POKOPIE', description: '在浏览器中在线玩经典街机游戏，浏览格斗、射击、益智、赛车和平台作品。进入游戏详情页查看投币、开始与操作按键，确认设备兼容性后再启动支持的播放器。', heroTitle: '在线玩经典街机游戏', heroDescription: '在浏览器中重温经典街机游戏，支持的游戏无需单独下载模拟器。', ctaLabel: '浏览街机游戏', libraryTitle: '经典街机游戏库', libraryDescription: (total: number) => `浏览 POKOPIE 目录中的 ${total} 款街机游戏。`, unavailableMessage: '街机游戏暂时不可用，请稍后再试。', featuredLabel: '精选经典街机游戏', coverAlt: '经典街机游戏封面',
+    title: '在线玩经典街机游戏 | POKOPIE', description: '在 POKOPIE 的街机目录查找格斗、卷轴射击、清版动作、益智和赛车游戏。打开游戏封面查看版本和玩法，再确认浏览器播放器的投币、开始及动作按键。想用手机或手柄游玩，可先检查对应作品的设备支持。页面也说明本地双人选项和在线联机的区别，方便开玩前确认。', heroTitle: '在线玩经典街机游戏', heroDescription: '在浏览器中重温经典街机游戏，支持的游戏无需单独下载模拟器。', ctaLabel: '浏览街机游戏', libraryTitle: '经典街机游戏库', libraryDescription: (total: number) => `浏览 POKOPIE 目录中的 ${total} 款街机游戏。`, unavailableMessage: '街机游戏暂时不可用，请稍后再试。', featuredLabel: '精选经典街机游戏', coverAlt: '经典街机游戏封面',
   },
   ja: {
     title: 'クラシックアーケードゲームをオンラインでプレイ | POKOPIE', description: 'ブラウザーでクラシックアーケードゲームをプレイ。格闘、シューティング、パズル、レースなどを楽しめます。', heroTitle: 'クラシックアーケードゲームをオンラインでプレイ', heroDescription: 'ブラウザーで名作アーケードゲームを楽しめます。対応タイトルは専用エミュレーター不要です。', ctaLabel: 'アーケードゲームを見る', libraryTitle: 'クラシックアーケードゲームライブラリ', libraryDescription: (total: number) => `POKOPIE に掲載されているアーケードゲーム ${total} 件を閲覧できます。`, unavailableMessage: 'アーケードゲームは一時的に利用できません。後でもう一度お試しください。', featuredLabel: 'おすすめアーケードゲーム', coverAlt: 'クラシックアーケードゲームのカバー',
