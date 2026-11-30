@@ -66,3 +66,60 @@ python scripts/audit-bing-descriptions.py docs/bing-failing-urls-2026-11-26.csv 
 | https://pokopie.com/es/games/gomoku-nes-1983 | 155 | Preserve intentional noindex |
 | https://pokopie.com/zh-TW/snes-games | 65 | Expanded description |
 | http://pokopie.com/zh-CN/games/wiggie-waggie-arcade-1994 | 94 | Preserve intentional noindex |
+
+## November 30 production recheck
+
+All 50 exported URLs returned HTTP 200 after redirects with one description each. Three final pages intentionally use noindex. Four descriptions were expanded with specific details. The rows below record the baseline before this batch.
+
+| Report URL | Characters before this batch | Decision |
+| --- | ---: | --- |
+| https://pokopie.com/zh-CN | 90 | Keep |
+| https://pokopie.com/zh-CN/arcade-games | 72 | Keep |
+| https://pokopie.com/zh-CN/games/murdoku-html5-2026 | 94 | Keep |
+| https://pokopie.com/zh-CN/games/gals-panic-arcade | 111 | Keep |
+| https://pokopie.com/zh-CN/live | 68 | Expand |
+| https://pokopie.com/zh-CN/arcade-games/page/5 | 113 | Keep |
+| https://pokopie.com/zh-CN/nes-games | 91 | Keep |
+| https://pokopie.com/zh-CN/play-my-rom | 81 | Expand |
+| https://pokopie.com/zh-TW/play-my-rom | 149 | Keep |
+| https://pokopie.com/zh-CN/games/initial-d-ps1-1998 | 110 | Keep |
+| https://pokopie.com/zh-TW/ps1-games | 95 | Keep |
+| https://pokopie.com/zh-CN/games/roadster-rush-html5-2020 | 72 | Keep |
+| https://pokopie.com/zh-CN/snes-games | 91 | Keep |
+| https://pokopie.com/zh-CN/n64-games | 94 | Keep |
+| https://pokopie.com/zh-CN/games/romance-of-the-three-kingdoms-iv-dos-1994 | 70 | Expand |
+| https://pokopie.com/zh-CN/games/super-mario-bros-nes-1985 | 97 | Keep |
+| https://pokopie.com/zh-CN/games/theme-hospital-dos-1997 | 81 | Keep |
+| https://pokopie.com/zh-CN/games/pokemon-emerald-gba-2004 | 88 | Keep |
+| https://pokopie.com/zh-CN/games/king-of-gladiator-arcade-2002 | 79 | Keep |
+| https://pokopie.com/zh-CN/games/paperboy-n64-1999 | 113 | Keep |
+| https://pokopie.com/zh-CN/games/contra-nes-1988 | 86 | Keep |
+| https://pokopie.com/zh-CN/games/the-king-of-fighters-97-arcade-1997 | 98 | Keep |
+| https://pokopie.com/zh-CN/games/spin-master-arcade-1993 | 82 | Keep |
+| https://pokopie.com/zh-CN/games/contra-gender-swap-nes-1988 | 72 | Keep |
+| https://pokopie.com/it/live | 153 | Keep |
+| https://pokopie.com/zh-TW | 79 | Keep |
+| https://pokopie.com/ja/nes-games | 157 | Keep |
+| https://pokopie.com/zh-CN/games/parasite-eve-ps1-1998 | 76 | Keep |
+| https://pokopie.com/zh-TW/blog | 149 | Keep |
+| https://pokopie.com/zh-CN/games/international-superstar-soccer-pro-ps1-1997 | 90 | Keep |
+| https://pokopie.com/es/blog/free-online-nes-classic-games | 154 | Keep |
+| https://pokopie.com/zh-CN/games/geometry-dash-advance-gba-2025 | 87 | Keep |
+| https://pokopie.com/ko | 158 | Keep |
+| https://pokopie.com/zh-CN/games/super-mario-bros-the-lost-levels-enhanced-snes-1993 | 93 | Keep |
+| https://pokopie.com/zh-CN/nes-games/page/2 | 101 | Keep |
+| https://pokopie.com/zh-CN/games/pokemon-firered-game-boy-advance-2004 | 86 | Keep |
+| https://pokopie.com/zh-CN/copyright-removal | 69 | Expand |
+| https://pokopie.com/zh-CN/games/hikaru-no-go-gba-2002 | 122 | Keep |
+| https://pokopie.com/zh-CN/games/richman-4-java-2005 | 73 | Keep |
+| https://pokopie.com/zh-CN/games/pipi-and-bibis-other-1991 | 79 | Keep |
+| https://pokopie.com/zh-CN/blog/how-to-play-roms-in-browser | 137 | Keep redirect |
+| https://pokopie.com/zh-CN/games/capcom-sports-club-arcade-1997 | 99 | Keep intentional noindex |
+| https://pokopie.com/ko/snes-games | 160 | Keep |
+| https://pokopie.com/es/gba-games | 166 | Keep |
+| https://pokopie.com/es/nes-games | 157 | Keep |
+| https://pokopie.com/zh-TW/live | 147 | Keep |
+| https://pokopie.com/ko/gba-games | 163 | Keep |
+| https://pokopie.com/es/games/gomoku-nes-1983 | 155 | Keep intentional noindex |
+| https://pokopie.com/zh-TW/snes-games | 156 | Keep |
+| http://pokopie.com/zh-CN/games/wiggie-waggie-arcade-1994 | 94 | Keep intentional noindex |

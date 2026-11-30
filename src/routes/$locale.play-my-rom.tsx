@@ -42,7 +42,7 @@ const playMyRomCopies: Record<Locale, { title: string; description: string }> = 
   },
   'zh-CN': {
     title: '玩本地 ROM',
-    description: '打开 POKOPIE 的浏览器播放器，从设备选取自己的 ROM 文件并运行支持的游戏。页面嵌入 GGEMU 播放器，支持从播放器进入全屏，也可使用兼容的游戏手柄。',
+    description: '在 POKOPIE 打开 GGEMU 浏览器播放器，从当前设备选择自己的 ROM 文件，运行播放器支持的游戏。加载后可切换全屏，也可以尝试连接兼容的游戏手柄。开玩前先确认文件能正常启动，并测试方向键和动作键。可用功能取决于游戏格式、浏览器和设备，具体操作以播放器当前显示的控制菜单为准。',
   },
   en: {
     title: 'Play My ROM',

@@ -715,7 +715,7 @@ const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string
     'rhythm-heaven-nds-2008': '在浏览器中游玩 NDS《节奏天国》。先练习触屏动作，再跟随音乐提示在正确时机点击或滑动。启动前可确认播放器如何映射触屏输入。',
     'onet-master-html5': '打开网页版 Onet Master 连连看。选中两块相同图案，最多转两次弯将它们连起来。优先清理边缘的对子，为中间的图块腾出连接路线。',
     'space-is-key-flash-2011': '在浏览器中游玩一键平台游戏 Space Is Key。方块会自动前进，用空格键把握起跳时机，逐段越过障碍。详情页提供 Flash 版本信息和操作提示。',
-    'romance-of-the-three-kingdoms-iv-dos-1994': '在浏览器中体验光荣的 DOS 策略游戏《三国志 IV》。选择君主，安排城池内政、武将任命和外交，再组织部队出征。开玩前可检查操作与存档方式。',
+    'romance-of-the-three-kingdoms-iv-dos-1994': '在浏览器中体验光荣的 DOS 策略游戏《三国志 IV》。开局选择君主和势力，先查看城池、兵力与可用武将，再决定发展内政、开展外交还是组织出征。经营时可留意城池的收入和补给，安排合适的将领执行任务。页面提供 DOS 版本的游玩入口，开始一局长期战役前，可先核对操作，并测试当前播放器能否保存和读取进度。',
     'lilo-stitch-trouble-in-paradise-ps1-2002': '在浏览器中游玩 PS1《星际宝贝：天堂危机》。操控莉萝和史迪奇闯过夏威夷岛屿关卡，按角色能力应对不同障碍。先查看版本和操作提示再启动。',
     'murdoku-html5-2026': '在 Murdoku 中用数独式排除法调查凶案。根据人物和位置线索记录候选、逐项排除，找出与受害者单独相处的人。页面提供玩法指南和浏览器入口。',
     'roadster-rush-html5-2020': '在浏览器中打开 HTML5 赛车游戏 Roadster Rush。进入游戏前查看操作和设备兼容说明，启动后先确认转向等输入是否响应，再开始一局。',

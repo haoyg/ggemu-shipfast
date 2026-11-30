@@ -168,3 +168,5 @@ replacement must be recorded in the change log with a short reason.
 
 
 - 2026-11-26: Added a reviewed French search description and indexing eligibility for Onet Master. The local catalog count is unchanged.
+
+- 2026-11-30: Expanded the Simplified Chinese search description for the DOS edition of Romance of the Three Kingdoms IV. Catalog count is unchanged.
