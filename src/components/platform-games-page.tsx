@@ -91,7 +91,9 @@ const localizedPlatformCopy = {
   'zh-TW': {
     gba: {
       title: '在線玩 GBA 遊戲 | 免下載 | POKOPIE',
-      description: '在瀏覽器中在線玩 GBA 遊戲，瀏覽動作、RPG、賽車、平臺和冒險類 Game Boy Advance 遊戲，無需單獨下載模擬器。',
+      description: '在 POKOPIE 找尋 Game Boy Advance（GBA）的掌機冒險、角色扮演和賽車遊戲。選好作品後，先核對版本、遊戲語言和裝置相容性，再確認鍵盤或手把可否操作方向鍵與 L、R 鍵。若要玩較長的冒險，建議先測試播放器能否儲存並讀取進度。',
+      articleTitle: 'GBA 遊戲開始前，先確認按鍵和存檔',
+      articleParagraphs: ['從清單挑選掌機作品並打開遊戲詳情。開玩前可測試方向鍵與 L、R 鍵，並確認遊戲內存檔或播放器的存檔能否讀取。'],
       schemaName: '在線玩 GBA 遊戲',
       breadcrumbName: 'GBA 遊戲',
       heroTitle: '在線玩 GBA 遊戲',
@@ -133,7 +135,9 @@ const localizedPlatformCopy = {
     },
     segaGenesis: {
       title: '在線玩 Sega Genesis 遊戲 | POKOPIE',
-      description: '在瀏覽器中在線玩 Sega Genesis 遊戲，瀏覽動作、平臺、賽車、格鬥和體育經典，無需單獨下載模擬器。',
+      description: '在 POKOPIE 瀏覽 Sega Genesis（Mega Drive）的 16 位元經典遊戲，從橫向捲軸動作、平台跳躍、格鬥和賽車作品中挑選。進入詳情後先核對遊戲版本及裝置支援。部分遊戲的操作會用到額外按鍵，啟動瀏覽器播放器前可先查看手把或鍵盤的對應配置。',
+      articleTitle: 'Mega Drive 與 Genesis 的版本和按鍵',
+      articleParagraphs: ['各地區的遊戲名稱與語言可能不同，請在詳情頁核對版本。開始格鬥或動作遊戲前，確認播放器如何對應三鍵或六鍵手把。'],
       schemaName: '在線玩 Sega Genesis 遊戲',
       breadcrumbName: 'Sega Genesis 遊戲',
       heroTitle: '在線玩 Sega Genesis 遊戲',
@@ -280,7 +284,9 @@ const localizedPlatformCopy = {
     },
     segaGenesis: {
       title: 'Sega Genesis ゲームをオンラインでプレイ | POKOPIE',
-      description: 'ブラウザーで Sega Genesis ゲームをプレイ。アクション、レース、格闘、スポーツの名作を探せます。',
+      description: 'POKOPIE でメガドライブ（Sega Genesis）の横スクロールアクション、対戦格闘、レースやスポーツを探せます。遊びたい作品の詳細ページで地域版や端末の対応状況を確認しましょう。格闘ゲームなどを始める前に、3 ボタンや 6 ボタンの入力がブラウザー上でどう割り当てられるかも確認できます。',
+      articleTitle: 'メガドライブのゲームを選び、ボタン配置を確認する',
+      articleParagraphs: ['同じ作品でも地域版によってタイトルや言語が異なることがあります。プレイ前に詳細ページを開き、キーボードやゲームパッドの割り当てを確かめましょう。'],
       schemaName: 'Sega Genesis ゲームをオンラインでプレイ',
       breadcrumbName: 'Sega Genesis ゲーム',
       heroTitle: 'Sega Genesis ゲームをオンラインでプレイ',
@@ -294,7 +300,9 @@ const localizedPlatformCopy = {
     },
     snes: {
       title: 'SNES ゲームをオンラインでプレイ | ダウンロード不要 | POKOPIE',
-      description: 'POKOPIE でスーパーファミコン（SNES）の RPG、アクション、レースやアドベンチャーを一覧から探せます。作品ごとの紹介、操作方法や対応環境を確認してから、対応タイトルをブラウザーで遊べます。',
+      description: 'POKOPIE でスーパーファミコン（SNES）の 16 ビットアクション、RPG、レースやアドベンチャーを探せます。作品ごとの詳細ページで地域版や言語を確認し、方向キーやショルダーボタンの割り当てを確認してからプレイしましょう。長編 RPG を始める場合は、序盤でセーブと読み込みを試しておくと安心です。',
+      articleTitle: 'スーパーファミコン作品の地域版と操作を確認する',
+      articleParagraphs: ['一覧から気になる作品を選んだら、詳細ページでバージョンと対応環境を確認しましょう。長いゲームを遊ぶときは、操作に慣れた段階でセーブと読み込みを試してください。'],
       schemaName: 'SNES ゲームをオンラインでプレイ',
       breadcrumbName: 'SNES ゲーム',
       heroTitle: 'SNES ゲームをオンラインでプレイ',
