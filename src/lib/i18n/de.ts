@@ -103,7 +103,7 @@ export const deMessages = {
   },
   "blog": {
     "title": "Anleitungen für Retrospiele",
-    "description": "Entdecke POKOPIE-Anleitungen, Tipps und Beiträge über klassische Spiele und das Spielen im Browser.",
+    "description": "Lies POKOPIE-Guides zu Retrospielen, ROMs im Browser, Steuerung und Spielständen. Entdecke außerdem Retro-Horrorspiele. Viele Beiträge sind auf Englisch.",
     "subtitle": "Lies Beiträge und entdecke dein nächstes Spiel.",
     "eyebrow": "Spielanleitungen",
     "empty": "Noch keine Beiträge",

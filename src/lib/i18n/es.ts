@@ -131,7 +131,7 @@ export const esMessages = {
   },
   "blog": {
     "title": "Guías de juegos retro y consejos de emulación",
-    "description": "Descubre guías de juegos retro, consejos de emulación en el navegador e instrucciones para disfrutar de los clásicos.",
+    "description": "En el blog de POKOPIE encontrarás guías sobre ROM en el navegador, controles y partidas guardadas, además de clásicos de terror. Hay artículos en inglés y chino.",
     "subtitle": "Guías prácticas, consejos para jugar en el navegador e historias de videojuegos clásicos.",
     "eyebrow": "Guías de juegos retro",
     "empty": "Todavía no hay publicaciones",
