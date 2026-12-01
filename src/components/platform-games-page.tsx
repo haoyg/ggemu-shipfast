@@ -63,6 +63,24 @@ const chineseGbaEditorial = {
   ],
 } satisfies Pick<GameCollectionPageConfig, 'articleTitle' | 'articleParagraphs' | 'benefits' | 'genresTitle' | 'genres' | 'faqs'>
 
+const spanishPlatformDescriptions = new Map([
+  ['Game Boy Advance', 'Explora juegos de Game Boy Advance, desde aventuras de bolsillo hasta RPG y carreras. Revisa cómo guardar la partida antes de iniciar un juego en el navegador.'],
+  ['Famicom', 'Descubre juegos de NES y Famicom como Contra y Super Mario Bros. Consulta la versión y los controles de salto y disparo antes de jugar en el navegador.'],
+])
+
+const koreanPlatformEditorial = new Map([
+  ['gba', {
+    description: 'POKOPIE에서 Game Boy Advance의 휴대용 RPG, 액션과 레이싱 게임을 찾아보세요. 작품마다 지원하는 조작과 저장 방식이 다를 수 있으니, 상세 페이지에서 버전과 기기 호환성을 확인하고 긴 모험을 시작하기 전에 저장과 불러오기를 시험해 보세요.',
+    articleTitle: 'GBA 게임을 시작하기 전에 조작과 저장 확인하기',
+    articleParagraphs: ['짧게 즐길 액션이나 레이싱 게임부터 진행을 이어 가는 RPG까지, 목록에서 원하는 게임을 골라 상세 페이지를 여세요.', '키보드나 게임패드에서 방향키와 L, R 버튼에 어떤 입력이 배정되는지 확인하세요. 긴 게임은 초반에 저장한 뒤 불러올 수 있는지 시험해 보는 편이 좋습니다.'],
+  }],
+  ['snes', {
+    description: 'POKOPIE에서 슈퍼 패미컴(SNES)의 16비트 액션, 플랫폼 게임, RPG와 레이싱 작품을 둘러보세요. 게임의 버전과 언어를 확인하고, 버튼이 많은 작품은 방향키와 어깨 버튼 배치를 살펴본 뒤 지원되는 브라우저 플레이어를 시작하세요.',
+    articleTitle: '슈퍼 패미컴 게임의 버전과 버튼 배치 살펴보기',
+    articleParagraphs: ['슈퍼 패미컴 목록에서는 16비트 플랫폼 게임, 액션, 레이싱과 RPG를 찾아볼 수 있습니다. 이름이 같은 작품이라도 지역이나 버전에 따라 언어가 다를 수 있습니다.', '플레이하기 전에 방향키, 네 개의 앞면 버튼과 어깨 버튼이 키보드나 게임패드에 어떻게 연결되는지 확인하세요.'],
+  }],
+])
+
 const localizedPlatformCopy = {
   es: Object.fromEntries(Object.entries({ gba: 'Game Boy Advance', n64: 'Nintendo 64', nes: 'Famicom', segaGenesis: 'Sega Genesis', snes: 'Super Famicom' }).map(([key, name]) => [key, getRomanceCollectionCopy('es', name)])) as Record<PlatformCollectionKey, ReturnType<typeof getRomanceCollectionCopy>>,
   pt: Object.fromEntries(Object.entries({ gba: 'Game Boy Advance', n64: 'Nintendo 64', nes: 'Famicom', segaGenesis: 'Sega Genesis', snes: 'Super Famicom' }).map(([key, name]) => [key, getRomanceCollectionCopy('pt', name)])) as Record<PlatformCollectionKey, ReturnType<typeof getRomanceCollectionCopy>>,
@@ -605,18 +623,21 @@ export function getLocalizedPlatformCollection(
   }
 
   const copy = locale === 'fr' || locale === 'de' || locale === 'it' ? getEuropeanCollectionCopy(locale, collection.platform) : localizedPlatformCopy[locale][key]
+  const editorial = locale === 'ko' ? koreanPlatformEditorial.get(key) : undefined
+  const description = (locale === 'es' ? spanishPlatformDescriptions.get(collection.platform) : editorial?.description) ?? copy.description
   const routePath = `/${locale}/${localizedPlatformSlugs[key]}`
 
   return {
     ...collection,
     breadcrumbName: copy.breadcrumbName,
-    description: copy.description,
+    description,
     routePath,
     schemaName: copy.schemaName,
     title: copy.title,
     page: {
       ...collection.page,
       ...copy,
+      ...editorial,
       routePath,
     },
   }
