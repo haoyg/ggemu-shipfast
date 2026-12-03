@@ -735,7 +735,7 @@ export function getGameMetaDescription(game: PublicGame, locale: Locale) {
   const routeId = getCanonicalGameRouteId(game).toLowerCase()
   const description = reviewedGameMetaDescriptions[locale]?.[routeId]
   if (description && routeId === murdokuTargetSlug && game.play_device === 1) {
-    return `${description}站内嵌入版仅支持电脑，手机玩家可前往官方游玩页。`
+    return `${description}仅限电脑；手机请前往官方页。`
   }
   return description
 }
