@@ -47,6 +47,13 @@ it.each([
   expect(description!.length).toBeLessThanOrEqual(170)
 })
 
+it('keeps the desktop-only Murdoku description within snippet length', () => {
+  const description = getGameSearchSeo({ url_slug: 'murdoku-html5-2026', play_device: 1 }, 'zh-CN')?.description
+
+  expect(description?.length).toBeGreaterThanOrEqual(145)
+  expect(description?.length).toBeLessThanOrEqual(170)
+})
+
 it.each(['zh-CN', 'zh-TW'] as const)('uses distinct %s descriptions for games with reviewed names', (locale) => {
   const descriptions = getReviewedChineseGameRouteIds().map((slug) => {
     const description = getGameSearchSeo({ _id: slug, url_slug: slug }, locale)?.description
