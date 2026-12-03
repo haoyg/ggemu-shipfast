@@ -37,7 +37,7 @@ export type GameCollectionPageConfig = {
   featuredLabel: string
   coverAlt: string
   articleTitle: string
-  articleParagraphs: Array<string>
+  articleParagraphs: ReadonlyArray<string>
   relatedGuide?: { href: string; label: string; description: string }
   benefits: Array<{ icon: CollectionIconName; title: string; body: string }>
   genresTitle: string

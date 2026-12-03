@@ -23,6 +23,30 @@ it('supplies the reviewed Bing description without replacing the game search tit
   expect(getGameSearchSeo(game, 'zh-CN')).toBeNull()
 })
 
+it.each([
+  'contra-gender-swap-nes-1988',
+  'contra-nes-1988',
+  'gals-panic-arcade',
+  'initial-d-ps1-1998',
+  'king-of-gladiator-arcade-2002',
+  'murdoku-html5-2026',
+  'paperboy-n64-1999',
+  'pokemon-emerald-gba-2004',
+  'richman-4-java-2005',
+  'roadster-rush-html5-2020',
+  'spin-master-arcade-1993',
+  'super-mario-bros-nes-1985',
+  'the-king-of-fighters-97-arcade-1997',
+  'theme-hospital-dos-1997',
+])('keeps the expanded Bing description substantial for %s', (url_slug) => {
+  const game = { url_slug }
+  const description = getGameSearchSeo(game, 'zh-CN')?.description ?? getGameMetaDescription(game, 'zh-CN')
+
+  expect(description).toBeTruthy()
+  expect(description!.length).toBeGreaterThanOrEqual(145)
+  expect(description!.length).toBeLessThanOrEqual(170)
+})
+
 it.each(['zh-CN', 'zh-TW'] as const)('uses distinct %s descriptions for games with reviewed names', (locale) => {
   const descriptions = getReviewedChineseGameRouteIds().map((slug) => {
     const description = getGameSearchSeo({ _id: slug, url_slug: slug }, locale)?.description

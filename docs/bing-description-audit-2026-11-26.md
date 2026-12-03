@@ -123,3 +123,24 @@ All 50 exported URLs returned HTTP 200 after redirects with one description each
 | https://pokopie.com/es/games/gomoku-nes-1983 | 155 | Keep intentional noindex |
 | https://pokopie.com/zh-TW/snes-games | 156 | Keep |
 | http://pokopie.com/zh-CN/games/wiggie-waggie-arcade-1994 | 94 | Keep intentional noindex |
+
+## December 4 follow-up
+
+Bing reduced the reported total from 154 to 144 URLs. The current report still includes several indexable Simplified Chinese game pages whose earlier descriptions were deliberately preserved at roughly 70–110 characters. This batch expands 14 of those current report entries with page-specific gameplay, control, version, compatibility, and save guidance. The descriptions are covered by a 145–170 character regression test; intentional noindex pages remain unchanged.
+
+Updated game routes:
+
+- `contra-gender-swap-nes-1988`
+- `contra-nes-1988`
+- `gals-panic-arcade`
+- `initial-d-ps1-1998`
+- `king-of-gladiator-arcade-2002`
+- `murdoku-html5-2026`
+- `paperboy-n64-1999`
+- `pokemon-emerald-gba-2004`
+- `richman-4-java-2005`
+- `roadster-rush-html5-2020`
+- `spin-master-arcade-1993`
+- `super-mario-bros-nes-1985`
+- `the-king-of-fighters-97-arcade-1997`
+- `theme-hospital-dos-1997`
