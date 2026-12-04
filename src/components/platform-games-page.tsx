@@ -91,7 +91,7 @@ const localizedPlatformCopy = {
   'zh-TW': {
     gba: {
       title: '在線玩 GBA 遊戲 | 免下載 | POKOPIE',
-      description: '在 POKOPIE 找尋 Game Boy Advance（GBA）的掌機冒險、角色扮演和賽車遊戲。選好作品後，先核對版本、遊戲語言和裝置相容性，再確認鍵盤或手把可否操作方向鍵與 L、R 鍵。若要玩較長的冒險，建議先測試播放器能否儲存並讀取進度。',
+      description: '在 POKOPIE 找尋 Game Boy Advance（GBA）的掌機冒險、角色扮演和賽車遊戲。選好作品後，先核對版本、遊戲語言和裝置相容性，再確認鍵盤或手把可否操作方向鍵與 L、R 鍵。若要玩較長的冒險，建議先測試播放器能否儲存並讀取進度；開始前亦可先測試主要動作鍵，確認輸入反應正常。',
       articleTitle: 'GBA 遊戲開始前，先確認按鍵和存檔',
       articleParagraphs: ['從清單挑選掌機作品並打開遊戲詳情。開玩前可測試方向鍵與 L、R 鍵，並確認遊戲內存檔或播放器的存檔能否讀取。'],
       schemaName: '在線玩 GBA 遊戲',
@@ -135,7 +135,7 @@ const localizedPlatformCopy = {
     },
     segaGenesis: {
       title: '在線玩 Sega Genesis 遊戲 | POKOPIE',
-      description: '在 POKOPIE 瀏覽 Sega Genesis（Mega Drive）的 16 位元經典遊戲，從橫向捲軸動作、平台跳躍、格鬥和賽車作品中挑選。進入詳情後先核對遊戲版本及裝置支援。部分遊戲的操作會用到額外按鍵，啟動瀏覽器播放器前可先查看手把或鍵盤的對應配置。',
+      description: '在 POKOPIE 瀏覽 Sega Genesis（Mega Drive）的 16 位元經典遊戲，從橫向捲軸動作、平台跳躍、格鬥和賽車作品中挑選。進入詳情後先核對遊戲版本及裝置支援。部分遊戲的操作會用到額外按鍵，啟動瀏覽器播放器前可先查看手把或鍵盤的對應配置；較長流程也應先測試存檔與讀取。',
       articleTitle: 'Mega Drive 與 Genesis 的版本和按鍵',
       articleParagraphs: ['各地區的遊戲名稱與語言可能不同，請在詳情頁核對版本。開始格鬥或動作遊戲前，確認播放器如何對應三鍵或六鍵手把。'],
       schemaName: '在線玩 Sega Genesis 遊戲',
@@ -168,7 +168,7 @@ const localizedPlatformCopy = {
     gba: {
       ...chineseGbaEditorial,
       title: '在线玩 GBA 游戏 | 免下载 | POKOPIE',
-      description: '在 POKOPIE 浏览 GBA（Game Boy Advance）游戏，按动作、角色扮演、赛车和冒险等类型挑选掌机作品。点开详情查看玩法、按键与设备支持，再在浏览器里启动支持的游戏，无需单独安装模拟器。',
+      description: '在 POKOPIE 浏览 GBA（Game Boy Advance）游戏，按动作、角色扮演、赛车和冒险等类型挑选掌机作品。点开详情查看玩法、按键与设备支持，再在浏览器里启动支持的游戏，无需单独安装模拟器。准备玩长流程角色扮演游戏时，先测试方向键、L、R 键、存档和读取功能，确认当前设备能够正常保留进度。',
       schemaName: '在线玩 GBA 游戏',
       breadcrumbName: 'GBA 游戏',
       heroTitle: '在线玩 GBA 游戏',
@@ -211,7 +211,7 @@ const localizedPlatformCopy = {
     },
     segaGenesis: {
       title: '在线玩 Sega Genesis 游戏 | POKOPIE',
-      description: '在 POKOPIE 浏览世嘉 Mega Drive（Sega Genesis）游戏，从横版动作、平台跳跃、赛车、格斗和体育作品中挑选。先到详情页确认按键和设备兼容性，再打开支持的浏览器版本，无需单独安装模拟器。',
+      description: '在 POKOPIE 浏览世嘉 Mega Drive（Sega Genesis）游戏，从横版动作、平台跳跃、赛车、格斗和体育作品中挑选。先到详情页确认版本、按键和设备兼容性，再打开支持的浏览器版本，无需单独安装模拟器。格斗或动作游戏可能使用三键或六键布局，开始前应测试主要动作键；长流程作品也可先确认存档和读取功能。',
       schemaName: '在线玩 Sega Genesis 游戏',
       breadcrumbName: 'Sega Genesis 游戏',
       heroTitle: '在线玩 Sega Genesis 游戏',
