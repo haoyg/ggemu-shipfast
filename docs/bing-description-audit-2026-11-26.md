@@ -183,3 +183,11 @@ The first sitemap-wide follow-up audited all 149 non-game URLs. It identified fi
 - `ko/arcade-games`
 - `ja/ps1-games`
 - `ko/ps1-games`
+
+The second sitemap-wide batch expands five more self-canonical collection pages that remained between 49 and 100 characters:
+
+- `zh-TW/n64-games`
+- `zh-TW/nes-games`
+- `ja/gba-games`
+- `ja/n64-games`
+- `zh-CN/ps1-games`

@@ -107,7 +107,7 @@ const localizedPlatformCopy = {
     },
     n64: {
       title: '在線玩 N64 遊戲 | 免下載 | POKOPIE',
-      description: '在瀏覽器中在線玩 N64 遊戲，瀏覽 Nintendo 64 的平臺、賽車、體育、動作和冒險遊戲。',
+      description: '在 POKOPIE 瀏覽 Nintendo 64（N64）的 3D 平台、賽車、體育、動作和冒險遊戲。打開詳情可查看版本、玩法和裝置相容性，再確認鍵盤或手把的類比搖桿、鏡頭與主要按鍵配置。啟動支援的瀏覽器播放器後，建議先在短關卡測試操作靈敏度；較長流程也應先確認存檔和讀取功能是否正常運作。',
       schemaName: '在線玩 N64 遊戲',
       breadcrumbName: 'N64 遊戲',
       heroTitle: '在線玩 N64 遊戲',
@@ -121,7 +121,7 @@ const localizedPlatformCopy = {
     },
     nes: {
       title: '在線玩 NES 遊戲 | 免下載 | POKOPIE',
-      description: '在瀏覽器中在線玩 NES 遊戲，瀏覽經典 Nintendo 動作、平臺、益智、體育和冒險遊戲，無需單獨下載模擬器。',
+      description: '在 POKOPIE 瀏覽紅白機（NES）的 8 位元動作、平台、射擊、益智和冒險遊戲。打開作品詳情可核對版本、遊戲語言、方向鍵與 A、B、Start、Select 按鍵，再確認目前裝置是否支援鍵盤或手把。啟動支援的瀏覽器版本前，可先測試主要動作鍵；雙人或長流程作品也應確認第二位玩家輸入與存檔功能。',
       schemaName: '在線玩 NES 遊戲',
       breadcrumbName: 'NES 遊戲',
       heroTitle: '在線玩 NES 遊戲',
@@ -242,7 +242,7 @@ const localizedPlatformCopy = {
   ja: {
     gba: {
       title: 'GBA ゲームをオンラインでプレイ | ダウンロード不要 | POKOPIE',
-      description: 'ブラウザーで GBA ゲームをプレイ。専用エミュレーターのダウンロードなしで、アクション、RPG、レースなどを楽しめます。',
+      description: 'POKOPIEで Game Boy Advance（GBA）のアクション、RPG、レース、パズルゲームを探せます。詳細ページでバージョン、ゲーム内言語、方向キー、L・R ボタン、端末の対応状況を確認してから、対応するブラウザープレイヤーを起動しましょう。長編 RPG では、序盤にセーブと読み込みを試して進行状況を保持できるか確認できます。',
       schemaName: 'GBA ゲームをオンラインでプレイ',
       breadcrumbName: 'GBA ゲーム',
       heroTitle: 'GBA ゲームをオンラインでプレイ',
@@ -256,7 +256,7 @@ const localizedPlatformCopy = {
     },
     n64: {
       title: 'N64 ゲームをオンラインでプレイ | POKOPIE',
-      description: 'ブラウザーで N64 ゲームをプレイ。Nintendo 64 のアクション、レース、スポーツ、アドベンチャーを探せます。',
+      description: 'POKOPIE で Nintendo 64（N64）の 3D アクション、レース、スポーツ、アドベンチャーを探せます。詳細ページでバージョン、遊び方、アナログスティックやカメラ操作、端末の対応状況を確認してから、対応するブラウザープレイヤーを起動しましょう。最初の短い場面で入力感度を試し、長く遊ぶ場合はセーブと読み込みも確認できます。',
       schemaName: 'N64 ゲームをオンラインでプレイ',
       breadcrumbName: 'N64 ゲーム',
       heroTitle: 'N64 ゲームをオンラインでプレイ',
