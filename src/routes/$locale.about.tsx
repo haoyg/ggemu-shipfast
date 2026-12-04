@@ -48,7 +48,7 @@ type AboutCopy = {
   sections: Array<{ title: string; body: string }>
 }
 
-function getAboutCopies(siteName: string): Record<Locale, AboutCopy> {
+export function getAboutCopies(siteName: string): Record<Locale, AboutCopy> {
   return {
   fr: { eyebrow: 'À propos', title: `À propos de ${siteName}`, description: 'Découvrez le catalogue et les guides de POKOPIE. Consultez les commandes et les appareils compatibles avant de lancer un jeu avec le lecteur GGEMU.', keywords: 'jeux rétro, navigateur', intro: 'Découvrez les jeux classiques et les titres jouables dans votre navigateur.', platformTitle: 'Plateformes', platformBody: platforms => `Parcourez ces plateformes : ${platforms}. La compatibilité varie selon le jeu.`, sections: [{ title: 'Comment jouer', body: 'Ouvrez une fiche, consultez les commandes et lancez un titre compatible. La langue du jeu dépend de sa version.' }] },
   de: { eyebrow: 'Über uns', title: `Über ${siteName}`, description: 'POKOPIE sammelt Retrospiele und Anleitungen für den Browser. Prüfe auf der Spielseite Version, Steuerung und Gerätekompatibilität. GGEMU stellt den Player bereit.', keywords: 'Retrospiele, Browser', intro: 'Entdecke klassische Spiele und Titel für deinen Browser.', platformTitle: 'Plattformen', platformBody: platforms => `Durchsuche diese Plattformen: ${platforms}. Die Kompatibilität variiert je nach Spiel.`, sections: [{ title: 'So spielst du', body: 'Öffne eine Spielseite, lies die Steuerung und starte einen unterstützten Titel. Die Spielsprache hängt von der Version ab.' }] },
@@ -56,7 +56,7 @@ function getAboutCopies(siteName: string): Record<Locale, AboutCopy> {
   es: {
   "eyebrow": "Acerca de POKOPIE",
   "title": "Acerca de POKOPIE",
-  "description": "Descubre POKOPIE: juegos clásicos de Arcade, NES, SNES, GBA, N64, PS1 y otras plataformas en el navegador.",
+  "description": "Descubre POKOPIE: juegos clásicos de Arcade, NES, SNES, GBA, N64, PS1 y otras plataformas en el navegador. Revisa controles y compatibilidad antes de jugar.",
   "keywords": "juegos retro online, juegos clásicos, juegos en navegador",
   "intro": "POKOPIE facilita la búsqueda y el descubrimiento de juegos clásicos para jugar en el navegador cuando están disponibles.",
   "platformTitle": "Plataformas compatibles",
@@ -83,7 +83,7 @@ platformBody: (platforms: string) => `El catálogo incluye plataformas como ${pl
   pt: {
   "eyebrow": "Sobre o POKOPIE",
   "title": "Sobre o POKOPIE",
-  "description": "Conheça o POKOPIE: jogos clássicos de Arcade, NES, SNES, GBA, N64, PS1 e outras plataformas no navegador.",
+  "description": "Conheça o POKOPIE: jogos clássicos de Arcade, NES, SNES, GBA, N64, PS1 e outras plataformas no navegador. Confira controles e compatibilidade antes de jogar.",
   "keywords": "jogos retrô online, jogos clássicos, jogos no navegador",
   "intro": "O POKOPIE facilita a busca e a descoberta de jogos clássicos para jogar no navegador quando disponíveis.",
   "platformTitle": "Plataformas compatíveis",
@@ -110,7 +110,7 @@ platformBody: (platforms: string) => `O catálogo inclui plataformas como ${plat
   'zh-TW': {
       eyebrow: '關於',
       title: `關於 ${siteName}`,
-      description: `瞭解 ${siteName}，一個支持 Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis 等平臺的瀏覽器復古遊戲網站。`,
+      description: `瞭解 ${siteName}，一個支援 Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis 等平台的瀏覽器復古遊戲網站。頁面說明如何搜尋遊戲、查看按鍵與裝置相容性，並從詳情頁啟動支援的瀏覽器版本。`,
       keywords:
         '經典遊戲在線玩, 復古遊戲在線玩, 街機遊戲在線玩, GBA 在線遊戲, NES 在線遊戲, SNES 在線遊戲, PS1 在線遊戲, N64 在線遊戲, 瀏覽器遊戲, 免下載遊戲',
       intro: `${siteName} 面向想要快速瀏覽、搜索並在瀏覽器裡遊玩經典遊戲的玩家。網站重點是快速發現遊戲、清晰展示遊戲信息，並在可用時直接進入可遊玩版本。`,
@@ -141,7 +141,7 @@ platformBody: (platforms: string) => `O catálogo inclui plataformas como ${plat
       ],
     },
   ko: {
-      eyebrow: '소개', title: `${siteName} 소개`, description: `${siteName}에서는 다양한 플랫폼의 클래식 게임을 브라우저에서 탐색하고 즐길 수 있습니다.`, keywords: '레트로 게임, 온라인 클래식 게임, 브라우저 게임',
+      eyebrow: '소개', title: `${siteName} 소개`, description: `${siteName}은 Arcade, NES, SNES, GBA, N64, PS1 등 여러 플랫폼의 클래식 게임을 브라우저에서 찾을 수 있도록 구성된 사이트입니다. 게임 상세 페이지에서 버전, 플레이 방법, 키보드와 게임패드 조작, 기기 호환성을 확인하고 지원되는 플레이어를 시작할 수 있습니다.`, keywords: '레트로 게임, 온라인 클래식 게임, 브라우저 게임',
       intro: `${siteName}은 클래식 게임을 쉽게 탐색하고 검색해 브라우저에서 즐기려는 방문자를 위한 웹사이트입니다. 지원 플랫폼의 게임을 빠르게 찾고, 명확한 게임 정보를 확인하며, 이용 가능한 게임을 시작할 수 있도록 돕습니다.`,
       platformTitle: '지원 게임 플랫폼', platformBody: (platforms) => `${platforms} 등의 플랫폼을 탐색할 수 있습니다. 실제 제공 범위는 이용 가능한 게임 자료와 브라우저 호환성에 따라 다릅니다.`,
       sections: [
@@ -154,7 +154,7 @@ platformBody: (platforms: string) => `O catálogo inclui plataformas como ${plat
     'zh-CN': {
       eyebrow: '关于',
       title: `关于 ${siteName}`,
-      description: `了解 ${siteName}，一个支持 Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis 等平台的浏览器复古游戏网站。`,
+      description: `了解 ${siteName}，一个支持 Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis 等平台的浏览器复古游戏网站。页面说明如何搜索游戏、查看按键与设备兼容性，并从详情页启动支持的浏览器版本。`,
       keywords:
         '经典游戏在线玩, 复古游戏在线玩, 街机游戏在线玩, GBA 在线游戏, NES 在线游戏, SNES 在线游戏, PS1 在线游戏, N64 在线游戏, 浏览器游戏, 免下载游戏',
       intro: `${siteName} 面向想要快速浏览、搜索并在浏览器里游玩经典游戏的玩家。网站重点是快速发现游戏、清晰展示游戏信息，并在可用时直接进入可游玩版本。`,
@@ -220,7 +220,7 @@ platformBody: (platforms: string) => `O catálogo inclui plataformas como ${plat
     ja: {
       eyebrow: '概要',
       title: `${siteName} について`,
-      description: `${siteName} は Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis などに対応するブラウザーベースのレトロゲームサイトです。`,
+      description: `${siteName} は Arcade、Famicom、Game Boy、GBA、Nintendo DS、Nintendo 64、PlayStation 1、Sega Genesis などに対応するブラウザーベースのレトロゲームサイトです。ゲーム検索、操作方法、端末の互換性、セーブ方法も確認できます。`,
       keywords:
         'クラシックゲーム オンライン, レトロゲーム オンライン, アーケードゲーム, GBA ゲーム, NES ゲーム, SNES ゲーム, PS1 ゲーム, N64 ゲーム, ブラウザーゲーム, ダウンロード不要',
       intro: `${siteName} は、クラシックゲームをブラウザーで簡単に探して遊びたい訪問者向けに作られています。対応プラットフォームをすばやく見つけられること、分かりやすいゲーム情報、利用可能なタイトルへの直接アクセスを重視しています。`,

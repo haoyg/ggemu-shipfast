@@ -131,7 +131,7 @@ export const ptMessages = {
   },
   "blog": {
     "title": "Guias de jogos retrô e dicas de emulação",
-    "description": "Descubra guias de jogos retrô, dicas de emulação no navegador e instruções para aproveitar os clássicos.",
+    "description": "Descubra guias de jogos retrô, dicas de emulação no navegador e instruções para aproveitar os clássicos. Compare controles, compatibilidade e opções de salvamento antes de jogar.",
     "subtitle": "Guias práticos, dicas para jogar no navegador e histórias de jogos clássicos.",
     "eyebrow": "Guias de jogos retrô",
     "empty": "Ainda não há publicações",

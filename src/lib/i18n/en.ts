@@ -151,7 +151,7 @@ export const enMessages = {
   blog: {
     title: 'Retro Gaming Guides, Emulator Tips & Walkthroughs',
     description:
-      'Read retro game walkthroughs, browser emulator tips, setup guides, and practical advice for playing classic games online.',
+      'Read retro game walkthroughs, browser emulator tips, setup guides, and practical advice for playing classic games online. Check controls and compatibility.',
     subtitle:
       'Explore practical walkthroughs, browser play guides, emulator tips, and stories from classic gaming history.',
     eyebrow: 'Retro Gaming Guides',

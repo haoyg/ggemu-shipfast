@@ -208,3 +208,5 @@ The fourth sitemap-wide batch updates the shared French, German and Italian coll
 The fifth sitemap-wide batch expands the English, Japanese, Spanish, Portuguese, French, German and Italian home descriptions. These are higher priority than legal and archive pages because each homepage is the primary discovery entry for its locale.
 
 The sixth sitemap-wide batch completes the remaining Simplified and Traditional Chinese platform descriptions for GBA and Sega Genesis. The copy now covers platform-specific buttons, device compatibility, and save checks rather than adding generic filler.
+
+The seventh sitemap-wide batch expands six localized About pages and five blog index pages. These pages now describe their actual discovery, controls, compatibility, guide, and save-related content instead of using a short generic label.
