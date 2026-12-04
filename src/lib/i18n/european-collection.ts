@@ -9,7 +9,11 @@ export function getEuropeanCollectionCopy(locale: 'fr' | 'de' | 'it', platform: 
   const name = french ? `Jeux ${platform}` : italian ? `Giochi ${platform}` : `${platform}-Spiele`
   return {
     title: `${name} ${french ? 'en ligne' : 'online'} | POKOPIE`,
-    description: french ? `Découvrez les jeux ${platform} sur POKOPIE. Consultez les fiches, les commandes et la compatibilité avant de lancer un titre dans le navigateur.` : italian ? `Scopri i giochi ${platform} su POKOPIE. Consulta le informazioni, i comandi e la compatibilità prima di avviare un titolo nel browser.` : `Entdecke ${platform}-Spiele auf POKOPIE. Lies Spielinformationen, Steuerung und Kompatibilität, bevor du einen Titel im Browser startest.`,
+    description: french
+      ? `Découvrez les jeux ${platform} sur POKOPIE. Consultez les fiches, les commandes et la compatibilité avant de lancer un titre dans le navigateur. Testez la sauvegarde.`
+      : italian
+        ? `Scopri i giochi ${platform} su POKOPIE. Consulta le informazioni, i comandi e la compatibilità prima di avviare un titolo nel browser. Verifica salvataggi e comandi.`
+        : `Entdecke ${platform}-Spiele auf POKOPIE. Lies Spielinformationen, Steuerung und Kompatibilität, bevor du einen Titel im Browser startest. Teste vorab Speichern und Laden.`,
     schemaName: name, breadcrumbName: name, heroTitle: name, heroDescription: t.home.subtitle,
     ctaLabel: t.home.browsePopular, libraryTitle: name,
     libraryDescription: (total: number) => `${total} ${french ? 'jeux' : italian ? 'giochi' : 'Spiele'}`,
