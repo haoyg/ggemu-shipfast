@@ -153,3 +153,16 @@ The next verified batch expands six additional indexable game pages whose produc
 - `pipi-and-bibis-other-1991`
 - `pokemon-firered-game-boy-advance-2004`
 - `super-mario-bros-the-lost-levels-enhanced-snes-1993`
+
+The third verified batch prioritizes nine indexable navigation and collection pages plus the reviewed Hikaru no Go detail page. Production checks confirmed all ten returned HTTP 200 without robots noindex. Low-value pagination and intentional noindex URLs remain unchanged.
+
+- `zh-CN` home
+- `zh-TW` home
+- `zh-CN/arcade-games`
+- `zh-CN/live`
+- `zh-CN/nes-games`
+- `zh-CN/n64-games`
+- `zh-CN/snes-games`
+- `zh-TW/ps1-games`
+- `zh-CN/play-my-rom`
+- `zh-CN/games/hikaru-no-go-gba-2002`

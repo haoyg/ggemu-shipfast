@@ -74,6 +74,13 @@ it.each([
   expect(description!.length).toBeLessThanOrEqual(170)
 })
 
+it('keeps the expanded Hikaru no Go description within snippet length', () => {
+  const description = getGameMetaDescription({ url_slug: 'hikaru-no-go-gba-2002' }, 'zh-CN')
+
+  expect(description?.length).toBeGreaterThanOrEqual(145)
+  expect(description?.length).toBeLessThanOrEqual(170)
+})
+
 it.each(['zh-CN', 'zh-TW'] as const)('uses distinct %s descriptions for games with reviewed names', (locale) => {
   const descriptions = getReviewedChineseGameRouteIds().map((slug) => {
     const description = getGameSearchSeo({ _id: slug, url_slug: slug }, locale)?.description

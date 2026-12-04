@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { getLocalizedPlatformCollection, getRelatedGuide } from './platform-games-page'
 import { getLocalizedArcadeCollection, getLocalizedArcadePageConfig } from './arcade-games-page'
+import { getLocalizedPs1Collection } from './ps1-games-page'
 import { getCollectionCompatibilitySummary } from './game-collection-page'
 
 describe('platform guide links', () => {
@@ -22,6 +23,22 @@ describe('platform guide links', () => {
 
   it.each(['zh-CN', 'zh-TW'] as const)('uses an informative %s arcade meta description', locale => {
     expect(getLocalizedArcadeCollection(locale).description.length).toBeGreaterThanOrEqual(60)
+  })
+
+  it.each(['n64', 'nes', 'snes'] as const)('keeps the expanded Chinese %s collection description within snippet length', key => {
+    const description = getLocalizedPlatformCollection(key, 'zh-CN').description
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(170)
+  })
+
+  it('keeps the expanded Chinese arcade and Traditional Chinese PS1 descriptions within snippet length', () => {
+    for (const description of [
+      getLocalizedArcadeCollection('zh-CN').description,
+      getLocalizedPs1Collection('zh-TW').description,
+    ]) {
+      expect(description.length).toBeGreaterThanOrEqual(145)
+      expect(description.length).toBeLessThanOrEqual(170)
+    }
   })
 
   it('targets the Chinese NES name while preserving the English collection', () => {
