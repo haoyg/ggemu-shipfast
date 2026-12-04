@@ -750,6 +750,7 @@ const reviewedEnglishMetaTitles: Partial<Record<string, string>> = {
 }
 
 const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
+  'contra-nes-1988': '魂斗罗在线玩（Contra）｜红白机经典射击游戏｜POKOPIE',
   'crash-bandicoot-2-cortex-strikes-back-ps1-1997': 'Crash Bandicoot 2: Cortex Strikes Back 在线玩 | PS1',
   'harry-potter-and-the-philosopher-s-stone-ps1-2001': 'Harry Potter and the Philosopher’s Stone 在线玩 | PS1',
   'lilo-stitch-trouble-in-paradise-ps1-2002': 'Lilo & Stitch: Trouble in Paradise 在线玩 | PS1 | POKOPIE',
@@ -757,10 +758,15 @@ const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000': 'Tenchu 2: Birth of the Stealth Assassins 在线玩 | PS1',
 }
 
+const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
+  'contra-nes-1988': '魂斗羅在線玩（Contra）｜紅白機經典射擊遊戲｜POKOPIE',
+}
+
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {
   const routeId = getCanonicalGameRouteId(game).toLowerCase()
   if (locale === 'en') return reviewedEnglishMetaTitles[routeId]
   if (locale === 'zh-CN') return reviewedSimplifiedChineseMetaTitles[routeId]
+  if (locale === 'zh-TW') return reviewedTraditionalChineseMetaTitles[routeId]
 }
 
 export function getBingReviewedGameRouteIds() {

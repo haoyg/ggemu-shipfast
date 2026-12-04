@@ -102,7 +102,7 @@ export const frMessages = {
     "relatedGames": "Jeux similaires"
   },
   "blog": {
-    "title": "Guides de jeux rétro",
+    "title": "Guides de jeux rétro et conseils navigateur | POKOPIE",
     "description": "Découvrez comment lancer une ROM dans le navigateur, régler les commandes et sauvegarder votre partie. Le blog propose aussi des guides de jeux rétro en anglais.",
     "subtitle": "Parcourez les articles et trouvez votre prochain jeu.",
     "eyebrow": "Guides de jeux",
