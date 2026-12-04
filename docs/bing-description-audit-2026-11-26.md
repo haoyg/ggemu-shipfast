@@ -166,3 +166,12 @@ The third verified batch prioritizes nine indexable navigation and collection pa
 - `zh-TW/ps1-games`
 - `zh-CN/play-my-rom`
 - `zh-CN/games/hikaru-no-go-gba-2002`
+
+The fourth production recheck found only five indexable report URLs below 145 characters. The localized blog URL canonicalizes to the English article and remains unchanged. Two intentional noindex game pages also remain unchanged. This batch expands the four remaining self-canonical indexable descriptions:
+
+- `zh-CN/arcade-games/page/5`
+- `zh-CN/nes-games/page/2`
+- `zh-CN/copyright-removal`
+- `ko/snes-games`
+
+Chinese pagination descriptions now use final-length-aware complete sentences so their length does not depend only on the names returned by the upstream catalog.

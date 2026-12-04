@@ -84,7 +84,9 @@ describe('platform guide links', () => {
     expect(description.length).toBeLessThanOrEqual(170)
   })
 
-  it('uses a substantial Korean platform meta description', () => {
-    expect(getLocalizedPlatformCollection('gba', 'ko').description.length).toBeGreaterThanOrEqual(70)
+  it.each(['gba', 'snes'] as const)('uses a substantial Korean %s platform meta description', key => {
+    const description = getLocalizedPlatformCollection(key, 'ko').description
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(170)
   })
 })

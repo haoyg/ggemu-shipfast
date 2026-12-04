@@ -96,16 +96,21 @@ export function buildPlatformCollectionHead(
   const joinedGameNames = gameNames?.join('、') ?? ''
   const chineseGameNames = joinedGameNames.length <= 45 ? joinedGameNames : gameNames?.[0]
   const chinesePageDetails = platformSlug === 'arcade-games'
-    ? '浏览格斗、射击、益智、赛车和平台类街机游戏，打开详情查看玩法、投币、开始与操作按键，确认当前设备是否支持后再启动浏览器播放器。'
-    : '打开游戏详情查看玩法、版本和按键说明，确认键盘、手柄及设备支持，再从详情页启动支持的浏览器版本。'
+    ? '浏览格斗、射击、益智、赛车和平台类街机游戏，打开详情查看玩法、投币、开始与操作按键，确认当前设备是否支持后再启动浏览器播放器。长时间游玩前建议测试存档、读取和主要动作键，避免因版本、设备或浏览器差异影响进度。'
+    : '打开游戏详情查看玩法、版本和按键说明，确认键盘、手柄及设备支持，再从详情页启动支持的浏览器版本。长时间游玩前建议测试存档、读取和主要动作键，避免因版本、设备或浏览器差异影响进度。'
   const pageDescription = page > 1
     ? `${collection.description} ${locale === 'zh-CN' ? `第 ${page} / ${loaderData?.pagination.pages ?? page} 页。` : locale === 'es' || locale === 'pt' ? `Página ${page} de ${loaderData?.pagination.pages ?? page}.` : `Page ${page} of ${loaderData?.pagination.pages ?? page}.`}`
     : collection.description
-  const description = gameNames?.length
+  const initialDescription = gameNames?.length
     ? locale === 'zh-CN'
       ? `${collection.breadcrumbName}目录第 ${page} 页。本页收录 ${chineseGameNames} 等作品。${chinesePageDetails}`
       : `Browse page ${page} of ${collection.breadcrumbName} on POKOPIE, including ${gameNames.join(' and ')}. Check controls, device compatibility and browser play options on each game page.`
     : pageDescription
+  const description = locale === 'zh-CN' && page > 1 && initialDescription.length < 145
+    ? `${initialDescription}${initialDescription.length < 130
+      ? '也可比较同平台作品，选择适合当前设备和游玩时长的游戏。'
+      : '并继续比较同平台作品。'}`
+    : initialDescription
   const links = loaderData?.origin
     ? [
         ...getSeoLinksFromCanonical(canonicalUrl, page > 1 ? [locale] : ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']),
