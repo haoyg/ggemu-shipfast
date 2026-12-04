@@ -175,3 +175,11 @@ The fourth production recheck found only five indexable report URLs below 145 ch
 - `ko/snes-games`
 
 Chinese pagination descriptions now use final-length-aware complete sentences so their length does not depend only on the names returned by the upstream catalog.
+
+The first sitemap-wide follow-up audited all 149 non-game URLs. It identified five indexable East Asian collection pages with descriptions between 32 and 90 characters. This batch expands those pages with platform-specific controls, compatibility and save guidance:
+
+- `zh-TW/arcade-games`
+- `ja/arcade-games`
+- `ko/arcade-games`
+- `ja/ps1-games`
+- `ko/ps1-games`

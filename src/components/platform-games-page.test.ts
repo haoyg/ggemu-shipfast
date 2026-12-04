@@ -41,6 +41,17 @@ describe('platform guide links', () => {
     }
   })
 
+  it.each([
+    ['zh-TW', getLocalizedArcadeCollection('zh-TW').description],
+    ['ja', getLocalizedArcadeCollection('ja').description],
+    ['ko', getLocalizedArcadeCollection('ko').description],
+    ['ja-ps1', getLocalizedPs1Collection('ja').description],
+    ['ko-ps1', getLocalizedPs1Collection('ko').description],
+  ] as const)('keeps the expanded %s collection description within snippet length', (_label, description) => {
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(170)
+  })
+
   it('targets the Chinese NES name while preserving the English collection', () => {
     const chinese = getLocalizedPlatformCollection('nes', 'zh-CN')
     const english = getLocalizedPlatformCollection('nes', 'en')
