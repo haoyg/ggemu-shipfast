@@ -74,6 +74,13 @@ describe('i18n messages', () => {
     )
   })
 
+  it('keeps the Traditional Chinese homepage description informative', () => {
+    const description = getI18n('zh-TW').homeSeo.description
+
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(160)
+  })
+
   it('builds localized game detail FAQ and SEO text', () => {
     const game = {
       categories: ['Action'],
