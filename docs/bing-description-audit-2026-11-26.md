@@ -191,3 +191,14 @@ The second sitemap-wide batch expands five more self-canonical collection pages 
 - `ja/gba-games`
 - `ja/n64-games`
 - `zh-CN/ps1-games`
+
+The third sitemap-wide batch expands all eight indexable non-English PS1 compatibility checks. Each description now explains the tested APIs, the limits of feature detection, and the next action before loading a game or ROM file:
+
+- `zh-CN/ps1-compatibility`
+- `zh-TW/ps1-compatibility`
+- `ja/ps1-compatibility`
+- `ko/ps1-compatibility`
+- `es/ps1-compatibility`
+- `pt/ps1-compatibility`
+- `fr/ps1-compatibility`
+- `de/ps1-compatibility`

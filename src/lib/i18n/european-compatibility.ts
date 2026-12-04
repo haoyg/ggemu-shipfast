@@ -2,7 +2,7 @@ export const europeanCompatibilityPage = {
   "fr": {
     "title": "Compatibilité PS1 du navigateur — POKOPIE",
     "hero": "Compatibilité PS1 du navigateur",
-    "description": "Vérifiez WebAssembly, WebGL 2, le stockage, les manettes, le plein écran et la mémoire utilisés par les émulateurs PS1 dans votre navigateur.",
+    "description": "Vérifiez WebAssembly, WebGL 2, le stockage, les manettes, le plein écran et la mémoire utilisés par les émulateurs PS1 dans votre navigateur avant de lancer un jeu.",
     "intro": "Vérifiez les fonctions du navigateur avant de lancer un jeu PlayStation 1 ou votre fichier ROM.",
     "run": "Vérifier la compatibilité",
     "browse": "Voir les jeux PS1",
@@ -24,7 +24,7 @@ export const europeanCompatibilityPage = {
   "de": {
     "title": "PS1-Browserkompatibilität — POKOPIE",
     "hero": "PS1 im Browser testen",
-    "description": "Prüfe WebAssembly, WebGL 2, Speicher, Gamepads, Vollbild und gemeinsamen Speicher für PS1-Emulatoren in deinem Browser.",
+    "description": "Prüfe WebAssembly, WebGL 2, Speicher, Gamepads, Vollbild und gemeinsamen Speicher für PS1 im Browser. Prüfe das Ergebnis vor dem Spielstart oder dem Laden einer ROM-Datei.",
     "intro": "Prüfe die Browserfunktionen vor dem Start eines PlayStation-1-Spiels oder deiner ROM-Datei.",
     "run": "Kompatibilität prüfen",
     "browse": "PS1-Spiele ansehen",
