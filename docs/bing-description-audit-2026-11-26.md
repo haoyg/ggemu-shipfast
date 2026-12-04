@@ -144,3 +144,12 @@ Updated game routes:
 - `super-mario-bros-nes-1985`
 - `the-king-of-fighters-97-arcade-1997`
 - `theme-hospital-dos-1997`
+
+The next verified batch expands six additional indexable game pages whose production descriptions remained between 76 and 93 characters. Live checks confirmed HTTP 200 and no robots noindex before editing:
+
+- `geometry-dash-advance-gba-2025`
+- `international-superstar-soccer-pro-ps1-1997`
+- `parasite-eve-ps1-1998`
+- `pipi-and-bibis-other-1991`
+- `pokemon-firered-game-boy-advance-2004`
+- `super-mario-bros-the-lost-levels-enhanced-snes-1993`

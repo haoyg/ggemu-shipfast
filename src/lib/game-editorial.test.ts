@@ -58,6 +58,22 @@ it('keeps the desktop-only Murdoku description within snippet length', () => {
   expect(descriptions.every((description) => description && description.length <= 170)).toBe(true)
 })
 
+it.each([
+  'geometry-dash-advance-gba-2025',
+  'international-superstar-soccer-pro-ps1-1997',
+  'parasite-eve-ps1-1998',
+  'pipi-and-bibis-other-1991',
+  'pokemon-firered-game-boy-advance-2004',
+  'super-mario-bros-the-lost-levels-enhanced-snes-1993',
+])('keeps the second Bing description batch substantial for %s', (url_slug) => {
+  const game = { url_slug }
+  const description = getGameSearchSeo(game, 'zh-CN')?.description ?? getGameMetaDescription(game, 'zh-CN')
+
+  expect(description).toBeTruthy()
+  expect(description!.length).toBeGreaterThanOrEqual(145)
+  expect(description!.length).toBeLessThanOrEqual(170)
+})
+
 it.each(['zh-CN', 'zh-TW'] as const)('uses distinct %s descriptions for games with reviewed names', (locale) => {
   const descriptions = getReviewedChineseGameRouteIds().map((slug) => {
     const description = getGameSearchSeo({ _id: slug, url_slug: slug }, locale)?.description
