@@ -204,3 +204,5 @@ The third sitemap-wide batch expands all eight indexable non-English PS1 compati
 - `de/ps1-compatibility`
 
 The fourth sitemap-wide batch updates the shared French, German and Italian collection generator. This covers Arcade, GBA, N64, NES, PS1, Sega Genesis and SNES without duplicating generic copy in each component. The new sentence asks users to verify saving or loading before a longer session, keeping every generated description within the tested snippet range.
+
+The fifth sitemap-wide batch expands the English, Japanese, Spanish, Portuguese, French, German and Italian home descriptions. These are higher priority than legal and archive pages because each homepage is the primary discovery entry for its locale.

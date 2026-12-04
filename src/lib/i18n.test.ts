@@ -81,6 +81,16 @@ describe('i18n messages', () => {
     expect(description.length).toBeLessThanOrEqual(160)
   })
 
+  it.each(['en', 'ja', 'es', 'pt', 'fr', 'de', 'it'] as const)(
+    'keeps the %s homepage description within snippet length',
+    (locale) => {
+      const description = getI18n(locale).homeSeo.description
+
+      expect(description.length).toBeGreaterThanOrEqual(145)
+      expect(description.length).toBeLessThanOrEqual(175)
+    },
+  )
+
   it('builds localized game detail FAQ and SEO text', () => {
     const game = {
       categories: ['Action'],

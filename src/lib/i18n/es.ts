@@ -57,7 +57,7 @@ export const esMessages = {
   },
   "homeSeo": {
     "title": "Juegos retro online gratis — NES, SNES, GBA | POKOPIE",
-    "description": "Juega a clásicos de NES, SNES, GBA, PS1 y arcade gratis en tu navegador. Sin descargas ni registro: descubre tu próximo juego en POKOPIE.",
+    "description": "Juega a clásicos de NES, SNES, GBA, PS1 y arcade gratis en tu navegador. Sin descargas ni registro: descubre tu próximo juego en POKOPIE. Revisa controles y compatibilidad.",
     "keywords": "juegos retro online, juegos NES, juegos SNES, juegos GBA, juegos PS1, juegos arcade"
   },
   "homeContent": {

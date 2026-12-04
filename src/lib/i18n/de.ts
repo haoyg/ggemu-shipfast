@@ -128,7 +128,7 @@ export const deMessages = {
   },
   "homeSeo": {
     "title": "Retrospiele online — NES, SNES, GBA | POKOPIE",
-    "description": "Entdecke NES, SNES, GBA, PS1, Arcade und weitere Plattformen. Lies die Spielinformationen und starte unterstützte Titel im Browser.",
+    "description": "Entdecke NES, SNES, GBA, PS1, Arcade und weitere Plattformen. Lies die Spielinformationen und starte unterstützte Titel im Browser. Prüfe Steuerung und Kompatibilität.",
     "keywords": "Retrospiele online, NES, SNES, GBA, PS1, Arcade"
   },
   "about": {

@@ -66,7 +66,7 @@ export const enMessages = {
     title:
       'Retro Games Online – Controls & Compatibility | POKOPIE',
     description:
-      'Find NES, SNES, GBA, PS1, N64 and arcade games with browser controls, compatibility notes, save guidance and links to supported online players.',
+      'Find NES, SNES, GBA, PS1, N64 and arcade games with browser controls, compatibility notes, save guidance and links to supported online players before playing.',
     keywords:
       'retro games online, NES games, SNES games, GBA games, PS1 games, arcade games',
   },
