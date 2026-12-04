@@ -109,7 +109,7 @@ export function buildPlatformCollectionHead(
   const description = locale === 'zh-CN' && page > 1 && initialDescription.length < 145
     ? `${initialDescription}${initialDescription.length < 130
       ? '也可比较同平台作品，选择适合当前设备和游玩时长的游戏。'
-      : '并继续比较同平台作品。'}`
+      : '继续比较同平台作品。'}`
     : initialDescription
   const links = loaderData?.origin
     ? [
