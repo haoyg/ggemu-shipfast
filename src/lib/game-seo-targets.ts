@@ -741,14 +741,26 @@ export function getGameMetaDescription(game: PublicGame, locale: Locale) {
 }
 
 const reviewedEnglishMetaTitles: Partial<Record<string, string>> = {
+  'battle-city-nes-1985': 'Play Battle City Online | NES | 1985 | POKOPIE',
   'the-king-of-fighters-97-plus-arcade-1997': 'The King of Fighters ’97 Plus (Arcade) | POKOPIE',
   'driver-2-back-on-the-streets-ps1-2000': 'Driver 2: Back on the Streets (PS1) | POKOPIE',
   'international-superstar-soccer-pro-ps1-1997': 'International Superstar Soccer Pro (PS1) | POKOPIE',
   'spider-man-in-smash-remix-n64-2021': 'Spider-Man in Smash Remix (N64) | POKOPIE',
+  'super-mario-bros-nes-1985': 'Play Super Mario Bros. Online | NES | 1985 | POKOPIE',
+}
+
+const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
+  'crash-bandicoot-2-cortex-strikes-back-ps1-1997': 'Crash Bandicoot 2: Cortex Strikes Back 在线玩 | PS1',
+  'harry-potter-and-the-philosopher-s-stone-ps1-2001': 'Harry Potter and the Philosopher’s Stone 在线玩 | PS1',
+  'lilo-stitch-trouble-in-paradise-ps1-2002': 'Lilo & Stitch: Trouble in Paradise 在线玩 | PS1 | POKOPIE',
+  'romance-of-the-three-kingdoms-iv-dos-1994': 'Romance of the Three Kingdoms IV 在线玩 | DOS | POKOPIE',
+  'tenchu-2-birth-of-the-stealth-assassins-ps1-2000': 'Tenchu 2: Birth of the Stealth Assassins 在线玩 | PS1',
 }
 
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {
-  if (locale === 'en') return reviewedEnglishMetaTitles[getCanonicalGameRouteId(game).toLowerCase()]
+  const routeId = getCanonicalGameRouteId(game).toLowerCase()
+  if (locale === 'en') return reviewedEnglishMetaTitles[routeId]
+  if (locale === 'zh-CN') return reviewedSimplifiedChineseMetaTitles[routeId]
 }
 
 export function getBingReviewedGameRouteIds() {

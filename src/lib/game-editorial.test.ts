@@ -17,6 +17,21 @@ it('uses distinct short English titles for the four Bing-reported games', () => 
   expect(titles.every((title) => title && title.length < 70)).toBe(true)
 })
 
+it.each([
+  ['en', 'super-mario-bros-nes-1985'],
+  ['en', 'battle-city-nes-1985'],
+  ['zh-CN', 'lilo-stitch-trouble-in-paradise-ps1-2002'],
+  ['zh-CN', 'harry-potter-and-the-philosopher-s-stone-ps1-2001'],
+  ['zh-CN', 'tenchu-2-birth-of-the-stealth-assassins-ps1-2000'],
+  ['zh-CN', 'crash-bandicoot-2-cortex-strikes-back-ps1-1997'],
+  ['zh-CN', 'romance-of-the-three-kingdoms-iv-dos-1994'],
+] as const)('keeps the reviewed %s title for %s below 70 characters', (locale, url_slug) => {
+  const title = getGameMetaTitle({ url_slug }, locale)
+
+  expect(title).toBeTruthy()
+  expect(title!.length).toBeLessThan(70)
+})
+
 it('supplies the reviewed Bing description without replacing the game search title', () => {
   const game = { _id: 'roadster-rush-html5-2020', url_slug: 'roadster-rush-html5-2020' }
   expect(getGameMetaDescription(game, 'zh-CN')).toContain('Roadster Rush')

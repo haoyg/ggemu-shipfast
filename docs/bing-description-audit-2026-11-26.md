@@ -214,3 +214,5 @@ The seventh sitemap-wide batch expands six localized About pages and five blog i
 The eighth sitemap-wide batch prioritizes the five remaining indexable content entries below 145 characters: the Brawl Stars guide hub and two guide pages, the browser ROM guide, and the Portuguese PS1 collection. Legal-policy pages remain unchanged because they are not search-acquisition landing pages.
 
 The ninth and final sitemap-wide batch expands the 20 remaining short legal-policy descriptions across English, Spanish, Portuguese, Simplified and Traditional Chinese, Japanese, and Korean. The legal copy, titles, canonicals, and robots directives remain unchanged; only accurate summaries of the existing policy sections are added.
+
+The title-length follow-up scans all sitemap URLs after Bing reported two titles over 70 characters. Production contained seven indexable titles over that threshold, so all seven receive concise game-specific overrides while retaining the game name, platform, online-play intent, and brand where space permits.
