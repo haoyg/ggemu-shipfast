@@ -6,7 +6,7 @@ import { getSeoOrigin } from '#/lib/seo'
 
 const pagePath = '/guides/brawl-stars/creator-codes'
 const title = 'Brawl Stars Creator Codes (2026) – List & How to Use'
-const description = 'Find Brawl Stars creator codes, search your favorite creators, copy codes instantly, and learn how to use them in the Supercell Store.'
+const description = 'Find Brawl Stars creator codes, search your favorite creators, copy codes instantly, learn how to use them in the Supercell Store, and check when codes expire.'
 const publishedAt = '2026-10-28'
 const heroImagePath = '/guide-art/brawl-stars/creator-codes-hero.webp'
 

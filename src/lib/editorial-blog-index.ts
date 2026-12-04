@@ -6,7 +6,7 @@ export const editorialBlogPosts: BlogPost[] = [
   {
     slug: 'how-to-play-roms-in-browser',
     title: 'How to Play ROMs in a Browser: Controls, Saves and Compatibility',
-    excerpt: 'Learn how browser-based retro game players work, how to check controls and saves, and what to verify before starting a long play session.',
+    excerpt: 'Learn how browser-based retro game players work, how to check controls and saves, and what to verify on your device before starting a long play session.',
   },
   {
     slug: 'murdoku-beginner-solving-guide',

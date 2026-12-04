@@ -7,7 +7,7 @@ import { getSeoOrigin } from '#/lib/seo'
 
 const pagePath = '/guides/brawl-stars/creator-coffins'
 const title = 'Brawl Stars Creator Coffins – Codes, Teams & Rewards (2026)'
-const description = 'Explore the Brawl Stars Creator Coffins event, participating creator codes, team challenges, rewards, and how the event works.'
+const description = 'Explore the Brawl Stars Creator Coffins event, participating creator codes, team challenges, rewards, published event dates, current status, and how it works.'
 const publishedAt = '2026-10-28'
 const heroImagePath = '/guide-art/brawl-stars/creator-coffins-hero.webp'
 

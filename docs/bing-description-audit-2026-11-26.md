@@ -210,3 +210,5 @@ The fifth sitemap-wide batch expands the English, Japanese, Spanish, Portuguese,
 The sixth sitemap-wide batch completes the remaining Simplified and Traditional Chinese platform descriptions for GBA and Sega Genesis. The copy now covers platform-specific buttons, device compatibility, and save checks rather than adding generic filler.
 
 The seventh sitemap-wide batch expands six localized About pages and five blog index pages. These pages now describe their actual discovery, controls, compatibility, guide, and save-related content instead of using a short generic label.
+
+The eighth sitemap-wide batch prioritizes the five remaining indexable content entries below 145 characters: the Brawl Stars guide hub and two guide pages, the browser ROM guide, and the Portuguese PS1 collection. Legal-policy pages remain unchanged because they are not search-acquisition landing pages.

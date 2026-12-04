@@ -5,6 +5,17 @@ import { buildCreatorCoffinsHead } from './guides.brawl-stars.creator-coffins'
 import { buildBrawlStarsHubHead } from './guides.brawl-stars.index'
 
 describe('Brawl Stars guide SEO', () => {
+  it.each([
+    ['hub', buildBrawlStarsHubHead],
+    ['creator codes', buildCreatorCodesHead],
+    ['Creator Coffins', buildCreatorCoffinsHead],
+  ] as const)('keeps the %s description within snippet length', (_label, buildHead) => {
+    const description = buildHead('https://pokopie.com').meta.find((entry) => entry.name === 'description')?.content ?? ''
+
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(170)
+  })
+
   it('builds a canonical CollectionPage for the guide hub', () => {
     const head = buildBrawlStarsHubHead('https://pokopie.com')
     const schema = JSON.parse(head.scripts[0].children)

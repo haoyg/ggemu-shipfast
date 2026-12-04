@@ -9,7 +9,7 @@ export function getRomanceCollectionCopy(locale: 'es' | 'pt', platform: string) 
     title: `${name} online | POKOPIE`,
     description: spanish
       ? `Juega a clásicos de ${platform} en tu navegador sin instalar un emulador. Consulta controles, compatibilidad y juegos relacionados antes de abrir el reproductor.`
-      : `Jogue clássicos de ${platform} no navegador sem instalar um emulador. Confira controles, compatibilidade e jogos relacionados antes de abrir o player.`,
+      : `Jogue clássicos de ${platform} no navegador sem instalar um emulador. Confira controles, compatibilidade, jogos relacionados e salvamentos antes de abrir o player.`,
     schemaName: name,
     breadcrumbName: name,
     heroTitle: `${name} online`,

@@ -73,6 +73,13 @@ describe('platform guide links', () => {
     expect(description.length).toBeLessThanOrEqual(170)
   })
 
+  it('keeps the Portuguese PS1 description within snippet length', () => {
+    const description = getLocalizedPs1Collection('pt').description
+
+    expect(description.length).toBeGreaterThanOrEqual(145)
+    expect(description.length).toBeLessThanOrEqual(180)
+  })
+
   it('targets the Chinese NES name while preserving the English collection', () => {
     const chinese = getLocalizedPlatformCollection('nes', 'zh-CN')
     const english = getLocalizedPlatformCollection('nes', 'en')

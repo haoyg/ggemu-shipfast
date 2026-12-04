@@ -5,7 +5,7 @@ import { getSeoOrigin } from '#/lib/seo'
 
 const pagePath = '/guides/brawl-stars'
 const title = 'Brawl Stars Guides – Creator Codes, Events & Rewards | POKOPIE'
-const description = 'Browse practical Brawl Stars guides for creator codes, limited-time events and rewards, with source checks and clear step-by-step instructions.'
+const description = 'Browse practical Brawl Stars guides for creator codes, limited-time events and rewards, with source checks and clear step-by-step instructions for players.'
 
 const guides = [
   {

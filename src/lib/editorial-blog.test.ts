@@ -25,4 +25,11 @@ describe('local English editorial posts', () => {
   it('lets unknown article IDs fall through to the upstream loader', () => {
     expect(getEditorialBlogPost('not-a-local-article')).toBeUndefined()
   })
+
+  it('keeps the browser ROM guide description within snippet length', () => {
+    const post = editorialBlogPosts.find(entry => entry.slug === 'how-to-play-roms-in-browser')
+
+    expect(post?.excerpt?.length).toBeGreaterThanOrEqual(145)
+    expect(post?.excerpt?.length).toBeLessThanOrEqual(170)
+  })
 })
