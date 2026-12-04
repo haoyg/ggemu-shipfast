@@ -212,3 +212,5 @@ The sixth sitemap-wide batch completes the remaining Simplified and Traditional 
 The seventh sitemap-wide batch expands six localized About pages and five blog index pages. These pages now describe their actual discovery, controls, compatibility, guide, and save-related content instead of using a short generic label.
 
 The eighth sitemap-wide batch prioritizes the five remaining indexable content entries below 145 characters: the Brawl Stars guide hub and two guide pages, the browser ROM guide, and the Portuguese PS1 collection. Legal-policy pages remain unchanged because they are not search-acquisition landing pages.
+
+The ninth and final sitemap-wide batch expands the 20 remaining short legal-policy descriptions across English, Spanish, Portuguese, Simplified and Traditional Chinese, Japanese, and Korean. The legal copy, titles, canonicals, and robots directives remain unchanged; only accurate summaries of the existing policy sections are added.

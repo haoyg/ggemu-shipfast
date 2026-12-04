@@ -13,11 +13,11 @@ type LegalCopy = {
   sections: Array<{ title: string; body: string }>
 }
 
-const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
+export const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   es: {
   "eyebrow": "Información legal",
   "title": "Condiciones de uso",
-  "description": "Reglas y condiciones para utilizar este sitio.",
+  "description": "Consulta las condiciones de POKOPIE sobre uso personal y legal, disponibilidad de juegos, responsabilidad del usuario, propiedad intelectual, garantías y cambios futuros.",
   "intro": "Al acceder y utilizar el sitio, aceptas estas condiciones y las leyes aplicables.",
   "sections": [
     {
@@ -49,7 +49,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   pt: {
   "eyebrow": "Informações legais",
   "title": "Termos de uso",
-  "description": "Regras e condições para utilizar este site.",
+  "description": "Consulte os termos do POKOPIE sobre uso pessoal e legal, disponibilidade dos jogos, responsabilidade do usuário, propriedade intelectual, garantias e futuras alterações.",
   "intro": "Ao acessar e utilizar o site, você concorda com estes termos e as leis aplicáveis.",
   "sections": [
     {
@@ -81,7 +81,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   'zh-TW': {
     eyebrow: '法律',
     title: '服務條款',
-    description: '說明使用本網站的基本規則和條件的服務條款。',
+    description: '閱讀 POKOPIE 的網站使用條款，瞭解個人、合法及非商業用途的基本規則，以及禁止干擾服務、未經授權訪問或損害網站可用性的行為。頁面亦說明遊戲資訊與可玩內容的來源和可用性可能變化、使用者遵守所在地法律的責任、商標與素材的權利歸屬、服務按現狀提供且不保證所有裝置相容，以及條款更新後繼續使用網站所代表的含義。',
     intro:
       '本服務條款說明訪問和使用本網站的基本規則。使用本網站即表示用戶同意遵守這些條款以及適用法律。',
     sections: [
@@ -118,7 +118,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
     ],
   },
   ko: {
-    eyebrow: '법적 안내', title: '이용약관', description: '이 웹사이트 이용에 관한 기본 규칙과 조건입니다.',
+    eyebrow: '법적 안내', title: '이용약관', description: 'POKOPIE를 개인적이고 합법적인 비상업적 목적으로 이용할 때 적용되는 규칙을 확인하세요. 운영 방해, 무단 접근과 성능을 해치는 자동화는 허용되지 않습니다. 게임 제공 여부, 사용자의 법률 준수 책임, 자료의 권리 귀속, 기기 호환성과 서비스 보증 제한, 약관 변경 조건도 설명합니다.',
     intro: '이 약관은 웹사이트 접근과 이용에 관한 기본 규칙을 설명합니다. 웹사이트를 이용하면 본 약관과 적용 법률을 준수하는 데 동의한 것으로 봅니다.',
     sections: [
       { title: '웹사이트 이용', body: '개인적이고 합법적인 비상업적 탐색과 게임 플레이를 위해 이용할 수 있습니다. 웹사이트 오용, 운영 방해, 무단 접근 시도 또는 가용성과 성능을 해치는 자동화 시스템 사용은 금지됩니다.' },
@@ -132,7 +132,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   'zh-CN': {
     eyebrow: '法律',
     title: '服务条款',
-    description: '说明使用本网站的基本规则和条件的服务条款。',
+    description: '阅读 POKOPIE 的网站使用条款，了解个人、合法和非商业用途的基本规则，以及禁止干扰服务、未经授权访问或损害网站可用性的行为。页面还说明游戏信息和可玩内容的来源与可用性可能变化、用户遵守所在地法律的责任、商标和素材的权利归属、服务按现状提供且不保证所有设备兼容，以及条款更新后继续使用网站所代表的含义。',
     intro:
       '本服务条款说明访问和使用本网站的基本规则。使用本网站即表示用户同意遵守这些条款以及适用法律。',
     sections: [
@@ -172,7 +172,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
     eyebrow: 'Legal',
     title: 'Terms of Service',
     description:
-      'Terms of Service describing the basic rules and conditions for using this website.',
+      'Review POKOPIE terms covering lawful personal use, game availability, user responsibilities, intellectual property, service limitations, warranties, and future updates.',
     intro:
       'These Terms of Service describe the basic rules for accessing and using this website. By using the website, users agree to follow these terms and any applicable laws.',
     sections: [
@@ -211,7 +211,7 @@ const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   ja: {
     eyebrow: '法的情報',
     title: '利用規約',
-    description: 'このサイトを利用するための基本的な規則と条件を説明する利用規約です。',
+    description: 'POKOPIE を個人的、合法的、非商用の目的で利用する際の基本規則を確認できます。運営妨害、無許可アクセス、可用性や性能を損なう自動化は禁止されています。ゲーム情報とプレイ可能なコンテンツの提供状況、利用者が適用法を守る責任、商標や素材の権利帰属、すべての端末での互換性や継続提供を保証しないこと、規約更新後も利用を続ける場合の扱いについて説明します。',
     intro:
       'この利用規約は、本サイトへアクセスし利用するための基本的な規則を説明します。本サイトを利用することで、ユーザーは本規約および適用される法律に従うことに同意します。',
     sections: [

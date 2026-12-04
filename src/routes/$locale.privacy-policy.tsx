@@ -17,11 +17,11 @@ type LegalCopy = {
   }>
 }
 
-const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
+export const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   es: {
   "eyebrow": "Información legal",
   "title": "Política de privacidad",
-  "description": "Cómo se recopila, utiliza y trata la información en este sitio.",
+  "description": "Consulta cómo POKOPIE puede recopilar, utilizar y conservar información, usar cookies y almacenamiento, trabajar con servicios de terceros y atender solicitudes de privacidad.",
   "intro": "Esta política explica cómo se trata la información de los visitantes. Es información general y puede actualizarse.",
   "sections": [
     {
@@ -77,7 +77,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   pt: {
   "eyebrow": "Informações legais",
   "title": "Política de privacidade",
-  "description": "Como as informações são coletadas, usadas e tratadas neste site.",
+  "description": "Consulte como o POKOPIE pode coletar, usar e reter informações, utilizar cookies e armazenamento local, trabalhar com terceiros e responder a pedidos de privacidade.",
   "intro": "Esta política explica o tratamento das informações dos visitantes. É uma orientação geral e pode ser atualizada.",
   "sections": [
     {
@@ -133,7 +133,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   'zh-TW': {
     eyebrow: '法律',
     title: '隱私政策',
-    description: '說明本網站可能如何收集、使用和處理信息的隱私政策。',
+    description: '瞭解 POKOPIE 可能收集哪些瀏覽器、裝置、訪問頁面與來源頁面等基礎技術資訊，以及這些資訊如何用於網站營運、效能改善、防止濫用和回覆請求。頁面亦說明 Cookie、本機儲存、Google 廣告與分析、Adsterra 等第三方服務可能如何處理資訊，並列出資料保留原則、廣告設定和隱私問題的聯絡方式，方便訪客在使用網站前查閱。',
     intro:
       '本隱私政策說明訪客使用本網站時，信息可能如何被收集、使用和處理。該說明用於提供一般信息，並可能不定期更新。',
     sections: [
@@ -196,7 +196,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
     ],
   },
   ko: {
-    eyebrow: '법적 안내', title: '개인정보 처리방침', description: '웹사이트가 정보를 수집, 이용 및 처리할 수 있는 방식을 설명합니다.',
+    eyebrow: '법적 안내', title: '개인정보 처리방침', description: 'POKOPIE가 브라우저 종류, 기기 정보, 방문 페이지와 문의 내용을 수집할 수 있는 경우와 사이트 운영, 성능 개선, 보안 및 지원에 사용하는 방식을 확인하세요. 쿠키와 로컬 저장소, Google 광고 및 분석, Adsterra 같은 외부 서비스, 데이터 보관 기준, 광고 설정 및 개인정보 문의 방법도 안내합니다.',
     intro: '방문자가 이 웹사이트를 이용할 때 정보가 수집, 이용 및 처리될 수 있는 방식을 설명합니다. 일반적인 안내이며 수시로 업데이트될 수 있습니다.',
     sections: [
       { title: '수집되는 정보', body: '브라우저 종류, 기기 정보, 방문 페이지, 유입 페이지와 대략적인 이용 활동 등 기본 기술 정보를 수집할 수 있습니다. 운영자에게 문의한 경우 메시지에 제공된 정보도 지원과 응답을 위해 처리될 수 있습니다.' },
@@ -214,7 +214,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
   'zh-CN': {
     eyebrow: '法律',
     title: '隐私政策',
-    description: '说明本网站可能如何收集、使用和处理信息的隐私政策。',
+    description: '了解 POKOPIE 可能收集哪些浏览器、设备、访问页面和来源页面等基础技术信息，以及这些信息如何用于网站运营、性能改进、防止滥用和回复请求。页面还说明 Cookie、本地存储、Google 广告与分析、Adsterra 等第三方服务可能如何处理信息，并列出数据保留原则、广告设置入口和隐私问题的联系方式，方便访客在使用网站前核对相关安排。',
     intro:
       '本隐私政策说明访客使用本网站时，信息可能如何被收集、使用和处理。该说明用于提供一般信息，并可能不定期更新。',
     sections: [
@@ -280,7 +280,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
     eyebrow: 'Legal',
     title: 'Privacy Policy',
     description:
-      'Privacy Policy explaining how information may be collected, used, and handled on this website.',
+      'Read how POKOPIE may collect and use technical information, cookies and local storage, work with advertising or analytics providers, retain data, and answer privacy requests.',
     intro:
       'This Privacy Policy explains how information may be collected, used, and handled when visitors use this website. It is intended as general information and may be updated from time to time.',
     sections: [
@@ -346,7 +346,7 @@ const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
     eyebrow: '法的情報',
     title: 'プライバシーポリシー',
     description:
-      'このサイトで情報がどのように収集、利用、処理される可能性があるかを説明するプライバシーポリシーです。',
+      'POKOPIE がブラウザー、端末、閲覧ページ、問い合わせ内容などの情報を収集する場合と、サイト運営、性能改善、安全対策、サポートに利用する方法を確認できます。Cookie、ローカルストレージ、Google の広告と分析、Adsterra などの第三者サービス、データ保持期間、広告設定、プライバシーに関する訂正・削除依頼の連絡方法についても説明します。',
     intro:
       'このプライバシーポリシーは、訪問者が本サイトを利用する際に情報がどのように収集、利用、処理される可能性があるかを説明します。一般的な情報として提供され、必要に応じて更新されます。',
     sections: [

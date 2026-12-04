@@ -18,11 +18,11 @@ type RemovalCopy = {
   contactLabel: string
 }
 
-const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = {
+export const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = {
   es: {
   "eyebrow": "Información legal",
   "title": "Revisión de derechos y retirada de contenido",
-  "description": "Proceso de revisión de derechos y retirada de contenido de POKOPIE.",
+  "description": "Consulta cómo solicitar a POKOPIE una revisión de derechos o retirada de contenido, qué identificación, URL y autorización debes incluir, y cómo se tramita el aviso.",
   "intro": "Si eres titular de derechos o su representante autorizado y consideras que un contenido infringe tus derechos, envía una solicitud de revisión o retirada con información suficiente.",
   "requirementsTitle": "Incluye en tu solicitud",
   "requirements": [
@@ -39,7 +39,7 @@ const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = 
   pt: {
   "eyebrow": "Informações legais",
   "title": "Revisão de direitos e remoção de conteúdo",
-  "description": "Processo de revisão de direitos e remoção de conteúdo do POKOPIE.",
+  "description": "Saiba como pedir ao POKOPIE uma revisão de direitos ou remoção de conteúdo, quais dados, URL e autorização incluir e como a notificação será analisada.",
   "intro": "Se você é titular de direitos ou representante autorizado e acredita que um conteúdo viola seus direitos, envie um pedido de revisão ou remoção com informações suficientes.",
   "requirementsTitle": "Inclua no pedido",
   "requirements": [
@@ -56,7 +56,7 @@ const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = 
   'zh-TW': {
     eyebrow: '法律',
     title: '版權審核與內容下架',
-    description: 'POKOPIE 的版權審核、權利人通知與內容下架流程。',
+    description: '瞭解權利人或其授權代表如何向 POKOPIE 提交版權審核與內容下架通知。頁面列出申請人姓名和聯絡方式、代理授權、受保護作品或權利、存在爭議內容的準確 URL、認為使用未獲授權的原因，以及資訊真實準確的聲明。亦說明網站收到通知後如何確認、核對資料、視情況限制內容和要求補充資訊，協助提交者一次備齊審核所需材料。',
     intro: '如果您是權利人或其授權代表，並認為 POKOPIE 上的內容侵犯了您的權利，請提交信息完整的審核或下架通知。',
     requirementsTitle: '通知應包含',
     requirements: ['權利人或授權代表的姓名與聯繫方式', '需要保護的作品或權利說明', '存在爭議內容的準確 POKOPIE URL', '您認為該使用未經授權的說明', '信息真實準確且您有權提出申請的聲明'],
@@ -65,7 +65,7 @@ const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = 
     contactLabel: '發送版權審核或下架通知',
   },
   ko: {
-    eyebrow: '법적 안내', title: '저작권 검토 및 콘텐츠 삭제', description: 'POKOPIE의 저작권 검토, 권리자 통지 및 콘텐츠 삭제 절차입니다.',
+    eyebrow: '법적 안내', title: '저작권 검토 및 콘텐츠 삭제', description: '권리자나 대리인이 POKOPIE에 저작권 검토와 콘텐츠 삭제를 요청하는 방법을 확인하세요. 이름과 연락처, 대리 권한, 보호 대상, 문제가 되는 정확한 URL, 무단 이용 사유와 정보 정확성 진술이 필요합니다. 접수 확인, 자료 검토, 콘텐츠 제한과 누락 정보 보완 절차도 안내합니다.',
     intro: '권리자 또는 권한을 가진 대리인으로서 POKOPIE의 콘텐츠가 권리를 침해한다고 판단하는 경우 필요한 정보를 포함한 검토 또는 삭제 요청을 제출하세요.',
     requirementsTitle: '통지에 필요한 정보', requirements: ['이름, 연락처 및 대리 권한', '보호 대상 저작물 또는 권리의 식별 정보', '문제가 되는 콘텐츠의 정확한 POKOPIE URL', '해당 이용이 무단이라고 판단하는 이유', '정보가 정확하고 요청을 제출할 권한이 있다는 진술'],
     processTitle: '처리 절차', process: '통지 수신을 확인하고 제공된 정보를 검토하며, 검토 중 문제가 되는 콘텐츠를 제한할 수 있습니다. 누락된 정보의 보완을 요청할 수 있습니다. 반복적이거나 허위 또는 명백히 관련 없는 통지는 처리하지 않을 수 있습니다.', contactLabel: '저작권 검토 또는 삭제 요청 보내기',
@@ -84,7 +84,7 @@ const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = 
   en: {
     eyebrow: 'Legal',
     title: 'Copyright Review & Content Removal',
-    description: 'POKOPIE copyright review, rights-holder notice, and content removal process.',
+    description: 'Learn how rights holders can request POKOPIE content review or removal, what identity, work, URL and authorization details to include, and how notices are processed.',
     intro: 'If you are a rights holder or an authorized representative and believe content on POKOPIE infringes your rights, send a sufficiently detailed review or removal notice.',
     requirementsTitle: 'Include in your notice',
     requirements: ['Your name, contact details, and authority to act', 'Identification of the protected work or right', 'The exact POKOPIE URL for the disputed content', 'An explanation of why you believe the use is unauthorized', 'A statement that the information is accurate and that you are authorized to submit the request'],
@@ -95,7 +95,7 @@ const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = 
   ja: {
     eyebrow: '法的情報',
     title: '著作権審査とコンテンツ削除',
-    description: 'POKOPIE の著作権審査、権利者通知、コンテンツ削除の手続きです。',
+    description: '権利者または正当に委任された代理人が POKOPIE に著作権審査やコンテンツ削除を依頼する方法を確認できます。通知には、氏名と連絡先、代理権限、保護対象の作品または権利、問題となる正確な URL、利用が無許可だと考える理由、情報が正確で申請権限があることの表明が必要です。受領確認、資料審査、対象コンテンツの制限、不足情報の追加依頼についても説明します。',
     intro: '権利者または正当に委任された代理人として、POKOPIE 上のコンテンツが権利を侵害していると考える場合は、必要な情報を含む審査・削除通知をお送りください。',
     requirementsTitle: '通知に必要な情報',
     requirements: ['氏名、連絡先、代理権限', '保護対象となる作品または権利の特定', '問題となるコンテンツの正確な POKOPIE URL', '利用が無許可だと考える理由', '情報が正確で申請権限があることの表明'],
