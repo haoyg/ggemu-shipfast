@@ -64,11 +64,13 @@ describe('i18n messages', () => {
 
   it('uses the primary English search phrase in the homepage heading', () => {
     expect(getI18n('en').home.title).toBe(
-      'Retro Games Online with Controls and Compatibility Guides',
+      'Play Free Retro Games Online with Controls and Compatibility Guides',
     )
     expect(getI18n('en').homeSeo.title).toBe(
-      'Retro Games Online – Controls & Compatibility | POKOPIE',
+      'Play Free Retro Games Online — NES, SNES, GBA | POKOPIE',
     )
+    expect(getI18n('en').homeSeo.description).toContain('free')
+    expect(getI18n('en').homeSeo.description).toContain('no download')
     expect(getI18n('en').homeContent.whyTitle).toBe(
       'Why Use POKOPIE Before You Play?',
     )

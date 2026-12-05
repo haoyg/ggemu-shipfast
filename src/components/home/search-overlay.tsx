@@ -11,6 +11,7 @@ import {
 } from '#/components/game-card-preview'
 import type { GameFilterOptions, GameSearchResult, Locale, PublicGame } from '#/lib/ggemu'
 import { searchGames } from '#/lib/ggemu'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getLocalizedPlatformLabel } from '#/lib/i18n'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
 import { useModalAccessibility } from '#/lib/use-modal-accessibility'
@@ -250,7 +251,7 @@ function SearchResultCard({
       {...gameCardPreviewHandlers}
       params={{ gameId, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <div className="relative aspect-square overflow-hidden bg-base-200">
         <GameCoverFallback compact lang={lang} name={game.name} platform={game.platform ? getLocalizedPlatformLabel(game.platform, lang) : undefined} />

@@ -7,6 +7,7 @@ import {
 } from '#/components/game-card-preview'
 import { SiteFooter } from '#/components/site-layout'
 import type { Locale, PublicGame } from '#/lib/ggemu'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getI18n } from '#/lib/i18n'
 import { getRetroCoverFallbackLabel } from '#/lib/locale-labels'
 import { siteConfig } from '#/lib/site-config'
@@ -18,6 +19,7 @@ import {
 } from './shared'
 import {
   type RecentPlayedGame,
+  canOpenRecentGameDetailPage,
   useRecentPlayedGames,
 } from './recent-played-games'
 import { HomeSearchOverlay } from './search-overlay'
@@ -200,7 +202,7 @@ function PokiRecentGameTile({
       className="group relative col-span-1 row-span-1 overflow-hidden rounded-2xl bg-white shadow-lg transition duration-200 hover:scale-[1.03] hover:shadow-2xl"
       params={{ gameId: game.id, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenRecentGameDetailPage(game, lang) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <PokiTileCover alt={game.name} cover={game.cover} lang={lang}>
         <span className="absolute right-0 top-0 grid h-8 w-8 place-items-start justify-items-end overflow-hidden rounded-tr-2xl">
@@ -466,7 +468,7 @@ function PokiGameCard({
       {...gameCardPreviewHandlers}
       params={{ gameId, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <PokiTileCover alt={gameName} cover={game.game_cover} lang={lang}>
         <GameCardPreviewVideo src={game.game_video} />

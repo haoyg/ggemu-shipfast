@@ -21,3 +21,11 @@ export function getIndexableGameRouteIds() {
     ...getBingReviewedGameRouteIds(),
   ])).sort()
 }
+
+// The index decision ships with the game data so client components never load the editorial tables.
+export function markIndexableGames(games: Array<PublicGame>, locale: Locale) {
+  return games.map((game) => ({
+    ...game,
+    detail_page_indexable: isIndexableGameDetail(game, locale),
+  }))
+}

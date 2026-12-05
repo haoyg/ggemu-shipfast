@@ -12,7 +12,8 @@ let fetchMock: ReturnType<typeof vi.fn>
 
 beforeEach(() => {
   vi.resetModules()
-  vi.useFakeTimers()
+  // The server function loads the index policy lazily, so real time must keep running.
+  vi.useFakeTimers({ shouldAdvanceTime: true })
   fetchMock = vi.fn()
   vi.stubGlobal('fetch', fetchMock)
   vi.stubGlobal('caches', undefined)

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { getChinesePlatformPlayNote, getCollectionPriorityGames, seoPriorityGames } from './seo-priority-games'
+import { isIndexableGameDetail } from './game-index-policy'
 
 describe('SEO priority games', () => {
   it('keeps the five current ranking opportunities on the English homepage', () => {
@@ -33,4 +34,23 @@ it.each([
     expect(game.description).toBeTruthy()
     expect(getChinesePlatformPlayNote(game.slug)).toBeTruthy()
   }
+})
+
+// The curated picks link straight to their detail pages, so those pages must stay in the index.
+describe('curated pick indexability', () => {
+  it('keeps the English homepage picks indexable in English', () => {
+    for (const game of seoPriorityGames) {
+      expect(isIndexableGameDetail({ url_slug: game.slug }, 'en')).toBe(true)
+    }
+  })
+
+  it('keeps the Chinese collection picks indexable in Simplified Chinese', () => {
+    const paths = ['/zh-CN/gba-games', '/zh-CN/ps1-games', '/zh-CN/nes-games', '/zh-CN/snes-games', '/zh-CN/n64-games']
+
+    for (const path of paths) {
+      for (const game of getCollectionPriorityGames(path)) {
+        expect(isIndexableGameDetail({ url_slug: game.slug }, 'zh-CN')).toBe(true)
+      }
+    }
+  })
 })

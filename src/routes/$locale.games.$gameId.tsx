@@ -33,6 +33,7 @@ import {
   type PublicGame,
 } from '#/lib/ggemu'
 import { getKeywordItems } from '#/lib/game-share-text'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import {
   buildGameDetailSeo,
   getGameDetailKeywordText,
@@ -597,7 +598,7 @@ function LocalizedGameDetailPage() {
                     href={useInlinePlayer ? '#play-online' : playPath}
                     onClick={() => {
                       if (useInlinePlayer) setPlayerRequested(true)
-                      saveRecentPlayedGame(game, gameId)
+                      saveRecentPlayedGame(game, gameId, data.indexableLocales ?? [])
                       trackEvent('game_play_click', { game_id: gameId, locale: lang, source: 'detail' })
                     }}
                     rel={useInlinePlayer ? undefined : 'noopener noreferrer'}
@@ -1092,12 +1093,15 @@ function RelatedGameCard({ game, lang }: { game: PublicGame; lang: Locale }) {
     return null
   }
 
+  // Related titles that stay out of the index open the player instead of an excluded detail page.
+  const canOpenDetailPage = canOpenGameDetailPage(game)
+
   return (
     <Link
       className="group snap-start overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-white/[0.08] hover:shadow-lg"
       params={{ gameId, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenDetailPage ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-white/5">
         <GameCoverFallback compact lang={lang} name={game.name} platform={getLocalizedPlatformLabel(game.platform, lang)} />

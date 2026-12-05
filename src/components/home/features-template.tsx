@@ -7,6 +7,7 @@ import {
 } from '#/components/game-card-preview'
 import { SiteLayout } from '#/components/site-layout'
 import type { Locale, PublicGame } from '#/lib/ggemu'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getGameDetailKeywordText } from '#/lib/i18n'
 import { getRetroCoverFallbackLabel } from '#/lib/locale-labels'
 
@@ -220,7 +221,7 @@ function FeatureGameCard({
       {...gameCardPreviewHandlers}
       params={{ gameId, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       {game.game_cover ? (
         <img

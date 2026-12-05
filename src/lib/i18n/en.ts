@@ -26,9 +26,9 @@ export const enMessages = {
       'Play classic retro games directly in your browser. No downloads required.',
   },
   home: {
-    title: 'Retro Games Online with Controls and Compatibility Guides',
+    title: 'Play Free Retro Games Online with Controls and Compatibility Guides',
     subtitle:
-      'Find browser-playable NES, SNES, GBA, PS1, Arcade, Sega Genesis and N64 games, then check controls, save guidance and device limitations before you start.',
+      'Find free browser-playable NES, SNES, GBA, PS1, Arcade, Sega Genesis and N64 games — no download needed — then check controls, save guidance and device limitations before you start.',
     heroSearchHint: 'Find a game, platform guide, or browser-play answer.',
     browsePopular: 'Browse popular games',
     discovery: 'More to explore',
@@ -64,16 +64,16 @@ export const enMessages = {
   },
   homeSeo: {
     title:
-      'Retro Games Online – Controls & Compatibility | POKOPIE',
+      'Play Free Retro Games Online — NES, SNES, GBA | POKOPIE',
     description:
-      'Find NES, SNES, GBA, PS1, N64 and arcade games with browser controls, compatibility notes, save guidance and links to supported online players before playing.',
+      'Play free NES, SNES, GBA, PS1, N64 and arcade classics in your browser with no download needed. Check controls, compatibility and save guidance before you start.',
     keywords:
-      'retro games online, NES games, SNES games, GBA games, PS1 games, arcade games',
+      'play retro games online, free retro games, play retro games online free, retro games no download, NES games, SNES games, GBA games, PS1 games, N64 games, arcade games',
   },
   homeContent: {
     whyTitle: 'Why Use POKOPIE Before You Play?',
     whyBody:
-      'POKOPIE helps you choose the right game page before opening a browser player. Selected guides explain the exact release, original platform, controls, save limitations, device restrictions, and common loading problems using cited references where available. Platform hubs make it easier to compare NES, SNES, Game Boy Advance, PlayStation, Arcade, Sega Genesis, and Nintendo 64 games without assuming that every title works the same way. The game player and live availability are provided by GGEMU, while POKOPIE focuses on discovery, editorial guidance, compatibility context, and related resources.',
+      'Play NES, SNES, GBA, PS1, N64 and arcade classics free in your browser, with no download or install required. POKOPIE helps you choose the right game page before opening a browser player. Selected guides explain the exact release, original platform, controls, save limitations, device restrictions, and common loading problems using cited references where available. Platform hubs make it easier to compare NES, SNES, Game Boy Advance, PlayStation, Arcade, Sega Genesis, and Nintendo 64 games without assuming that every title works the same way. The game player and live availability are provided by GGEMU, while POKOPIE focuses on discovery, editorial guidance, compatibility context, and related resources.',
     howTitle: 'How to Check a Game Before Playing',
     howSteps: [
       {

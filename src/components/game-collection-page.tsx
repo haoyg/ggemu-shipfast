@@ -2,6 +2,8 @@ import { getI18n } from '#/lib/i18n'
 import { trackEvent } from '#/lib/analytics'
 import { Link } from '@tanstack/react-router'
 
+import type { ReactNode } from 'react'
+
 import {
   GameCardPreviewVideo,
   gameCardPreviewHandlers,
@@ -9,6 +11,7 @@ import {
 import { SiteLayout } from '#/components/site-layout'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getPlatformCollectionPagePath } from '#/lib/platform-collection-route'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getCollectionPriorityGames } from '#/lib/seo-priority-games'
 
 export type GameCollectionFaq = {
@@ -112,13 +115,12 @@ export function GameCollectionPage({
             </h2>
             <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {priorityGames.map((game) => (
-                <Link
+                <CollectionGameLink
                   className="arcade-card group flex min-h-20 items-center gap-4 border border-cyan-300/20 p-4 transition hover:-translate-y-0.5 hover:border-cyan-300/50"
+                  game={{ detail_page_indexable: true, url_slug: game.slug }}
                   key={game.slug}
+                  locale={locale}
                   onClick={locale === 'zh-CN' ? () => trackEvent('game_promotion_click', { game_id: game.slug, locale, source: config.routePath }) : undefined}
-                  params={{ gameId: game.slug, locale }}
-                  search={{}}
-                  to="/$locale/games/$gameId"
                 >
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-cyan-300/10 text-cyan-300">
                     <i aria-hidden="true" className="ri-gamepad-line text-xl" />
@@ -128,7 +130,7 @@ export function GameCollectionPage({
                     <small className="mt-1 block text-xs text-white/60">{game.description ?? `Play the ${game.platform} game online`}</small>
                   </span>
                   <i aria-hidden="true" className="ri-arrow-right-line ml-auto text-cyan-300" />
-                </Link>
+                </CollectionGameLink>
               ))}
             </div>
           </div>
@@ -376,13 +378,13 @@ function HeroGameCovers({
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2" aria-label={label}>
       {games.map((game, index) => (
-        <Link
+        <CollectionGameLink
           className={`arcade-card group overflow-hidden transition hover:-translate-y-1 ${
             index % 2 === 0 ? 'lg:-translate-y-3' : 'lg:translate-y-3'
           }`}
+          game={game}
           key={getGameId(game)}
-          params={{ gameId: getGameId(game), locale }}
-          to="/$locale/games/$gameId"
+          locale={locale}
         >
           <div className="aspect-[4/3] overflow-hidden bg-white/5">
             {game.game_cover ? (
@@ -399,13 +401,60 @@ function HeroGameCovers({
             ) : null}
           </div>
           <p className="line-clamp-1 px-3 py-2 text-sm font-semibold text-white">{game.name}</p>
-        </Link>
+        </CollectionGameLink>
       ))}
     </div>
   )
 }
 
-function GameCollectionCard({
+// Collection pages must not link to game detail pages that stay out of the index,
+// so excluded titles open the browser player directly instead.
+function CollectionGameLink({
+  children,
+  className,
+  game,
+  locale,
+  onClick,
+  withPreview = false,
+}: {
+  children: ReactNode
+  className?: string
+  game: PublicGame
+  locale: Locale
+  onClick?: () => void
+  withPreview?: boolean
+}) {
+  const gameId = getGameId(game)
+
+  if (canOpenGameDetailPage(game)) {
+    return (
+      <Link
+        {...(withPreview ? gameCardPreviewHandlers : {})}
+        className={className}
+        onClick={onClick}
+        params={{ gameId, locale }}
+        search={{}}
+        to="/$locale/games/$gameId"
+      >
+        {children}
+      </Link>
+    )
+  }
+
+  return (
+    <Link
+      className={className}
+      onClick={onClick}
+      params={{ gameId, locale }}
+      search={{}}
+      to="/$locale/games/$gameId/play"
+    >
+      {children}
+    </Link>
+  )
+}
+
+export function GameCollectionCard({
   coverAlt,
   game,
   isPriority,
@@ -420,13 +469,7 @@ function GameCollectionCard({
 
   return (
     <article className="arcade-card arcade-game-card group relative overflow-hidden transition hover:-translate-y-1">
-      <Link
-        {...gameCardPreviewHandlers}
-        className="block"
-        params={{ gameId, locale }}
-        search={{}}
-        to="/$locale/games/$gameId"
-      >
+      <CollectionGameLink className="block" game={game} locale={locale} withPreview>
         <div className="relative aspect-[4/3] overflow-hidden bg-white/5">
           {game.game_cover ? (
             <img
@@ -450,7 +493,7 @@ function GameCollectionCard({
         <h3 className="line-clamp-2 min-h-12 px-3 py-3 pr-12 text-sm font-semibold leading-snug text-white">
           {game.name}
         </h3>
-      </Link>
+      </CollectionGameLink>
       <Link
         aria-label={`${getI18n(locale).detail.play}: ${game.name ?? 'Game'}`}
         className="absolute bottom-2 right-2 grid h-9 w-9 place-items-center rounded-full bg-primary text-lg text-primary-content shadow-lg transition hover:scale-105 hover:brightness-110"
@@ -510,13 +553,13 @@ function GenreLink({
   }
 
   return (
-    <Link
+    <CollectionGameLink
       className="grid gap-2 bg-white/[0.04] p-5 text-white transition hover:bg-white/10"
-      params={{ gameId: getGameId(game), locale }}
-      to="/$locale/games/$gameId"
+      game={game}
+      locale={locale}
     >
       {content}
-    </Link>
+    </CollectionGameLink>
   )
 }
 

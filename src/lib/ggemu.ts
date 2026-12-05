@@ -73,6 +73,7 @@ export type PublicGame = {
   plays_count?: number
   created_at?: string
   updated_at?: string
+  detail_page_indexable?: boolean
 }
 
 export type Pagination = {
@@ -775,6 +776,7 @@ export const searchGames = createServerFn({ method: 'GET' })
     sort: normalizeSort(payload.sort),
   }))
   .handler(async ({ data }) => {
+    const { markIndexableGames } = await import('#/lib/game-index-policy')
     const params = new URLSearchParams({
       page: String(data.page),
       limit: String(data.limit),
@@ -799,7 +801,7 @@ export const searchGames = createServerFn({ method: 'GET' })
     if (canServeSearchFromLocalCatalog(data, localResult)) {
       return {
         ...localResult,
-        games: localizePublicGames(localResult.games, data.locale),
+        games: markIndexableGames(localizePublicGames(localResult.games, data.locale), data.locale),
       }
     }
 
@@ -810,7 +812,7 @@ export const searchGames = createServerFn({ method: 'GET' })
 
     return {
       ...result,
-      games: localizePublicGames(result.games, data.locale),
+      games: markIndexableGames(localizePublicGames(result.games, data.locale), data.locale),
     }
   })
 
@@ -921,11 +923,12 @@ export const getGameDetailPageData = createServerFn({ method: 'GET' })
     locale: normalizeLocale(payload.locale),
   }))
   .handler(async ({ data }) => {
+    const { markIndexableGames } = await import('#/lib/game-index-policy')
     const localGame = getLocalGame(data.id)
     const origin = getCanonicalOrigin(getRequestUrl({ xForwardedHost: false }))
 
     if (localGame) {
-      const game = localizePublicGame(localGame, data.locale)
+      const [game] = markIndexableGames([localizePublicGame(localGame, data.locale)], data.locale)
 
       return {
         kind: 'ready' as const,
@@ -940,7 +943,7 @@ export const getGameDetailPageData = createServerFn({ method: 'GET' })
     )
     if (outcome.kind !== 'ready') return outcome
     const result = outcome.value
-    const game = localizePublicGame(normalizePublicGame(result.data), data.locale)
+    const [game] = markIndexableGames([localizePublicGame(normalizePublicGame(result.data), data.locale)], data.locale)
     return {
       kind: 'ready' as const,
       canonicalUrl: getAbsoluteGameUrl(origin, data.locale, game, data.id),
@@ -956,11 +959,12 @@ export const getRelatedGamePageData = createServerFn({ method: 'GET' })
     locale: normalizeLocale(payload.locale),
   }))
   .handler(async ({ data }) => {
+    const { markIndexableGames } = await import('#/lib/game-index-policy')
     const result = getLocalRelatedGames(data.currentId) ?? await fetchRelatedGames(data)
 
     return {
-      relatedByCategory: localizePublicGames(result.relatedByCategory, data.locale),
-      relatedByDeveloper: localizePublicGames(result.relatedByDeveloper, data.locale),
+      relatedByCategory: markIndexableGames(localizePublicGames(result.relatedByCategory, data.locale), data.locale),
+      relatedByDeveloper: markIndexableGames(localizePublicGames(result.relatedByDeveloper, data.locale), data.locale),
     } satisfies RelatedGamesData
   })
 

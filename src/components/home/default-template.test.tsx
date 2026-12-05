@@ -83,6 +83,23 @@ it('offers one-click play actions on discovery cards', () => {
   expect(quickPlayLinks.some((link) => link.getAttribute('href') === '/$locale/games/$gameId/play')).toBe(true)
 })
 
+it('opens the player instead of detail pages that stay out of the index', () => {
+  const { container } = render(
+    <DefaultHomeTemplate
+      {...props}
+      games={[
+        { _id: 'reviewed', name: 'Reviewed Game', detail_page_indexable: true },
+        { _id: 'excluded', name: 'Excluded Game', detail_page_indexable: false },
+      ]}
+    />,
+  )
+
+  const hrefs = Array.from(container.querySelectorAll('#popular-games .arcade-game-card a:not([aria-label])')).map((link) => link.getAttribute('href'))
+
+  expect(hrefs).toContain('/$locale/games/$gameId')
+  expect(hrefs).toContain('/$locale/games/$gameId/play')
+})
+
 it('resets the visible batch when results change', () => {
   const { container, rerender } = render(<DefaultHomeTemplate {...props} />)
   fireEvent.click(screen.getByRole('button', { name: 'Load more games' }))

@@ -18,6 +18,7 @@ import {
   getLocalizedCategoryLabel,
   getLocalizedPlatformLabel,
 } from '#/lib/i18n'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getBlogCoverFallbackLabel } from '#/lib/locale-labels'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
 
@@ -513,7 +514,7 @@ function GameCard({ game, lang }: { game: PublicGame; lang: Locale }) {
       {...gameCardPreviewHandlers}
       params={{ gameId, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <figure className="relative aspect-[4/3] bg-base-300">
         <GameCoverFallback compact lang={lang} name={game.name} platform={game.platform ? getLocalizedPlatformLabel(game.platform, lang) : undefined} />

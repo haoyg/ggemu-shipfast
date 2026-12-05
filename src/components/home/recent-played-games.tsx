@@ -11,11 +11,16 @@ const RECENT_PLAYED_GAMES_LIMIT = 4
 export type RecentPlayedGame = {
   cover?: string
   id: string
+  indexableLocales?: Array<string>
   name: string
 }
 
-export function saveRecentPlayedGame(game: PublicGame, fallbackId: string) {
-  const nextGame = getRecentPlayedGame(game, fallbackId)
+export function saveRecentPlayedGame(
+  game: PublicGame,
+  fallbackId: string,
+  indexableLocales: Array<string> = [],
+) {
+  const nextGame = getRecentPlayedGame(game, fallbackId, indexableLocales)
 
   if (!nextGame) {
     return
@@ -84,7 +89,7 @@ function RecentPlayedGameCard({
       className="group flex items-center gap-3 overflow-hidden rounded-lg border border-base-300 bg-base-100 p-2 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
       params={{ gameId: game.id, locale: lang }}
       search={{}}
-      to="/$locale/games/$gameId"
+      to={canOpenRecentGameDetailPage(game, lang) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       <div className="h-14 w-14 shrink-0 overflow-hidden rounded-md bg-base-300">
         {game.cover ? (
@@ -108,7 +113,11 @@ function RecentPlayedGameCard({
   )
 }
 
-function getRecentPlayedGame(game: PublicGame, fallbackId: string) {
+function getRecentPlayedGame(
+  game: PublicGame,
+  fallbackId: string,
+  indexableLocales: Array<string>,
+) {
   const id = game.url_slug?.trim() || game._id?.trim() || fallbackId.trim()
   const name = game.name?.trim()
 
@@ -119,8 +128,14 @@ function getRecentPlayedGame(game: PublicGame, fallbackId: string) {
   return {
     cover: game.game_cover?.trim() || undefined,
     id,
+    indexableLocales,
     name,
   } satisfies RecentPlayedGame
+}
+
+// A stored game only opens its detail page in the locales where that page stays in the index.
+export function canOpenRecentGameDetailPage(game: RecentPlayedGame, locale: Locale) {
+  return game.indexableLocales?.includes(locale) === true
 }
 
 function readRecentPlayedGames() {
@@ -155,5 +170,17 @@ function isRecentPlayedGame(value: unknown): value is RecentPlayedGame {
 
   const game = value as Partial<RecentPlayedGame>
 
-  return typeof game.id === 'string' && typeof game.name === 'string'
+  if (typeof game.id !== 'string' || typeof game.name !== 'string') {
+    return false
+  }
+
+  if (game.indexableLocales !== undefined && !isLocaleList(game.indexableLocales)) {
+    return false
+  }
+
+  return true
+}
+
+function isLocaleList(value: unknown): value is Array<string> {
+  return Array.isArray(value) && value.every((item) => typeof item === 'string')
 }

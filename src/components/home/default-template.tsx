@@ -19,6 +19,7 @@ import { getGamePlayLabel, getPlatformBrowseLabel, getRetroCoverFallbackLabel } 
 import { GameCoverFallback } from '#/components/game-cover-fallback'
 import { prioritizeClassicGames } from '#/lib/home-game-priority'
 import { seoPriorityGames } from '#/lib/seo-priority-games'
+import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
 import { originalGames } from '#/lib/original-games'
 import { trackEvent } from '#/lib/analytics'
@@ -437,7 +438,7 @@ export function DefaultHomeTemplate(props: HomeTemplateProps) {
                   </div>
                   <div className="arcade-trending-list grid gap-2">
                     {trendingGames.map((game) => (
-                      <Link className="arcade-trending-game group" key={getGameRouteId(game)} params={{ gameId: getGameRouteId(game), locale: lang }} to="/$locale/games/$gameId">
+                      <Link className="arcade-trending-game group" key={getGameRouteId(game)} params={{ gameId: getGameRouteId(game), locale: lang }} to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}>
                         <ArcadeCover alt={game.name ?? 'Game'} className="aspect-[16/9]" cover={game.game_cover} lang={lang} />
                         <span className="min-w-0">
                           <strong className="line-clamp-2 text-sm text-white">{game.name}</strong>
@@ -955,7 +956,7 @@ function HomeSearchSuggest({
       const game = suggestions[highlightedIndex]
       if (game) {
         void navigate({
-          to: '/$locale/games/$gameId',
+          to: canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play',
           params: { gameId: game.url_slug || game._id || '', locale: lang },
         })
       }
@@ -1059,7 +1060,7 @@ function SearchSuggestionItem({
         params={{ gameId, locale: lang }}
         search={{}}
         title={game.name ?? getRetroCoverFallbackLabel(lang)}
-        to="/$locale/games/$gameId"
+        to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
       >
         <div className="h-12 w-12 shrink-0 overflow-hidden rounded-md bg-white/10">
           {game.game_cover ? (
@@ -1156,7 +1157,7 @@ function ArcadeGameCard({
         params={{ gameId, locale: lang }}
         search={{}}
         title={gameName}
-        to="/$locale/games/$gameId"
+        to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
       >
         <ArcadeCover
           alt={gameName}
