@@ -97,6 +97,7 @@ export type PublicLiveRoom = {
     name: string
     game_cover: string
     platform: string
+    detail_page_indexable?: boolean
   }
 }
 
@@ -823,6 +824,7 @@ export const searchLiveRooms = createServerFn({ method: 'GET' })
     locale: normalizeLocale(payload.locale),
   }))
   .handler(async ({ data }) => {
+    const { isIndexableGameDetail } = await import('#/lib/game-index-policy')
     const result = await fetchJson<LiveRoomSearchResponse>(
       '/api/live/rooms',
       new URLSearchParams({
@@ -845,6 +847,7 @@ export const searchLiveRooms = createServerFn({ method: 'GET' })
           game: {
             ...normalizedRoom.game,
             name: localizedGame.name ?? normalizedRoom.game.name,
+            detail_page_indexable: isIndexableGameDetail(normalizedRoom.game, data.locale),
           },
         }
       }),

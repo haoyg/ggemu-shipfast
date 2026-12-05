@@ -176,3 +176,5 @@ replacement must be recorded in the change log with a short reason.
 - 2026-12-05: Stopped linking excluded game detail pages from collection pages and related-game sections. Titles without an indexable detail page in the current locale now open the browser player instead, so indexed pages no longer point at pages that stay out of the index. Catalog count is unchanged.
 
 - 2026-12-05: Applied the same link policy to the homepage surfaces: the discovery grid, trending list, search overlay, editor picks, feature cards, and recently played games now open the browser player for titles whose detail page stays out of the index in the current locale. The index decision is computed on the server and shipped with the game data, so client bundles no longer load the editorial tables. Catalog count is unchanged.
+
+- 2026-12-05: Applied the same link policy to the live rooms page, so the play button of a room whose game detail page stays out of the index opens the browser player instead of an excluded detail page. Catalog count is unchanged.

@@ -362,7 +362,7 @@ function LiveRoomPlayerModal({
             <Link
               className="btn btn-primary btn-xs shrink-0 sm:btn-sm"
               params={{ gameId, locale: lang }}
-              to="/$locale/games/$gameId"
+              to={room.game.detail_page_indexable ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
             >
               <i className="ri-play-fill" />
               {t.playGame}
