@@ -81,8 +81,9 @@ describe('sitemap availability', () => {
     expect(xml).toContain('<loc>https://pokopie.com/en/gta-games</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/zh-CN/gta-games</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/zh-TW/gta-games</loc>')
-    expect(xml).not.toContain('/ja/gta-games')
-    expect(xml).not.toContain('/de/gta-games')
+    expect(xml).toContain('<loc>https://pokopie.com/ja/gta-games</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/de/gta-games</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/it/gta-games</loc>')
   })
 
   it('submits the GTA browser guide with its own last change', async () => {

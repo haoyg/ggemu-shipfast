@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import type { GtaHubCopy, GtaHubGame } from '#/lib/gta/collection'
 import { gtaHubFeaturedSlug, gtaHubGames } from '#/lib/gta/collection'
+import { getGtaPs1Label, gtaHubLocales, gtaHubPath } from '#/lib/gta/routes'
 import type { Locale } from '#/lib/ggemu'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
 
@@ -15,11 +16,9 @@ export function GtaGamesPage({
 }) {
   const featured = gtaHubGames.find((game) => game.slug === gtaHubFeaturedSlug) ?? gtaHubGames[0]!
   const ps1CollectionPath = getPlatformCollectionPath('/en/ps1-games', locale)
-  const localePaths = {
-    en: '/en/gta-games',
-    'zh-CN': '/zh-CN/gta-games',
-    'zh-TW': '/zh-TW/gta-games',
-  }
+  const localePaths = Object.fromEntries(
+    gtaHubLocales.map((hubLocale) => [hubLocale, `/${hubLocale}${gtaHubPath}`]),
+  )
 
   return (
     <SiteLayout locale={locale} localePaths={localePaths}>
@@ -190,7 +189,7 @@ export function GtaGamesPage({
           <h2 className="text-2xl font-black text-white">{copy.ctaTitle}</h2>
           <p className="mt-3 max-w-3xl leading-7 text-white/65">{copy.ctaBody}</p>
           <a className="link link-primary mt-4 inline-block font-semibold" href={ps1CollectionPath}>
-            PS1 games
+            {getGtaPs1Label(locale)}
           </a>
           <aside className="mt-8 max-w-3xl rounded-xl border border-primary/25 bg-primary/10 p-5">
             <p className="text-sm leading-6 text-white/70">{copy.guideBody}</p>

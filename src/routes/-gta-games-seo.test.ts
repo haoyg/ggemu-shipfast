@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { getGtaHubCopy, gtaHubGames } from '#/lib/gta/collection'
-import { gtaHubLocales } from '#/lib/gta/routes'
+import { getGtaHubLabel, getGtaPs1Label, gtaHubLocales } from '#/lib/gta/routes'
 import { getGameSeoInternalLinks } from '#/lib/game-seo-links'
 import { getIndexableGameLocales } from '#/lib/game-index-policy'
 import { getAvailableSeoLocales } from '#/lib/seo'
@@ -53,11 +53,40 @@ describe('GTA collection copy', () => {
     expect(copy.keywords).toContain('侠盗猎车手')
     expect(copy.gameNames['grand-theft-auto-ps1-1997']).toBe('侠盗猎车手')
   })
+
+  it('names the collection in the language of every page', () => {
+    for (const locale of gtaHubLocales) {
+      const copy = getGtaHubCopy(locale)
+
+      expect(getGtaHubLabel(locale), locale).toBeTruthy()
+      expect(getGtaPs1Label(locale), locale).toBeTruthy()
+      expect(copy.breadcrumb, locale).toBeTruthy()
+      expect(copy.title, locale).toMatch(/[|｜]\s*POKOPIE$/)
+      expect(copy.description.length, locale).toBeLessThanOrEqual(180)
+      expect(copy.tips.length, locale).toBeGreaterThanOrEqual(4)
+      expect(copy.faqs.length, locale).toBeGreaterThanOrEqual(4)
+
+      if (locale !== 'en') {
+        expect(copy.breadcrumb, locale).not.toBe('GTA games')
+      }
+    }
+  })
 })
 
 describe('GTA collection SEO', () => {
   it('publishes the page in the languages the series is searched in', () => {
-    expect(getAvailableSeoLocales('/gta-games')).toEqual(['en', 'zh-CN', 'zh-TW'])
+    expect(getAvailableSeoLocales('/gta-games')).toEqual([
+      'en',
+      'zh-CN',
+      'zh-TW',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
   })
 
   it('links the canonical page and the language cluster', () => {
@@ -70,6 +99,13 @@ describe('GTA collection SEO', () => {
       'en',
       'zh-CN',
       'zh-TW',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
       'x-default',
     ])
     expect(alternates.at(-1)?.href).toBe('https://pokopie.com/en/gta-games')

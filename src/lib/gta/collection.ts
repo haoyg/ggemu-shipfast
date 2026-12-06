@@ -1,13 +1,8 @@
 import type { GtaHubLocale } from '#/lib/gta/routes'
+import type { GtaHubCopy, GtaHubGame } from '#/lib/gta/types'
+import { secondaryGtaHubCopies } from '#/lib/gta/locale-copies'
 
-export type GtaHubGame = {
-  slug: string
-  platform: string
-  platformLabel: string
-  year: string
-  developer: string
-  cover: string
-}
+export type { GtaHubCopy, GtaHubGame } from '#/lib/gta/types'
 
 // The Grand Theft Auto family on POKOPIE. The list is short on purpose: every
 // entry is a title that runs in the browser, so the page can answer the
@@ -56,35 +51,6 @@ export const gtaHubGames: Array<GtaHubGame> = [
 ]
 
 export const gtaHubFeaturedSlug = 'vice-city-html5-2002'
-
-export type GtaHubCopy = {
-  title: string
-  description: string
-  keywords: string
-  breadcrumb: string
-  eyebrow: string
-  heading: string
-  lead: string
-  featuredTitle: string
-  featuredBody: string
-  featuredCta: string
-  listTitle: string
-  listIntro: string
-  tableTitle: string
-  tableCaption: string
-  tableHeaders: { game: string; platform: string; year: string; developer: string; play: string }
-  tipsTitle: string
-  tips: Array<{ title: string; body: string }>
-  faqTitle: string
-  faqs: Array<{ question: string; answer: string }>
-  ctaTitle: string
-  ctaBody: string
-  guideLabel: string
-  guideBody: string
-  footerNote: string
-  gameNames: Record<string, string>
-  gameNotes: Record<string, string>
-}
 
 const englishCopy: GtaHubCopy = {
   title: 'GTA Games: Play Grand Theft Auto Online Free | POKOPIE',
@@ -394,14 +360,16 @@ const traditionalChineseCopy: GtaHubCopy = {
   },
 }
 
-const gtaHubCopies: Record<GtaHubLocale, GtaHubCopy> = {
+const primaryGtaHubCopies = {
   en: englishCopy,
   'zh-CN': simplifiedChineseCopy,
   'zh-TW': traditionalChineseCopy,
-}
+} satisfies Partial<Record<GtaHubLocale, GtaHubCopy>>
 
 export function getGtaHubCopy(locale: GtaHubLocale) {
-  return gtaHubCopies[locale]
+  const primary = primaryGtaHubCopies[locale as keyof typeof primaryGtaHubCopies]
+
+  return primary ?? secondaryGtaHubCopies[locale] ?? englishCopy
 }
 
 export function getGtaHubGame(slug: string) {
