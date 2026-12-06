@@ -7,6 +7,7 @@ import {
   createFileRoute,
   notFound,
   redirect,
+  useNavigate,
   useRouterState,
 } from '@tanstack/react-router'
 import { useServerFn } from '@tanstack/react-start'
@@ -50,6 +51,7 @@ import {
   normalizeSiteTemplate,
   siteConfig,
 } from '#/lib/site-config'
+import { getGamePlatformCollectionPath } from '#/lib/platform-routes'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildNotFoundMeta, buildSeoMeta } from '#/lib/seo-meta'
 
@@ -87,8 +89,14 @@ const TwoColumnHomeTemplate = lazyHomeTemplate(
   'TwoColumnHomeTemplate',
 )
 
+const homeSearchKeys = new Set(['template', 'platform', 'category', 'sort'])
+const homeSearchSorts: ReadonlyArray<GameSearchSort> = ['newest', 'popular', 'oldest', 'name_asc', 'likes']
+
 type HomeSearch = {
   template?: SiteTemplate
+  platform?: string
+  category?: string
+  sort?: GameSearchSort
 }
 
 function lazyHomeTemplate<
@@ -105,7 +113,62 @@ type HomeLoaderTemplateProps = Parameters<typeof DefaultHomeTemplateComponent>[0
 function validateHomeSearch(search: Record<string, unknown>): HomeSearch {
   return {
     template: normalizeSiteTemplate(search.template),
+    platform: readHomeSearchValue(search.platform),
+    category: readHomeSearchValue(search.category),
+    sort: readHomeSearchSort(search.sort),
   }
+}
+
+function readHomeSearchValue(value: unknown) {
+  if (typeof value !== 'string') {
+    return undefined
+  }
+
+  const trimmed = value.trim()
+
+  return trimmed ? trimmed.slice(0, 60) : undefined
+}
+
+function readHomeSearchSort(value: unknown) {
+  const sort = typeof value === 'string' ? value : ''
+
+  return homeSearchSorts.includes(sort as GameSearchSort)
+    ? (sort as GameSearchSort)
+    : undefined
+}
+
+function getHomeSearchValue(search: unknown, key: 'platform' | 'category') {
+  if (!search || typeof search !== 'object') {
+    return undefined
+  }
+
+  return readHomeSearchValue((search as Record<string, unknown>)[key])
+}
+
+function getHomeSearchSort(search: unknown) {
+  if (!search || typeof search !== 'object') {
+    return undefined
+  }
+
+  return readHomeSearchSort((search as Record<string, unknown>).sort)
+}
+
+// The features layout has no filter UI, so a filtered URL falls back to the
+// default layout where the filter can actually be applied.
+function resolveHomeTemplate(template: SiteTemplate, hasUrlFilter: boolean) {
+  return template === 'features' && hasUrlFilter ? 'default' : template
+}
+
+// The platform collection page owns the content of a platform filter, so the
+// filtered home page points its canonical URL at that page.
+function getPlatformFilterPath(platform: string) {
+  const path = getGamePlatformCollectionPath(platform, 'en')
+
+  if (!path) {
+    return undefined
+  }
+
+  return path.replace(/^\/en/, '') || '/'
 }
 
 function getSearchTemplate(search: unknown) {
@@ -119,9 +182,11 @@ function getSearchTemplate(search: unknown) {
 function parseHomeSearchStr(searchStr: string) {
   const searchParams = new URLSearchParams(searchStr)
   const template = normalizeSiteTemplate(searchParams.get('template'))
+  const hasOnlyAllowedParams = Array.from(searchParams.keys()).every((key) => homeSearchKeys.has(key))
 
   return {
     hasTemplateOnly: Boolean(template) && Array.from(searchParams.keys()).length === 1,
+    hasOnlyAllowedParams,
     template,
   }
 }
@@ -204,13 +269,18 @@ export const Route = createFileRoute('/$locale')({
       return undefined as never
     }
 
-    const { hasTemplateOnly, template } = parseHomeSearchStr(location.searchStr)
+    const { hasOnlyAllowedParams, template } = parseHomeSearchStr(location.searchStr)
 
-    if (!hasTemplateOnly) {
+    if (!hasOnlyAllowedParams) {
       throw redirect({
         params: { locale: params.locale },
         replace: true,
-        search: template ? { template } : {},
+        search: {
+          template,
+          platform: getHomeSearchValue(location.search, 'platform'),
+          category: getHomeSearchValue(location.search, 'category'),
+          sort: getHomeSearchSort(location.search),
+        },
         statusCode: 301,
         to: '/$locale',
       })
@@ -220,10 +290,13 @@ export const Route = createFileRoute('/$locale')({
   },
   loaderDeps: ({ search }): HomeSearch => ({
     template: getSearchTemplate(search),
+    platform: getHomeSearchValue(search, 'platform'),
+    category: getHomeSearchValue(search, 'category'),
+    sort: getHomeSearchSort(search),
   }),
   // This parent route also matches game and content pages.
   shouldReload: true,
-  loader: async ({ deps, params, location }): Promise<HomeLoaderData> => {
+  loader: async ({ deps, params, location }: { deps: HomeSearch; params: { locale: string }; location: { pathname: string } }): Promise<HomeLoaderData> => {
     if (location.pathname !== `/${params.locale}`) {
       return {
         ...emptyGameSearchResult(1, DEFAULT_HOME_REQUEST_SIZE),
@@ -235,7 +308,11 @@ export const Route = createFileRoute('/$locale')({
       }
     }
     const locale = normalizeLocale(params.locale)
-    const template = getSiteTemplate(getSearchTemplate(deps))
+    const hasUrlFilter = Boolean(deps.platform || deps.category)
+    const template = resolveHomeTemplate(
+      getSiteTemplate(getSearchTemplate(deps)),
+      hasUrlFilter,
+    )
 
     if (template === 'features') {
       const [
@@ -266,6 +343,10 @@ export const Route = createFileRoute('/$locale')({
       }
     }
 
+    const listLimit = hasUrlFilter
+      ? DEFAULT_HOME_REQUEST_SIZE
+      : template === 'default' ? DEFAULT_HOME_RECOMMENDATION_POOL_SIZE : getHomeRequestLimit(template)
+
     const [
       seoOrigin,
       result,
@@ -278,12 +359,14 @@ export const Route = createFileRoute('/$locale')({
       searchGames({
         data: {
           query: '',
-          limit: template === 'default' ? DEFAULT_HOME_RECOMMENDATION_POOL_SIZE : getHomeRequestLimit(template),
+          limit: listLimit,
           locale,
           page: 1,
-          sort: getHomeSort(template),
+          platform: deps.platform,
+          category: deps.category,
+          sort: deps.sort ?? getHomeSort(template),
         },
-      }).catch(() => emptyGameSearchResult(1, getHomeRequestLimit(template))),
+      }).catch(() => emptyGameSearchResult(1, listLimit)),
       searchGames({
         data: {
           query: '',
@@ -331,8 +414,16 @@ export const Route = createFileRoute('/$locale')({
     const title = buildBrandedTitle(meta.title, siteConfig.SITE_NAME)
     const isTemplatePreview = Boolean(getSearchTemplate(match.search))
     const shouldRenderHomeSeo = isExactHomeHeadMatch(matches) && isSupported
+    const filterPlatform = getHomeSearchValue(match.search, 'platform')
+    const filterCategory = getHomeSearchValue(match.search, 'category')
+    const filterSort = getHomeSearchSort(match.search)
+    const hasUrlFilter = Boolean(filterPlatform || filterCategory || filterSort)
+    const platformFilterPath = filterPlatform
+      ? getPlatformFilterPath(filterPlatform)
+      : undefined
+    const seoPath = platformFilterPath ?? '/'
     const canonicalUrl = data?.seoOrigin
-      ? `${data.seoOrigin}/${locale}`
+      ? `${data.seoOrigin}/${locale}${seoPath === '/' ? '' : seoPath}`
       : undefined
 
     // A child route that threw notFound() bubbles up to this route, which owns
@@ -348,7 +439,7 @@ export const Route = createFileRoute('/$locale')({
         ? getLocalizedSeoLinks({
             locale,
             origin: data.seoOrigin,
-            path: '/',
+            path: seoPath,
           })
         : undefined,
       meta: shouldRenderHomeSeo
@@ -363,9 +454,18 @@ export const Route = createFileRoute('/$locale')({
             ...(isTemplatePreview
               ? [{ name: 'robots', content: 'noindex,nofollow' }]
               : []),
+            // A filtered home page repeats the home page content, so it stays
+            // out of the index unless a collection page owns the content.
+            ...(hasUrlFilter && !platformFilterPath
+              ? [{ name: 'robots', content: 'noindex,follow' }]
+              : []),
           ]
         : undefined,
-      scripts: shouldRenderHomeSeo && !isTemplatePreview && canonicalUrl && data?.seoOrigin
+      scripts: shouldRenderHomeSeo
+        && !isTemplatePreview
+        && !hasUrlFilter
+        && canonicalUrl
+        && data?.seoOrigin
         ? [
             {
               type: 'application/ld+json',
@@ -430,20 +530,28 @@ function serializeJsonLd(data: unknown) {
 
 function LocalizedHomePage() {
   const { locale } = Route.useParams()
-  const template = getSearchTemplate(Route.useSearch())
+  const search = Route.useSearch()
+  const template = getSearchTemplate(search)
   const initialResult = Route.useLoaderData() as HomeLoaderData
   const runSearch = useServerFn(searchGames)
+  const navigate = useNavigate()
   const pathname = useRouterState({ select: (state) => state.location.pathname })
+  const isRoutePending = useRouterState({ select: (state) => state.status === 'pending' })
   const lang = normalizeLocale(locale)
-  const currentTemplate = getSiteTemplate(template)
+  const urlPlatform = getHomeSearchValue(search, 'platform') ?? ''
+  const urlCategory = getHomeSearchValue(search, 'category') ?? ''
+  const urlSortParam = getHomeSearchSort(search)
+  const hasUrlFilter = Boolean(urlPlatform || urlCategory)
+  const currentTemplate = resolveHomeTemplate(getSiteTemplate(template), hasUrlFilter)
   const t = getI18n(lang).home
   const [result, setResult] = useState<GameSearchResult>(initialResult)
-  const [filters, setFilters] = useState<Filters>({
-    query: '',
-    platform: '',
-    category: '',
-    sort: getHomeSort(currentTemplate),
-  })
+  const [query, setQuery] = useState('')
+  const filters: Filters = {
+    query,
+    platform: urlPlatform,
+    category: urlCategory,
+    sort: urlSortParam ?? getHomeSort(currentTemplate),
+  }
   const [isLoading, setIsLoading] = useState(false)
   const [hasLoadError, setHasLoadError] = useState(false)
   const requestGuardRef = useRef<LatestRequestGuard | null>(null)
@@ -462,6 +570,10 @@ function LocalizedHomePage() {
     return () => requestGuardRef.current?.invalidate()
   }, [currentTemplate, lang, initialResult])
 
+  useEffect(() => {
+    setQuery('')
+  }, [currentTemplate, lang])
+
   const { games, pagination } = result
   const page = pagination.page
   const pages = Math.max(pagination.pages, 1)
@@ -472,18 +584,15 @@ function LocalizedHomePage() {
     featureSections: initialResult.featureSections,
     filterOptions: initialResult.filterOptions,
     games,
-    isLoading,
+    isLoading: isLoading || isRoutePending,
     lang,
     layoutSeed: initialResult.layoutSeed,
     latestBlogPosts: initialResult.latestBlogPosts,
     latestGames: initialResult.latestGames,
     onFilterChange: updateFilter,
     onLoadPage: (nextPage: number) => loadGames(filters, nextPage),
-    onQueryChange: (query: string) => {
-      setFilters((current) => ({
-        ...current,
-        query,
-      }))
+    onQueryChange: (nextQuery: string) => {
+      setQuery(nextQuery)
     },
     onReset: resetFilters,
     onSearch: handleSearch,
@@ -547,22 +656,37 @@ function LocalizedHomePage() {
     loadGames(filters, 1)
   }
 
-  function updateFilter<Key extends keyof Filters>(key: Key, value: Filters[Key]) {
-    const nextFilters = { ...filters, [key]: value }
-    setFilters(nextFilters)
-    loadGames(nextFilters, 1)
+  // The platform, category and sort filters live in the URL, so the page can
+  // be shared and the server renders the filtered list. The search term stays
+  // in the client because it has no page of its own.
+  function updateFilter(key: keyof Filters, value: string) {
+    if (key === 'query') {
+      setQuery(value)
+      return
+    }
+
+    navigate({
+      to: '/$locale',
+      params: { locale },
+      replace: true,
+      search: {
+        template: search.template,
+        platform: key === 'platform' ? value || undefined : search.platform,
+        category: key === 'category' ? value || undefined : search.category,
+        sort: key === 'sort' ? (value as GameSearchSort) || undefined : search.sort,
+      },
+    })
   }
 
   function resetFilters() {
-    const nextFilters: Filters = {
-      query: '',
-      platform: '',
-      category: '',
-      sort: getHomeSort(currentTemplate),
-    }
+    setQuery('')
 
-    setFilters(nextFilters)
-    loadGames(nextFilters, 1)
+    navigate({
+      to: '/$locale',
+      params: { locale },
+      replace: true,
+      search: { template: search.template },
+    })
   }
 
   let content: ReactNode
