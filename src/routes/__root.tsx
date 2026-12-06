@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import {
   HeadContent,
+  Link,
   Outlet,
   Scripts,
   createRootRoute,
@@ -11,21 +12,18 @@ import { getGoogleConsentInitScript } from '#/lib/analytics'
 import { observeCoreWebVitals, trackPagePerformance } from '#/lib/analytics'
 import { ThirdPartyScripts } from '#/components/third-party-scripts'
 import { getDocumentHeaders } from '#/lib/document-headers'
+import { getFontPreloadLinks } from '#/lib/font-preload'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { getI18n } from '#/lib/i18n'
+import { getPageErrorMessages, getPageNotFoundMessages } from '#/lib/page-messages'
 import { getDocumentLang, getSeoOrigin } from '#/lib/seo'
+import { buildNotFoundMeta, buildSeoMeta } from '#/lib/seo-meta'
 import { serializeSiteConfig, siteConfig } from '#/lib/site-config'
 import { getSiteThemeInitScript } from '#/lib/site-themes'
 import { useEffect } from 'react'
 import appCss from '../styles.css?url'
 
 const defaultSocialImagePath = '/og.png'
-const defaultRootSeo = {
-  title: '在线玩经典复古游戏 | POKOPIE',
-  description:
-    '在 POKOPIE 直接用浏览器游玩 GBA、NES、SNES、PS1、N64、Sega Genesis、街机等经典复古游戏，无需下载。',
-  keywords:
-    'POKOPIE, 在线复古游戏, GBA 在线游戏, NES 在线游戏, SNES 在线游戏, PS1 在线游戏, N64 在线游戏, 街机游戏, 浏览器游戏, 免下载游戏',
-}
 
 function getDefaultSocialImage(origin?: string) {
   return origin ? `${origin}${defaultSocialImagePath}` : defaultSocialImagePath
@@ -65,8 +63,13 @@ export const Route = createRootRoute({
       matches.some((match) => String(match.routeId).startsWith('/embed/')),
     ),
   loader: () => getSeoOrigin(),
-  head: ({ loaderData }) => {
+  head: ({ loaderData, matches, match }) => {
     const defaultSocialImage = getDefaultSocialImage(loaderData)
+    const locale = getDocumentLang(matches.at(-1)?.pathname ?? '/')
+    // The root route owns the not-found boundary for pages that are not under
+    // a locale, so a global not-found means the root owns the head meta.
+    const isNotFound = match.globalNotFound === true
+    const fallbackSeo = getI18n(locale).homeSeo
 
     return {
       meta: [
@@ -77,72 +80,24 @@ export const Route = createRootRoute({
           name: 'viewport',
           content: 'width=device-width, initial-scale=1, viewport-fit=cover',
         },
-        {
-          title: defaultRootSeo.title,
-        },
-        {
-          name: 'description',
-          content: defaultRootSeo.description,
-        },
-        {
-          name: 'keywords',
-          content: defaultRootSeo.keywords,
-        },
-        {
-          property: 'og:title',
-          content: defaultRootSeo.title,
-        },
+        ...(isNotFound
+          ? buildNotFoundMeta(locale)
+          : buildSeoMeta({
+              title: buildBrandedTitle(fallbackSeo.title, siteConfig.SITE_NAME),
+              description: fallbackSeo.description,
+              locale,
+            })),
         {
           property: 'og:site_name',
           content: siteConfig.SITE_NAME,
-        },
-        {
-          property: 'og:description',
-          content: defaultRootSeo.description,
-        },
-        {
-          property: 'og:type',
-          content: 'website',
         },
         {
           property: 'og:image',
           content: defaultSocialImage,
         },
         {
-          property: 'og:image:type',
-          content: 'image/png',
-        },
-        {
-          property: 'og:image:width',
-          content: '1200',
-        },
-        {
-          property: 'og:image:height',
-          content: '630',
-        },
-        {
-          property: 'og:image:alt',
-          content: defaultRootSeo.title,
-        },
-        {
-          name: 'twitter:card',
-          content: 'summary_large_image',
-        },
-        {
-          name: 'twitter:title',
-          content: defaultRootSeo.title,
-        },
-        {
-          name: 'twitter:description',
-          content: defaultRootSeo.description,
-        },
-        {
           name: 'twitter:image',
           content: defaultSocialImage,
-        },
-        {
-          name: 'twitter:image:alt',
-          content: defaultRootSeo.title,
         },
       ],
       links: [
@@ -150,6 +105,7 @@ export const Route = createRootRoute({
           rel: 'stylesheet',
           href: appCss,
         },
+        ...getFontPreloadLinks(locale),
         {
           rel: 'icon',
           href: '/icon-192.png',
@@ -168,6 +124,7 @@ export const Route = createRootRoute({
   },
   component: RootComponent,
   errorComponent: PageErrorComponent,
+  notFoundComponent: RootNotFound,
   shellComponent: RootDocument,
 })
 
@@ -212,41 +169,34 @@ function PageErrorComponent() {
   )
 }
 
-function getPageErrorMessages(locale: string) {
-  if (locale === 'fr') return { retry: 'Réessayer', browse: 'Voir les jeux', title: 'Page temporairement indisponible', description: 'Vérifiez votre connexion ou réessayez plus tard.' }
-  if (locale === 'de') return { retry: 'Erneut versuchen', browse: 'Spiele ansehen', title: 'Seite vorübergehend nicht verfügbar', description: 'Prüfe deine Verbindung oder versuche es später erneut.' }
-  if (locale === 'es') return { retry: 'Reintentar', browse: 'Ver juegos', title: 'No se pudo cargar la página', description: 'La conexión o el servicio de juegos puede no estar disponible. Inténtalo de nuevo o elige otro juego.' }
-  if (locale === 'pt') return { retry: 'Tentar novamente', browse: 'Ver jogos', title: 'Não foi possível carregar a página', description: 'A conexão ou o serviço de jogos pode estar indisponível. Tente novamente ou escolha outro jogo.' }
-  if (locale === 'ko') {
-    return { retry: '다시 시도', browse: '게임 둘러보기', title: '페이지를 불러올 수 없습니다', description: '연결 또는 게임 서비스를 일시적으로 사용할 수 없습니다. 다시 시도하거나 다른 게임을 선택하세요.' }
-  }
-  if (locale === 'zh-TW') {
-    return { retry: '重試', browse: '瀏覽其他遊戲', title: '頁面暫時無法載入', description: '網路或遊戲服務可能暫時無法使用，請重試或選擇其他遊戲。' }
-  }
-  if (locale === 'en') {
-    return {
-      retry: 'Retry',
-      browse: 'Browse games',
-      title: 'This page could not be loaded',
-      description: 'The connection or game service may be temporarily unavailable. Please retry or choose another game.',
-    }
-  }
+function RootNotFound() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname })
+  const locale = getDocumentLang(pathname)
+  const messages = getPageNotFoundMessages(locale)
 
-  if (locale === 'ja') {
-    return {
-      retry: '再試行',
-      browse: 'ゲームを探す',
-      title: 'ページを読み込めませんでした',
-      description: '接続またはゲームサービスが一時的に利用できない可能性があります。再試行するか、別のゲームを選んでください。',
-    }
-  }
-
-  return {
-    retry: '重试',
-    browse: '浏览其他游戏',
-    title: '页面暂时无法加载',
-    description: '网络或游戏服务可能暂时不可用，请重试或选择其他游戏。',
-  }
+  return (
+    <main className="min-h-screen bg-base-100 px-4 py-16 text-base-content sm:px-6 lg:px-8">
+      <section className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center text-center">
+        <img
+          alt={siteConfig.SITE_NAME}
+          className="h-20 w-20 rounded-2xl object-contain"
+          height="128"
+          src="/logo-128.png"
+          width="128"
+        />
+        <h1 className="mt-5 text-3xl font-semibold leading-tight sm:text-4xl">
+          {messages.title}
+        </h1>
+        <p className="mt-4 max-w-xl text-base leading-7 text-base-content/70">
+          {messages.description}
+        </p>
+        <Link className="btn btn-primary mt-8" params={{ locale }} to="/$locale">
+          <i className="ri-home-5-line" />
+          {messages.browse}
+        </Link>
+      </section>
+    </main>
+  )
 }
 
 function RootDocument({ children }: Readonly<{ children: ReactNode }>) {

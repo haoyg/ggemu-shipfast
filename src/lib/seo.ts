@@ -4,7 +4,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { getRequestUrl } from '@tanstack/react-start/server'
 
 import type { Locale } from '#/lib/ggemu'
-import { normalizeLocale } from '#/lib/i18n'
+import { isSupportedLocale, normalizeLocale } from '#/lib/i18n'
 
 export const seoLocales = ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const satisfies ReadonlyArray<Locale>
 export const defaultSeoLocale = 'en' satisfies Locale
@@ -24,7 +24,8 @@ export const getSeoOrigin = createServerFn({ method: 'GET' }).handler(() => {
 export function getDocumentLang(pathname: string) {
   const [, locale] = pathname.split('/')
 
-  return normalizeLocale(locale)
+  // Routes without a locale prefix on this site are the English-only pages.
+  return isSupportedLocale(locale) ? locale : defaultSeoLocale
 }
 
 export function getLocalizedSeoLinks({

@@ -15,6 +15,7 @@ export const jaMessages = {
     copyrightRemoval: '著作権と削除依頼',
     theme: 'テーマ',
     language: '言語',
+    skipToContent: '本文へスキップ',
     tagline: 'POKOPIEでレトロゲームをプレイ',
     get copyright() {
       return `Copyright ${new Date().getUTCFullYear()} ${siteConfig.SITE_NAME}`
@@ -160,6 +161,7 @@ export const jaMessages = {
   },
   live: {
     title: 'ゲーム配信',
+    metaTitle: 'レトロゲームのライブ配信を視聴',
     description: '現在配信中のクラシックゲームとライブ配信ルームを探せます。',
     subtitle:
       'みんなが今配信しているクラシックゲームをチェックして、次に遊ぶ作品を見つけましょう。',

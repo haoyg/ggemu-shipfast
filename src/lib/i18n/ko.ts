@@ -5,6 +5,7 @@ export const koMessages = {
   layout: {
     games: '홈', live: '라이브', explore: '둘러보기', playMyRom: '내 ROM 실행', blog: '블로그', about: '소개', legal: '법적 안내',
     privacyPolicy: '개인정보 처리방침', termsOfService: '이용약관', copyrightRemoval: '저작권 및 삭제 요청', theme: '테마', language: '언어',
+ skipToContent: '본문으로 건너뛰기',
     tagline: 'POKOPIE에서 레트로 게임을 즐기세요',
     get copyright() { return `Copyright ${new Date().getUTCFullYear()} ${siteConfig.SITE_NAME}` },
     get disclaimer() { return `게임 이름, 이미지, 상표 및 관련 자료는 각 권리자에게 귀속됩니다. 권리자는 저작권 절차 또는 ${siteConfig.SITE_EMAIL}을 통해 검토 및 삭제를 요청할 수 있습니다.` },
@@ -56,7 +57,9 @@ export const koMessages = {
     subtitle: '실용적인 공략, 브라우저 플레이 안내와 클래식 게임 이야기를 만나보세요.', eyebrow: '레트로 게임 가이드', empty: '아직 게시글이 없습니다', total: '게시글 {total}개', relatedPosts: '관련 글',
   },
   live: {
-    title: '게임 라이브', description: '지금 방송 중인 클래식 게임과 라이브 방을 찾아보세요.', subtitle: '다른 사람들이 방송하는 클래식 게임을 보고 다음에 즐길 게임을 찾아보세요.',
+    title: '게임 라이브',
+    metaTitle: '레트로 게임 라이브 방송 보기',
+    description: '지금 방송 중인 클래식 게임과 라이브 방을 찾아보세요.', subtitle: '다른 사람들이 방송하는 클래식 게임을 보고 다음에 즐길 게임을 찾아보세요.',
     eyebrow: '지금 라이브', empty: '현재 라이브 방송이 없습니다', total: '라이브 방 {total}개', watchLive: '방송 보기', playGame: '게임 플레이', closePlayer: '라이브 닫기',
     previous: '이전', next: '다음', page: '{page} / {pages} 페이지', error: '라이브 방송을 불러오지 못했습니다. 잠시 후 다시 시도하세요.', retry: '다시 시도',
   },

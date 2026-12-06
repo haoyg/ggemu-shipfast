@@ -29,7 +29,9 @@ export function getRobotsOrigin(request: Request) {
 
 export function buildRobotsTxt(origin: string) {
   return `User-agent: *
-Disallow:
+Disallow: /api/
+Disallow: /embed/
+Disallow: /*/random
 Sitemap: ${origin}/sitemap.xml
 `
 }

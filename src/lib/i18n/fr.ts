@@ -17,6 +17,7 @@ export const frMessages = {
     "copyrightRemoval": "Droits d’auteur et retrait",
     "theme": "Thème",
     "language": "Langue",
+    "skipToContent": "Aller au contenu",
     "tagline": "Jeux rétro sur POKOPIE",
     "footer": "Retrouvez des jeux classiques dans votre navigateur. Les titres compatibles ne nécessitent pas d’installation séparée."
   },
@@ -112,6 +113,7 @@ export const frMessages = {
   },
   "live": {
     "title": "Jeux en direct",
+    "metaTitle": "Regarder les diffusions de jeux rétro en direct",
     "description": "Découvrez les diffusions de jeux rétro et les salons actifs sur POKOPIE. Ouvrez un salon pour regarder le jeu en cours.",
     "subtitle": "Regardez les jeux diffusés en ce moment.",
     "eyebrow": "En direct",

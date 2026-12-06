@@ -3,6 +3,7 @@ import { createFileRoute, notFound, redirect } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 export type Guide = {
   title: string
@@ -226,22 +227,19 @@ export const Route = createFileRoute('/$locale/guides/$guideId')({
     if (!loaderData) return {}
     return {
     meta: [
-      { title: loaderData.guide.seoTitle ?? loaderData.guide.title },
-      { name: 'description', content: loaderData.guide.description },
-      { property: 'og:title', content: loaderData.guide.title },
-      { property: 'og:description', content: loaderData.guide.description },
-      { property: 'og:type', content: 'article' },
+      ...buildSeoMeta({
+        title: loaderData.guide.seoTitle ?? loaderData.guide.title,
+        description: loaderData.guide.description,
+        ogTitle: loaderData.guide.title,
+        image: loaderData.guide.heroImage && loaderData.seoOrigin
+          ? `${loaderData.seoOrigin}${loaderData.guide.heroImage.src}`
+          : undefined,
+        imageAlt: loaderData.guide.heroImage?.alt,
+        type: 'article',
+        locale: 'en',
+      }),
       { property: 'article:published_time', content: loaderData.guide.publishedAt },
       { property: 'article:modified_time', content: loaderData.guide.updatedAt },
-      { name: 'twitter:title', content: loaderData.guide.title },
-      { name: 'twitter:description', content: loaderData.guide.description },
-      ...(loaderData.guide.heroImage && loaderData.seoOrigin ? [
-        { property: 'og:image', content: `${loaderData.seoOrigin}${loaderData.guide.heroImage.src}` },
-        { property: 'og:image:alt', content: loaderData.guide.heroImage.alt },
-        { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: `${loaderData.seoOrigin}${loaderData.guide.heroImage.src}` },
-        { name: 'twitter:image:alt', content: loaderData.guide.heroImage.alt },
-      ] : []),
     ],
     links: loaderData.seoOrigin ? [{ rel: 'canonical', href: `${loaderData.seoOrigin}/${params.locale}/guides/${params.guideId}` }] : undefined,
     scripts: loaderData.seoOrigin ? [

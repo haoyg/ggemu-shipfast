@@ -8,6 +8,7 @@ import {
   type BrowserCapabilityFlags,
 } from '#/lib/browser-compatibility'
 import { getSeoLinksFromCanonical, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import type { Locale } from '#/lib/ggemu'
 
 const pageTitle = 'PS1 Browser Compatibility Check | POKOPIE'
@@ -283,22 +284,14 @@ export function buildPs1CompatibilityHead(origin: string | undefined, locale: Lo
     const copy = compatibilityCopy[locale === 'it' ? 'en' : locale]
     return {
       links: getSeoLinksFromCanonical(canonicalUrl, ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de']),
-      meta: [
-        { title: copy.title },
-        { name: 'description', content: copy.description },
-        {
-          name: 'keywords',
-          content:
-            'PS1 browser compatibility, browser emulator test, WebAssembly emulator, WebGL 2 test, online PS1 emulator requirements',
-        },
-        { property: 'og:title', content: copy.title },
-        { property: 'og:description', content: copy.description },
-        { property: 'og:type', content: 'website' },
-        { property: 'og:url', content: canonicalUrl },
-        { name: 'twitter:card', content: 'summary' },
-        { name: 'twitter:title', content: copy.title },
-        { name: 'twitter:description', content: copy.description },
-      ],
+      meta: buildSeoMeta({
+        title: copy.title,
+        description: copy.description,
+        keywords:
+          'PS1 browser compatibility, browser emulator test, WebAssembly emulator, WebGL 2 test, online PS1 emulator requirements',
+        url: canonicalUrl,
+        locale,
+      }),
     }
 }
 

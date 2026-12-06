@@ -4,6 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import type { Locale } from '#/lib/ggemu'
 import { normalizeLocale } from '#/lib/i18n'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 type LegalCopy = {
   eyebrow: string
@@ -427,10 +428,11 @@ export const Route = createFileRoute('/$locale/privacy-policy')({
             path: '/privacy-policy',
           })
         : undefined,
-      meta: [
-        { title: copy.title },
-        { name: 'description', content: copy.description },
-      ],
+      meta: buildSeoMeta({
+        title: copy.title,
+        description: copy.description,
+        locale,
+      }),
     }
   },
   component: PrivacyPolicyPage,

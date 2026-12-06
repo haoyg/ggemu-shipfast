@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { BrawlStarsGuideShell, BrawlStarsHero, GuideSection, SourceLink } from '#/components/brawl-stars-guide-shell'
 import { creatorCodes, creatorCoffinsEndDate, creatorCoffinsStartDate, getCreatorCoffinsStatus } from '#/lib/brawl-stars-guides'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 const pagePath = '/guides/brawl-stars/creator-coffins'
 const title = 'Brawl Stars Creator Coffins – Codes, Teams & Rewards (2026)'
@@ -56,12 +57,14 @@ export function buildCreatorCoffinsHead(origin?: string) {
       { rel: 'canonical', href: canonical },
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
-    meta: [
-      { title }, { name: 'description', content: description },
-      { property: 'og:title', content: title }, { property: 'og:description', content: description },
-      { property: 'og:type', content: 'article' }, { property: 'og:url', content: canonical }, { property: 'og:image', content: socialImage },
-      { name: 'twitter:card', content: 'summary_large_image' }, { name: 'twitter:title', content: title }, { name: 'twitter:description', content: description }, { name: 'twitter:image', content: socialImage },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      image: socialImage,
+      type: 'article',
+      url: canonical,
+      locale: 'en',
+    }),
     scripts: [{ type: 'application/ld+json', children: JSON.stringify(graph).replace(/</g, '\\u003c') }],
   }
 }

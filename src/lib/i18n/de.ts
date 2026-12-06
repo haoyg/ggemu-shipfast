@@ -17,6 +17,7 @@ export const deMessages = {
     "copyrightRemoval": "Urheberrecht und Entfernung",
     "theme": "Design",
     "language": "Sprache",
+    "skipToContent": "Zum Inhalt springen",
     "tagline": "Retrospiele auf POKOPIE",
     "footer": "Entdecke klassische Spiele im Browser. Unterstützte Titel benötigen keine separate Installation."
   },
@@ -112,6 +113,7 @@ export const deMessages = {
   },
   "live": {
     "title": "Spiele live",
+    "metaTitle": "Retro-Game-Live-Streams ansehen",
     "description": "Entdecke Retrospiel-Streams und aktive Räume auf POKOPIE. Öffne einen Raum, um das laufende Spiel anzusehen.",
     "subtitle": "Sieh dir aktuelle Spielübertragungen an.",
     "eyebrow": "Jetzt live",

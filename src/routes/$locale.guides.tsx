@@ -3,6 +3,7 @@ import { Link, Outlet, createFileRoute, redirect, useRouterState } from '@tansta
 import { SiteLayout } from '#/components/site-layout'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { guides } from './$locale.guides.$guideId'
 
 export const Route = createFileRoute('/$locale/guides')({
@@ -16,10 +17,11 @@ export const Route = createFileRoute('/$locale/guides')({
     if (matches.at(-1)?.routeId !== '/$locale/guides') return {}
 
     return {
-      meta: [
-        { title: 'Retro Game Guides | POKOPIE' },
-        { name: 'description', content: 'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.' },
-      ],
+      meta: buildSeoMeta({
+        title: 'Retro Game Guides | POKOPIE',
+        description: 'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.',
+        locale: 'en',
+      }),
       links: loaderData ? [{ rel: 'canonical', href: `${loaderData}/${params.locale}/guides` }] : undefined,
     }
   },

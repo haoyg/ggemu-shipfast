@@ -30,6 +30,8 @@ import {
   normalizeLocale,
 } from '#/lib/i18n'
 import { getAlternateLinksFromCanonical } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { siteConfig } from '#/lib/site-config'
 
 export const Route = createFileRoute('/$locale/blog/$blogId')({
@@ -87,8 +89,11 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
 
       return {
         meta: [
-          { title: t.title },
-          { name: 'description', content: t.description },
+          ...buildSeoMeta({
+            title: buildBrandedTitle(t.title, siteConfig.SITE_NAME),
+            description: t.description,
+            locale,
+          }),
           { name: 'robots', content: 'noindex,nofollow' },
         ],
       }
@@ -108,12 +113,14 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
         ...getAlternateLinksFromCanonical(canonicalUrl),
       ],
       meta: [
-        { title },
-        { name: 'description', content: description },
-        { property: 'og:title', content: title },
-        { property: 'og:description', content: description },
-        { property: 'og:type', content: 'article' },
-        { property: 'og:url', content: canonicalUrl },
+        ...buildSeoMeta({
+          title,
+          description,
+          image,
+          type: 'article',
+          url: canonicalUrl,
+          locale,
+        }),
         ...(blogPost.created_at
           ? [{ property: 'article:published_time', content: blogPost.created_at }]
           : []),
@@ -124,11 +131,6 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
           property: 'article:author',
           content: `${origin}/${locale}/about`,
         },
-        ...(image ? [{ property: 'og:image', content: image }] : []),
-        { name: 'twitter:card', content: image ? 'summary_large_image' : 'summary' },
-        { name: 'twitter:title', content: title },
-        { name: 'twitter:description', content: description },
-        ...(image ? [{ name: 'twitter:image', content: image }] : []),
       ],
       scripts: [
         {

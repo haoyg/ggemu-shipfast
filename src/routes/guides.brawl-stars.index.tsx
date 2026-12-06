@@ -2,6 +2,7 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 const pagePath = '/guides/brawl-stars'
 const title = 'Brawl Stars Guides – Creator Codes, Events & Rewards | POKOPIE'
@@ -36,16 +37,13 @@ export function buildBrawlStarsHubHead(origin?: string) {
 
   return {
     links: [{ rel: 'canonical', href: canonical }],
-    meta: [
-      { title },
-      { name: 'description', content: description },
-      { property: 'og:title', content: title },
-      { property: 'og:description', content: description },
-      { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: canonical },
-      { property: 'og:image', content: `${siteOrigin}/guide-art/brawl-stars/creator-codes-hero.webp` },
-      { name: 'twitter:card', content: 'summary_large_image' },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      image: `${siteOrigin}/guide-art/brawl-stars/creator-codes-hero.webp`,
+      url: canonical,
+      locale: 'en',
+    }),
     scripts: [{
       type: 'application/ld+json',
       children: JSON.stringify({

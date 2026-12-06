@@ -6,6 +6,7 @@ import { MemoryCardRules } from '#/components/memory-card-rules'
 import { SiteLayout } from '#/components/site-layout'
 import { cardDeckLabels, filterMCardGames, getCardGamePlayerLabel, mCardGames, mCardGamesCheckedAt, type CardDeckType, type CardGameCategory } from '#/lib/m-card-games'
 import { getSeoOrigin, seoLocales } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { trackEvent } from '#/lib/analytics'
 import { siteConfig } from '#/lib/site-config'
 
@@ -33,13 +34,12 @@ export function buildMCardGamesHead(origin?: string) {
   const canonical = `${origin ?? 'https://pokopie.com'}${pagePath}`
   return {
     links: [{ rel: 'canonical', href: canonical }],
-    meta: [
-      { title }, { name: 'description', content: description },
-      { property: 'og:title', content: title }, { property: 'og:description', content: description },
-      { property: 'og:type', content: 'website' }, { property: 'og:url', content: canonical },
-      { name: 'twitter:card', content: 'summary' }, { name: 'twitter:title', content: title },
-      { name: 'twitter:description', content: description },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      url: canonical,
+      locale: 'en',
+    }),
     scripts: [{
       type: 'application/ld+json',
       children: JSON.stringify({

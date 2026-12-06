@@ -5,6 +5,7 @@ import { SiteLayout } from '#/components/site-layout'
 import { SocialShareActions } from '#/components/social-share-actions'
 import { freedoomGame } from '#/lib/freedoom-game'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 export const Route = createFileRoute('/en/games/freedoom-online')({
   loader: async () => ({ origin: await getSeoOrigin() }),
@@ -42,20 +43,14 @@ export function buildFreedoomHead(origin?: string) {
 
   return {
     links: [{ rel: 'canonical', href: canonicalUrl }],
-    meta: [
-      { title },
-      { name: 'description', content: freedoomGame.description },
-      { property: 'og:title', content: title },
-      { property: 'og:description', content: freedoomGame.description },
-      { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: canonicalUrl },
-      { property: 'og:image', content: imageUrl },
-      { property: 'og:image:alt', content: freedoomGame.imageAlt },
-      { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: title },
-      { name: 'twitter:description', content: freedoomGame.description },
-      { name: 'twitter:image', content: imageUrl },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description: freedoomGame.description,
+      image: imageUrl,
+      imageAlt: freedoomGame.imageAlt,
+      url: canonicalUrl,
+      locale: 'en',
+    }),
     scripts: structuredData.map((data) => ({
       type: 'application/ld+json',
       children: JSON.stringify(data).replace(/</g, '\\u003c'),

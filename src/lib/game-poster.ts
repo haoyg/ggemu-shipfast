@@ -1,4 +1,5 @@
 import { getKeywordItems } from '#/lib/game-share-text'
+import { getSocialImageUrl } from '#/lib/social-image'
 import type { PublicGame } from '#/lib/ggemu'
 
 export async function createPosterDataUrl({
@@ -58,7 +59,8 @@ function drawPosterBackground(context: CanvasRenderingContext2D) {
 }
 
 async function drawPosterCover(context: CanvasRenderingContext2D, game: PublicGame) {
-  const coverUrl = game.game_cover ? getImageProxyUrl(game.game_cover) : ''
+  const cover = getSocialImageUrl(game.game_cover)
+  const coverUrl = cover ? getImageProxyUrl(cover) : ''
 
   context.save()
   roundedRect(context, 32, 32, 656, 492, 24)

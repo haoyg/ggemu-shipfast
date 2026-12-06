@@ -4,6 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import type { Locale } from '#/lib/ggemu'
 import { normalizeLocale } from '#/lib/i18n'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 
 type RemovalCopy = {
@@ -115,10 +116,11 @@ export const Route = createFileRoute('/$locale/copyright-removal')({
     const copy = removalCopies[locale === 'fr' || locale === 'de' || locale === 'it' ? 'en' : locale]
     return {
       links: loaderData ? getLocalizedSeoLinks({ locale, origin: loaderData, path: '/copyright-removal' }) : undefined,
-      meta: [
-        { title: copy.title },
-        { name: 'description', content: copy.description },
-      ],
+      meta: buildSeoMeta({
+        title: copy.title,
+        description: copy.description,
+        locale,
+      }),
     }
   },
   component: CopyrightRemovalPage,

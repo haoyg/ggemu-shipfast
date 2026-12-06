@@ -28,4 +28,12 @@ describe('robots.txt', () => {
       'Sitemap: https://pokopie.com/sitemap.xml',
     )
   })
+
+  it('blocks the crawl-only surfaces', () => {
+    const robots = buildRobotsTxt('https://pokopie.com')
+
+    expect(robots).toContain('Disallow: /api/')
+    expect(robots).toContain('Disallow: /embed/')
+    expect(robots).toContain('Disallow: /*/random')
+  })
 })

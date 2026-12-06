@@ -97,6 +97,12 @@ export function SiteLayout({
 
   return (
     <main className="site-shell min-h-screen overflow-x-hidden text-base-content">
+      <a
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-content"
+        href="#main-content"
+      >
+        {t.skipToContent}
+      </a>
       <header className="site-header sticky top-0 z-40 border-b [padding-top:env(safe-area-inset-top)] backdrop-blur">
         <div className="navbar mx-auto max-w-[96rem] px-3 sm:px-6 lg:px-8">
           <div className="navbar-start min-w-[12rem] shrink-0 flex-none">
@@ -328,7 +334,9 @@ export function SiteLayout({
         )}
       </header>
 
-      {children}
+      <div id="main-content" tabIndex={-1}>
+        {children}
+      </div>
 
       <SiteFooter locale={locale} />
     </main>

@@ -17,6 +17,7 @@ export const ptMessages = {
     "copyrightRemoval": "Direitos autorais e remoção",
     "theme": "Tema",
     "language": "Idioma",
+    "skipToContent": "Ir para o conteúdo",
     "tagline": "Jogue jogos retrô no POKOPIE",
     "footer": "Jogue clássicos retrô diretamente no navegador, sem instalar nada."
   },
@@ -140,6 +141,7 @@ export const ptMessages = {
   },
   "live": {
     "title": "Jogos ao vivo",
+    "metaTitle": "Ver transmissões de jogos retrô ao vivo",
     "description": "Descubra jogos clássicos e salas que estão transmitindo agora.",
     "subtitle": "Veja quais jogos clássicos estão sendo transmitidos e descubra seu próximo jogo.",
     "eyebrow": "Ao vivo agora",

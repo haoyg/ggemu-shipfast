@@ -12,6 +12,7 @@ export type I18nMessages = {
     copyrightRemoval: string
     theme: string
     language: string
+    skipToContent: string
     tagline: string
     copyright: string
     disclaimer: string
@@ -124,6 +125,7 @@ export type I18nMessages = {
   }
   live: {
     title: string
+    metaTitle: string
     description: string
     subtitle: string
     eyebrow: string

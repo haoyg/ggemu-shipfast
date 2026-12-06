@@ -4,6 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import type { Locale } from '#/lib/ggemu'
 import { normalizeLocale } from '#/lib/i18n'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 
 const supportedPlatforms = [
@@ -316,11 +317,12 @@ export const Route = createFileRoute('/$locale/about')({
             path: '/about',
           })
         : undefined,
-      meta: [
-        { title: copy.title },
-        { name: 'description', content: copy.description },
-        { name: 'keywords', content: copy.keywords },
-      ],
+      meta: buildSeoMeta({
+        title: copy.title,
+        description: copy.description,
+        keywords: copy.keywords,
+        locale,
+      }),
     }
   },
   component: AboutPage,

@@ -54,6 +54,10 @@ import {
   getGameSidebarContent,
 } from '#/lib/game-detail-content'
 import { getAlternateLinksFromCanonical } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
+import { buildBrandedTitle } from '#/lib/home-seo'
+import { siteConfig } from '#/lib/site-config'
+import { getSocialImageUrl } from '#/lib/social-image'
 import { getCanonicalGameRouteId, getUpstreamGameRouteId } from '#/lib/game-route-id'
 import { getGamePlatformCollectionPath } from '#/lib/platform-routes'
 import { getGameAlternateNames } from '#/lib/game-name-aliases'
@@ -142,8 +146,19 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
   },
   head: ({ loaderData, params }) => {
     if (loaderData?.kind === 'temporary-error') {
-      const copy = getGameDetailLoadErrorCopy(normalizeLocale(params.locale))
-      return { meta: [{ title: copy.title }, { name: 'description', content: copy.description }] }
+      const locale = normalizeLocale(params.locale)
+      const copy = getGameDetailLoadErrorCopy(locale)
+
+      return {
+        meta: [
+          ...buildSeoMeta({
+            title: buildBrandedTitle(copy.title, siteConfig.SITE_NAME),
+            description: copy.description,
+            locale,
+          }),
+          { name: 'robots', content: 'noindex,nofollow' },
+        ],
+      }
     }
     if (!loaderData) {
       const locale = normalizeLocale(params.locale)
@@ -151,8 +166,11 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
 
       return {
         meta: [
-          { title: t.title },
-          { name: 'description', content: t.description },
+          ...buildSeoMeta({
+            title: buildBrandedTitle(t.title, siteConfig.SITE_NAME),
+            description: t.description,
+            locale,
+          }),
           { name: 'robots', content: 'noindex,nofollow' },
         ],
       }
@@ -166,7 +184,7 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
       description: metaDescription ?? baseSeo.description,
       title: metaTitle ?? baseSeo.title,
     }
-    const image = game.game_cover
+    const image = getSocialImageUrl(game.game_cover)
     const faqItems = getGameFaqs(game, locale, editorial)
     const structuredData = buildGameStructuredData({
       canonicalUrl,
@@ -187,22 +205,17 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
         ...getAlternateLinksFromCanonical(canonicalUrl, indexableLocales),
       ],
       meta: [
-        { title: seo.title },
-        { name: 'description', content: seo.description },
+        ...buildSeoMeta({
+          title: seo.title,
+          description: seo.description,
+          keywords: seo.keywords,
+          image,
+          url: canonicalUrl,
+          locale,
+        }),
         ...(!indexableLocales.includes(locale)
           ? [{ name: 'robots', content: 'noindex,follow' }]
           : []),
-        { name: 'keywords', content: seo.keywords },
-        { property: 'og:title', content: seo.title },
-        { property: 'og:description', content: seo.description },
-        { property: 'og:type', content: 'website' },
-        { property: 'og:url', content: canonicalUrl },
-        { property: 'og:locale', content: toOpenGraphLocale(locale) },
-        ...(image ? [{ property: 'og:image', content: image }] : []),
-        { name: 'twitter:card', content: image ? 'summary_large_image' : 'summary' },
-        { name: 'twitter:title', content: seo.title },
-        { name: 'twitter:description', content: seo.description },
-        ...(image ? [{ name: 'twitter:image', content: image }] : []),
       ],
       scripts: [
         {
@@ -294,20 +307,6 @@ function buildGameManifestHref(locale: Locale) {
   return `/manifest.webmanifest?${params.toString()}`
 }
 
-function toOpenGraphLocale(locale: Locale) {
-  if (locale === 'es') return 'es_ES'
-  if (locale === 'pt') return 'pt_PT'
-  if (locale === 'zh-TW') {
-    return 'zh_TW'
-  }
-
-  if (locale === 'zh-CN') {
-    return 'zh_CN'
-  }
-
-  return locale === 'fr' ? 'fr_FR' : locale === 'de' ? 'de_DE' : locale === 'it' ? 'it_IT' : locale === 'ko' ? 'ko_KR' : locale === 'ja' ? 'ja_JP' : 'en_US'
-}
-
 function serializeJsonLd(data: unknown) {
   return JSON.stringify(data).replace(/</g, '\\u003c')
 }
@@ -345,7 +344,7 @@ export function buildGameStructuredData({
     alternateName: getGameAlternateNames(game, locale),
     description: seo.description,
     url: canonicalUrl,
-    image: game.game_cover,
+    image: getSocialImageUrl(game.game_cover),
     gamePlatform: game.platform,
     applicationCategory: 'Game',
     genre: game.categories,

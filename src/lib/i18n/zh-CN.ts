@@ -15,6 +15,7 @@ export const zhCnMessages = {
     copyrightRemoval: '版权与下架',
     theme: '主题',
     language: '语言',
+    skipToContent: '跳转到主要内容',
     tagline: '在 POKOPIE 玩复古游戏',
     get copyright() {
       return `Copyright ${new Date().getUTCFullYear()} ${siteConfig.SITE_NAME}`
@@ -157,6 +158,7 @@ export const zhCnMessages = {
   },
   live: {
     title: '游戏直播',
+    metaTitle: '观看复古游戏直播',
     description: '在 POKOPIE 查看正在直播的复古游戏，打开感兴趣的直播间，看看其他玩家如何操作、通过关卡或应对对战。想亲自体验时，可以从直播间打开对应的游戏详情，核对版本、按键和设备支持，再决定是否启动浏览器播放器。直播列表会定期更新，当前没有直播时，也可以先浏览街机、红白机和其他平台的游戏目录；直播状态以页面当前列表为准。',
     subtitle: '看看大家此刻正在直播哪些经典游戏，找到下一款想玩的作品。',
     eyebrow: '正在直播',

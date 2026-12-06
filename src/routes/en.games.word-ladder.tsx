@@ -4,6 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import { WordLadderGame } from '#/components/word-ladder-game'
 import { SocialShareActions } from '#/components/social-share-actions'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { originalGames } from '#/lib/original-games'
 import { getDailyPuzzle } from '#/lib/word-ladder/engine'
 import {
@@ -81,18 +82,13 @@ export function buildWordLadderHead(origin?: string) {
 
   return {
     links: [{ rel: 'canonical', href: canonicalUrl }],
-    meta: [
-      { title: pageTitle },
-      { name: 'description', content: pageDescription },
-      { name: 'keywords', content: 'word ladder, daily word game, word ladder game, word puzzle, vocabulary game' },
-      { property: 'og:title', content: pageTitle },
-      { property: 'og:description', content: pageDescription },
-      { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: canonicalUrl },
-      { name: 'twitter:card', content: 'summary' },
-      { name: 'twitter:title', content: pageTitle },
-      { name: 'twitter:description', content: pageDescription },
-    ],
+    meta: buildSeoMeta({
+      title: pageTitle,
+      description: pageDescription,
+      keywords: 'word ladder, daily word game, word ladder game, word puzzle, vocabulary game',
+      url: canonicalUrl,
+      locale: 'en',
+    }),
     scripts: structuredData.map((data) => ({
       type: 'application/ld+json',
       children: JSON.stringify(data).replace(/</g, '\\u003c'),

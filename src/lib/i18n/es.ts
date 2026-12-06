@@ -17,6 +17,7 @@ export const esMessages = {
     "copyrightRemoval": "Derechos de autor y retirada",
     "theme": "Tema",
     "language": "Idioma",
+    "skipToContent": "Saltar al contenido",
     "tagline": "Juega a juegos retro en POKOPIE",
     "footer": "Juega a clásicos retro directamente en tu navegador, sin instalar nada."
   },
@@ -140,6 +141,7 @@ export const esMessages = {
   },
   "live": {
     "title": "Juegos en directo",
+    "metaTitle": "Ver transmisiones de juegos retro en directo",
     "description": "Descubre juegos clásicos y salas que están transmitiendo ahora.",
     "subtitle": "Mira qué juegos clásicos se están transmitiendo y descubre tu próximo juego.",
     "eyebrow": "En directo ahora",

@@ -15,6 +15,7 @@ export const enMessages = {
     copyrightRemoval: 'Copyright & Removal',
     theme: 'Theme',
     language: 'Language',
+    skipToContent: 'Skip to content',
     tagline: 'Play Retro Games on POKOPIE',
     get copyright() {
       return `Copyright ${new Date().getUTCFullYear()} ${siteConfig.SITE_NAME}`
@@ -161,6 +162,7 @@ export const enMessages = {
   },
   live: {
     title: 'Game Live',
+    metaTitle: 'Watch Live Retro Game Streams',
     description: 'Browse live retro game streams and active rooms on POKOPIE. Open a room to watch the broadcast, see the game being played and explore more live sessions.',
     subtitle: 'See which classic games people are streaming and find your next game.',
     eyebrow: 'Live Now',

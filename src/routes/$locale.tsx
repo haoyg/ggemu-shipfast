@@ -42,6 +42,7 @@ import {
 } from '#/lib/i18n'
 import { buildBrandedTitle, buildHomeStructuredData } from '#/lib/home-seo'
 import { LatestRequestGuard } from '#/lib/latest-request-guard'
+import { getPageNotFoundMessages } from '#/lib/page-messages'
 import {
   type SiteTemplate,
   getSiteTemplate,
@@ -49,6 +50,7 @@ import {
   siteConfig,
 } from '#/lib/site-config'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildNotFoundMeta, buildSeoMeta } from '#/lib/seo-meta'
 
 const DEFAULT_HOME_REQUEST_SIZE = 24
 const DEFAULT_HOME_RECOMMENDATION_POOL_SIZE = 100
@@ -320,14 +322,25 @@ export const Route = createFileRoute('/$locale')({
   },
   head: ({ loaderData, params, match, matches }) => {
     const data = loaderData as unknown as HomeLoaderData | undefined
-    const locale = normalizeLocale(params.locale)
+    const isSupported = isSupportedLocale(params.locale)
+    const locale: Locale = isSupportedLocale(params.locale)
+      ? params.locale
+      : 'en'
     const meta = getI18n(locale).homeSeo
     const title = buildBrandedTitle(meta.title, siteConfig.SITE_NAME)
     const isTemplatePreview = Boolean(getSearchTemplate(match.search))
-    const shouldRenderHomeSeo = isExactHomeHeadMatch(matches)
+    const shouldRenderHomeSeo = isExactHomeHeadMatch(matches) && isSupported
     const canonicalUrl = data?.seoOrigin
       ? `${data.seoOrigin}/${locale}`
       : undefined
+
+    // A child route that threw notFound() bubbles up to this route, which owns
+    // the not-found boundary, so this route owns the head meta for the 404.
+    if (!isSupported || match.status === 'notFound') {
+      return {
+        meta: buildNotFoundMeta(locale),
+      }
+    }
 
     return {
       links: shouldRenderHomeSeo && data?.seoOrigin
@@ -339,15 +352,13 @@ export const Route = createFileRoute('/$locale')({
         : undefined,
       meta: shouldRenderHomeSeo
         ? [
-            { title },
-            { name: 'description', content: meta.description },
-            { name: 'keywords', content: meta.keywords },
-            { property: 'og:title', content: title },
-            { property: 'og:description', content: meta.description },
-            { property: 'og:type', content: 'website' },
-            { name: 'twitter:card', content: 'summary_large_image' },
-            { name: 'twitter:title', content: title },
-            { name: 'twitter:description', content: meta.description },
+            ...buildSeoMeta({
+              title,
+              description: meta.description,
+              keywords: meta.keywords,
+              url: canonicalUrl,
+              locale,
+            }),
             ...(isTemplatePreview
               ? [{ name: 'robots', content: 'noindex,nofollow' }]
               : []),
@@ -379,8 +390,12 @@ export const Route = createFileRoute('/$locale')({
 })
 
 function InvalidLocaleNotFound() {
+  const { locale: routeLocale } = Route.useParams()
+  const locale = isSupportedLocale(routeLocale) ? routeLocale : 'en'
+  const messages = getPageNotFoundMessages(locale)
+
   return (
-    <SiteLayout locale="zh-CN">
+    <SiteLayout locale={locale}>
       <section className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 lg:px-8">
         <img
           alt="POKOPIE"
@@ -390,14 +405,14 @@ function InvalidLocaleNotFound() {
           width="128"
         />
         <h1 className="mt-6 text-3xl font-semibold leading-tight">
-          页面不存在
+          {messages.title}
         </h1>
         <p className="mt-4 text-base leading-7 text-base-content/70">
-          这个地址不是 POKOPIE 的有效页面，你可以返回首页继续浏览复古游戏。
+          {messages.description}
         </p>
-        <Link className="btn btn-primary mt-8" params={{ locale: 'zh-CN' }} to="/$locale">
+        <Link className="btn btn-primary mt-8" params={{ locale }} to="/$locale">
           <i className="ri-home-5-line" />
-          返回首页
+          {messages.browse}
         </Link>
       </section>
     </SiteLayout>

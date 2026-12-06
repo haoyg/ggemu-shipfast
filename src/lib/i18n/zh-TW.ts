@@ -15,6 +15,7 @@ export const zhTwMessages = {
     copyrightRemoval: '版權與下架',
     theme: '主題',
     language: '語言',
+    skipToContent: '跳至主要內容',
     tagline: '在 POKOPIE 玩復古遊戲',
     get copyright() {
       return `Copyright ${new Date().getUTCFullYear()} ${siteConfig.SITE_NAME}`
@@ -157,6 +158,7 @@ export const zhTwMessages = {
   },
   live: {
     title: '遊戲直播',
+    metaTitle: '觀看復古遊戲直播',
     description: '在 POKOPIE 查看目前正在直播的經典復古遊戲，瀏覽活躍直播間並選擇感興趣的作品觀看。透過直播了解遊戲玩法、關卡挑戰與操作節奏，再利用遊戲入口前往對應詳情頁，查看版本、控制方式和瀏覽器遊玩資訊。直播間列表會定期更新；目前沒有直播時，可稍後返回查看，或先從網站的遊戲分類尋找下一款想玩的作品。',
     subtitle: '看看大家此刻正在直播哪些經典遊戲，找到下一款想玩的作品。',
     eyebrow: '正在直播',

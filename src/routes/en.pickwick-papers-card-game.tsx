@@ -2,6 +2,7 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 const pagePath = '/en/pickwick-papers-card-game'
 const title = 'The Pickwick Papers Card Game Answer: WHIST (5 Letters)'
@@ -26,20 +27,15 @@ export function buildPickwickCardGameHead(origin?: string) {
       { rel: 'canonical', href: canonical },
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
-    meta: [
-      { title },
-      { name: 'description', content: description },
-      { property: 'og:title', content: title },
-      { property: 'og:description', content: description },
-      { property: 'og:type', content: 'article' },
-      { property: 'og:url', content: canonical },
-      { property: 'og:image', content: `${siteOrigin}${heroImagePath}` },
-      { property: 'og:image:alt', content: 'Vintage playing cards on a green Whist table' },
-      { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: title },
-      { name: 'twitter:description', content: description },
-      { name: 'twitter:image', content: `${siteOrigin}${heroImagePath}` },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      image: `${siteOrigin}${heroImagePath}`,
+      imageAlt: 'Vintage playing cards on a green Whist table',
+      type: 'article',
+      url: canonical,
+      locale: 'en',
+    }),
     scripts: [{
       type: 'application/ld+json',
       children: JSON.stringify({

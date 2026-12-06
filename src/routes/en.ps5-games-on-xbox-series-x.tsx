@@ -10,6 +10,7 @@ import {
   ps5xUpdates,
 } from '#/lib/ps5x'
 import { getSeoOrigin, seoLocales } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 
 const pagePath = '/en/ps5-games-on-xbox-series-x'
@@ -30,19 +31,13 @@ export function buildPs5xHead(origin?: string) {
 
   return {
     links: [{ rel: 'canonical', href: canonical }],
-    meta: [
-      { title },
-      { name: 'description', content: description },
-      { property: 'og:title', content: title },
-      { property: 'og:description', content: description },
-      { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: canonical },
-      { property: 'og:image', content: socialImage },
-      { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: title },
-      { name: 'twitter:description', content: description },
-      { name: 'twitter:image', content: socialImage },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      image: socialImage,
+      url: canonical,
+      locale: 'en',
+    }),
     scripts: [
       {
         type: 'application/ld+json',

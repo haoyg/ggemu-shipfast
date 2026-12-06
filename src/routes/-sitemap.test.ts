@@ -74,6 +74,16 @@ describe('sitemap availability', () => {
     expect(xml).toContain('hreflang="zh-CN"')
   })
 
+  it('lists the indexable live and rom pages for every locale', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).toContain('<loc>https://pokopie.com/en/live</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/live</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/en/play-my-rom</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/ja/play-my-rom</loc>')
+  })
+
   it('isolates preview origins and canonicalizes production hosts', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const canonical = await getSitemapResponse(request('http://www.pokopie.com/sitemap.xml'))

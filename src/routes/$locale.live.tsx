@@ -15,9 +15,11 @@ import {
   type Locale,
   type PublicLiveRoom,
 } from '#/lib/ggemu'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getLiveBadgeLabel } from '#/lib/locale-labels'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 import { useCurrentSiteTheme } from '#/lib/use-site-theme'
 import { useModalAccessibility } from '#/lib/use-modal-accessibility'
@@ -80,10 +82,11 @@ export const Route = createFileRoute('/$locale/live')({
             path: '/live',
           })
         : undefined,
-      meta: [
-        { title: t.title },
-        { name: 'description', content: t.description },
-      ],
+      meta: buildSeoMeta({
+        title: buildBrandedTitle(t.metaTitle, siteConfig.SITE_NAME),
+        description: t.description,
+        locale,
+      }),
     }
   },
   errorComponent: LiveRoomError,

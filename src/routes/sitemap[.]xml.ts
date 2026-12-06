@@ -176,6 +176,20 @@ function buildSitemapEntries(
       changefreq: 'weekly',
       priority: 0.7,
     })
+    entries.push({
+      locale,
+      loc: toAbsoluteLocalizedUrl(origin, locale, '/live'),
+      path: '/live',
+      changefreq: 'daily',
+      priority: 0.5,
+    })
+    entries.push({
+      locale,
+      loc: toAbsoluteLocalizedUrl(origin, locale, '/play-my-rom'),
+      path: '/play-my-rom',
+      changefreq: 'monthly',
+      priority: 0.6,
+    })
     if (locale === 'en') {
       entries.push({
         alternateLocales: ['en'],

@@ -26,6 +26,7 @@ import { enBlogFaqs } from '#/lib/i18n/en'
 import { jaBlogFaqs } from '#/lib/i18n/ja'
 import { zhCnBlogFaqs } from '#/lib/i18n/zh-CN'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 
 const BLOG_PAGE_SIZE = 12
 
@@ -69,10 +70,11 @@ export const Route = createFileRoute('/$locale/blog')({
             path: '/blog',
           })
         : undefined,
-      meta: [
-        { title: t.title },
-        { name: 'description', content: t.description },
-      ],
+      meta: buildSeoMeta({
+        title: t.title,
+        description: t.description,
+        locale,
+      }),
       scripts: canonicalUrl
         ? [
             {

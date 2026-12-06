@@ -4,6 +4,7 @@ import { searchGames } from '#/lib/ggemu'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import type { GameCollectionPageConfig } from '#/components/game-collection-page'
 import { getSeoLinksFromCanonical, getSeoOrigin } from '#/lib/seo'
+import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 import { getPlatformCollectionKey } from '#/lib/platform-routes'
 
@@ -125,17 +126,12 @@ export function buildPlatformCollectionHead(
 
   return {
     links,
-    meta: [
-      { title },
-      { name: 'description', content: description },
-      { property: 'og:title', content: title },
-      { property: 'og:description', content: description },
-      { property: 'og:type', content: 'website' },
-      { property: 'og:url', content: canonicalUrl },
-      { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: title },
-      { name: 'twitter:description', content: description },
-    ],
+    meta: buildSeoMeta({
+      title,
+      description,
+      url: canonicalUrl,
+      locale,
+    }),
     scripts: loaderData?.origin && !loaderData.loadFailed
       ? buildStructuredDataScripts(collection, canonicalUrl, loaderData, locale, page)
       : undefined,
