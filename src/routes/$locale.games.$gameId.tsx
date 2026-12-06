@@ -51,6 +51,7 @@ import {
   getGameDescriptionParagraphs,
   getGameFaqs,
   getGameHowToPlayParagraphs,
+  getGameHowToSchemaSteps,
   getGameSidebarContent,
 } from '#/lib/game-detail-content'
 import { getAlternateLinksFromCanonical } from '#/lib/seo'
@@ -436,12 +437,12 @@ export function buildGameStructuredData({
     })
   }
 
-  const howToSteps = getGameHowToPlayParagraphs(game, locale, editorial)
+  const howToSteps = getGameHowToSchemaSteps(game, locale, editorial)
   if (howToSteps.length > 0) {
     schemas.push({
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: `How to play ${game.name}`,
+      name: `${getI18n(locale).detail.howToPlay} ${game.name}`,
       description: seo.description,
       step: howToSteps.map((step, index) => ({
         '@type': 'HowToStep',

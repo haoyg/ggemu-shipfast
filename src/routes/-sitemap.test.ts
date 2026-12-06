@@ -84,6 +84,17 @@ describe('sitemap availability', () => {
     expect(xml).toContain('<loc>https://pokopie.com/ja/play-my-rom</loc>')
   })
 
+  it('reports the last change of the pages that carry reviewed copy', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entryFor = (loc: string) => {
+      return xml.split('<url>').find((entry) => entry.includes(`<loc>https://pokopie.com${loc}</loc>`))
+    }
+
+    expect(entryFor('/ja/games/metal-slug-arcade-1996')).toContain('<lastmod>2026-12-06</lastmod>')
+    expect(entryFor('/en/games/metal-slug-arcade-1996')).not.toContain('<lastmod>')
+  })
+
   it('isolates preview origins and canonicalizes production hosts', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const canonical = await getSitemapResponse(request('http://www.pokopie.com/sitemap.xml'))

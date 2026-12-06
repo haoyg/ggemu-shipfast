@@ -131,6 +131,67 @@ describe('buildGameStructuredData', () => {
     expect(videoSchema).toBeUndefined()
   })
 
+  it('publishes a how-to schema only for reviewed steps', () => {
+    const findHowTo = (structuredData: ReturnType<typeof buildGameStructuredData>) => {
+      return structuredData.find((schema) => {
+        return typeof schema === 'object' && schema !== null && '@type' in schema && schema['@type'] === 'HowTo'
+      })
+    }
+    const seo = {
+      description: 'Play Metal Slug online.',
+      keywords: 'Metal Slug, Arcade',
+      title: 'Metal Slug Online',
+    }
+
+    const withoutEditorial = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/en/games/metal-slug-arcade-1996',
+      faqItems: [],
+      game: { name: 'Metal Slug' },
+      locale: 'en',
+      seo,
+    })
+
+    expect(findHowTo(withoutEditorial)).toBeUndefined()
+
+    const withUpstreamGuide = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/en/games/metal-slug-arcade-1996',
+      faqItems: [],
+      game: {
+        name: 'Metal Slug',
+        how_to_play: 'Run forward and shoot the tank. Rescue the prisoner and reach the end of the stage.',
+      },
+      locale: 'en',
+      seo,
+    })
+
+    expect(findHowTo(withUpstreamGuide)).toMatchObject({
+      '@type': 'HowTo',
+      name: 'How to Play Metal Slug',
+    })
+
+    const withEditorial = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/ja/games/metal-slug-arcade-1996',
+      editorial: {
+        reviewedAt: '2026-12-01',
+        summary: 'Reviewed Metal Slug guide.',
+        description: ['Reviewed description.'],
+        howToPlay: ['スタートボタンでゲームを始める。'],
+        tips: [],
+        faq: [],
+        sources: [],
+      },
+      faqItems: [],
+      game: { name: 'Metal Slug' },
+      locale: 'ja',
+      seo,
+    })
+
+    expect(findHowTo(withEditorial)).toMatchObject({
+      '@type': 'HowTo',
+      name: '遊び方 Metal Slug',
+    })
+  })
+
   it('adds source-backed article provenance only for reviewed guides', () => {
     const canonicalUrl = 'https://pokopie.com/en/games/contra-nes-1988'
     const structuredData = buildGameStructuredData({

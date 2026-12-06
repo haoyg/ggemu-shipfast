@@ -180,3 +180,5 @@ replacement must be recorded in the change log with a short reason.
 - 2026-12-05: Applied the same link policy to the live rooms page, so the play button of a room whose game detail page stays out of the index opens the browser player instead of an excluded detail page. Catalog count is unchanged.
 
 - 2026-12-06: Gave the 52 classic upstream games a reviewed description in Japanese, Korean, Spanish, Portuguese, French, German, and Italian. Those pages now show the localized line as their intro copy, use it as the meta description, and can enter the index, so the classic titles are reachable in every locale instead of only in English and Chinese. Catalog count is unchanged.
+
+- 2026-12-06: Added a CollectionPage and ItemList schema to the guides index so the guide list is described as structured data, and kept the HowTo schema on the game pages only where the steps are real instructions. The generic "press play" line now stays out of the structured data. The sitemap also reports the last change of the pages that carry the new classic game copy. Catalog count is unchanged.

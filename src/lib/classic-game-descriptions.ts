@@ -388,3 +388,7 @@ const classicGameDescriptions: Partial<Record<Locale, Record<string, string>>> =
 export function getClassicGameDescription(routeId: string, locale: Locale) {
   return classicGameDescriptions[locale]?.[routeId.trim().toLowerCase()]
 }
+
+// The day the reviewed copy landed. It is the last change of the pages that
+// use it, so the sitemap can report a real lastmod for them.
+export const classicGameDescriptionsLastModified = '2026-12-06'

@@ -3,6 +3,7 @@ import {
   getBrowserPlayGuide,
   getGameDescriptionParagraphs,
   getGameHowToPlayParagraphs,
+  getGameHowToSchemaSteps,
   getGameSidebarContent,
 } from '#/lib/game-detail-content'
 
@@ -35,6 +36,14 @@ describe('game detail visible content', () => {
     expect(paragraphs.length).toBeGreaterThan(1)
     expect(paragraphs.join(' ')).toContain('Move through each stage')
     expect(paragraphs.join(' ')).toContain('Save progress from the emulator menu')
+  })
+
+  it('publishes the upstream guide but not the generic play line as steps', () => {
+    expect(getGameHowToSchemaSteps(contra, 'en')).toEqual(
+      getGameHowToPlayParagraphs(contra, 'en'),
+    )
+    expect(getGameHowToSchemaSteps({ name: 'Contra' }, 'en')).toEqual([])
+    expect(getGameHowToSchemaSteps(contra, 'de')).toEqual([])
   })
 
   it('builds background and practical sidebar tips from known game facts', () => {

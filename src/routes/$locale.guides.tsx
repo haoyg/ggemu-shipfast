@@ -19,13 +19,40 @@ export const Route = createFileRoute('/$locale/guides')({
   head: ({ loaderData, matches, params }) => {
     if (matches.at(-1)?.routeId !== '/$locale/guides') return {}
 
+    const canonicalUrl = loaderData ? `${loaderData.origin}/${params.locale}/guides` : undefined
+
     return {
       meta: buildSeoMeta({
         title: 'Retro Game Guides | POKOPIE',
         description: 'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.',
         locale: 'en',
       }),
-      links: loaderData ? [{ rel: 'canonical', href: `${loaderData.origin}/${params.locale}/guides` }] : undefined,
+      links: canonicalUrl ? [{ rel: 'canonical', href: canonicalUrl }] : undefined,
+      scripts: loaderData && canonicalUrl
+        ? [
+            {
+              type: 'application/ld+json',
+              children: JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'CollectionPage',
+                name: 'Retro Game Guides',
+                description: 'POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility.',
+                url: canonicalUrl,
+                inLanguage: 'en',
+                mainEntity: {
+                  '@type': 'ItemList',
+                  numberOfItems: loaderData.guides.length,
+                  itemListElement: loaderData.guides.map((guide, index) => ({
+                    '@type': 'ListItem',
+                    position: index + 1,
+                    name: guide.title,
+                    url: `${loaderData.origin}/${params.locale}/guides/${guide.id}`,
+                  })),
+                },
+              }),
+            },
+          ]
+        : undefined,
     }
   },
   component: GuidesIndexPage,

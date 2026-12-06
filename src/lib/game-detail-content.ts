@@ -41,6 +41,18 @@ export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, edi
   return groupSentences(guide)
 }
 
+// The HowTo schema needs real steps. The generic "press play" line that
+// closes most pages is page copy, not a guide, so it stays out of the
+// structured data. The reviewed editorial steps and the upstream guide that
+// already shows on the page are published.
+export function getGameHowToSchemaSteps(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
+  if (editorial) return editorial.howToPlay
+  if (locale === 'fr' || locale === 'de' || locale === 'it') return []
+  if (!game.how_to_play?.trim()) return []
+
+  return getGameHowToPlayParagraphs(game, locale, editorial)
+}
+
 export function getBrowserPlayGuide(locale: Locale, _game?: PublicGame, _editorial?: GameEditorial) {
   if (locale === 'fr') return { title: 'Commandes et dépannage', paragraphs: ['Cliquez dans le jeu si le clavier ne répond pas, puis vérifiez les commandes du lecteur.', 'Sur téléphone, vérifiez la présence de commandes tactiles. Le support des manettes dépend du jeu.', 'Si le chargement reste bloqué, réessayez. Sauvegardez avant de recharger : la progression non enregistrée peut être perdue.'] }
   if (locale === 'de') return { title: 'Steuerung und Fehlerbehebung', paragraphs: ['Klicke in das Spiel, falls die Tastatur nicht reagiert, und prüfe die Steuerung im Spieler.', 'Prüfe auf dem Smartphone die Touch-Steuerung. Gamepad-Unterstützung hängt vom Spiel ab.', 'Bei Ladeproblemen versuche es erneut. Speichere vor dem Neuladen: Ungespeicherter Fortschritt kann verloren gehen.'] }
