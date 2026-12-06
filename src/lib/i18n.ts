@@ -1,4 +1,5 @@
 import type { BlogPost, Locale, PublicGame } from '#/lib/ggemu'
+import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 import { getLocaleBundle } from './i18n/registry'
 
 export function normalizeLocale(value: unknown): Locale {
@@ -241,7 +242,11 @@ export function getLocalizedPlatformLabel(value: string | undefined, locale: Loc
     return ''
   }
 
-  return localizedPlatformLabels[locale][name] ?? name
+  const labels = localizedPlatformLabels[locale]
+
+  // Local games spell a platform the local way, so fall back to the canonical
+  // upstream name to find the same translation.
+  return labels[name] ?? labels[getCanonicalPlatformName(name)] ?? name
 }
 
 export function getLocalizedCategoryLabel(value: string | undefined, locale: Locale) {

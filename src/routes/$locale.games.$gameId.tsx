@@ -60,6 +60,7 @@ import { siteConfig } from '#/lib/site-config'
 import { getSocialImageUrl } from '#/lib/social-image'
 import { getCanonicalGameRouteId, getUpstreamGameRouteId } from '#/lib/game-route-id'
 import { getGamePlatformCollectionPath } from '#/lib/platform-routes'
+import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 import { getGameAlternateNames } from '#/lib/game-name-aliases'
 
 export const Route = createFileRoute('/$locale/games/$gameId')({
@@ -345,7 +346,7 @@ export function buildGameStructuredData({
     description: seo.description,
     url: canonicalUrl,
     image: getSocialImageUrl(game.game_cover),
-    gamePlatform: game.platform,
+    gamePlatform: getCanonicalPlatformName(game.platform ?? ''),
     applicationCategory: 'Game',
     genre: game.categories,
     inLanguage: game.languages,
@@ -809,7 +810,8 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
-  const platform = game.platform
+  // Local games spell a platform the local way, so normalize before matching.
+  const platform = getCanonicalPlatformName(game.platform ?? '')
   if (platform === 'Famicom' || platform === 'Super Famicom') {
     return {
       href: '/en/guides/nes-vs-snes-games',
@@ -834,7 +836,7 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
-  if (platform === 'PlayStation 1' || platform === 'PlayStation' || platform === 'PS1') {
+  if (platform === 'PlayStation 1') {
     return {
       href: '/en/guides/retro-platform-comparison',
       label: 'Read: Retro Platform Comparison',
@@ -850,7 +852,7 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
-  if (platform === 'Genesis' || platform === 'Sega Genesis' || platform === 'Mega Drive') {
+  if (platform === 'Genesis') {
     return {
       href: '/en/guides/browser-retro-gaming-guide',
       label: 'Read: Browser Retro Gaming Guide',
@@ -858,7 +860,7 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
-  if (platform === 'HTML5' || platform === 'Flash' || platform === 'Java') {
+  if (platform === 'HTML5' || platform === 'FLASH' || platform === 'Java') {
     return {
       href: '/en/guides/browser-retro-gaming-guide',
       label: 'Read: Browser Retro Gaming Guide',

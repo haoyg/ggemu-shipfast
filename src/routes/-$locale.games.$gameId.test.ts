@@ -18,6 +18,11 @@ describe('game-related guides', () => {
     expect(getRelatedGuideForGame({ url_slug: 'streets-of-rage-3', platform: 'Genesis' })?.href).toBe('/en/guides/browser-retro-gaming-guide')
     expect(getRelatedGuideForGame({ url_slug: 'web-puzzle', platform: 'HTML5' })?.href).toBe('/en/guides/browser-retro-gaming-guide')
   })
+
+  it('resolves guides for local catalog platform spellings', () => {
+    expect(getRelatedGuideForGame({ url_slug: 'super-mario-bros-nes-1985', platform: 'Nintendo Entertainment System' })?.href).toBe('/en/guides/nes-vs-snes-games')
+    expect(getRelatedGuideForGame({ url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997', platform: 'PlayStation' })?.href).toBe('/en/guides/retro-platform-comparison')
+  })
 })
 
 describe('buildGameStructuredData', () => {
@@ -43,6 +48,25 @@ describe('buildGameStructuredData', () => {
     })
     expect(englishSchema[0]).toMatchObject({ name: 'Contra' })
     expect(englishSchema[0]).not.toHaveProperty('alternateName')
+  })
+
+  it('uses the upstream platform name in the video game schema', () => {
+    const structuredData = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/en/games/contra-nes-1988',
+      faqItems: [],
+      game: {
+        name: 'Contra',
+        platform: 'Nintendo Entertainment System',
+      },
+      locale: 'en',
+      seo: {
+        description: 'Play Contra online.',
+        keywords: 'Contra, NES',
+        title: 'Play Contra Online',
+      },
+    })
+
+    expect(structuredData[0]).toMatchObject({ gamePlatform: 'Famicom' })
   })
 
   it('describes the canonical playable page as a free offer with an update date', () => {

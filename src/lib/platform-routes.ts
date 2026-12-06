@@ -1,6 +1,8 @@
 import type { Locale } from '#/lib/ggemu'
 import type { PlatformCollectionKey } from '#/lib/collections/types'
 
+import { getCanonicalPlatformName } from '#/lib/platform-aliases'
+
 const platformCollectionKeys: Record<string, PlatformCollectionKey> = {
   'gba-games': 'gba',
   'n64-games': 'n64',
@@ -55,7 +57,9 @@ export function getGamePlatformCollectionPath(
   platform: string | undefined,
   locale: Locale,
 ) {
-  const path = gamePlatformCollectionPaths[platform?.trim().toLowerCase() ?? '']
+  const name = platform?.trim() ?? ''
+  const path = gamePlatformCollectionPaths[name.toLowerCase()]
+    ?? gamePlatformCollectionPaths[getCanonicalPlatformName(name).toLowerCase()]
 
   return path ? getPlatformCollectionPath(path, locale) : undefined
 }

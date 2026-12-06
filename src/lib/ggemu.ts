@@ -7,6 +7,7 @@ import { getPs1CoverFallback } from '#/lib/ps1-cover-fallbacks'
 import { localizePublicGame, localizePublicGames } from '#/lib/game-localization'
 import { resolveChineseGameSearchQuery } from '#/lib/game-name-aliases'
 import { getCanonicalGameRouteId } from '#/lib/game-route-id'
+import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 import { GgemuApiError, isMissingGameError, requestGameDetail } from '#/lib/game-detail-request'
 import {
   getLocalGame,
@@ -597,16 +598,18 @@ function canServeSearchFromLocalCatalog(
 function mergeFilterOptions(
   localOptions: Array<FilterOption>,
   upstreamOptions: Array<FilterOption>,
+  normalizeName: (name: string) => string = (name) => name.trim(),
 ) {
   const merged = new Map<string, FilterOption>()
 
   for (const option of [...localOptions, ...upstreamOptions]) {
-    const key = option.name.trim().toLowerCase()
+    const name = normalizeName(option.name)
+    const key = name.toLowerCase()
     const existing = merged.get(key)
 
     merged.set(key, existing
-      ? { ...existing, ...option, count: Math.max(existing.count ?? 0, option.count ?? 0) }
-      : option)
+      ? { ...existing, ...option, name, count: Math.max(existing.count ?? 0, option.count ?? 0) }
+      : { ...option, name })
   }
 
   return [...merged.values()]
@@ -632,7 +635,7 @@ function resolvePlatformName(value: string, platforms: Array<FilterOption>) {
     ].some((candidate) => normalizePlatformKey(candidate) === key)
   })
 
-  return matched?.name?.trim() || value
+  return matched?.name?.trim() || getCanonicalPlatformName(value)
 }
 
 function parseRandomPlatforms(value: string | undefined, platforms: Array<FilterOption>) {
@@ -772,7 +775,7 @@ export const searchGames = createServerFn({ method: 'GET' })
     locale: normalizeLocale(payload.locale),
     page: normalizePage(payload.page),
     limit: normalizeLimit(payload.limit),
-    platform: payload.platform ?? '',
+    platform: getCanonicalPlatformName(payload.platform ?? ''),
     category: payload.category ?? '',
     sort: normalizeSort(payload.sort),
   }))
@@ -785,9 +788,10 @@ export const searchGames = createServerFn({ method: 'GET' })
     })
 
     const resolvedQuery = resolveChineseGameSearchQuery(data.query, data.locale)
+    const platform = getCanonicalPlatformName(data.platform)
 
     addOptionalParam(params, 'query', resolvedQuery)
-    addOptionalParam(params, 'platform', data.platform)
+    addOptionalParam(params, 'platform', platform)
     addOptionalParam(params, 'category', data.category)
     addOptionalParam(params, 'sort', data.sort)
 
@@ -795,7 +799,7 @@ export const searchGames = createServerFn({ method: 'GET' })
       category: data.category,
       limit: data.limit,
       page: data.page,
-      platform: data.platform,
+      platform,
       query: resolvedQuery,
       sort: data.sort,
     })
@@ -872,6 +876,7 @@ export const getGameFilterOptions = createServerFn({ method: 'GET' })
       platforms: mergeFilterOptions(
         localOptions.platforms,
         normalizeFilterOptions(platformsResult?.data ?? []),
+        getCanonicalPlatformName,
       ),
       categories: mergeFilterOptions(
         localOptions.categories,
