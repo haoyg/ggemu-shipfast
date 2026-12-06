@@ -37,7 +37,12 @@ describe('about page structured data', () => {
     expect(schema.url).toBe('https://pokopie.com/en/about')
     expect(schema.inLanguage).toBe('en')
     expect(schema.publisher).toEqual({
+      '@id': 'https://pokopie.com/#organization',
       '@type': 'Organization',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://pokopie.com/logo.png',
+      },
       name: 'POKOPIE',
       url: 'https://pokopie.com',
     })

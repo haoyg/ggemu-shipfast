@@ -186,3 +186,5 @@ replacement must be recorded in the change log with a short reason.
 - 2026-12-06: The English-only pages now declare their language with a self hreflang cluster and an x-default, the same pattern the blog pages already use, and the sitemap lists the same cluster for them. The game schema also names the language of the page the visitor reads instead of the language of the upstream game data. Catalog count is unchanged.
 
 - 2026-12-06: Added structured data to the pages that had none. The about page publishes an AboutPage schema, the legal, live, ROM and compatibility pages publish a WebPage schema, and the blog index publishes a CollectionPage and ItemList next to its FAQPage. Every schema names the publisher and the language of the page the visitor reads. Catalog count is unchanged.
+
+- 2026-12-06: The blog posts now publish a BlogPosting schema instead of a plain Article, and the new page schemas point at the same organization node as the home page, so the structured data of the site forms one graph. Catalog count is unchanged.

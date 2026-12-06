@@ -9,9 +9,16 @@ type PageSchemaInput = {
   path: string
 }
 
+// The organization node matches the one the home page publishes, so the
+// schemas of the other pages join the same graph.
 export function buildOrganizationSchema(origin: string) {
   return {
+    '@id': `${origin}/#organization`,
     '@type': 'Organization',
+    logo: {
+      '@type': 'ImageObject',
+      url: `${origin}/logo.png`,
+    },
     name: siteConfig.SITE_NAME,
     url: origin,
   }

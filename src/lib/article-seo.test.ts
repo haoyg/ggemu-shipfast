@@ -22,6 +22,7 @@ describe('article SEO', () => {
 
     expect(schema).toMatchObject({
       '@id': 'https://pokopie.com/en/blog/how-to-play#article',
+      '@type': 'BlogPosting',
       author: {
         '@id': 'https://pokopie.com/#editorial-team',
         name: 'POKOPIE Editorial Team',

@@ -20,7 +20,9 @@ export function buildArticleStructuredData({
   return {
     '@context': 'https://schema.org',
     '@id': `${canonicalUrl}#article`,
-    '@type': 'Article',
+    // A blog post is an article, but the blog type is the one search engines
+    // expect for the articles of a blog.
+    '@type': 'BlogPosting',
     author: {
       '@id': authorId,
       '@type': 'Organization',
