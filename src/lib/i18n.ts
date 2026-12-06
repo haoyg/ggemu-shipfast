@@ -1,14 +1,5 @@
-import { frMessages, frHomeFaqs } from './i18n/fr'
-import { deMessages, deHomeFaqs } from './i18n/de'
-import { itMessages, itHomeFaqs } from './i18n/it'
-import { esMessages, esHomeFaqs } from './i18n/es'
-import { ptMessages, ptHomeFaqs } from './i18n/pt'
-import { koMessages, koHomeFaqs } from './i18n/ko'
-import { zhTwMessages, zhTwHomeFaqs } from './i18n/zh-TW'
 import type { BlogPost, Locale, PublicGame } from '#/lib/ggemu'
-import { enHomeFaqs, enMessages } from '#/lib/i18n/en'
-import { jaHomeFaqs, jaMessages } from '#/lib/i18n/ja'
-import { zhCnHomeFaqs, zhCnMessages } from '#/lib/i18n/zh-CN'
+import { getLocaleBundle } from './i18n/registry'
 
 export function normalizeLocale(value: unknown): Locale {
   return value === 'es' || value === 'pt' || value === 'fr' || value === 'de' || value === 'it' || value === 'en' || value === 'ja' || value === 'ko' || value === 'zh-TW' ? value : 'zh-CN'
@@ -27,38 +18,26 @@ export function formatCopy(
   )
 }
 
-export const i18n = {
-  fr: frMessages,
-  de: deMessages,
-  it: itMessages,
-  es: esMessages,
-  pt: ptMessages,
-  'zh-CN': zhCnMessages,
-  'zh-TW': zhTwMessages,
-  ko: koMessages,
-  en: enMessages,
-  ja: jaMessages,
-} satisfies Record<Locale, typeof zhCnMessages>
+function requireLocaleBundle(locale: Locale) {
+  const bundle = getLocaleBundle(locale)
 
-export function getI18n(locale: Locale) {
-  return i18n[locale]
+  if (!bundle) {
+    throw new Error(`Missing i18n bundle for locale "${locale}"`)
+  }
+
+  return bundle
 }
 
-const homeFaqs = {
-  fr: frHomeFaqs,
-  de: deHomeFaqs,
-  it: itHomeFaqs,
-  es: esHomeFaqs,
-  pt: ptHomeFaqs,
-  'zh-CN': zhCnHomeFaqs,
-  'zh-TW': zhTwHomeFaqs,
-  ko: koHomeFaqs,
-  en: enHomeFaqs,
-  ja: jaHomeFaqs,
-} satisfies Record<Locale, typeof zhCnHomeFaqs>
+export function getI18n(locale: Locale) {
+  return requireLocaleBundle(locale).messages
+}
 
 export function getHomeFaqs(locale: Locale) {
-  return homeFaqs[locale]
+  return requireLocaleBundle(locale).homeFaqs
+}
+
+export function getBlogFaqs(locale: Locale) {
+  return requireLocaleBundle(locale).blogFaqs
 }
 
 export function getLocalizedBlogPostExcerpt(

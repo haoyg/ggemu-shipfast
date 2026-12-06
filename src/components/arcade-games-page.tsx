@@ -109,11 +109,6 @@ export const arcadePageConfig: GameCollectionPageConfig = {
 }
 
 const localizedArcadeCopy = {
-  fr: getEuropeanCollectionCopy('fr', 'Arcade'),
-  de: getEuropeanCollectionCopy('de', 'Arcade'),
-  it: getEuropeanCollectionCopy('it', 'Arcade'),
-  es: getRomanceCollectionCopy('es', 'Arcade'),
-  pt: getRomanceCollectionCopy('pt', 'Arcade'),
   ko: { title: '무료 온라인 아케이드 게임 | 브라우저 플레이 | POKOPIE', description: '클래식 아케이드 격투, 슈팅, 퍼즐과 레이싱 게임을 둘러보세요. 상세 페이지에서 버전, 플레이 방법, 코인과 시작 버튼, 주요 조작키를 확인할 수 있습니다. 현재 기기에서 키보드나 게임패드를 지원하는지 살펴본 뒤 브라우저 플레이어를 실행하고, 긴 게임은 저장과 불러오기를 먼저 시험해 보세요.', heroTitle: '클래식 아케이드 게임', heroDescription: '격투, 슈팅, 퍼즐과 레이싱 게임을 찾아보세요.', ctaLabel: '아케이드 게임 보기', libraryTitle: '아케이드 게임 목록', libraryDescription: (total: number) => `게임 ${total}개`, unavailableMessage: '잠시 후 다시 시도하세요.', featuredLabel: '추천 아케이드 게임', coverAlt: '아케이드 게임 표지' },
   'zh-TW': {
     title: '在線玩經典街機遊戲 | 免下載瀏覽器遊玩 | POKOPIE', description: '在 POKOPIE 瀏覽格鬥、射擊、益智、賽車和平台類經典街機遊戲。打開遊戲詳情可查看版本、玩法、投幣、開始和主要操作按鍵，再確認目前裝置是否支援鍵盤或手把。啟動支援的瀏覽器播放器前，建議先測試主要動作鍵；較長流程也可先確認存檔和讀取功能是否正常。亦可從相關遊戲比較同類作品，選擇適合目前裝置與遊玩時間的內容。', heroTitle: '在線玩經典街機遊戲', heroDescription: '在瀏覽器中重溫經典街機遊戲，支持的遊戲無需單獨下載模擬器。', ctaLabel: '瀏覽街機遊戲', libraryTitle: '經典街機遊戲庫', libraryDescription: (total: number) => `瀏覽 POKOPIE 目錄中的 ${total} 款街機遊戲。`, unavailableMessage: '街機遊戲暫時不可用，請稍後再試。', featuredLabel: '精選經典街機遊戲', coverAlt: '經典街機遊戲封面',
@@ -127,14 +122,30 @@ const localizedArcadeCopy = {
   },
 } as const
 
+/**
+ * The European and Romance copy is built on demand: it reads the copy of the
+ * current locale, which the server hands to the browser with the document.
+ */
+function getArcadeCopy(locale: Locale) {
+  if (locale === 'fr' || locale === 'de' || locale === 'it') {
+    return getEuropeanCollectionCopy(locale, 'Arcade')
+  }
+
+  if (locale === 'es' || locale === 'pt') {
+    return getRomanceCollectionCopy(locale, 'Arcade')
+  }
+
+  return localizedArcadeCopy[locale as keyof typeof localizedArcadeCopy]
+}
+
 export function getLocalizedArcadePageConfig(locale: Locale): GameCollectionPageConfig {
   if (locale === 'en') return arcadePageConfig
-  return { ...arcadePageConfig, ...localizedArcadeCopy[locale], routePath: `/${locale}/arcade-games` }
+  return { ...arcadePageConfig, ...getArcadeCopy(locale), routePath: `/${locale}/arcade-games` }
 }
 
 export function getLocalizedArcadeCollection(locale: Locale) {
   const page = getLocalizedArcadePageConfig(locale)
-  const copy = locale === 'en' ? null : localizedArcadeCopy[locale]
+  const copy = locale === 'en' ? null : getArcadeCopy(locale)
   return { breadcrumbName: locale === 'es' || locale === 'pt' ? copy?.heroTitle ?? '' : locale === 'ko' ? '아케이드 게임' : locale === 'zh-TW' ? '街機遊戲' : locale === 'ja' ? 'アーケードゲーム' : locale === 'en' ? 'Arcade Games' : '街机游戏', description: copy?.description ?? 'Play classic arcade games online in your browser. Browse fighting, shooting, puzzle, racing, and platform titles, then review controls and compatibility on each game page.', page, platform: 'Arcade', routePath: page.routePath, schemaName: page.heroTitle, title: copy?.title ?? 'Play Classic Arcade Games Online Free | POKOPIE' }
 }
 

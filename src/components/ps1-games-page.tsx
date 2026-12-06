@@ -86,11 +86,6 @@ export const ps1PageConfig: GameCollectionPageConfig = {
 }
 
 const localizedPs1Copy = {
-  fr: getEuropeanCollectionCopy('fr', 'PS1'),
-  de: getEuropeanCollectionCopy('de', 'PS1'),
-  it: getEuropeanCollectionCopy('it', 'PS1'),
-  es: getRomanceCollectionCopy('es', 'PS1'),
-  pt: getRomanceCollectionCopy('pt', 'PS1'),
   ko: { title: '무료 온라인 PS1 게임 | 브라우저 플레이 | POKOPIE', description: 'POKOPIE에서 초대 PlayStation의 RPG, 레이싱, 액션과 격투 게임을 둘러보세요. 상세 페이지에서 게임 버전, 플레이 방법, 키보드와 게임패드 조작, 현재 기기 호환성을 확인할 수 있습니다. 지원되는 브라우저 플레이어를 시작하기 전에 주요 버튼과 저장 기능도 먼저 시험해 보세요.', heroTitle: '온라인 PS1 게임', heroDescription: 'PlayStation의 RPG, 레이싱, 액션과 격투 게임을 찾아보세요.', ctaLabel: 'PS1 게임 보기', libraryTitle: 'PS1 게임 목록', libraryDescription: (total: number) => `PlayStation 게임 ${total}개`, unavailableMessage: '잠시 후 다시 시도하세요.', featuredLabel: '추천 PS1 게임', coverAlt: 'PS1 게임 표지' },
   'zh-TW': {
     title: '在線玩 PS1 遊戲 | 免下載 | POKOPIE', description: '在 POKOPIE 的初代 PlayStation（PS1）遊戲庫查找角色扮演、賽車、動作和格鬥作品，也可以從《古惑狼 2》等精選遊戲開始。打開詳情頁核對版本、玩法及鍵盤或手把操作。若不確定瀏覽器能否執行，可先使用 PS1 相容性檢測，再開啟支援的作品。開始較長流程前，可先測試播放器能否儲存並讀取進度。', heroTitle: '在線玩 PS1 遊戲', heroDescription: '在瀏覽器中重溫經典 PlayStation 冒險、賽車、RPG 和格鬥遊戲，支持的遊戲無需單獨安裝模擬器。', ctaLabel: '瀏覽 PS1 遊戲', libraryTitle: 'PS1 遊戲庫', libraryDescription: (total: number) => `瀏覽 POKOPIE 目錄中的 ${total} 款 PlayStation 1 遊戲。`, unavailableMessage: 'PS1 遊戲暫時不可用，請稍後再試。', featuredLabel: '精選 PS1 遊戲', coverAlt: 'PS1 遊戲封面',
@@ -103,14 +98,30 @@ const localizedPs1Copy = {
   },
 } as const
 
+/**
+ * The European and Romance copy is built on demand: it reads the copy of the
+ * current locale, which the server hands to the browser with the document.
+ */
+function getPs1Copy(locale: Locale) {
+  if (locale === 'fr' || locale === 'de' || locale === 'it') {
+    return getEuropeanCollectionCopy(locale, 'PS1')
+  }
+
+  if (locale === 'es' || locale === 'pt') {
+    return getRomanceCollectionCopy(locale, 'PS1')
+  }
+
+  return localizedPs1Copy[locale as keyof typeof localizedPs1Copy]
+}
+
 export function getLocalizedPs1PageConfig(locale: Locale): GameCollectionPageConfig {
   if (locale === 'en') return ps1PageConfig
-  return { ...ps1PageConfig, ...localizedPs1Copy[locale], routePath: `/${locale}/ps1-games`, secondaryCta: undefined }
+  return { ...ps1PageConfig, ...getPs1Copy(locale), routePath: `/${locale}/ps1-games`, secondaryCta: undefined }
 }
 
 export function getLocalizedPs1Collection(locale: Locale) {
   const page = getLocalizedPs1PageConfig(locale)
-  const copy = locale === 'en' ? null : localizedPs1Copy[locale]
+  const copy = locale === 'en' ? null : getPs1Copy(locale)
   return { breadcrumbName: locale === 'es' || locale === 'pt' ? copy?.heroTitle ?? '' : locale === 'ko' ? 'PS1 게임' : locale === 'zh-TW' ? 'PS1 遊戲' : locale === 'ja' ? 'PS1 ゲーム' : locale === 'en' ? 'PS1 Games' : 'PS1 游戏', description: copy?.description ?? 'Explore PS1 RPGs, racing, action and fighting games on POKOPIE. Read browser controls, compatibility notes and game details before playing supported titles.', page, platform: 'PlayStation 1', routePath: page.routePath, schemaName: page.heroTitle, title: copy?.title ?? 'Play PS1 Games Online Free | No Download | POKOPIE' }
 }
 

@@ -1,11 +1,9 @@
-import { frMessages, frHomeFaqs } from './fr'
-import { deMessages, deHomeFaqs } from './de'
-import { itMessages, itHomeFaqs } from './it'
+import { getHomeFaqs, getI18n } from '../i18n'
 
 export function getEuropeanCollectionCopy(locale: 'fr' | 'de' | 'it', platform: string) {
   const french = locale === 'fr'
   const italian = locale === 'it'
-  const t = french ? frMessages : italian ? itMessages : deMessages
+  const t = getI18n(locale)
   const name = french ? `Jeux ${platform}` : italian ? `Giochi ${platform}` : `${platform}-Spiele`
   return {
     title: `${name} ${french ? 'en ligne' : 'online'} | POKOPIE`,
@@ -28,6 +26,6 @@ export function getEuropeanCollectionCopy(locale: 'fr' | 'de' | 'it', platform: 
       { name: french ? 'Réflexion' : italian ? 'Rompicapo' : 'Rätsel', description: french ? 'Défis de logique' : italian ? 'Sfide di logica' : 'Logikaufgaben', icon: 'puzzle' as const, matchTerms: ['Puzzle'] },
       { name: french ? 'Course' : italian ? 'Corse' : 'Rennen', description: french ? 'Vitesse et compétition' : italian ? 'Velocità e competizione' : 'Tempo und Wettbewerb', icon: 'flag' as const, matchTerms: ['Racing'] },
     ],
-    faqs: (french ? frHomeFaqs : italian ? itHomeFaqs : deHomeFaqs).items,
+    faqs: getHomeFaqs(locale).items,
   }
 }

@@ -15,6 +15,7 @@ import { getDocumentHeaders } from '#/lib/document-headers'
 import { getFontPreloadLinks } from '#/lib/font-preload'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { getI18n } from '#/lib/i18n'
+import { getI18nPayloadScript } from '#/lib/i18n/registry'
 import { getPageErrorMessages, getPageNotFoundMessages } from '#/lib/page-messages'
 import { getDocumentLang, getSeoOrigin } from '#/lib/seo'
 import { buildNotFoundMeta, buildSeoMeta } from '#/lib/seo-meta'
@@ -239,6 +240,11 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
         <script
           dangerouslySetInnerHTML={{
             __html: `window.__SITE_CONFIG__=${serializeSiteConfig()}`,
+          }}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: getI18nPayloadScript(getDocumentLang(pathname)),
           }}
         />
         <ThirdPartyScripts pathname={pathname} />

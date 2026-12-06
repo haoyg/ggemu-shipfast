@@ -1,8 +1,4 @@
-import { esBlogFaqs } from '#/lib/i18n/es'
 import { prependEditorialBlogPosts } from '#/lib/editorial-blog-index'
-import { ptBlogFaqs } from '#/lib/i18n/pt'
-import { koBlogFaqs } from '#/lib/i18n/ko'
-import { zhTwBlogFaqs } from '#/lib/i18n/zh-TW'
 import {
   Link,
   Outlet,
@@ -17,14 +13,11 @@ import {
   type Locale,
 } from '#/lib/ggemu'
 import {
+  getBlogFaqs,
   getI18n,
-  getHomeFaqs,
   getLocalizedBlogPostExcerpt,
   normalizeLocale,
 } from '#/lib/i18n'
-import { enBlogFaqs } from '#/lib/i18n/en'
-import { jaBlogFaqs } from '#/lib/i18n/ja'
-import { zhCnBlogFaqs } from '#/lib/i18n/zh-CN'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
@@ -58,7 +51,7 @@ export const Route = createFileRoute('/$locale/blog')({
     if (matches.some(match => String(match.routeId) === '/$locale/blog/$blogId')) return {}
     const locale = normalizeLocale(params.locale)
     const t = getI18n(locale).blog
-    const faqs = locale === 'fr' || locale === 'de' || locale === 'it' ? getHomeFaqs(locale) : locale === 'es' ? esBlogFaqs : locale === 'pt' ? ptBlogFaqs : locale === 'ko' ? koBlogFaqs : locale === 'zh-TW' ? zhTwBlogFaqs : locale === 'zh-CN' ? zhCnBlogFaqs : locale === 'ja' ? jaBlogFaqs : enBlogFaqs
+    const faqs = getBlogFaqs(locale)
     const seoOrigin = loaderData?.seoOrigin
     const canonicalUrl = seoOrigin
       ? `${seoOrigin}/${locale}/blog`

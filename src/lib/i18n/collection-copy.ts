@@ -1,9 +1,8 @@
-import { esHomeFaqs, esMessages } from './es'
-import { ptHomeFaqs, ptMessages } from './pt'
+import { getHomeFaqs, getI18n } from '../i18n'
 
 export function getRomanceCollectionCopy(locale: 'es' | 'pt', platform: string) {
   const spanish = locale === 'es'
-  const t = spanish ? esMessages : ptMessages
+  const t = getI18n(locale)
   const name = `${spanish ? 'Juegos' : 'Jogos'} ${platform}`
   return {
     title: `${name} online | POKOPIE`,
@@ -32,6 +31,6 @@ export function getRomanceCollectionCopy(locale: 'es' | 'pt', platform: string) 
       { name: spanish ? 'Deportes' : 'Esportes', description: spanish ? 'Compite en deportes clásicos' : 'Compita em esportes clássicos', icon: 'trophy' as const, matchTerms: ['Sports', 'Sport'] },
       { name: spanish ? 'Disparos' : 'Tiro', description: spanish ? 'Puntería y acción intensa' : 'Mira e ação intensa', icon: 'rocket' as const, matchTerms: ['Shooter', 'Shoot', 'Shmup'] },
     ],
-    faqs: (spanish ? esHomeFaqs : ptHomeFaqs).items,
+    faqs: getHomeFaqs(locale).items,
   }
 }
