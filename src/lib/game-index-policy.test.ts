@@ -84,4 +84,21 @@ describe('game index policy', () => {
     expect(isIndexableGameDetail(game, 'ja')).toBe(true)
     expect(isIndexableGameDetail(game, 'en')).toBe(false)
   })
+
+  it('keeps the GTA page indexable in every locale that has reviewed copy', () => {
+    const game = { url_slug: 'vice-city-html5-2002', name: 'GTA: Vice City' }
+
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'zh-TW',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
+  })
 })

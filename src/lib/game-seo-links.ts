@@ -7,6 +7,11 @@ export type GameSeoInternalLink = {
 
 const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
   [
+    { label: 'Play GTA: Vice City online', slug: 'vice-city-html5-2002' },
+    { label: 'Play Grand Theft Auto online', slug: 'grand-theft-auto-ps1-1997' },
+    { label: 'Play Grand Theft Auto 2 online', slug: 'grand-theft-auto-2-ps1-1999' },
+  ],
+  [
     { label: 'Play Crash Bandicoot 2 online', slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' },
     { label: 'Explore Hogwarts in Harry Potter', slug: 'harry-potter-and-the-philosopher-s-stone-ps1-2001' },
     { label: 'Play Tenchu 2 stealth missions', slug: 'tenchu-2-birth-of-the-stealth-assassins-ps1-2000' },
@@ -84,6 +89,11 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
 ]
 
 const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
+  [
+    { label: 'GTA 罪恶都市在线玩', slug: 'vice-city-html5-2002' },
+    { label: '侠盗猎车手 PS1 游戏详情', slug: 'grand-theft-auto-ps1-1997' },
+    { label: '侠盗猎车手 2 游戏详情', slug: 'grand-theft-auto-2-ps1-1999' },
+  ],
   [
     { label: '太鼓 Web 网页版玩法', slug: 'taiko-no-tatsujin-taiko-web-html5-2011' },
     { label: '太鼓达人 DS 游戏详情', slug: 'taiko-no-tatsujin-ds-touch-de-dokodon-nds-2005' },

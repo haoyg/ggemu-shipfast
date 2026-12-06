@@ -19,4 +19,12 @@ describe('classic home recommendations', () => {
     expect(prioritizeClassicGames(games)).toEqual([contra, arcade, web])
     expect(games).toEqual([web, contra, arcade])
   })
+
+  it('leads the grid with the titles visitors look for by name', () => {
+    const gta = { name: 'GTA: Vice City', platform: 'HTML5', released_year: '2002', url_slug: 'vice-city-html5-2002' }
+    const contra = { name: 'Contra', platform: 'Famicom', released_year: '1988', url_slug: 'contra-nes-1988' }
+    const arcade = { name: 'Arcade game', platform: 'Arcade', released_year: '1997', url_slug: 'gals-panic-arcade' }
+
+    expect(prioritizeClassicGames([arcade, gta, contra])).toEqual([contra, gta, arcade])
+  })
 })

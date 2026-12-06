@@ -23,6 +23,14 @@ const searchOnlyGameSeoBySlug = {
 } as const
 
 const targetedGameSeoBySlug = {
+  'vice-city-html5-2002': {
+    heading: 'Play GTA: Vice City Online',
+    title: 'GTA: Vice City Online Free | Play GTA Vice City | POKOPIE',
+    description:
+      'Play GTA: Vice City online free in your browser. Drive through Vice City, take missions, avoid the police and learn the controls of the 2002 open-world classic. No download needed.',
+    keywords:
+      'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA Vice City browser game',
+  },
   'neighbours-from-hell-flash-2003': {
     heading: 'Play Neighbours from Hell Online',
     title: 'Play Neighbours from Hell Online | Puzzle Game | POKOPIE',
@@ -653,6 +661,7 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'contra-nes-1988': '在浏览器中游玩红白机《魂斗罗》。从丛林关卡出发，在横版战斗里边走边射击、拾取武器，再闯过视角不同的基地关卡。页面介绍 NES 版本、方向、跳跃和射击按键，也列出双人游玩前应确认的第二位玩家输入设置。打开播放器后可先在第一关测试斜向射击和跳跃响应，并确认当前键盘或手柄能够同时识别多个操作按键。',
   'pokemon-firered-game-boy-advance-2004': '在浏览器中体验 2004 年 GBA《宝可梦 火红》。从真新镇选择妙蛙种子、小火龙或杰尼龟，探索关都地区，培养队伍、挑战八座道馆并对抗火箭队，之后还可前往七之岛。详情页介绍版本特色、游戏语言、方向与确认按键、设备兼容和存档注意事项；开始长篇冒险前，建议先测试保存与读取功能，并确认浏览器数据清理是否影响本地进度。',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993': '挑战《超级马里奥兄弟：失落的关卡》的 SNES 增强版。关卡包含毒蘑菇、隐藏砖块、强风、弹簧和要求精确起跳的地形，难度高于初代作品。页面说明增强版与日本原版的区别，并提供方向、跑动、跳跃等按键和设备兼容提示；打开浏览器播放器后，可先测试存档与读取，再逐段练习陌生路线，避免在隐藏障碍前高速起跳。',
+  'vice-city-html5-2002': '在浏览器中游玩《GTA 罪恶都市》。驾驶汽车穿过 1980 年代风格的虚构城市，为各路势力完成任务、躲避警察追捕，并可切换汽车、船只和飞机继续行动。开始任务前可先查看方向、加速和手刹按键，并确认当前设备是否支持键盘或手柄操作。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -674,14 +683,32 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'theme-hospital-dos-1997': '在瀏覽器體驗 Bullfrog 的 DOS 經營遊戲《主題醫院》。規劃診間、聘僱員工、治療虛構怪病並維持收支。開始前可先查看滑鼠操作及相容性提示。',
   'commandos-dos-1998': '在瀏覽器體驗 DOS《盟軍敢死隊：深入敵後》。運用隊員各自的技能規劃潛入路線，避開巡邏與敵人視線。遊戲頁提供玩法、操作說明和遊玩入口。',
   'three-wonders-arcade-1991': '在瀏覽器玩 Capcom 街機合集《三個奇蹟》。選擇橫向捲軸動作、飛行射擊或推方塊益智遊戲。開玩前可先查看模式選擇、投幣和操作按鍵。',
+  'vice-city-html5-2002': '在瀏覽器玩《GTA 罪惡都市》。駕駛汽車穿過 1980 年代風格的虛構城市，為各路勢力完成任務、躲避警察追捕，也可切換汽車、船只與飛機繼續行動。開始任務前可先查看方向、加速與手煞車按鍵。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
   ja: {
     'mother-2-deluxe-snes-1994': 'Mother 2 Deluxe は、北米版 EarthBound をベースにしたファン制作の改造版です。町を探索して仲間を集め、戦闘では PSI やアイテムを使い分けます。ブラウザーで始める前に、操作方法とセーブの扱いを確認しましょう。',
+    'vice-city-html5-2002': 'GTA: Vice City は、2002 年に登場したオープンワールド型のアクションゲームです。1980 年代のマイiami を思わせる街を走り、依頼をこなしながら警察の追尾をさけます。ブラウザーで始める前に、方向・アクセル・ハンドブレーキのキー割り当てと、キーボードやゲームパッドへの対応を確認しましょう。',
+  },
+  ko: {
+    'vice-city-html5-2002': 'GTA: Vice City는 2002년 공개된 오픈 월드 액션 게임입니다. 1980년대 마이애미를 연상시키는 도시를 달리며 임무를 수행하고 경찰의 추격을 피합니다. 브라우저에서 시작하기 전에 방향, 가속, 핸드브레이크 키 배치를 확인하세요.',
+  },
+  es: {
+    'vice-city-html5-2002': 'GTA: Vice City es el juego de mundo abierto de 2002. Conduce por una ciudad inspirada en el Miami de los años 80, completa misiones y evita a la policía. Antes de empezar, revisa las teclas de dirección, aceleración y freno de mano en el navegador.',
+  },
+  pt: {
+    'vice-city-html5-2002': 'GTA: Vice City é o jogo de mundo aberto de 2002. Dirija por uma cidade inspirada no Miami dos anos 1980, cumpra missões e escape da polícia. Antes de começar, confira as teclas de direção, aceleração e freio de mão no navegador.',
   },
   fr: {
     'onet-master-html5': 'Reliez deux images identiques dans Onet Master. Le chemin doit rester libre et ne faire que deux virages au maximum. Libérez les cases pour ouvrir de nouvelles paires.',
+    'vice-city-html5-2002': 'GTA: Vice City est le jeu en monde ouvert de 2002. Conduisez dans une ville inspirée du Miami des années 1980, accomplissez des missions et évitez la police. Vérifiez les touches de direction, d’accélération et de frein à main avant de commencer.',
+  },
+  de: {
+    'vice-city-html5-2002': 'GTA: Vice City ist das Open-World-Spiel von 2002. Fahren Sie durch eine Stadt im Stil des Miami der 1980er-Jahre, erledigen Sie Aufträge und entkommen Sie der Polizei. Prüfen Sie vor dem Start die Tasten für Lenkung, Gas und Handbremse.',
+  },
+  it: {
+    'vice-city-html5-2002': 'GTA: Vice City è il gioco open world del 2002. Guidate in una città ispirata al Miami degli anni Ottanta, completate missioni e sfuggite alla polizia. Controllate i tasti di sterzo, accelerazione e freno a mano prima di iniziare.',
   },
   en: {
     'crash-bandicoot-ps1-1996': 'Explore the original 1996 PlayStation Crash Bandicoot. Time your jumps, spin past enemies and collect Wumpa fruit as you work through the platforming stages.',

@@ -17,12 +17,37 @@ export function isClassicRetroGame(game: PublicGame) {
   )
 }
 
+// The titles that visitors look for by name lead the discovery grid. Without
+// this list the classics order would push a famous browser title out of the
+// first screen.
+const priorityGameSlugs = [
+  'contra-nes-1988',
+  'vice-city-html5-2002',
+]
+
 // Preserve upstream popularity/date order within each group and retain every game.
 export function prioritizeClassicGames(games: PublicGame[]) {
+  const priority: PublicGame[] = []
   const classics: PublicGame[] = []
   const others: PublicGame[] = []
   for (const game of games) {
-    (isClassicRetroGame(game) ? classics : others).push(game)
+    const slug = game.url_slug?.trim().toLowerCase() ?? ''
+
+    if (priorityGameSlugs.includes(slug)) {
+      priority.push(game)
+    } else {
+      (isClassicRetroGame(game) ? classics : others).push(game)
+    }
   }
-  return [...classics, ...others]
+  return [
+    ...priority.sort((left, right) => getPriorityRank(left) - getPriorityRank(right)),
+    ...classics,
+    ...others,
+  ]
+}
+
+function getPriorityRank(game: PublicGame) {
+  const slug = game.url_slug?.trim().toLowerCase() ?? ''
+
+  return priorityGameSlugs.indexOf(slug)
 }

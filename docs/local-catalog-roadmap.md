@@ -12,7 +12,7 @@ metadata changed.
 ## Current target
 
 - Baseline: 10 local games on 2026-11-11.
-- Current count: 30 local games.
+- Current count: 31 local games.
 - Phase 2 target: 30 local games.
 - Remaining work: none for Phase 2.
 - Phase 2 is complete only when the first discovery grid and related-game
@@ -190,3 +190,5 @@ replacement must be recorded in the change log with a short reason.
 - 2026-12-06: The blog posts now publish a BlogPosting schema instead of a plain Article, and the new page schemas point at the same organization node as the home page, so the structured data of the site forms one graph. Catalog count is unchanged.
 
 - 2026-12-06: The breadcrumb schema of the game pages now lists the platform collection that the visible breadcrumb shows, so the structured data matches the page. Catalog count is unchanged.
+
+- 2026-12-06: Added GTA: Vice City to the reviewed local catalog as entry 31. The page was noindex on every locale and was not linked from the home page, so the title could not be found. It now has an English title, description and keyword set that target "GTA Vice City", a Chinese name (GTA 罪恶都市 / GTA 罪惡都市) with Chinese search aliases, and reviewed descriptions in Japanese, Korean, Spanish, Portuguese, French, German and Italian. The game leads the home grid next to Contra, the pages join the sitemap and the hreflang cluster in all ten locales, and the GTA pages of the PlayStation entries link to it. Catalog count is 31.

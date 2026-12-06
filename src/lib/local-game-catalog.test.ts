@@ -13,7 +13,7 @@ describe('local game catalog', () => {
     const games = getLocalGames()
     const slugs = games.map((game) => game.url_slug)
 
-    expect(games).toHaveLength(30)
+    expect(games).toHaveLength(31)
     expect(new Set(slugs).size).toBe(slugs.length)
     expect(slugs).toContain('contra-nes-1988')
     expect(slugs).toContain('geometry-dash-advance-gba-2025')
@@ -25,6 +25,7 @@ describe('local game catalog', () => {
     expect(slugs).toContain('rhythm-heaven-nds-2008')
     expect(slugs).toContain('onet-master-html5')
     expect(slugs).toContain('lilo-stitch-trouble-in-paradise-ps1-2002')
+    expect(slugs).toContain('vice-city-html5-2002')
   })
 
   it('returns defensive copies instead of mutable catalog records', () => {
@@ -147,6 +148,14 @@ describe('local game catalog', () => {
     expect(rtk.games.map((game) => game.url_slug)).toEqual([
       'romance-of-the-three-kingdoms-iv-dos-1994',
     ])
+  })
+
+  it('finds the GTA title from the search terms visitors use', () => {
+    const gta = searchLocalGames({ limit: 10, page: 1, query: 'GTA Vice City' })
+    const viceCity = searchLocalGames({ limit: 10, page: 1, query: 'Vice City online' })
+
+    expect(gta.games.map((game) => game.url_slug)).toContain('vice-city-html5-2002')
+    expect(viceCity.games.map((game) => game.url_slug)).toContain('vice-city-html5-2002')
   })
 
   it('derives resilient filters from the local catalog', () => {

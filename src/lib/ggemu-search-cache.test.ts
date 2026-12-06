@@ -81,7 +81,7 @@ describe('game search edge cache', () => {
     const result = await search('')
 
     expect(result.games.map((game) => game.url_slug)).toContain('contra-nes-1988')
-    expect(result.pagination.total).toBe(30)
+    expect(result.pagination.total).toBe(31)
     expect(result.games).toHaveLength(24)
     expect(fetchMock).not.toHaveBeenCalled()
   })

@@ -26,6 +26,12 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
   'theme-hospital-dos-1997': { en: 'Theme Hospital', 'zh-CN': '主题医院', 'zh-TW': '主題醫院' },
   'commandos-dos-1998': { en: 'Commandos: Behind Enemy Lines', 'zh-CN': '盟军敢死队：深入敌后', 'zh-TW': '盟軍敢死隊：深入敵後' },
   'three-wonders-arcade-1991': { en: 'Three Wonders', 'zh-CN': '三个奇迹', 'zh-TW': '三個奇蹟' },
+  'vice-city-html5-2002': {
+    en: 'GTA: Vice City',
+    'zh-CN': 'GTA 罪恶都市',
+    'zh-TW': 'GTA 罪惡都市',
+    searchAliases: ['罪恶都市', '罪惡都市', 'GTA罪恶都市', 'GTA罪惡都市', 'GTA VC', 'Vice City'],
+  },
 }
 
 export function getReviewedChineseGameRouteIds() {
