@@ -18,6 +18,7 @@ import {
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getLiveBadgeLabel } from '#/lib/locale-labels'
+import { buildWebPageSchema } from '#/lib/page-schema'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -87,6 +88,22 @@ export const Route = createFileRoute('/$locale/live')({
         description: t.description,
         locale,
       }),
+      scripts: loaderData?.seoOrigin
+        ? [
+            {
+              type: 'application/ld+json',
+              children: JSON.stringify(
+                buildWebPageSchema({
+                  description: t.description,
+                  locale,
+                  name: t.title,
+                  origin: loaderData.seoOrigin,
+                  path: `/${locale}/live`,
+                }),
+              ),
+            },
+          ]
+        : undefined,
     }
   },
   errorComponent: LiveRoomError,

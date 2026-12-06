@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
+import { buildWebPageSchema } from '#/lib/page-schema'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
@@ -93,6 +94,22 @@ export const Route = createFileRoute('/$locale/play-my-rom')({
         description: copy.description,
         locale,
       }),
+      scripts: loaderData
+        ? [
+            {
+              type: 'application/ld+json',
+              children: JSON.stringify(
+                buildWebPageSchema({
+                  description: copy.description,
+                  locale,
+                  name: copy.title,
+                  origin: loaderData,
+                  path: `/${locale}/play-my-rom`,
+                }),
+              ),
+            },
+          ]
+        : undefined,
     }
   },
   component: PlayMyRomPage,

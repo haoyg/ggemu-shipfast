@@ -3,6 +3,7 @@ import { createFileRoute, redirect } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
 import { getRemovalCopy } from '#/lib/legal/server'
+import { buildWebPageSchema } from '#/lib/page-schema'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -23,6 +24,7 @@ export const Route = createFileRoute('/$locale/copyright-removal')({
     if (!loaderData) return {}
 
     const locale = normalizeLocale(params.locale)
+    const path = `/${locale}/copyright-removal`
 
     return {
       links: getLocalizedSeoLinks({ locale, origin: loaderData.origin, path: '/copyright-removal' }),
@@ -31,6 +33,20 @@ export const Route = createFileRoute('/$locale/copyright-removal')({
         description: loaderData.copy.description,
         locale,
       }),
+      scripts: [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify(
+            buildWebPageSchema({
+              description: loaderData.copy.description,
+              locale,
+              name: loaderData.copy.title,
+              origin: loaderData.origin,
+              path,
+            }),
+          ),
+        },
+      ],
     }
   },
   component: CopyrightRemovalPage,

@@ -19,6 +19,7 @@ import {
   normalizeLocale,
 } from '#/lib/i18n'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildBlogListSchema } from '#/lib/page-schema'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -56,6 +57,23 @@ export const Route = createFileRoute('/$locale/blog')({
     const canonicalUrl = seoOrigin
       ? `${seoOrigin}/${locale}/blog`
       : undefined
+    const blogListSchema = canonicalUrl && seoOrigin
+      ? buildBlogListSchema({
+          description: t.description,
+          locale,
+          name: t.title,
+          origin: seoOrigin,
+          path: `/${locale}/blog`,
+          posts: (loaderData?.blogPosts ?? []).map((blogPost) => {
+            const id = getBlogPostRouteId(blogPost)
+
+            return {
+              title: blogPost.title ?? id,
+              url: `${seoOrigin}/${locale}/blog/${encodeURIComponent(id)}`,
+            }
+          }),
+        })
+      : undefined
 
     return {
       links: canonicalUrl && seoOrigin
@@ -86,6 +104,10 @@ export const Route = createFileRoute('/$locale/blog')({
                   },
                 })),
               }),
+            },
+            {
+              type: 'application/ld+json',
+              children: JSON.stringify(blogListSchema),
             },
           ]
         : undefined,

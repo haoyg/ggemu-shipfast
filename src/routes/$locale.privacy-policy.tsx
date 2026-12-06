@@ -4,6 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
 import type { LegalCopy } from '#/lib/legal/copies'
 import { getPrivacyPolicyCopy } from '#/lib/legal/server'
+import { buildWebPageSchema } from '#/lib/page-schema'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 
@@ -23,6 +24,7 @@ export const Route = createFileRoute('/$locale/privacy-policy')({
     if (!loaderData) return {}
 
     const locale = normalizeLocale(params.locale)
+    const path = `/${locale}/privacy-policy`
 
     return {
       links: getLocalizedSeoLinks({
@@ -35,6 +37,20 @@ export const Route = createFileRoute('/$locale/privacy-policy')({
         description: loaderData.copy.description,
         locale,
       }),
+      scripts: [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify(
+            buildWebPageSchema({
+              description: loaderData.copy.description,
+              locale,
+              name: loaderData.copy.title,
+              origin: loaderData.origin,
+              path,
+            }),
+          ),
+        },
+      ],
     }
   },
   component: PrivacyPolicyPage,

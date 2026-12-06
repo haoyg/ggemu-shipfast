@@ -3,6 +3,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
 import { getAboutCopy } from '#/lib/legal/server'
+import { buildAboutPageSchema } from '#/lib/page-schema'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 
@@ -19,6 +20,7 @@ export const Route = createFileRoute('/$locale/about')({
     if (!loaderData) return {}
 
     const locale = normalizeLocale(params.locale)
+    const path = `/${locale}/about`
 
     return {
       links: getLocalizedSeoLinks({
@@ -32,6 +34,20 @@ export const Route = createFileRoute('/$locale/about')({
         keywords: loaderData.copy.keywords,
         locale,
       }),
+      scripts: [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify(
+            buildAboutPageSchema({
+              description: loaderData.copy.description,
+              locale,
+              name: loaderData.copy.title,
+              origin: loaderData.origin,
+              path,
+            }),
+          ),
+        },
+      ],
     }
   },
   component: AboutPage,

@@ -3,6 +3,7 @@ import type { Locale } from '#/lib/ggemu'
 
 import { getSeoLinksFromCanonical } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { buildWebPageSchema } from '#/lib/page-schema'
 
 export function buildPs1CompatibilityHead(
   origin: string | undefined,
@@ -22,5 +23,21 @@ export function buildPs1CompatibilityHead(
       url: canonicalUrl,
       locale,
     }),
+    scripts: origin
+      ? [
+          {
+            type: 'application/ld+json',
+            children: JSON.stringify(
+              buildWebPageSchema({
+                description: copy.page.description,
+                locale,
+                name: copy.page.title,
+                origin,
+                path,
+              }),
+            ),
+          },
+        ]
+      : undefined,
   }
 }
