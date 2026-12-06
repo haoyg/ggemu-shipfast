@@ -5,7 +5,9 @@ import { useEffect, useState } from 'react'
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 import { useCurrentSiteTheme } from '#/lib/use-site-theme'
 import type { Locale } from '#/lib/ggemu'
 
@@ -87,7 +89,7 @@ export const Route = createFileRoute('/$locale/play-my-rom')({
           })
         : undefined,
       meta: buildSeoMeta({
-        title: copy.title,
+        title: buildBrandedTitle(copy.title, siteConfig.SITE_NAME),
         description: copy.description,
         locale,
       }),

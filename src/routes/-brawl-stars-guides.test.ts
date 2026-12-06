@@ -40,7 +40,7 @@ describe('Brawl Stars guide SEO', () => {
     const event = schema['@graph'][0].about[1]
 
     expect(head.links[0].href).toBe('https://pokopie.com/guides/brawl-stars/creator-coffins')
-    expect(head.meta).toContainEqual({ title: 'Brawl Stars Creator Coffins – Codes, Teams & Rewards (2026)' })
+    expect(head.meta).toContainEqual({ title: 'Brawl Stars Creator Coffins – Codes, Teams & Rewards (2026) | POKOPIE' })
     expect(event).toMatchObject({ '@type': 'Event', startDate: '2026-10-26', endDate: '2026-10-29' })
   })
 })

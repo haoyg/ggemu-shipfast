@@ -26,7 +26,9 @@ import { enBlogFaqs } from '#/lib/i18n/en'
 import { jaBlogFaqs } from '#/lib/i18n/ja'
 import { zhCnBlogFaqs } from '#/lib/i18n/zh-CN'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 
 const BLOG_PAGE_SIZE = 12
 
@@ -71,7 +73,7 @@ export const Route = createFileRoute('/$locale/blog')({
           })
         : undefined,
       meta: buildSeoMeta({
-        title: t.title,
+        title: buildBrandedTitle(t.title, siteConfig.SITE_NAME),
         description: t.description,
         locale,
       }),

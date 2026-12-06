@@ -2,7 +2,9 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 
 const pagePath = '/en/pickwick-papers-card-game'
 const title = 'The Pickwick Papers Card Game Answer: WHIST (5 Letters)'
@@ -28,7 +30,7 @@ export function buildPickwickCardGameHead(origin?: string) {
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
     meta: buildSeoMeta({
-      title,
+      title: buildBrandedTitle(title, siteConfig.SITE_NAME),
       description,
       image: `${siteOrigin}${heroImagePath}`,
       imageAlt: 'Vintage playing cards on a green Whist table',

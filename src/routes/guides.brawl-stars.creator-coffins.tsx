@@ -4,7 +4,9 @@ import { useState } from 'react'
 import { BrawlStarsGuideShell, BrawlStarsHero, GuideSection, SourceLink } from '#/components/brawl-stars-guide-shell'
 import { creatorCodes, creatorCoffinsEndDate, creatorCoffinsStartDate, getCreatorCoffinsStatus } from '#/lib/brawl-stars-guides'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 
 const pagePath = '/guides/brawl-stars/creator-coffins'
 const title = 'Brawl Stars Creator Coffins – Codes, Teams & Rewards (2026)'
@@ -58,7 +60,7 @@ export function buildCreatorCoffinsHead(origin?: string) {
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
     meta: buildSeoMeta({
-      title,
+      title: buildBrandedTitle(title, siteConfig.SITE_NAME),
       description,
       image: socialImage,
       type: 'article',

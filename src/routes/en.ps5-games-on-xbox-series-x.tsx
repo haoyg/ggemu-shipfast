@@ -10,6 +10,7 @@ import {
   ps5xUpdates,
 } from '#/lib/ps5x'
 import { getSeoOrigin, seoLocales } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 
@@ -32,7 +33,7 @@ export function buildPs5xHead(origin?: string) {
   return {
     links: [{ rel: 'canonical', href: canonical }],
     meta: buildSeoMeta({
-      title,
+      title: buildBrandedTitle(title, siteConfig.SITE_NAME),
       description,
       image: socialImage,
       url: canonical,

@@ -3,7 +3,9 @@ import { createFileRoute, notFound, redirect } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 
 export type Guide = {
   title: string
@@ -228,7 +230,10 @@ export const Route = createFileRoute('/$locale/guides/$guideId')({
     return {
     meta: [
       ...buildSeoMeta({
-        title: loaderData.guide.seoTitle ?? loaderData.guide.title,
+        title: buildBrandedTitle(
+          loaderData.guide.seoTitle ?? loaderData.guide.title,
+          siteConfig.SITE_NAME,
+        ),
         description: loaderData.guide.description,
         ogTitle: loaderData.guide.title,
         image: loaderData.guide.heroImage && loaderData.seoOrigin

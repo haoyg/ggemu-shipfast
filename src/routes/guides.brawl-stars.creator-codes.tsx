@@ -3,7 +3,9 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 import { BrawlStarsCodeFinder } from '#/components/brawl-stars-code-finder'
 import { BrawlStarsGuideShell, BrawlStarsHero, GuideSection, SourceLink } from '#/components/brawl-stars-guide-shell'
 import { getSeoOrigin } from '#/lib/seo'
+import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { siteConfig } from '#/lib/site-config'
 
 const pagePath = '/guides/brawl-stars/creator-codes'
 const title = 'Brawl Stars Creator Codes (2026) – List & How to Use'
@@ -37,7 +39,7 @@ export function buildCreatorCodesHead(origin?: string) {
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
     meta: buildSeoMeta({
-      title,
+      title: buildBrandedTitle(title, siteConfig.SITE_NAME),
       description,
       image: socialImage,
       type: 'article',
