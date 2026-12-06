@@ -1,13 +1,8 @@
 import { createFileRoute, notFound } from '@tanstack/react-router'
 
 import { GtaGamesPage } from '#/components/gta-games-page'
-import {
-  getGtaHubCopy,
-  gtaHubFeaturedSlug,
-  gtaHubGames,
-  gtaHubLocales,
-  type GtaHubLocale,
-} from '#/lib/gta/collection'
+import { getGtaHubCopy, gtaHubFeaturedSlug, gtaHubGames } from '#/lib/gta/collection'
+import { gtaHubLocales, type GtaHubLocale } from '#/lib/gta/routes'
 import type { Locale } from '#/lib/ggemu'
 import { getPlatformSchemaName } from '#/lib/platform-names'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'

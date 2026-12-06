@@ -1,6 +1,4 @@
-import type { Locale } from '#/lib/ggemu'
-
-export type GtaHubLocale = 'en' | 'zh-CN' | 'zh-TW'
+import type { GtaHubLocale } from '#/lib/gta/routes'
 
 export type GtaHubGame = {
   slug: string
@@ -391,12 +389,6 @@ const gtaHubCopies: Record<GtaHubLocale, GtaHubCopy> = {
   en: englishCopy,
   'zh-CN': simplifiedChineseCopy,
   'zh-TW': traditionalChineseCopy,
-}
-
-export const gtaHubLocales: Array<GtaHubLocale> = ['en', 'zh-CN', 'zh-TW']
-
-export function isGtaHubLocale(locale: Locale): locale is GtaHubLocale {
-  return gtaHubLocales.includes(locale as GtaHubLocale)
 }
 
 export function getGtaHubCopy(locale: GtaHubLocale) {

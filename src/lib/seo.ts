@@ -1,5 +1,6 @@
 import { getCanonicalOrigin } from '#/lib/canonical-host'
 import { isEditorialBlogPost } from '#/lib/editorial-blog-index'
+import { gtaHubLocales, gtaHubPath } from '#/lib/gta/routes'
 import { createServerFn } from '@tanstack/react-start'
 import { getRequestUrl } from '@tanstack/react-start/server'
 
@@ -13,7 +14,7 @@ export function getAvailableSeoLocales(path: string, locales: ReadonlyArray<Loca
   if (path.startsWith('/blog/') && isEditorialBlogPost(path.slice('/blog/'.length))) return ['en'] satisfies Locale[]
   if (path === '/ps1-compatibility') return locales.filter(locale => locale !== 'it')
   // The GTA collection is published in the languages the series is searched in.
-  if (path === '/gta-games') return ['en', 'zh-CN', 'zh-TW'] satisfies Locale[]
+  if (path === gtaHubPath) return [...gtaHubLocales]
   const englishFallback = ['/privacy-policy', '/terms-of-service', '/copyright-removal'].includes(path)
   return englishFallback ? locales.filter(locale => locale !== 'fr' && locale !== 'de' && locale !== 'it') : locales
 }

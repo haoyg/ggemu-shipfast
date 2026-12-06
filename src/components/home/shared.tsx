@@ -19,6 +19,7 @@ import {
   getLocalizedPlatformLabel,
 } from '#/lib/i18n'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
+import { getGtaHubLabel, getGtaHubPath, isGtaHubLocale } from '#/lib/gta/routes'
 import { getBlogCoverFallbackLabel } from '#/lib/locale-labels'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
 
@@ -188,6 +189,19 @@ export function HomeSeoContentSection({ lang }: { lang: Locale }) {
                 Play Murdoku online
               </Link>{' '}
               and solve a Sudoku-style murder mystery in your browser.
+            </p>
+          ) : null}
+          {isGtaHubLocale(lang) ? (
+            <p className="mt-4 text-sm leading-6 text-white/65">
+              {lang === 'zh-CN' ? '想直接玩开放世界？' : lang === 'zh-TW' ? '想直接玩開放世界？' : 'Looking for an open world?'}{' '}
+              <a className="font-semibold text-primary underline-offset-4 hover:underline" href={getGtaHubPath(lang)}>
+                {getGtaHubLabel(lang)}
+              </a>
+              {lang === 'zh-CN'
+                ? '：罪恶都市与历代侠盗猎车手作品都能在浏览器里直接运行。'
+                : lang === 'zh-TW'
+                  ? '：罪惡都市與歷代俠盜獵車手作品都能在瀏覽器裡直接執行。'
+                  : ': GTA: Vice City and the classic Grand Theft Auto titles all run in the browser.'}
             </p>
           ) : null}
           {lang === 'zh-CN' ? (

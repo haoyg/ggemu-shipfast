@@ -9,6 +9,7 @@ import { AnalyticsConsentControls } from '#/components/analytics-consent'
 import { siteConfig } from '#/lib/site-config'
 import { getSiteThemes, normalizeSiteTheme } from '#/lib/site-themes'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
+import { getGtaHubLabel, getGtaHubPath, isGtaHubLocale } from '#/lib/gta/routes'
 
 const platformNavLinks = [
   { path: '/nes-games', label: 'NES' },
@@ -510,6 +511,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 <i className="ri-home-5-line mr-1" />
                 {t.games}
               </Link>
+              {isGtaHubLocale(locale) ? (
+                <a className="link-hover link" href={getGtaHubPath(locale)}>
+                  <i aria-hidden="true" className="ri-car-line mr-1" />
+                  {getGtaHubLabel(locale)}
+                </a>
+              ) : null}
               <Link
                 className="link-hover link"
                 params={{ locale }}

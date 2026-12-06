@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
-import { getGtaHubCopy, gtaHubGames, gtaHubLocales } from '#/lib/gta/collection'
+import { getGtaHubCopy, gtaHubGames } from '#/lib/gta/collection'
+import { gtaHubLocales } from '#/lib/gta/routes'
 import { getGameSeoInternalLinks } from '#/lib/game-seo-links'
 import { getIndexableGameLocales } from '#/lib/game-index-policy'
 import { getAvailableSeoLocales } from '#/lib/seo'
