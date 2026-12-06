@@ -3,10 +3,18 @@ import { describe, expect, it } from 'vitest'
 import { buildWordLadderHead } from './en.games.word-ladder'
 
 describe('word ladder route SEO', () => {
-  it('uses one stable English canonical without fake locale alternates', () => {
+  it('uses one stable English canonical and declares the page language', () => {
     const head = buildWordLadderHead('https://pokopie.com')
     expect(head.links).toEqual([{
       rel: 'canonical',
+      href: 'https://pokopie.com/en/games/word-ladder',
+    }, {
+      rel: 'alternate',
+      hrefLang: 'en',
+      href: 'https://pokopie.com/en/games/word-ladder',
+    }, {
+      rel: 'alternate',
+      hrefLang: 'x-default',
       href: 'https://pokopie.com/en/games/word-ladder',
     }])
     expect(head.meta).toContainEqual(expect.objectContaining({

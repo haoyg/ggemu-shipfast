@@ -2,7 +2,7 @@ import { Link, Outlet, createFileRoute, redirect, useRouterState } from '@tansta
 
 import { SiteLayout } from '#/components/site-layout'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { getGuideListData } from '#/lib/guides/server'
 
@@ -27,7 +27,9 @@ export const Route = createFileRoute('/$locale/guides')({
         description: 'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.',
         locale: 'en',
       }),
-      links: canonicalUrl ? [{ rel: 'canonical', href: canonicalUrl }] : undefined,
+      links: canonicalUrl
+        ? [{ rel: 'canonical', href: canonicalUrl }, ...getSelfAlternateLinks(canonicalUrl)]
+        : undefined,
       scripts: loaderData && canonicalUrl
         ? [
             {

@@ -25,6 +25,11 @@ describe('guides index structured data', () => {
     })
 
     expect(result.links?.[0]?.href).toBe('https://pokopie.com/en/guides')
+    expect(result.links?.map((link) => link.href)).toEqual([
+      'https://pokopie.com/en/guides',
+      'https://pokopie.com/en/guides',
+      'https://pokopie.com/en/guides',
+    ])
 
     const schema = JSON.parse(result.scripts?.[0]?.children ?? '{}')
 

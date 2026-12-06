@@ -3,7 +3,7 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { WordLadderGame } from '#/components/word-ladder-game'
 import { SocialShareActions } from '#/components/social-share-actions'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { originalGames } from '#/lib/original-games'
 import { getDailyPuzzle } from '#/lib/word-ladder/engine'
@@ -81,7 +81,7 @@ export function buildWordLadderHead(origin?: string) {
   ]
 
   return {
-    links: [{ rel: 'canonical', href: canonicalUrl }],
+    links: [{ rel: 'canonical', href: canonicalUrl }, ...getSelfAlternateLinks(canonicalUrl)],
     meta: buildSeoMeta({
       title: pageTitle,
       description: pageDescription,

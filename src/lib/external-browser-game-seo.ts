@@ -1,5 +1,6 @@
 import type { FeaturedBrowserGame } from '#/lib/featured-browser-games'
 import { buildSeoMeta } from '#/lib/seo-meta'
+import { getSelfAlternateLinks } from '#/lib/seo'
 
 export function buildExternalBrowserGameHead(game: FeaturedBrowserGame, origin?: string) {
   const canonicalUrl = `${origin ?? ''}${game.canonicalPath}`
@@ -26,7 +27,7 @@ export function buildExternalBrowserGameHead(game: FeaturedBrowserGame, origin?:
   ]
 
   return {
-    links: [{ rel: 'canonical', href: canonicalUrl }],
+    links: [{ rel: 'canonical', href: canonicalUrl }, ...getSelfAlternateLinks(canonicalUrl)],
     meta: buildSeoMeta({
       title: pageTitle,
       description: game.description,

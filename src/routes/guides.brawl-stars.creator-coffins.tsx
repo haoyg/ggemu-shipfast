@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import { BrawlStarsGuideShell, BrawlStarsHero, GuideSection, SourceLink } from '#/components/brawl-stars-guide-shell'
 import { creatorCodes, creatorCoffinsEndDate, creatorCoffinsStartDate, getCreatorCoffinsStatus } from '#/lib/brawl-stars-guides'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -57,6 +57,7 @@ export function buildCreatorCoffinsHead(origin?: string) {
   return {
     links: [
       { rel: 'canonical', href: canonical },
+      ...getSelfAlternateLinks(canonical),
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
     meta: buildSeoMeta({

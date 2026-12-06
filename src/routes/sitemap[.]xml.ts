@@ -112,7 +112,7 @@ function buildSitemapEntries(
       }
     } else {
       entries.push({
-        alternateLocales: [],
+        alternateLocales: ['en'],
         locale: 'en',
         loc: toAbsoluteLocalizedUrl(origin, 'en', path),
         path,
@@ -128,7 +128,7 @@ function buildSitemapEntries(
     '/guides/brawl-stars/creator-coffins',
   ]) {
     entries.push({
-      alternateLocales: [],
+      alternateLocales: ['en'],
       locale: 'en',
       loc: `${origin}${path}`,
       path,
@@ -197,7 +197,7 @@ function buildSitemapEntries(
     })
     if (locale === 'en') {
       entries.push({
-        alternateLocales: [],
+        alternateLocales: ['en'],
         locale,
         loc: toAbsoluteLocalizedUrl(origin, locale, '/games/word-ladder'),
         path: '/games/word-ladder',
@@ -206,7 +206,7 @@ function buildSitemapEntries(
       })
       for (const path of ['/games/freedoom-online', '/games/quake-online', '/games/cs-surf']) {
         entries.push({
-          alternateLocales: [],
+          alternateLocales: ['en'],
           locale,
           loc: toAbsoluteLocalizedUrl(origin, locale, path),
           path,
@@ -215,7 +215,7 @@ function buildSitemapEntries(
         })
       }
       entries.push({
-        alternateLocales: [],
+        alternateLocales: ['en'],
         locale,
         loc: toAbsoluteLocalizedUrl(origin, locale, '/guides'),
         path: '/guides',
@@ -226,7 +226,7 @@ function buildSitemapEntries(
       for (const guideSlug of guideSlugs) {
         const path = `/guides/${guideSlug}`
         entries.push({
-          alternateLocales: [],
+          alternateLocales: ['en'],
           locale,
           loc: toAbsoluteLocalizedUrl(origin, locale, path),
           path,
@@ -299,16 +299,15 @@ ${urls.join('\n')}
 function formatSitemapAlternateLinks(entry: SitemapEntry) {
   if (entry.alternateLocales?.length === 0) return ''
 
-  const origin = new URL(entry.loc).origin
   const alternateLocales = getAvailableSeoLocales(entry.path, entry.alternateLocales ?? locales)
   const xDefaultLocale = alternateLocales.includes(defaultSeoLocale) ? defaultSeoLocale : entry.locale
   const links = [
     ...alternateLocales.map((locale) => ({
-      href: toAbsoluteLocalizedUrl(origin, locale, entry.path),
+      href: toAlternateUrl(entry.loc, locale),
       hrefLang: locale,
     })),
     {
-      href: toAbsoluteLocalizedUrl(origin, xDefaultLocale, entry.path),
+      href: toAlternateUrl(entry.loc, xDefaultLocale),
       hrefLang: 'x-default',
     },
   ]
@@ -319,6 +318,22 @@ function formatSitemapAlternateLinks(entry: SitemapEntry) {
     <xhtml:link rel="alternate" hreflang="${escapeXml(link.hrefLang)}" href="${escapeXml(link.href)}" />`,
     )
     .join('')
+}
+
+// The alternate link swaps the locale segment of the entry. The English-only
+// pages that live outside the locale folders keep their own address.
+function toAlternateUrl(loc: string, locale: Locale) {
+  const url = new URL(loc)
+  const segments = url.pathname.split('/').filter(Boolean)
+  const firstSegment = segments[0] as Locale | undefined
+
+  if (!firstSegment || !locales.includes(firstSegment)) {
+    return loc
+  }
+
+  url.pathname = segments.length > 1 ? `/${locale}/${segments.slice(1).join('/')}` : `/${locale}`
+
+  return url.toString()
 }
 
 function formatOptionalTag(name: string, value: string | number | undefined) {

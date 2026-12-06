@@ -7,7 +7,11 @@ describe('Freedoom Online SEO', () => {
   it('publishes a stable canonical and social image', () => {
     const head = buildFreedoomHead('https://pokopie.com')
 
-    expect(head.links).toEqual([{ rel: 'canonical', href: 'https://pokopie.com/en/games/freedoom-online' }])
+    expect(head.links).toEqual([
+      { rel: 'canonical', href: 'https://pokopie.com/en/games/freedoom-online' },
+      { rel: 'alternate', hrefLang: 'en', href: 'https://pokopie.com/en/games/freedoom-online' },
+      { rel: 'alternate', hrefLang: 'x-default', href: 'https://pokopie.com/en/games/freedoom-online' },
+    ])
     expect(head.meta).toContainEqual({ title: 'Freedoom Online – Play a Free Browser FPS | POKOPIE' })
     expect(head.meta).toContainEqual({ property: 'og:image', content: 'https://pokopie.com/game-art/freedoom-online.webp' })
   })

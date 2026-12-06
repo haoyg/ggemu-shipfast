@@ -1,7 +1,7 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 
 const pagePath = '/guides/brawl-stars'
@@ -36,7 +36,7 @@ export function buildBrawlStarsHubHead(origin?: string) {
   const canonical = `${siteOrigin}${pagePath}`
 
   return {
-    links: [{ rel: 'canonical', href: canonical }],
+    links: [{ rel: 'canonical', href: canonical }, ...getSelfAlternateLinks(canonical)],
     meta: buildSeoMeta({
       title,
       description,

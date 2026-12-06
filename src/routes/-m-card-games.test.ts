@@ -54,7 +54,11 @@ describe('M card game directory', () => {
         title: 'Card Games That Start With M: 40 Names & Rules | POKOPIE',
       }),
     )
-    expect(head.links).toEqual([{ rel: 'canonical', href: 'https://pokopie.com/en/card-games-that-start-with-m' }])
+    expect(head.links).toEqual([
+      { rel: 'canonical', href: 'https://pokopie.com/en/card-games-that-start-with-m' },
+      { rel: 'alternate', hrefLang: 'en', href: 'https://pokopie.com/en/card-games-that-start-with-m' },
+      { rel: 'alternate', hrefLang: 'x-default', href: 'https://pokopie.com/en/card-games-that-start-with-m' },
+    ])
     const graph = JSON.parse(head.scripts[0].children)['@graph']
     const list = graph.find((item: { '@type': string }) => item['@type'] === 'ItemList')
     expect(list.numberOfItems).toBe(mCardGames.length)

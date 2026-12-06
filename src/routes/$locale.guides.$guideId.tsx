@@ -3,7 +3,7 @@ import { createFileRoute, notFound, redirect } from '@tanstack/react-router'
 import { SiteLayout } from '#/components/site-layout'
 import { getGuidePageData } from '#/lib/guides/server'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -39,7 +39,12 @@ export const Route = createFileRoute('/$locale/guides/$guideId')({
       { property: 'article:published_time', content: loaderData.guide.publishedAt },
       { property: 'article:modified_time', content: loaderData.guide.updatedAt },
     ],
-    links: loaderData.seoOrigin ? [{ rel: 'canonical', href: `${loaderData.seoOrigin}/${params.locale}/guides/${params.guideId}` }] : undefined,
+    links: loaderData.seoOrigin
+      ? [
+          { rel: 'canonical', href: `${loaderData.seoOrigin}/${params.locale}/guides/${params.guideId}` },
+          ...getSelfAlternateLinks(`${loaderData.seoOrigin}/${params.locale}/guides/${params.guideId}`),
+        ]
+      : undefined,
     scripts: loaderData.seoOrigin ? [
       {
         type: 'application/ld+json',

@@ -354,7 +354,9 @@ export function buildGameStructuredData({
     gamePlatform: getPlatformSchemaName(game.platform ?? ''),
     applicationCategory: 'Game',
     genre: game.categories,
-    inLanguage: game.languages,
+    // The page copy follows the page language, so the schema describes the
+    // page the visitor reads rather than the language of the game data.
+    inLanguage: [locale],
     numberOfPlayers: game.players,
     dateModified: game.updated_at || game.created_at,
     offers: {

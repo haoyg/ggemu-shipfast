@@ -54,6 +54,15 @@ export function getSeoLinksFromCanonical(
   ]
 }
 
+// A page that only exists in one language still declares that language, so
+// search engines know which audience the page serves.
+export function getSelfAlternateLinks(canonicalUrl: string, locale: Locale = defaultSeoLocale) {
+  return [
+    { rel: 'alternate', hrefLang: locale, href: canonicalUrl },
+    { rel: 'alternate', hrefLang: 'x-default', href: canonicalUrl },
+  ]
+}
+
 export function getAlternateLinksFromCanonical(
   canonicalUrl: string,
   alternateLocales: ReadonlyArray<Locale> = seoLocales,

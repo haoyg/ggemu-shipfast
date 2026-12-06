@@ -95,6 +95,33 @@ describe('sitemap availability', () => {
     expect(entryFor('/en/games/metal-slug-arcade-1996')).not.toContain('<lastmod>')
   })
 
+  it('declares the language of the english only pages', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entryFor = (loc: string) => {
+      return xml.split('<url>').find((entry) => entry.includes(`<loc>https://pokopie.com${loc}</loc>`))
+    }
+
+    for (const loc of [
+      '/en/guides',
+      '/en/guides/browser-retro-gaming-guide',
+      '/en/games/word-ladder',
+      '/en/card-games-that-start-with-m',
+    ]) {
+      expect(entryFor(loc), loc).toContain(`<xhtml:link rel="alternate" hreflang="en" href="https://pokopie.com${loc}" />`)
+      expect(entryFor(loc), loc).toContain(`<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com${loc}" />`)
+    }
+  })
+
+  it('keeps the address of the pages that live outside the locale folders', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).toContain('<loc>https://pokopie.com/guides/brawl-stars</loc>')
+    expect(xml).toContain('<xhtml:link rel="alternate" hreflang="en" href="https://pokopie.com/guides/brawl-stars" />')
+    expect(xml).not.toContain('https://pokopie.com/en/guides/brawl-stars')
+  })
+
   it('isolates preview origins and canonicalizes production hosts', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const canonical = await getSitemapResponse(request('http://www.pokopie.com/sitemap.xml'))

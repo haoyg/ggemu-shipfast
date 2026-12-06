@@ -6,7 +6,11 @@ import { featuredBrowserGames } from '#/lib/featured-browser-games'
 describe('featured browser game SEO', () => {
   it.each(Object.values(featuredBrowserGames))('uses a stable canonical for $id', (game) => {
     const head = buildExternalBrowserGameHead(game, 'https://pokopie.com')
-    expect(head.links).toEqual([{ rel: 'canonical', href: `https://pokopie.com${game.canonicalPath}` }])
+    expect(head.links).toEqual([
+      { rel: 'canonical', href: `https://pokopie.com${game.canonicalPath}` },
+      { rel: 'alternate', hrefLang: 'en', href: `https://pokopie.com${game.canonicalPath}` },
+      { rel: 'alternate', hrefLang: 'x-default', href: `https://pokopie.com${game.canonicalPath}` },
+    ])
     expect(head.meta).toContainEqual({ title: expect.stringContaining(game.title) })
     expect(head.meta).toContainEqual({ property: 'og:image', content: `https://pokopie.com${game.imageUrl}` })
     expect(head.meta).toContainEqual({ name: 'twitter:card', content: 'summary_large_image' })

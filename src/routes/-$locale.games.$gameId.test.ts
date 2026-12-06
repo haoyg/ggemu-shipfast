@@ -192,6 +192,22 @@ describe('buildGameStructuredData', () => {
     })
   })
 
+  it('describes the language of the page the visitor reads', () => {
+    const structuredData = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/ja/games/metal-slug-arcade-1996',
+      faqItems: [],
+      game: { name: 'Metal Slug', languages: ['English'] },
+      locale: 'ja',
+      seo: {
+        description: 'アーケード「メタルスラッグ」はブラウザーで遊べる。',
+        keywords: 'メタルスラッグ',
+        title: 'メタルスラッグをオンラインでプレイ',
+      },
+    })
+
+    expect(structuredData[0]).toMatchObject({ inLanguage: ['ja'] })
+  })
+
   it('adds source-backed article provenance only for reviewed guides', () => {
     const canonicalUrl = 'https://pokopie.com/en/games/contra-nes-1988'
     const structuredData = buildGameStructuredData({

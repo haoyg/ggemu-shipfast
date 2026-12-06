@@ -1,7 +1,7 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -27,6 +27,7 @@ export function buildPickwickCardGameHead(origin?: string) {
   return {
     links: [
       { rel: 'canonical', href: canonical },
+      ...getSelfAlternateLinks(canonical),
       { rel: 'preload', href: heroImagePath, as: 'image', type: 'image/webp' },
     ],
     meta: buildSeoMeta({

@@ -6,7 +6,7 @@ import { MemoryCardRules } from '#/components/memory-card-rules'
 import { SiteLayout } from '#/components/site-layout'
 import { cardDeckLabels, filterMCardGames, getCardGamePlayerLabel, mCardFaqs, mCardGames, type CardDeckType, type CardGameCategory } from '#/lib/m-card/copy'
 import { getMCardGamesStructuredData } from '#/lib/m-card/server'
-import { getSeoOrigin, seoLocales } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks, seoLocales } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { trackEvent } from '#/lib/analytics'
 import { siteConfig } from '#/lib/site-config'
@@ -38,7 +38,7 @@ export const Route = createFileRoute('/en/card-games-that-start-with-m')({
 export function buildMCardGamesHead(origin: string, structuredData: string) {
   const canonical = `${origin}${pagePath}`
   return {
-    links: [{ rel: 'canonical', href: canonical }],
+    links: [{ rel: 'canonical', href: canonical }, ...getSelfAlternateLinks(canonical)],
     meta: buildSeoMeta({
       title,
       description,

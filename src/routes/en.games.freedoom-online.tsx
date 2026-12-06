@@ -4,7 +4,7 @@ import { FreedoomPlayer } from '#/components/freedoom-player'
 import { SiteLayout } from '#/components/site-layout'
 import { SocialShareActions } from '#/components/social-share-actions'
 import { freedoomGame } from '#/lib/freedoom-game'
-import { getSeoOrigin } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 
 export const Route = createFileRoute('/en/games/freedoom-online')({
@@ -42,7 +42,7 @@ export function buildFreedoomHead(origin?: string) {
   ]
 
   return {
-    links: [{ rel: 'canonical', href: canonicalUrl }],
+    links: [{ rel: 'canonical', href: canonicalUrl }, ...getSelfAlternateLinks(canonicalUrl)],
     meta: buildSeoMeta({
       title,
       description: freedoomGame.description,

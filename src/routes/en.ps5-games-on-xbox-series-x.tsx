@@ -10,7 +10,7 @@ import {
   ps5xUpdates,
 } from '#/lib/ps5x/copy'
 import { getPs5xStructuredData } from '#/lib/ps5x/server'
-import { getSeoOrigin, seoLocales } from '#/lib/seo'
+import { getSeoOrigin, getSelfAlternateLinks, seoLocales } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
@@ -44,7 +44,7 @@ export function buildPs5xHead(origin: string, structuredData: string) {
   const socialImage = `${origin}/og.png`
 
   return {
-    links: [{ rel: 'canonical', href: canonical }],
+    links: [{ rel: 'canonical', href: canonical }, ...getSelfAlternateLinks(canonical)],
     meta: buildSeoMeta({
       title: buildBrandedTitle(title, siteConfig.SITE_NAME),
       description,
