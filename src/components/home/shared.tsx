@@ -22,9 +22,8 @@ import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getBlogCoverFallbackLabel } from '#/lib/locale-labels'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
 
+import { HOME_BLOG_POST_LIMIT } from './constants'
 import type { GamesSectionProps, HomeCopy, SearchFormProps } from './types'
-
-export const HOME_BLOG_POST_LIMIT = 4
 
 const platformBadges: Record<string, string> = {
   'ARCADE': 'ARCADE',

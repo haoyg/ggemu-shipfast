@@ -4,7 +4,8 @@ import { useState } from 'react'
 import { MemoryCardGame } from '#/components/memory-card-game'
 import { MemoryCardRules } from '#/components/memory-card-rules'
 import { SiteLayout } from '#/components/site-layout'
-import { cardDeckLabels, filterMCardGames, getCardGamePlayerLabel, mCardGames, mCardGamesCheckedAt, type CardDeckType, type CardGameCategory } from '#/lib/m-card-games'
+import { cardDeckLabels, filterMCardGames, getCardGamePlayerLabel, mCardFaqs, mCardGames, type CardDeckType, type CardGameCategory } from '#/lib/m-card/copy'
+import { getMCardGamesStructuredData } from '#/lib/m-card/server'
 import { getSeoOrigin, seoLocales } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { trackEvent } from '#/lib/analytics'
@@ -15,23 +16,27 @@ const localePaths = Object.fromEntries(seoLocales.map(locale => [locale, pagePat
 const title = 'Card Games That Start With M: 40 Names & Rules | POKOPIE'
 const description = 'Explore 40 card games that start with M, from Mao to Monopoly Deal. Play Memory free in your browser, compare decks and find sourced rules for each game.'
 const categories = ['All', 'Traditional', 'Published', 'Digital', 'Solitaire'] as const
-const faqs = [
-  { question: 'What are some card games that start with M?', answer: 'Mao, Mau-Mau, Memory, Machiavelli, Magic: The Gathering, Mille Bornes, Monopoly Deal and Munchkin are examples. This directory includes traditional games, published card games, digital games and solitaire.' },
-  { question: 'Which M card games use ordinary playing cards?', answer: 'Memory, Mao, Machiavelli and Mizerka use standard playing cards, although the number of packs and house rules vary. Others need a shortened pack, regional suits or a dedicated commercial deck; check each entry’s deck note.' },
-  { question: 'Are Mao and Mau-Mau the same game?', answer: 'No. They are related shedding games, but Mao is known for rules that players discover through observation and penalties. Mau-Mau generally starts with an explained matching rule and agreed special-card effects.' },
-  { question: 'Which card games beginning with M can I play alone?', answer: 'Memory is playable here as a six-pair solo game. Monte Carlo and Miss Milligan are solitaire games. Marvel Champions also supports solo play using its dedicated deck and scenario cards. Follow the linked rules for the specific version.' },
-  { question: 'Are Mahjong and Murdoku card games?', answer: 'Traditional Mahjong uses tiles, and Murdoku is a crime-scene deduction puzzle rather than a card game. They are not counted in this directory. Card-based adaptations of tile games should be identified by their specific title and rules.' },
-  { question: 'Is this every card game beginning with M?', answer: 'No universal list covers every regional name, house-rule variant and commercial edition. This is a curated directory of 40 sourced titles and variants, with alternate names grouped under their main entry. It is not a list of every expansion or casino poker variant.' },
-] as const
 
 export const Route = createFileRoute('/en/card-games-that-start-with-m')({
-  loader: () => getSeoOrigin(),
-  head: ({ loaderData }) => buildMCardGamesHead(loaderData),
+  loader: async () => {
+    const origin = (await getSeoOrigin()) ?? 'https://pokopie.com'
+
+    return {
+      origin,
+      structuredData: await getMCardGamesStructuredData({
+        data: { description, origin, path: pagePath, title },
+      }),
+    }
+  },
+  head: ({ loaderData }) =>
+    loaderData
+      ? buildMCardGamesHead(loaderData.origin, loaderData.structuredData)
+      : {},
   component: MCardGamesPage,
 })
 
-export function buildMCardGamesHead(origin?: string) {
-  const canonical = `${origin ?? 'https://pokopie.com'}${pagePath}`
+export function buildMCardGamesHead(origin: string, structuredData: string) {
+  const canonical = `${origin}${pagePath}`
   return {
     links: [{ rel: 'canonical', href: canonical }],
     meta: buildSeoMeta({
@@ -42,19 +47,7 @@ export function buildMCardGamesHead(origin?: string) {
     }),
     scripts: [{
       type: 'application/ld+json',
-      children: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@graph': [
-          { '@type': 'CollectionPage', '@id': canonical, url: canonical, name: title, description, inLanguage: 'en', dateModified: mCardGamesCheckedAt, mainEntity: { '@id': `${canonical}#list` } },
-          { '@type': 'ItemList', '@id': `${canonical}#list`, name: 'Card games that start with M', numberOfItems: mCardGames.length, itemListOrder: 'https://schema.org/ItemListOrderAscending', itemListElement: mCardGames.map((game, index) => ({ '@type': 'ListItem', position: index + 1, name: game.name, url: `${canonical}#${game.id}` })) },
-          { '@type': 'BreadcrumbList', itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin ?? 'https://pokopie.com'}/en` },
-            { '@type': 'ListItem', position: 2, name: 'Guides', item: `${origin ?? 'https://pokopie.com'}/en/guides` },
-            { '@type': 'ListItem', position: 3, name: 'Card games that start with M', item: canonical },
-          ] },
-          { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
-        ],
-      }).replace(/</g, '\\u003c'),
+      children: structuredData,
     }],
   }
 }
@@ -189,7 +182,7 @@ function MCardGamesPage() {
         <section aria-labelledby="m-card-faq" className="mt-10">
           <h2 className="text-2xl font-bold" id="m-card-faq">Frequently asked questions</h2>
           <div className="mt-5 space-y-3">
-            {faqs.map(faq => <details className="rounded-xl border border-base-300 bg-base-100 p-5" key={faq.question}><summary className="cursor-pointer font-semibold">{faq.question}</summary><p className="mt-3 leading-7 text-base-content/80">{faq.answer}</p></details>)}
+            {mCardFaqs.map(faq => <details className="rounded-xl border border-base-300 bg-base-100 p-5" key={faq.question}><summary className="cursor-pointer font-semibold">{faq.question}</summary><p className="mt-3 leading-7 text-base-content/80">{faq.answer}</p></details>)}
           </div>
         </section>
         <aside className="mt-10 border-t border-base-300 pt-6 text-sm leading-6 text-base-content/65">

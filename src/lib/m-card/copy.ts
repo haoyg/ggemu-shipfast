@@ -255,3 +255,40 @@ export function filterMCardGames(query: string, category: CardGameCategory | 'Al
     normalizeCardGameSearch([game.name, ...(game.aliases ?? []), game.deck, game.description].join(' ')).includes(search),
   )
 }
+
+export const mCardFaqs = [
+  { question: 'What are some card games that start with M?', answer: 'Mao, Mau-Mau, Memory, Machiavelli, Magic: The Gathering, Mille Bornes, Monopoly Deal and Munchkin are examples. This directory includes traditional games, published card games, digital games and solitaire.' },
+  { question: 'Which M card games use ordinary playing cards?', answer: 'Memory, Mao, Machiavelli and Mizerka use standard playing cards, although the number of packs and house rules vary. Others need a shortened pack, regional suits or a dedicated commercial deck; check each entry’s deck note.' },
+  { question: 'Are Mao and Mau-Mau the same game?', answer: 'No. They are related shedding games, but Mao is known for rules that players discover through observation and penalties. Mau-Mau generally starts with an explained matching rule and agreed special-card effects.' },
+  { question: 'Which card games beginning with M can I play alone?', answer: 'Memory is playable here as a six-pair solo game. Monte Carlo and Miss Milligan are solitaire games. Marvel Champions also supports solo play using its dedicated deck and scenario cards. Follow the linked rules for the specific version.' },
+  { question: 'Are Mahjong and Murdoku card games?', answer: 'Traditional Mahjong uses tiles, and Murdoku is a crime-scene deduction puzzle rather than a card game. They are not counted in this directory. Card-based adaptations of tile games should be identified by their specific title and rules.' },
+  { question: 'Is this every card game beginning with M?', answer: 'No universal list covers every regional name, house-rule variant and commercial edition. This is a curated directory of 40 sourced titles and variants, with alternate names grouped under their main entry. It is not a list of every expansion or casino poker variant.' },
+] as const
+
+/**
+ * Builds the JSON-LD of the M card game directory on the server so the browser
+ * bundle does not have to ship the game list to render the structured data.
+ */
+export function buildMCardGamesStructuredData(payload: {
+  description: string
+  origin: string
+  path: string
+  title: string
+}) {
+  const { description, origin, path, title } = payload
+  const canonical = `${origin}${path}`
+
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'CollectionPage', '@id': canonical, url: canonical, name: title, description, inLanguage: 'en', dateModified: mCardGamesCheckedAt, mainEntity: { '@id': `${canonical}#list` } },
+      { '@type': 'ItemList', '@id': `${canonical}#list`, name: 'Card games that start with M', numberOfItems: mCardGames.length, itemListOrder: 'https://schema.org/ItemListOrderAscending', itemListElement: mCardGames.map((game, index) => ({ '@type': 'ListItem', position: index + 1, name: game.name, url: `${canonical}#${game.id}` })) },
+      { '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/en` },
+        { '@type': 'ListItem', position: 2, name: 'Guides', item: `${origin}/en/guides` },
+        { '@type': 'ListItem', position: 3, name: 'Card games that start with M', item: canonical },
+      ] },
+      { '@type': 'FAQPage', mainEntity: mCardFaqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+    ],
+  }).replace(/</g, '\\u003c')
+}

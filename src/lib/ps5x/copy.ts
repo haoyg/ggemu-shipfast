@@ -1,5 +1,6 @@
 import rawGames from '#/data/ps5x-games.json'
 import rawUpdates from '#/data/ps5x-updates.json'
+import { siteConfig } from '#/lib/site-config'
 
 export type Ps5xGameStatus =
   | 'verified-running'
@@ -163,3 +164,60 @@ export const ps5xFaqs = [
       'Reported results are well below playable for most titles. Quake II was reported around 25–45 FPS with dips below 20 and input latency, while Astro Bot was reported around 10 FPS. No title has been independently shown running at a smooth, sustained frame rate.',
   },
 ] as const
+
+/**
+ * Builds the JSON-LD of the PS5X page on the server so the browser bundle does
+ * not have to ship the game data to render the structured data.
+ */
+export function buildPs5xStructuredData(payload: {
+  description: string
+  origin: string
+  path: string
+  title: string
+}) {
+  const { description, origin, path, title } = payload
+  const canonical = `${origin}${path}`
+
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': canonical,
+        url: canonical,
+        name: title,
+        description,
+        inLanguage: 'en',
+        dateModified: ps5xCheckedAt,
+        isPartOf: {
+          '@type': 'WebSite',
+          name: siteConfig.SITE_NAME,
+          url: origin,
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: `${origin}/en`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Guides',
+            item: `${origin}/en/guides`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'PS5 games on Xbox Series X',
+            item: canonical,
+          },
+        ],
+      },
+    ],
+  }).replace(/</g, '\\u003c')
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { guides } from './$locale.guides.$guideId'
+import { guides } from '#/lib/guides/copy'
 
 describe('editorial guides', () => {
   it('keeps the WASM Arcade review independent and evidence-based', () => {

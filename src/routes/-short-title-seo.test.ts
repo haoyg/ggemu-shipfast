@@ -4,10 +4,12 @@ import { getLocalizedArcadeCollection } from '#/lib/collections/arcade'
 import { getLocalizedPs1Collection } from '#/lib/collections/ps1'
 import { getGameMetaTitle } from '#/lib/game-seo-targets'
 import { getI18n } from '#/lib/i18n'
-import { getAboutCopies } from './$locale.about'
-import { removalCopies } from './$locale.copyright-removal'
-import { privacyCopies } from './$locale.privacy-policy'
-import { termsCopies } from './$locale.terms-of-service'
+import {
+  getAboutCopies,
+  privacyCopies,
+  removalCopies,
+  termsCopies,
+} from '#/lib/legal/copies'
 
 const aboutCopies = getAboutCopies('POKOPIE')
 const reviewedTitles = [

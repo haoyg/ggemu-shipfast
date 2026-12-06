@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
-import { removalCopies } from './$locale.copyright-removal'
-import { privacyCopies } from './$locale.privacy-policy'
-import { termsCopies } from './$locale.terms-of-service'
+import {
+  privacyCopies,
+  removalCopies,
+  termsCopies,
+} from '#/lib/legal/copies'
 
 const legalDescriptions = [
   ...Object.entries(privacyCopies).map(([locale, copy]) => [`privacy-${locale}`, copy.description] as const),

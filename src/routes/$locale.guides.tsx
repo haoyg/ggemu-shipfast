@@ -4,7 +4,7 @@ import { SiteLayout } from '#/components/site-layout'
 import { getI18n, normalizeLocale } from '#/lib/i18n'
 import { getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
-import { guides } from './$locale.guides.$guideId'
+import { getGuideListData } from '#/lib/guides/server'
 
 export const Route = createFileRoute('/$locale/guides')({
   beforeLoad: ({ params }) => {
@@ -12,7 +12,10 @@ export const Route = createFileRoute('/$locale/guides')({
       throw redirect({ params: { locale: 'en' }, replace: true, statusCode: 301, to: '/$locale/guides' })
     }
   },
-  loader: () => getSeoOrigin(),
+  loader: async () => ({
+    guides: await getGuideListData(),
+    origin: await getSeoOrigin(),
+  }),
   head: ({ loaderData, matches, params }) => {
     if (matches.at(-1)?.routeId !== '/$locale/guides') return {}
 
@@ -22,13 +25,14 @@ export const Route = createFileRoute('/$locale/guides')({
         description: 'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.',
         locale: 'en',
       }),
-      links: loaderData ? [{ rel: 'canonical', href: `${loaderData}/${params.locale}/guides` }] : undefined,
+      links: loaderData ? [{ rel: 'canonical', href: `${loaderData.origin}/${params.locale}/guides` }] : undefined,
     }
   },
   component: GuidesIndexPage,
 })
 
 function GuidesIndexPage() {
+  const { guides } = Route.useLoaderData()
   const locale = normalizeLocale(Route.useParams().locale)
   const isGuideDetail = useRouterState({
     select: (state) => state.matches.some((match) => match.routeId === '/$locale/guides/$guideId'),
@@ -76,11 +80,11 @@ function GuidesIndexPage() {
             <Link className="link link-primary mt-4 inline-block font-semibold" to="/en/ps5-games-on-xbox-series-x">Check PS5 game compatibility</Link>
           </section>
           <div className="grid gap-5 md:grid-cols-2">
-            {Object.entries(guides).map(([guideId, guide]) => (
-              <article className="rounded-xl border border-white/10 bg-white/[0.04] p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/60 hover:bg-white/[0.08] hover:shadow-lg" key={guideId}>
+            {guides.map((guide) => (
+              <article className="rounded-xl border border-white/10 bg-white/[0.04] p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/60 hover:bg-white/[0.08] hover:shadow-lg" key={guide.id}>
                 <h2 className="text-xl font-bold text-white">{guide.title}</h2>
                 <p className="mt-3 leading-7 text-white/70">{guide.description}</p>
-                <Link className="link link-primary mt-4 inline-block font-semibold" params={{ guideId, locale }} to="/$locale/guides/$guideId">Read guide</Link>
+                <Link className="link link-primary mt-4 inline-block font-semibold" params={{ guideId: guide.id, locale }} to="/$locale/guides/$guideId">Read guide</Link>
               </article>
             ))}
           </div>

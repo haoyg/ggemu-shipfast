@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { compatibilityCopy } from './en.ps1-compatibility'
+import { compatibilityCopy } from '#/lib/compatibility/copy'
 
 describe('PS1 compatibility SEO descriptions', () => {
   it.each(['zh-CN', 'zh-TW', 'ja', 'ko', 'es', 'pt', 'fr', 'de'] as const)(

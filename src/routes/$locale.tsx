@@ -22,7 +22,7 @@ import {
   POKI_REQUEST_SIZE,
   getPokiDailyLayoutSeed,
 } from '#/components/home/template-config'
-import { HOME_BLOG_POST_LIMIT } from '#/components/home/shared'
+import { HOME_BLOG_POST_LIMIT } from '#/components/home/constants'
 import type { Filters, HomeLoaderData } from '#/components/home/types'
 import { SiteLayout } from '#/components/site-layout'
 import {

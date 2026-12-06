@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { filterMCardGames, getCardGamePlayerLabel, mCardGames } from '../lib/m-card-games'
+import { filterMCardGames, getCardGamePlayerLabel, mCardGames } from '#/lib/m-card/copy'
+import { buildMCardGamesStructuredData } from '#/lib/m-card/copy'
 import { buildMCardGamesHead } from './en.card-games-that-start-with-m'
 
 describe('M card game directory', () => {
@@ -44,7 +45,15 @@ describe('M card game directory', () => {
   })
 
   it('uses an English canonical and describes the actual full list in structured data', () => {
-    const head = buildMCardGamesHead('https://pokopie.com')
+    const head = buildMCardGamesHead(
+      'https://pokopie.com',
+      buildMCardGamesStructuredData({
+        description: 'Explore 40 card games that start with M, from Mao to Monopoly Deal. Play Memory free in your browser, compare decks and find sourced rules for each game.',
+        origin: 'https://pokopie.com',
+        path: '/en/card-games-that-start-with-m',
+        title: 'Card Games That Start With M: 40 Names & Rules | POKOPIE',
+      }),
+    )
     expect(head.links).toEqual([{ rel: 'canonical', href: 'https://pokopie.com/en/card-games-that-start-with-m' }])
     const graph = JSON.parse(head.scripts[0].children)['@graph']
     const list = graph.find((item: { '@type': string }) => item['@type'] === 'ItemList')

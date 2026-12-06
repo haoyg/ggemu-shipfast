@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { getI18n } from '#/lib/i18n'
-import { getAboutCopies } from './$locale.about'
+import { getAboutCopies } from '#/lib/legal/copies'
 
 describe('About and blog list SEO descriptions', () => {
   it.each(['zh-CN', 'zh-TW', 'ja', 'ko', 'es', 'pt'] as const)(

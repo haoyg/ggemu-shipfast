@@ -8,7 +8,7 @@ import {
   ps5xStatusOrder,
   type Ps5xGameStatus,
   type Ps5xStatusFilter,
-} from '#/lib/ps5x'
+} from '#/lib/ps5x/copy'
 
 const statusBadgeClass: Record<Ps5xGameStatus, string> = {
   'verified-running': 'badge-success',

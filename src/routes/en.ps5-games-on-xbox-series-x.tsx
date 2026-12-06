@@ -8,7 +8,8 @@ import {
   ps5xGitHubReleaseUrl,
   ps5xRepoUrl,
   ps5xUpdates,
-} from '#/lib/ps5x'
+} from '#/lib/ps5x/copy'
+import { getPs5xStructuredData } from '#/lib/ps5x/server'
 import { getSeoOrigin, seoLocales } from '#/lib/seo'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
@@ -21,14 +22,26 @@ const description =
   'Can PS5 games really run on Xbox Series X? Explore PS5X emulator gameplay tests, compatibility, FPS results, download status, and the latest updates.'
 
 export const Route = createFileRoute('/en/ps5-games-on-xbox-series-x')({
-  loader: () => getSeoOrigin(),
-  head: ({ loaderData }) => buildPs5xHead(loaderData),
+  loader: async () => {
+    const origin = (await getSeoOrigin()) ?? 'https://pokopie.com'
+
+    return {
+      origin,
+      structuredData: await getPs5xStructuredData({
+        data: { description, origin, path: pagePath, title },
+      }),
+    }
+  },
+  head: ({ loaderData }) =>
+    loaderData
+      ? buildPs5xHead(loaderData.origin, loaderData.structuredData)
+      : {},
   component: Ps5xPage,
 })
 
-export function buildPs5xHead(origin?: string) {
-  const canonical = `${origin ?? 'https://pokopie.com'}${pagePath}`
-  const socialImage = `${origin ?? 'https://pokopie.com'}/og.png`
+export function buildPs5xHead(origin: string, structuredData: string) {
+  const canonical = `${origin}${pagePath}`
+  const socialImage = `${origin}/og.png`
 
   return {
     links: [{ rel: 'canonical', href: canonical }],
@@ -42,48 +55,7 @@ export function buildPs5xHead(origin?: string) {
     scripts: [
       {
         type: 'application/ld+json',
-        children: JSON.stringify({
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'WebPage',
-              '@id': canonical,
-              url: canonical,
-              name: title,
-              description,
-              inLanguage: 'en',
-              dateModified: ps5xCheckedAt,
-              isPartOf: {
-                '@type': 'WebSite',
-                name: siteConfig.SITE_NAME,
-                url: origin ?? 'https://pokopie.com',
-              },
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                {
-                  '@type': 'ListItem',
-                  position: 1,
-                  name: 'Home',
-                  item: `${origin ?? 'https://pokopie.com'}/en`,
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 2,
-                  name: 'Guides',
-                  item: `${origin ?? 'https://pokopie.com'}/en/guides`,
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 3,
-                  name: 'PS5 games on Xbox Series X',
-                  item: canonical,
-                },
-              ],
-            },
-          ],
-        }).replace(/</g, '\\u003c'),
+        children: structuredData,
       },
     ],
   }

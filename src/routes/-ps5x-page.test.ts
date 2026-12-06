@@ -6,7 +6,8 @@ import {
   parsePs5xUpdates,
   ps5xGames,
   ps5xStatusOrder,
-} from '#/lib/ps5x'
+} from '#/lib/ps5x/copy'
+import { buildPs5xStructuredData } from '#/lib/ps5x/copy'
 import { buildPs5xHead } from './en.ps5-games-on-xbox-series-x'
 
 describe('ps5x game data', () => {
@@ -49,7 +50,15 @@ describe('filterPs5xGames', () => {
 
 describe('buildPs5xHead', () => {
   it('emits canonical, title, description and WebPage + BreadcrumbList JSON-LD', () => {
-    const head = buildPs5xHead('https://pokopie.com')
+    const head = buildPs5xHead(
+      'https://pokopie.com',
+      buildPs5xStructuredData({
+        description: 'Can PS5 games really run on Xbox Series X? Explore PS5X emulator gameplay tests, compatibility, FPS results, download status, and the latest updates.',
+        origin: 'https://pokopie.com',
+        path: '/en/ps5-games-on-xbox-series-x',
+        title: 'PS5 Games Running on Xbox Hardware: What PS5X Can Actually Do',
+      }),
+    )
 
     expect(head.links).toContainEqual({
       rel: 'canonical',
