@@ -208,6 +208,57 @@ describe('buildGameStructuredData', () => {
     expect(structuredData[0]).toMatchObject({ inLanguage: ['ja'] })
   })
 
+  it('lists the platform collection in the breadcrumb of the page', () => {
+    const canonicalUrl = 'https://pokopie.com/en/games/contra-nes-1988'
+    const structuredData = buildGameStructuredData({
+      canonicalUrl,
+      faqItems: [],
+      game: { name: 'Contra', platform: 'Nintendo Entertainment System' },
+      locale: 'en',
+      platformCollection: { label: 'NES Games', path: '/en/nes-games' },
+      seo: {
+        description: 'Play Contra online.',
+        keywords: 'Contra, NES',
+        title: 'Play Contra Online',
+      },
+    })
+    const breadcrumbSchema = structuredData.find((schema) => {
+      return typeof schema === 'object' && schema !== null && '@type' in schema && schema['@type'] === 'BreadcrumbList'
+    })
+
+    expect(breadcrumbSchema).toMatchObject({
+      itemListElement: [
+        { position: 1, name: 'Games', item: 'https://pokopie.com/en' },
+        { position: 2, name: 'NES Games', item: 'https://pokopie.com/en/nes-games' },
+        { position: 3, name: 'Contra', item: canonicalUrl },
+      ],
+    })
+  })
+
+  it('keeps the short breadcrumb when the platform has no collection', () => {
+    const structuredData = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/en/games/contra-nes-1988',
+      faqItems: [],
+      game: { name: 'Contra', platform: 'Nintendo DS' },
+      locale: 'en',
+      seo: {
+        description: 'Play Contra online.',
+        keywords: 'Contra',
+        title: 'Play Contra Online',
+      },
+    })
+    const breadcrumbSchema = structuredData.find((schema) => {
+      return typeof schema === 'object' && schema !== null && '@type' in schema && schema['@type'] === 'BreadcrumbList'
+    })
+
+    expect(breadcrumbSchema).toMatchObject({
+      itemListElement: [
+        { position: 1, name: 'Games', item: 'https://pokopie.com/en' },
+        { position: 2, name: 'Contra', item: 'https://pokopie.com/en/games/contra-nes-1988' },
+      ],
+    })
+  })
+
   it('adds source-backed article provenance only for reviewed guides', () => {
     const canonicalUrl = 'https://pokopie.com/en/games/contra-nes-1988'
     const structuredData = buildGameStructuredData({

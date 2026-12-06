@@ -189,12 +189,17 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
     }
     const image = getSocialImageUrl(game.game_cover)
     const faqItems = getGameFaqs(game, locale, editorial)
+    const platformLabel = getLocalizedPlatformLabel(game.platform, locale)
+    const platformCollectionPath = getGamePlatformCollectionPath(game.platform, locale)
     const structuredData = buildGameStructuredData({
       canonicalUrl,
       editorial,
       faqItems,
       game,
       locale,
+      platformCollection: platformCollectionPath && platformLabel
+        ? { label: platformLabel, path: platformCollectionPath }
+        : undefined,
       seo,
     })
 
@@ -332,6 +337,7 @@ export function buildGameStructuredData({
   faqItems,
   game,
   locale,
+  platformCollection,
   seo,
 }: {
   canonicalUrl: string
@@ -339,6 +345,7 @@ export function buildGameStructuredData({
   faqItems: ReturnType<typeof getGameFaqs>
   game: PublicGame
   locale: Locale
+  platformCollection?: { label: string; path: string }
   seo: ReturnType<typeof buildGameDetailSeo>
 }) {
   const homeUrl = new URL(`/${locale}`, canonicalUrl).toString()
@@ -376,6 +383,8 @@ export function buildGameStructuredData({
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    // The breadcrumb of the page shows the platform collection, so the schema
+    // lists the same steps.
     itemListElement: [
       {
         '@type': 'ListItem',
@@ -383,9 +392,19 @@ export function buildGameStructuredData({
         name: getI18n(locale).detail.home,
         item: homeUrl,
       },
+      ...(platformCollection
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: platformCollection.label,
+              item: new URL(platformCollection.path, canonicalUrl).toString(),
+            },
+          ]
+        : []),
       {
         '@type': 'ListItem',
-        position: 2,
+        position: platformCollection ? 3 : 2,
         name: game.name,
         item: canonicalUrl,
       },
