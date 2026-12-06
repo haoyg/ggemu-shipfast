@@ -108,7 +108,7 @@ function buildSitemapEntries(
       }
     } else {
       entries.push({
-        alternateLocales: ['en'],
+        alternateLocales: [],
         locale: 'en',
         loc: toAbsoluteLocalizedUrl(origin, 'en', path),
         path,
@@ -193,7 +193,7 @@ function buildSitemapEntries(
     })
     if (locale === 'en') {
       entries.push({
-        alternateLocales: ['en'],
+        alternateLocales: [],
         locale,
         loc: toAbsoluteLocalizedUrl(origin, locale, '/games/word-ladder'),
         path: '/games/word-ladder',
@@ -202,7 +202,7 @@ function buildSitemapEntries(
       })
       for (const path of ['/games/freedoom-online', '/games/quake-online', '/games/cs-surf']) {
         entries.push({
-          alternateLocales: ['en'],
+          alternateLocales: [],
           locale,
           loc: toAbsoluteLocalizedUrl(origin, locale, path),
           path,
@@ -211,7 +211,7 @@ function buildSitemapEntries(
         })
       }
       entries.push({
-        alternateLocales: ['en'],
+        alternateLocales: [],
         locale,
         loc: toAbsoluteLocalizedUrl(origin, locale, '/guides'),
         path: '/guides',
@@ -222,7 +222,7 @@ function buildSitemapEntries(
       for (const guideSlug of guideSlugs) {
         const path = `/guides/${guideSlug}`
         entries.push({
-          alternateLocales: ['en'],
+          alternateLocales: [],
           locale,
           loc: toAbsoluteLocalizedUrl(origin, locale, path),
           path,

@@ -436,11 +436,17 @@ export const Route = createFileRoute('/$locale')({
 
     return {
       links: shouldRenderHomeSeo && data?.seoOrigin
-        ? getLocalizedSeoLinks({
-            locale,
-            origin: data.seoOrigin,
-            path: seoPath,
-          })
+        ? [
+            { rel: 'canonical', href: `${data.seoOrigin}/${locale}${seoPath === '/' ? '' : seoPath}` },
+            // A preview page stays out of the index, so it joins no hreflang cluster.
+            ...(isTemplatePreview
+              ? []
+              : getLocalizedSeoLinks({
+                  locale,
+                  origin: data.seoOrigin,
+                  path: seoPath,
+                }).filter((link) => link.rel !== 'canonical')),
+          ]
         : undefined,
       meta: shouldRenderHomeSeo
         ? [

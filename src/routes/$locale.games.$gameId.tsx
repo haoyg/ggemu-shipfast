@@ -204,7 +204,10 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
           rel: 'manifest',
           href: buildGameManifestHref(locale),
         },
-        ...getAlternateLinksFromCanonical(canonicalUrl, indexableLocales),
+        // A page that stays out of the index must not join a hreflang cluster.
+        ...(indexableLocales.includes(locale)
+          ? getAlternateLinksFromCanonical(canonicalUrl, indexableLocales)
+          : []),
       ],
       meta: [
         ...buildSeoMeta({

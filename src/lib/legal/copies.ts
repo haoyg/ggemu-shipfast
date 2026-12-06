@@ -929,7 +929,7 @@ platformBody: `O catálogo inclui plataformas como {platforms}. A cobertura depe
     en: {
       eyebrow: 'About',
       title: `About ${siteName} | Browser Retro Games and Supported Platforms`,
-      description: `Learn about ${siteName}, a browser-based classic games website for Arcade, Famicom, Game Boy, Game Boy Advance, Nintendo DS, Nintendo 64, PlayStation 1, Sega Genesis and other supported platforms online.`,
+      description: `Learn about ${siteName}, a browser-based classic games site for Arcade, Famicom, Game Boy, Game Boy Advance, Nintendo DS, Nintendo 64, PlayStation 1 and Sega Genesis.`,
       keywords:
         'classic games online, retro games online, arcade games online, Famicom games online, Game Boy games online, Game Boy Advance games online, Nintendo DS games online, Nintendo 64 games online, PlayStation 1 games online, Sega Genesis games, browser games, no download games',
       intro: `${siteName} is built for visitors who want a simple way to browse, search, and play classic games in the browser. The focus is fast discovery across supported platforms, clear game information, and direct access to playable titles when available.`,
