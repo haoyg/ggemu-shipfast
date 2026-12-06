@@ -21,6 +21,7 @@ import { prioritizeClassicGames } from '#/lib/home-game-priority'
 import { seoPriorityGames } from '#/lib/seo-priority-games'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
+import { getPlatformArtwork, isArcadePlatform } from '#/lib/platform-icons'
 import { originalGames } from '#/lib/original-games'
 import { trackEvent } from '#/lib/analytics'
 
@@ -44,11 +45,14 @@ const platformShortLabels: Record<string, string> = {
   'Game Boy Advance': 'GBA',
   'game-boy-advance': 'GBA',
   Genesis: 'Genesis',
+  GBA: 'GBA',
   N64: 'N64',
   NES: 'NES',
   n64: 'N64',
   nes: 'NES',
   'Nintendo 64': 'N64',
+  'Nintendo Entertainment System': 'NES',
+  'PlayStation': 'PS1',
   'PlayStation 1': 'PS1',
   'playstation-1': 'PS1',
   PS1: 'PS1',
@@ -57,6 +61,8 @@ const platformShortLabels: Record<string, string> = {
   SNES: 'SNES',
   snes: 'SNES',
   'Super Famicom': 'SNES',
+  'Super Nintendo': 'SNES',
+  'Super Nintendo Entertainment System': 'SNES',
 }
 
 const localizedPlatformShortLabels: Partial<Record<Locale, Record<string, string>>> = {
@@ -457,15 +463,17 @@ export function DefaultHomeTemplate(props: HomeTemplateProps) {
               <div className="arcade-platform-rail game-rail flex gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 {platformCards.map((platform) => (
                   <button aria-pressed={lobbyPlatform === platform.name} className={`arcade-platform-tile group ${lobbyPlatform === platform.name ? 'is-active' : ''} ${isArcadePlatform(platform.shortLabel) ? 'is-arcade' : ''}`} key={platform.name} onClick={() => handleLobbyPlatformChange(platform.name)} title={getPlatformBrowseLabel(lang, platform.shortLabel, true)} type="button">
-                    <img
-                      alt=""
-                      aria-hidden="true"
-                      decoding="async"
-                      height="96"
-                      loading="lazy"
-                      src={getPlatformArtwork(platform.shortLabel)}
-                      width="160"
-                    />
+                    {platform.artwork ? (
+                      <img
+                        alt=""
+                        aria-hidden="true"
+                        decoding="async"
+                        height="96"
+                        loading="lazy"
+                        src={platform.artwork}
+                        width="160"
+                      />
+                    ) : null}
                     <strong>{platform.shortLabel}</strong>
                   </button>
                 ))}
@@ -1240,6 +1248,7 @@ function getPlatformChips(
     ))
     .filter((platform): platform is NonNullable<typeof platform> => Boolean(platform))
     .map((platform) => ({
+      artwork: getPlatformArtwork(getPlatformShortLabel(platform.name, lang)),
       label: getLocalizedPlatformLabel(platform.name, lang),
       name: platform.name,
       seoPath: getPlatformSeoPath(platform.name, lang),
@@ -1355,20 +1364,6 @@ function getPlatformCollectionLinkLabel(
   if (lang === 'ko') return `${shortLabel} 게임 ${viewAllLabel}`
   if (lang === 'ja') return `${shortLabel} ゲームを${viewAllLabel}`
   return `${viewAllLabel} ${shortLabel} games`
-}
-
-function getPlatformArtwork(platform: string) {
-  const slug = isArcadePlatform(platform)
-    ? 'arcade'
-    : platform.toLowerCase() === 'sega genesis'
-      ? 'genesis'
-      : platform.toLowerCase()
-
-  return `/platform-icons/${slug}.webp`
-}
-
-function isArcadePlatform(platform: string) {
-  return ['arcade', '街机', 'アーケード'].includes(platform.toLowerCase())
 }
 
 function getKnownPlatformShortLabel(platform: string, lang: Locale) {
