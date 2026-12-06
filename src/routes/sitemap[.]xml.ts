@@ -48,8 +48,14 @@ const guideSlugs = [
   'retro-platform-comparison',
   'how-browser-game-saves-work',
   'wasm-arcade-review',
+  'gta-games-browser-guide',
 ] as const
 const guidesLastModified = '2026-09-06'
+// A guide that was rewritten later than the batch it belongs to.
+const guideLastModified: Record<string, string> = {
+  'wasm-arcade-review': '2026-10-13',
+  'gta-games-browser-guide': '2026-12-06',
+}
 const unavailableGameRouteIds = new Set(['naruto-rpg-gba-2003'])
 
 type SitemapEntry = {
@@ -233,7 +239,7 @@ function buildSitemapEntries(
           loc: toAbsoluteLocalizedUrl(origin, locale, path),
           path,
           changefreq: 'monthly',
-          lastmod: guideSlug === 'wasm-arcade-review' ? '2026-10-13' : guidesLastModified,
+          lastmod: guideLastModified[guideSlug] ?? guidesLastModified,
           priority: 0.7,
         })
       }

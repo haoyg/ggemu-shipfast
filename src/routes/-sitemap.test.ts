@@ -85,6 +85,16 @@ describe('sitemap availability', () => {
     expect(xml).not.toContain('/de/gta-games')
   })
 
+  it('submits the GTA browser guide with its own last change', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/guides/gta-games-browser-guide</loc>'))
+
+    expect(entry).toBeTruthy()
+    expect(entry).toContain('<lastmod>2026-12-06</lastmod>')
+    expect(xml).not.toContain('/zh-CN/guides/gta-games-browser-guide')
+  })
+
   it('lists the indexable live and rom pages for every locale', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

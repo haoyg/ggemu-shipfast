@@ -23,6 +23,18 @@ describe('game-related guides', () => {
     expect(getRelatedGuideForGame({ url_slug: 'super-mario-bros-nes-1985', platform: 'Nintendo Entertainment System' })?.href).toBe('/en/guides/nes-vs-snes-games')
     expect(getRelatedGuideForGame({ url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997', platform: 'PlayStation' })?.href).toBe('/en/guides/retro-platform-comparison')
   })
+
+  it('links every GTA title to the browser play guide', () => {
+    for (const url_slug of [
+      'vice-city-html5-2002',
+      'grand-theft-auto-ps1-1997',
+      'grand-theft-auto-2-ps1-1999',
+      'grand-theft-auto-london-1969-ps1-1999',
+      'grand-theft-auto-chinatown-wars-nds-2009',
+    ]) {
+      expect(getRelatedGuideForGame({ url_slug, platform: 'PlayStation 1' })?.href, url_slug).toBe('/en/guides/gta-games-browser-guide')
+    }
+  })
 })
 
 describe('buildGameStructuredData', () => {

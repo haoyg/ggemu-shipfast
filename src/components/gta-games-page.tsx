@@ -192,6 +192,12 @@ export function GtaGamesPage({
           <a className="link link-primary mt-4 inline-block font-semibold" href={ps1CollectionPath}>
             PS1 games
           </a>
+          <aside className="mt-8 max-w-3xl rounded-xl border border-primary/25 bg-primary/10 p-5">
+            <p className="text-sm leading-6 text-white/70">{copy.guideBody}</p>
+            <a className="link link-primary mt-3 inline-block font-semibold" href="/en/guides/gta-games-browser-guide">
+              {copy.guideLabel}
+            </a>
+          </aside>
           <p className="mt-8 max-w-3xl text-sm leading-6 text-white/45">{copy.footerNote}</p>
         </div>
       </section>

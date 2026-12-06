@@ -203,6 +203,90 @@ export const guides: Record<string, Guide> = {
       { label: 'Check browser compatibility', href: '/$locale/ps1-compatibility' },
     ],
   },
+  'gta-games-browser-guide': {
+    title: 'How to Play GTA Games in the Browser: Controls, Saves, and Performance',
+    seoTitle: 'How to Play GTA Games Online in Your Browser | POKOPIE',
+    description: 'Play GTA in the browser with confidence. Set up the controls, save your progress, understand the load times, and pick the right Grand Theft Auto title for your device.',
+    publishedAt: '2026-12-06', updatedAt: '2026-12-06',
+    notice: 'POKOPIE hosts browser ports and emulations of the original releases. Grand Theft Auto and the game names used here belong to Rockstar Games. This guide is independent and is not affiliated with or endorsed by Rockstar Games.',
+    facts: [
+      'GTA: Vice City runs on POKOPIE as an HTML5 port built on the revcDOS codebase, so it opens in a browser tab and streams the map as you drive instead of downloading a whole console game first.',
+      'That port keeps every mission of the 2002 release and adds a save manager that can upload existing .b save files from a PC or PS2 and download backups.',
+      'Grand Theft Auto, Grand Theft Auto 2 and London 1969 are the top-down PlayStation entries of the series, and Chinatown Wars is the Nintendo DS entry.',
+      'Browser play depends on WebAssembly and WebGL 2. IndexedDB, shared memory, gamepad input and fullscreen support make saves, performance and handling better, but they are not required to start a game.',
+    ],
+    sections: [
+      {
+        heading: 'Choose the right GTA for your browser',
+        paragraphs: [
+          'GTA: Vice City is the smoothest entry point on the web. It is a native browser port rather than a console emulation, the map streams in while you drive, and every mission of the original release is in the game. If you want the open world without a long first load, start here.',
+          'The other four titles are older and smaller in scope, and each has its own character. Grand Theft Auto and Grand Theft Auto 2 are top-down PlayStation games where the city is the puzzle: you pick up work at phone booths, drive the streets, and keep the police off your tail. London 1969 puts the same ideas in 1960s London and then sends you out to the countryside. Chinatown Wars is the handheld entry built around short jobs in Liberty City, and it was designed for a touch screen.',
+          'All five are playable in the browser today. The difference is the setup effort, not the availability: a console entry needs a little more loading time and a bigger screen, while the HTML5 port starts almost immediately.',
+        ],
+      },
+      {
+        heading: 'Set up the controls before the first mission',
+        paragraphs: [
+          'In GTA: Vice City the steering, the accelerator and the handbrake are bound to the keyboard. Steer with the arrow keys or with A and D, accelerate with W or the Up arrow, and press Space to handbrake. Click inside the game area first, because a focused search field or address bar keeps the keys for the page instead of the car.',
+          'A controller works too, but the mapping depends on the title and on the browser. Connect the pad before the game starts, so the player can detect it, and confirm the direction, confirm, cancel, Start and Select buttons in the player controls menu before you drive away. The PlayStation entries were designed around a shoulder button and a face button, so a pad feels closer to the original than the keyboard does.',
+          'The top-down games need fewer inputs than they seem to. The movement is directional, one button confirms a phone booth mission, and the wanted level only asks you to change vehicles or lose the patrol. Learn the city with the keyboard first, then switch to a pad for the long free-roaming sessions.',
+        ],
+      },
+      {
+        heading: 'Save your progress and keep a backup',
+        paragraphs: [
+          'The Vice City port keeps the save system of the 2002 release and adds a save manager in the game menu. That menu is where you upload an existing .b save file from a PC or PS2 and where you download a backup of your current progress, so a lost session does not mean a lost story.',
+          'Test one save and one load before a long run. If the load works, the storage is healthy and you can keep playing with confidence. If it does not, export a backup right away, because the next visit may not find the local save any more.',
+          'The console entries store their progress in the emulation layer instead, so treat them the same way as any browser game: the save lives in the site storage of the browser profile you are using. Clearing the site data, switching browsers or opening a private window removes access to it. Export a backup when the player offers one, and keep the file somewhere safe.',
+        ],
+      },
+      {
+        heading: 'Understand the loading times',
+        paragraphs: [
+          'A browser game still has to fetch its data. The Vice City port loads a WebAssembly engine in seconds and streams the map as you drive, so the first mission starts long before the whole city is resident. The PlayStation entries need more of their assets before the first frame, so a short pause on a slow connection is normal and does not mean the game failed.',
+          'When a game stutters, the cause is usually the browser rather than the game. Close the tabs you are not using, keep the player tab in the foreground while it starts, and enable hardware acceleration in the browser settings. Extensions that rewrite pages and power-saving modes both cost frames.',
+          'The PS1 compatibility check on this site reports the exact features your browser exposes, so you can tell a missing WebAssembly or WebGL 2 implementation apart from a slow disk. Run the check before a long session rather than after the first stutter.',
+        ],
+      },
+      {
+        heading: 'Play the older PlayStation and DS titles well',
+        paragraphs: [
+          'The first three games are top-down, and that changes how you approach them. You are not following a camera from behind a car; you are reading the whole street at once, which is why the map layout matters more than the speed. Learn the shortcuts between the phone booths and the pay-and-spray garages first, then take on the harder jobs.',
+          'London 1969 hides bribe pickups around the city. They lower the wanted level without a chase, and they are the difference between a two-minute job and a five-minute escape. In Chinatown Wars the same job belongs to a spray shop that changes the colour of your car, which is the handheld answer to the garage.',
+          'Chinatown Wars also leans on the touch screen for hot-wiring cars and throwing Molotov cocktails. On a desktop, those actions map to keyboard or mouse input, so check the player controls menu before you start a gang job. The game is built around short missions, so it is a good second session rather than an all-night one.',
+        ],
+      },
+      {
+        heading: 'Know what the browser versions leave out',
+        paragraphs: [
+          'The HTML5 port of Vice City preserves the missions and the open world of the original release. What it cannot reproduce is the hardware around the game: the memory card of the PlayStation era, the CD audio of the original soundtrack, and the second screen and stylus of the Nintendo DS.',
+          'That is a normal limit of browser play and not a defect in the port. It also means the save, the control and the performance advice in this guide matters more than it would on a console, because the browser is the only layer you can actually change. Update the browser, keep the player in the foreground, save before a long session and export a backup, and the rest of the experience follows the original design closely.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'Can I play GTA games in the browser?', answer: 'Yes. GTA: Vice City runs as an HTML5 port in a browser tab, and Grand Theft Auto, Grand Theft Auto 2, London 1969 and Chinatown Wars open in the POKOPIE player. No console and no download are needed, although the console entries need a moment to load their assets before the first frame.' },
+      { question: 'Which GTA game should I play first?', answer: 'Start with GTA: Vice City. It is the most modern open world of the group, it starts almost immediately, and it comes with a save manager. Play Grand Theft Auto or Grand Theft Auto 2 afterwards to see how the series started, with the top-down city and the wanted star system every later game copied.' },
+      { question: 'How do I save GTA: Vice City in the browser?', answer: 'The port keeps the save menu of the 2002 release and adds a save manager in the game menu. It can upload an existing .b save file from a PC or PS2 and download a backup of your progress. Save and load once before a long session, and remember that clearing the browser data removes the local save.' },
+      { question: 'Do the PlayStation GTA games work on a phone?', answer: 'They are playable, but they need a bigger screen and a steady connection. The top-down PlayStation entries and Chinatown Wars are built around a display and a controller, so a desktop with a keyboard or a gamepad is the better place for them. The Vice City port offers touch controls on mobile.' },
+      { question: 'Why does GTA run slowly in my browser?', answer: 'Most slowdowns come from the browser, not the game. Close the tabs you are not using, keep the player tab in the foreground while it starts, enable hardware acceleration, and check the browser extensions that modify pages. The PS1 compatibility check on this site shows whether WebAssembly, WebGL 2 and the other features your browser exposes are actually available.' },
+    ],
+    sources: [
+      { label: 'Rockstar Games official Grand Theft Auto hub', href: 'https://www.rockstargames.com/gta' },
+      { label: 'Grand Theft Auto (1997 video game) overview', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)' },
+      { label: 'Grand Theft Auto 2 overview', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto_2' },
+      { label: 'Grand Theft Auto: London 1969 overview', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969' },
+      { label: 'Grand Theft Auto: Vice City overview', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City' },
+      { label: 'Grand Theft Auto: Chinatown Wars overview', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Chinatown_Wars' },
+    ],
+    links: [
+      { label: 'Browse all GTA games', href: '/$locale/gta-games' },
+      { label: 'Play GTA: Vice City online', href: '/$locale/games/vice-city-html5-2002' },
+      { label: 'Browse PS1 games', href: '/$locale/ps1-games' },
+      { label: 'How browser game saves work', href: '/$locale/guides/how-browser-game-saves-work' },
+      { label: 'Retro game controller guide', href: '/$locale/guides/retro-game-controller-guide' },
+    ],
+  },
 }
 
 /**

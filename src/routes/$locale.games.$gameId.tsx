@@ -811,7 +811,23 @@ const cardGuideGameSlugs = new Set([
   'yu-gi-oh-duel-monsters-7-kettou-toshi-densetsu-gba-2001',
 ])
 
+const gtaGameSlugs = new Set([
+  'vice-city-html5-2002',
+  'grand-theft-auto-ps1-1997',
+  'grand-theft-auto-2-ps1-1999',
+  'grand-theft-auto-london-1969-ps1-1999',
+  'grand-theft-auto-chinatown-wars-nds-2009',
+])
+
 export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_slug'>) {
+  if (game.url_slug && gtaGameSlugs.has(game.url_slug)) {
+    return {
+      href: '/en/guides/gta-games-browser-guide',
+      label: 'Read: How to Play GTA Games in the Browser',
+      description: 'Set up the controls, save your progress, and know what to expect from the load times.',
+    }
+  }
+
   if (game.url_slug === 'contra-nes-1988') {
     return {
       href: '/en/blog/best-contra-games-to-play-online',
