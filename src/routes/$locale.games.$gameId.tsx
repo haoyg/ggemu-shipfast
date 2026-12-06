@@ -1097,15 +1097,26 @@ function SeoInternalLinkSection({
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-3">
         {links.map((link) => (
           <li key={link.slug}>
-            <Link
-              className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
-              params={{ gameId: link.slug, locale: lang }}
-              search={{}}
-              to="/$locale/games/$gameId"
-            >
-              {link.label}
-              <i aria-hidden="true" className="ri-arrow-right-up-line" />
-            </Link>
+            {link.path ? (
+              <Link
+                className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
+                params={{ locale: lang }}
+                to={link.path}
+              >
+                {link.label}
+                <i aria-hidden="true" className="ri-arrow-right-up-line" />
+              </Link>
+            ) : (
+              <Link
+                className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
+                params={{ gameId: link.slug, locale: lang }}
+                search={{}}
+                to="/$locale/games/$gameId"
+              >
+                {link.label}
+                <i aria-hidden="true" className="ri-arrow-right-up-line" />
+              </Link>
+            )}
           </li>
         ))}
       </ul>

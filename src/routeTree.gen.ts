@@ -74,6 +74,7 @@ import { Route as LocalePrivacyPolicyRouteImport } from './routes/$locale.privac
 import { Route as LocalePlayMyRomRouteImport } from './routes/$locale.play-my-rom'
 import { Route as LocaleLiveRouteImport } from './routes/$locale.live'
 import { Route as LocaleGuidesRouteImport } from './routes/$locale.guides'
+import { Route as LocaleGtaGamesRouteImport } from './routes/$locale.gta-games'
 import { Route as LocaleCopyrightRemovalRouteImport } from './routes/$locale.copyright-removal'
 import { Route as LocaleBlogRouteImport } from './routes/$locale.blog'
 import { Route as LocaleArcadeGamesRouteImport } from './routes/$locale.arcade-games'
@@ -424,6 +425,11 @@ const LocaleGuidesRoute = LocaleGuidesRouteImport.update({
   path: '/guides',
   getParentRoute: () => LocaleRoute,
 } as any)
+const LocaleGtaGamesRoute = LocaleGtaGamesRouteImport.update({
+  id: '/gta-games',
+  path: '/gta-games',
+  getParentRoute: () => LocaleRoute,
+} as any)
 const LocaleCopyrightRemovalRoute = LocaleCopyrightRemovalRouteImport.update({
   id: '/copyright-removal',
   path: '/copyright-removal',
@@ -569,6 +575,7 @@ export interface FileRoutesByFullPath {
   '/$locale/arcade-games': typeof LocaleArcadeGamesRoute
   '/$locale/blog': typeof LocaleBlogRouteWithChildren
   '/$locale/copyright-removal': typeof LocaleCopyrightRemovalRoute
+  '/$locale/gta-games': typeof LocaleGtaGamesRoute
   '/$locale/guides': typeof LocaleGuidesRouteWithChildren
   '/$locale/live': typeof LocaleLiveRoute
   '/$locale/play-my-rom': typeof LocalePlayMyRomRoute
@@ -657,6 +664,7 @@ export interface FileRoutesByTo {
   '/$locale/arcade-games': typeof LocaleArcadeGamesRoute
   '/$locale/blog': typeof LocaleBlogRouteWithChildren
   '/$locale/copyright-removal': typeof LocaleCopyrightRemovalRoute
+  '/$locale/gta-games': typeof LocaleGtaGamesRoute
   '/$locale/guides': typeof LocaleGuidesRouteWithChildren
   '/$locale/live': typeof LocaleLiveRoute
   '/$locale/play-my-rom': typeof LocalePlayMyRomRoute
@@ -746,6 +754,7 @@ export interface FileRoutesById {
   '/$locale/arcade-games': typeof LocaleArcadeGamesRoute
   '/$locale/blog': typeof LocaleBlogRouteWithChildren
   '/$locale/copyright-removal': typeof LocaleCopyrightRemovalRoute
+  '/$locale/gta-games': typeof LocaleGtaGamesRoute
   '/$locale/guides': typeof LocaleGuidesRouteWithChildren
   '/$locale/live': typeof LocaleLiveRoute
   '/$locale/play-my-rom': typeof LocalePlayMyRomRoute
@@ -836,6 +845,7 @@ export interface FileRouteTypes {
     | '/$locale/arcade-games'
     | '/$locale/blog'
     | '/$locale/copyright-removal'
+    | '/$locale/gta-games'
     | '/$locale/guides'
     | '/$locale/live'
     | '/$locale/play-my-rom'
@@ -924,6 +934,7 @@ export interface FileRouteTypes {
     | '/$locale/arcade-games'
     | '/$locale/blog'
     | '/$locale/copyright-removal'
+    | '/$locale/gta-games'
     | '/$locale/guides'
     | '/$locale/live'
     | '/$locale/play-my-rom'
@@ -1012,6 +1023,7 @@ export interface FileRouteTypes {
     | '/$locale/arcade-games'
     | '/$locale/blog'
     | '/$locale/copyright-removal'
+    | '/$locale/gta-games'
     | '/$locale/guides'
     | '/$locale/live'
     | '/$locale/play-my-rom'
@@ -1591,6 +1603,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleGuidesRouteImport
       parentRoute: typeof LocaleRoute
     }
+    '/$locale/gta-games': {
+      id: '/$locale/gta-games'
+      path: '/gta-games'
+      fullPath: '/$locale/gta-games'
+      preLoaderRoute: typeof LocaleGtaGamesRouteImport
+      parentRoute: typeof LocaleRoute
+    }
     '/$locale/copyright-removal': {
       id: '/$locale/copyright-removal'
       path: '/copyright-removal'
@@ -1782,6 +1801,7 @@ interface LocaleRouteChildren {
   LocaleArcadeGamesRoute: typeof LocaleArcadeGamesRoute
   LocaleBlogRoute: typeof LocaleBlogRouteWithChildren
   LocaleCopyrightRemovalRoute: typeof LocaleCopyrightRemovalRoute
+  LocaleGtaGamesRoute: typeof LocaleGtaGamesRoute
   LocaleGuidesRoute: typeof LocaleGuidesRouteWithChildren
   LocaleLiveRoute: typeof LocaleLiveRoute
   LocalePlayMyRomRoute: typeof LocalePlayMyRomRoute
@@ -1800,6 +1820,7 @@ const LocaleRouteChildren: LocaleRouteChildren = {
   LocaleArcadeGamesRoute: LocaleArcadeGamesRoute,
   LocaleBlogRoute: LocaleBlogRouteWithChildren,
   LocaleCopyrightRemovalRoute: LocaleCopyrightRemovalRoute,
+  LocaleGtaGamesRoute: LocaleGtaGamesRoute,
   LocaleGuidesRoute: LocaleGuidesRouteWithChildren,
   LocaleLiveRoute: LocaleLiveRoute,
   LocalePlayMyRomRoute: LocalePlayMyRomRoute,

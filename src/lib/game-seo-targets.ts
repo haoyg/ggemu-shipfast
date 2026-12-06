@@ -595,6 +595,22 @@ const targetedGameSeoBySlug = {
     keywords:
       'Taiko Web, Taiko Web online, play Taiko Web, Taiko no Tatsujin online, browser rhythm game',
   },
+  'grand-theft-auto-london-1969-ps1-1999': {
+    heading: 'Play Grand Theft Auto: London 1969 Online',
+    title: 'GTA London 1969 Online Free | Play Grand Theft Auto | POKOPIE',
+    description:
+      'Play Grand Theft Auto: London 1969 online free in your browser. The first Grand Theft Auto, set in 1969 London, with the car theft missions and the long run to the countryside.',
+    keywords:
+      'Grand Theft Auto London 1969, GTA London 1969 online, play GTA London, GTA 1 browser game, Grand Theft Auto 1969',
+  },
+  'grand-theft-auto-chinatown-wars-nds-2009': {
+    heading: 'Play GTA: Chinatown Wars Online',
+    title: 'GTA: Chinatown Wars Online Free | Nintendo DS | POKOPIE',
+    description:
+      'Play GTA: Chinatown Wars online free in your browser. The Nintendo DS entry of the series, set in Liberty City, with the gang missions and the open world errands.',
+    keywords:
+      'GTA Chinatown Wars, Grand Theft Auto Chinatown Wars online, play GTA Chinatown Wars, Chinatown Wars browser game',
+  },
 } as const
 
 const localizedTaikoSeo = {
@@ -662,6 +678,10 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'pokemon-firered-game-boy-advance-2004': '在浏览器中体验 2004 年 GBA《宝可梦 火红》。从真新镇选择妙蛙种子、小火龙或杰尼龟，探索关都地区，培养队伍、挑战八座道馆并对抗火箭队，之后还可前往七之岛。详情页介绍版本特色、游戏语言、方向与确认按键、设备兼容和存档注意事项；开始长篇冒险前，建议先测试保存与读取功能，并确认浏览器数据清理是否影响本地进度。',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993': '挑战《超级马里奥兄弟：失落的关卡》的 SNES 增强版。关卡包含毒蘑菇、隐藏砖块、强风、弹簧和要求精确起跳的地形，难度高于初代作品。页面说明增强版与日本原版的区别，并提供方向、跑动、跳跃等按键和设备兼容提示；打开浏览器播放器后，可先测试存档与读取，再逐段练习陌生路线，避免在隐藏障碍前高速起跳。',
   'vice-city-html5-2002': '在浏览器中游玩《GTA 罪恶都市》。驾驶汽车穿过 1980 年代风格的虚构城市，为各路势力完成任务、躲避警察追捕，并可切换汽车、船只和飞机继续行动。开始任务前可先查看方向、加速和手刹按键，并确认当前设备是否支持键盘或手柄操作。',
+  'grand-theft-auto-ps1-1997': '在浏览器中游玩《侠盗猎车手》。这是系列初代作品：在自由城中偷车接活，逐个完成任务，同时留意通缉星带来的警察追捕。页面介绍 PS1 版本、操作按键与游玩入口。',
+  'grand-theft-auto-2-ps1-1999': '在浏览器中游玩《侠盗猎车手 2》。俯视角续作，舞台是 Vice City：组建队伍、保护帮派，随着城市升温随时更换武器。页面介绍版本信息、按键说明与游玩入口。',
+  'grand-theft-auto-london-1969-ps1-1999': '在浏览器中游玩《侠盗猎车手：伦敦 1969》。系列最早的开放世界作品，舞台是 1969 年的伦敦：偷车完成任务，先跑完伦敦的委托，再挑战前往郊外的长途运送。页面介绍版本、操作按键与游玩入口。',
+  'grand-theft-auto-chinatown-wars-nds-2009': '在浏览器中游玩《侠盗猎车手：唐人街战争》。NDS 掌机作品，舞台是自由城：为各路帮派跑腿送信，在城市里自由驾驶。页面介绍版本信息、按键说明、设备兼容提示与游玩入口。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -684,6 +704,10 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'commandos-dos-1998': '在瀏覽器體驗 DOS《盟軍敢死隊：深入敵後》。運用隊員各自的技能規劃潛入路線，避開巡邏與敵人視線。遊戲頁提供玩法、操作說明和遊玩入口。',
   'three-wonders-arcade-1991': '在瀏覽器玩 Capcom 街機合集《三個奇蹟》。選擇橫向捲軸動作、飛行射擊或推方塊益智遊戲。開玩前可先查看模式選擇、投幣和操作按鍵。',
   'vice-city-html5-2002': '在瀏覽器玩《GTA 罪惡都市》。駕駛汽車穿過 1980 年代風格的虛構城市，為各路勢力完成任務、躲避警察追捕，也可切換汽車、船只與飛機繼續行動。開始任務前可先查看方向、加速與手煞車按鍵。',
+  'grand-theft-auto-ps1-1997': '在瀏覽器玩《俠盜獵車手》。這是系列初代作品：在自由城偷車接活，逐個完成任務，同時留意通緝星帶來的警察追捕。頁面介紹 PS1 版本、操作按鍵與遊玩入口。',
+  'grand-theft-auto-2-ps1-1999': '在瀏覽器玩《俠盜獵車手 2》。俯視角續作，舞台是 Vice City：組建隊伍、保護幫派，隨著城市升溫隨時更換武器。頁面介紹版本資訊、按鍵說明與遊玩入口。',
+  'grand-theft-auto-london-1969-ps1-1999': '在瀏覽器玩《俠盜獵車手：倫敦 1969》。系列最早的開放世界作品，舞台是 1969 年的倫敦：偷車完成任務，先跑完倫敦的委託，再挑戰前往郊外的長途運送。頁面介紹版本、操作按鍵與遊玩入口。',
+  'grand-theft-auto-chinatown-wars-nds-2009': '在瀏覽器玩《俠盜獵車手：唐人街戰爭》。NDS 掌機作品，舞台是自由城：為各路幫派跑腿送信，在城市裡自由駕駛。頁面介紹版本資訊、按鍵說明、裝置相容提示與遊玩入口。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {

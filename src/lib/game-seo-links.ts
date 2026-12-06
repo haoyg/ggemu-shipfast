@@ -3,6 +3,8 @@ import type { Locale, PublicGame } from '#/lib/ggemu'
 export type GameSeoInternalLink = {
   label: string
   slug: string
+  // A link that opens another page of the site instead of a game detail page.
+  path?: '/$locale/gta-games'
 }
 
 const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
@@ -10,6 +12,9 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: 'Play GTA: Vice City online', slug: 'vice-city-html5-2002' },
     { label: 'Play Grand Theft Auto online', slug: 'grand-theft-auto-ps1-1997' },
     { label: 'Play Grand Theft Auto 2 online', slug: 'grand-theft-auto-2-ps1-1999' },
+    { label: 'Play Grand Theft Auto: London 1969 online', slug: 'grand-theft-auto-london-1969-ps1-1999' },
+    { label: 'Play GTA: Chinatown Wars online', slug: 'grand-theft-auto-chinatown-wars-nds-2009' },
+    { label: 'All GTA games', slug: 'gta-games', path: '/$locale/gta-games' },
   ],
   [
     { label: 'Play Crash Bandicoot 2 online', slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' },
@@ -93,6 +98,9 @@ const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: 'GTA 罪恶都市在线玩', slug: 'vice-city-html5-2002' },
     { label: '侠盗猎车手 PS1 游戏详情', slug: 'grand-theft-auto-ps1-1997' },
     { label: '侠盗猎车手 2 游戏详情', slug: 'grand-theft-auto-2-ps1-1999' },
+    { label: '侠盗猎车手伦敦 1969 游戏详情', slug: 'grand-theft-auto-london-1969-ps1-1999' },
+    { label: '侠盗猎车手唐人街战争 游戏详情', slug: 'grand-theft-auto-chinatown-wars-nds-2009' },
+    { label: '全部 GTA 游戏合集', slug: 'gta-games', path: '/$locale/gta-games' },
   ],
   [
     { label: '太鼓 Web 网页版玩法', slug: 'taiko-no-tatsujin-taiko-web-html5-2011' },

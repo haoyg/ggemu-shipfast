@@ -12,6 +12,8 @@ export const defaultSeoLocale = 'en' satisfies Locale
 export function getAvailableSeoLocales(path: string, locales: ReadonlyArray<Locale> = seoLocales) {
   if (path.startsWith('/blog/') && isEditorialBlogPost(path.slice('/blog/'.length))) return ['en'] satisfies Locale[]
   if (path === '/ps1-compatibility') return locales.filter(locale => locale !== 'it')
+  // The GTA collection is published in the languages the series is searched in.
+  if (path === '/gta-games') return ['en', 'zh-CN', 'zh-TW'] satisfies Locale[]
   const englishFallback = ['/privacy-policy', '/terms-of-service', '/copyright-removal'].includes(path)
   return englishFallback ? locales.filter(locale => locale !== 'fr' && locale !== 'de' && locale !== 'it') : locales
 }

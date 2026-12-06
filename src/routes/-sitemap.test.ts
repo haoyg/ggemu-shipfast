@@ -74,6 +74,17 @@ describe('sitemap availability', () => {
     expect(xml).toContain('hreflang="zh-CN"')
   })
 
+  it('submits the GTA collection in the languages it exists in', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).toContain('<loc>https://pokopie.com/en/gta-games</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/gta-games</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-TW/gta-games</loc>')
+    expect(xml).not.toContain('/ja/gta-games')
+    expect(xml).not.toContain('/de/gta-games')
+  })
+
   it('lists the indexable live and rom pages for every locale', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

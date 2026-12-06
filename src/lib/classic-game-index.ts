@@ -39,6 +39,7 @@ const classicGameRouteIds = [
   // PlayStation
   'grand-theft-auto-ps1-1997',
   'grand-theft-auto-2-ps1-1999',
+  'grand-theft-auto-london-1969-ps1-1999',
   'tekken-3-ps1-1997',
   'initial-d-ps1-1998',
   'winning-eleven-4-ps1-1999',
@@ -46,6 +47,8 @@ const classicGameRouteIds = [
   'resident-evil-3-nemesis-ps1-1999',
   'spider-man-ps1-2000',
   'jojo-s-bizarre-adventure-ps1-1998',
+  // Nintendo DS
+  'grand-theft-auto-chinatown-wars-nds-2009',
   // Arcade
   'the-king-of-fighters-97-arcade-1997',
   'the-king-of-fighters-98-arcade-1998',

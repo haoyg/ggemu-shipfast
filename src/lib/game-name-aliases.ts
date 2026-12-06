@@ -32,6 +32,30 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     'zh-TW': 'GTA 罪惡都市',
     searchAliases: ['罪恶都市', '罪惡都市', 'GTA罪恶都市', 'GTA罪惡都市', 'GTA VC', 'Vice City'],
   },
+  'grand-theft-auto-ps1-1997': {
+    en: 'Grand Theft Auto',
+    'zh-CN': '侠盗猎车手',
+    'zh-TW': '俠盜獵車手',
+    searchAliases: ['GTA', 'GTA 1', 'GTA1', '侠盗猎车手1', '俠盜獵車手1'],
+  },
+  'grand-theft-auto-2-ps1-1999': {
+    en: 'Grand Theft Auto 2',
+    'zh-CN': '侠盗猎车手 2',
+    'zh-TW': '俠盜獵車手 2',
+    searchAliases: ['GTA2', 'GTA 2', '侠盗猎车手2', '俠盜獵車手2'],
+  },
+  'grand-theft-auto-london-1969-ps1-1999': {
+    en: 'Grand Theft Auto: London 1969',
+    'zh-CN': '侠盗猎车手：伦敦 1969',
+    'zh-TW': '俠盜獵車手：倫敦 1969',
+    searchAliases: ['GTA伦敦1969', 'GTA 倫敦 1969', 'GTA London 1969', '侠盗猎车手伦敦1969', '俠盜獵車手倫敦1969'],
+  },
+  'grand-theft-auto-chinatown-wars-nds-2009': {
+    en: 'Grand Theft Auto: Chinatown Wars',
+    'zh-CN': '侠盗猎车手：唐人街战争',
+    'zh-TW': '俠盜獵車手：唐人街戰爭',
+    searchAliases: ['GTA唐人街战争', 'GTA 唐人街戰爭', 'GTA Chinatown Wars', '侠盗猎车手唐人街战争', '俠盜獵車手唐人街戰爭'],
+  },
 }
 
 export function getReviewedChineseGameRouteIds() {
