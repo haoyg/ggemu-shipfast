@@ -50,7 +50,7 @@ describe('buildGameStructuredData', () => {
     expect(englishSchema[0]).not.toHaveProperty('alternateName')
   })
 
-  it('uses the upstream platform name in the video game schema', () => {
+  it('uses the general platform name in the video game schema', () => {
     const structuredData = buildGameStructuredData({
       canonicalUrl: 'https://pokopie.com/en/games/contra-nes-1988',
       faqItems: [],
@@ -66,7 +66,7 @@ describe('buildGameStructuredData', () => {
       },
     })
 
-    expect(structuredData[0]).toMatchObject({ gamePlatform: 'Famicom' })
+    expect(structuredData[0]).toMatchObject({ gamePlatform: 'Nintendo Entertainment System' })
   })
 
   it('describes the canonical playable page as a free offer with an update date', () => {

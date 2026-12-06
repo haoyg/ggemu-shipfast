@@ -1,5 +1,6 @@
 import type { BlogPost, Locale, PublicGame } from '#/lib/ggemu'
 import { getCanonicalPlatformName } from '#/lib/platform-aliases'
+import { getPlatformDisplayName } from '#/lib/platform-names'
 import { getLocaleBundle } from './i18n/registry'
 
 export function normalizeLocale(value: unknown): Locale {
@@ -112,11 +113,11 @@ function isLocalizedText(value: string, locale: Locale) {
 }
 
 const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
-  es: { Arcade: 'Arcade' },
-  pt: { Arcade: 'Arcade' },
-  fr: { Arcade: 'Arcade' },
-  de: { Arcade: 'Arcade' },
-  it: { Arcade: 'Arcade' },
+  es: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  pt: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  fr: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  de: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  it: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
   en: {},
   'zh-TW': {
     Arcade: '街機',
@@ -124,6 +125,7 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
     'Game Boy': 'Game Boy',
     'Game Boy Advance': 'GBA',
     'Game Boy Color': 'GBC',
+    Genesis: '世嘉 Genesis',
     'Master System': 'Master System',
     NES: 'NES',
     'Nintendo 64': 'N64',
@@ -131,15 +133,16 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
     'PlayStation 1': 'PS1',
     'PlayStation Portable': 'PSP',
     'Sega Genesis': 'Sega Genesis',
-    'Super Famicom': 'Super Famicom',
+    'Super Famicom': 'SNES',
   },
-  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Fighting: '격투', Platform: '플랫포머', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략' },
+  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', Platform: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES' },
   'zh-CN': {
     Arcade: '街机',
     Famicom: '红白机',
     'Game Boy': 'Game Boy',
     'Game Boy Advance': 'GBA',
     'Game Boy Color': 'GBC',
+    Genesis: '世嘉 Genesis',
     'Master System': 'Master System',
     NES: 'NES',
     'Nintendo 64': 'N64',
@@ -147,7 +150,7 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
     'PlayStation 1': 'PS1',
     'PlayStation Portable': 'PSP',
     'Sega Genesis': 'Sega Genesis',
-    'Super Famicom': 'Super Famicom',
+    'Super Famicom': 'SNES',
   },
   ja: {
     Arcade: 'アーケード',
@@ -155,6 +158,7 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
     'Game Boy': 'ゲームボーイ',
     'Game Boy Advance': 'GBA',
     'Game Boy Color': 'ゲームボーイカラー',
+    Genesis: 'メガドライブ',
     'Master System': 'マスターシステム',
     NES: 'NES',
     'Nintendo 64': 'NINTENDO 64',
@@ -191,7 +195,7 @@ const localizedCategoryLabels: Record<Locale, Record<string, string>> = {
     Sports: '體育',
     Strategy: '策略',
   },
-  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Fighting: '격투', Platform: '플랫포머', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략' },
+  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', Platform: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES' },
   'zh-CN': {
     Action: '动作',
     Adventure: '冒险',
@@ -243,10 +247,11 @@ export function getLocalizedPlatformLabel(value: string | undefined, locale: Loc
   }
 
   const labels = localizedPlatformLabels[locale]
+  const canonical = getCanonicalPlatformName(name)
 
   // Local games spell a platform the local way, so fall back to the canonical
-  // upstream name to find the same translation.
-  return labels[name] ?? labels[getCanonicalPlatformName(name)] ?? name
+  // upstream name to find the same translation, then to the site display name.
+  return labels[name] ?? labels[canonical] ?? getPlatformDisplayName(canonical)
 }
 
 export function getLocalizedCategoryLabel(value: string | undefined, locale: Locale) {

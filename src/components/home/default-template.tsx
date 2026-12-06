@@ -22,6 +22,7 @@ import { seoPriorityGames } from '#/lib/seo-priority-games'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
 import { getPlatformArtwork, isArcadePlatform } from '#/lib/platform-icons'
+import { getPlatformDisplayName } from '#/lib/platform-names'
 import { originalGames } from '#/lib/original-games'
 import { trackEvent } from '#/lib/analytics'
 
@@ -33,37 +34,6 @@ import {
 } from './shared'
 import { useRecentPlayedGames } from './recent-played-games'
 import type { FeatureSection, HomeTemplateProps } from './types'
-
-const platformShortLabels: Record<string, string> = {
-  F: 'NES',
-  f: 'NES',
-  Famicom: 'NES',
-  'Famicom / NES': 'NES',
-  ARCADE: 'Arcade',
-  Arcade: 'Arcade',
-  arcade: 'Arcade',
-  'Game Boy Advance': 'GBA',
-  'game-boy-advance': 'GBA',
-  Genesis: 'Genesis',
-  GBA: 'GBA',
-  N64: 'N64',
-  NES: 'NES',
-  n64: 'N64',
-  nes: 'NES',
-  'Nintendo 64': 'N64',
-  'Nintendo Entertainment System': 'NES',
-  'PlayStation': 'PS1',
-  'PlayStation 1': 'PS1',
-  'playstation-1': 'PS1',
-  PS1: 'PS1',
-  ps1: 'PS1',
-  'Sega Genesis': 'Genesis',
-  SNES: 'SNES',
-  snes: 'SNES',
-  'Super Famicom': 'SNES',
-  'Super Nintendo': 'SNES',
-  'Super Nintendo Entertainment System': 'SNES',
-}
 
 const localizedPlatformShortLabels: Partial<Record<Locale, Record<string, string>>> = {
   ko: { ARCADE: '아케이드', Arcade: '아케이드', arcade: '아케이드' },
@@ -84,25 +54,16 @@ const localizedPlatformShortLabels: Partial<Record<Locale, Record<string, string
   },
 }
 
+// The home tiles follow the short platform names the site shows to visitors.
 const preferredPlatforms = [
   'NES',
   'SNES',
-  'Game Boy Advance',
-  'PlayStation 1',
-  'Nintendo 64',
-  'ARCADE',
+  'GBA',
+  'PS1',
+  'N64',
+  'Arcade',
   'Sega Genesis',
 ]
-
-const platformAliases: Record<string, Array<string>> = {
-  ARCADE: ['ARCADE', 'Arcade'],
-  'Game Boy Advance': ['Game Boy Advance', 'GBA'],
-  NES: ['NES', 'Nintendo Entertainment System', 'Famicom', 'Famicom / NES'],
-  'Nintendo 64': ['Nintendo 64', 'N64'],
-  'PlayStation 1': ['PlayStation 1', 'PS1', 'PlayStation'],
-  'Sega Genesis': ['Sega Genesis', 'Genesis'],
-  SNES: ['SNES', 'Super Nintendo', 'Super Famicom'],
-}
 
 const platformSeoPaths: Record<string, string> = {
   ARCADE: '/en/arcade-games',
@@ -769,9 +730,6 @@ export function DefaultHomeTemplate(props: HomeTemplateProps) {
                     <span className="block text-base font-bold text-white">
                       {platform.label}
                     </span>
-                    <span className="mt-1 block text-sm text-white/50">
-                      {platform.shortLabel}
-                    </span>
                   </span>
                   <i aria-hidden="true" className="ri-arrow-right-s-line text-2xl text-white/40 transition group-hover:translate-x-1 group-hover:text-primary" />
                 </a>
@@ -1258,10 +1216,7 @@ function getPlatformChips(
 }
 
 function platformMatches(platformName: string, preferredPlatform: string) {
-  const aliases = platformAliases[preferredPlatform] ?? [preferredPlatform]
-  const normalizedPlatformName = platformName.trim().toLowerCase()
-
-  return aliases.some((alias) => alias.trim().toLowerCase() === normalizedPlatformName)
+  return getPlatformDisplayName(platformName) === preferredPlatform
 }
 
 function getGameRouteId(game: PublicGame) {
@@ -1369,7 +1324,7 @@ function getPlatformCollectionLinkLabel(
 function getKnownPlatformShortLabel(platform: string, lang: Locale) {
   return (
     localizedPlatformShortLabels[lang]?.[platform] ??
-    platformShortLabels[platform]
+    getPlatformDisplayName(platform)
   )
 }
 

@@ -61,6 +61,7 @@ import { getSocialImageUrl } from '#/lib/social-image'
 import { getCanonicalGameRouteId, getUpstreamGameRouteId } from '#/lib/game-route-id'
 import { getGamePlatformCollectionPath } from '#/lib/platform-routes'
 import { getCanonicalPlatformName } from '#/lib/platform-aliases'
+import { getPlatformSchemaName } from '#/lib/platform-names'
 import { getGameAlternateNames } from '#/lib/game-name-aliases'
 
 export const Route = createFileRoute('/$locale/games/$gameId')({
@@ -346,7 +347,7 @@ export function buildGameStructuredData({
     description: seo.description,
     url: canonicalUrl,
     image: getSocialImageUrl(game.game_cover),
-    gamePlatform: getCanonicalPlatformName(game.platform ?? ''),
+    gamePlatform: getPlatformSchemaName(game.platform ?? ''),
     applicationCategory: 'Game',
     genre: game.categories,
     inLanguage: game.languages,

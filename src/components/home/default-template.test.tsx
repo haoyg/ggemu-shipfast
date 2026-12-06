@@ -117,7 +117,7 @@ it('renders unique platform game links with a collection link', () => {
     { title: 'PlayStation 1', games: [games[0], ...platformGames], hasHeroCard: false },
   ]} />)
 
-  const section = screen.getByRole('region', { name: 'PlayStation 1' })
+  const section = screen.getByRole('region', { name: 'PS1' })
   expect(within(section).queryByText('Game 0')).toBeNull()
   expect(within(section).getAllByRole('heading', { level: 3 })).toHaveLength(8)
   expect(within(section).getByRole('link', { name: /View all PS1 games/ }).getAttribute('href')).toBe('/en/ps1-games')
