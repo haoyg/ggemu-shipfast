@@ -15,7 +15,7 @@ export function getRomanceCollectionCopy(locale: 'es' | 'pt', platform: string) 
     heroDescription: t.home.subtitle,
     ctaLabel: spanish ? 'Ver juegos' : 'Ver jogos',
     libraryTitle: name,
-    libraryDescription: (total: number) => `${total} ${spanish ? 'juegos' : 'jogos'}`,
+    libraryDescription: `{total} ${spanish ? 'juegos' : 'jogos'}`,
     unavailableMessage: t.home.loadError,
     featuredLabel: t.home.featured,
     coverAlt: spanish ? 'Portada del juego' : 'Capa do jogo',

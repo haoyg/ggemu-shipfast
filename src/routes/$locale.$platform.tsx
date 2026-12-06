@@ -1,13 +1,10 @@
 import { TemporaryPageLoadError } from '#/components/game-detail-load-error'
 import { createFileRoute, notFound } from '@tanstack/react-router'
 
-import {
-  getLocalizedPlatformCollection,
-  PlatformGamesPage,
-} from '#/components/platform-games-page'
+import { PlatformGamesPage } from '#/components/platform-games-page'
 import {
   buildPlatformCollectionHead,
-  loadPlatformCollection,
+  loadCollectionPage,
   getPlatformCollectionHeaders,
 } from '#/lib/platform-collection-route'
 import { normalizeLocale } from '#/lib/i18n'
@@ -19,22 +16,21 @@ export const Route = createFileRoute('/$locale/$platform')({
       throw notFound()
     }
 
-    const key = getPlatformCollectionKey(params.platform)
-
-    if (!key) {
+    if (!getPlatformCollectionKey(params.platform)) {
       throw notFound()
     }
 
     const locale = normalizeLocale(params.locale)
-    const collection = getLocalizedPlatformCollection(key, locale)
-    const data = await loadPlatformCollection(collection, locale)
+    const data = await loadCollectionPage({ locale, page: 1, platform: params.platform })
 
-    return { ...data, key, locale }
+    if (!data) throw notFound()
+
+    return data
   },
   head: ({ loaderData }) =>
     loaderData
       ? buildPlatformCollectionHead(
-          getLocalizedPlatformCollection(loaderData.key, loaderData.locale),
+          loaderData.collection,
           loaderData,
           loaderData.locale,
         )
@@ -44,8 +40,7 @@ export const Route = createFileRoute('/$locale/$platform')({
 })
 
 function LocalizedPlatformGamesRoute() {
-  const { games, key, locale, pagination, loadFailed } = Route.useLoaderData()
-  const collection = getLocalizedPlatformCollection(key, locale)
+  const { collection, games, locale, pagination, loadFailed } = Route.useLoaderData()
   if (loadFailed) return <TemporaryPageLoadError locale={locale} title={collection.page.heroTitle} />
 
   return (

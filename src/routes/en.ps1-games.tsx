@@ -1,36 +1,31 @@
 import { TemporaryPageLoadError } from '#/components/game-detail-load-error'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, notFound } from '@tanstack/react-router'
 
-import {
-  getLocalizedPs1Collection,
-  Ps1GamesPage,
-} from '#/components/ps1-games-page'
+import { Ps1GamesPage } from '#/components/ps1-games-page'
 import {
   buildPlatformCollectionHead,
-  loadPlatformCollection,
+  loadCollectionPage,
   getPlatformCollectionHeaders,
 } from '#/lib/platform-collection-route'
 
-const collection = getLocalizedPs1Collection('en')
-
 export const Route = createFileRoute('/en/ps1-games')({
-  loader: () => loadPlatformCollection(collection),
-  head: ({ loaderData }) => buildPlatformCollectionHead(collection, loaderData),
+  loader: async () => {
+    const data = await loadCollectionPage({ locale: 'en', page: 1, platform: 'ps1-games' })
+
+    if (!data) throw notFound()
+
+    return data
+  },
+  head: ({ loaderData }) =>
+    loaderData ? buildPlatformCollectionHead(loaderData.collection, loaderData, 'en') : {},
   headers: ({ loaderData }) => getPlatformCollectionHeaders(loaderData),
   component: Ps1GamesRoute,
 })
 
 function Ps1GamesRoute() {
-  const { games, pagination, loadFailed } = Route.useLoaderData()
+  const { collection, games, pagination, loadFailed } = Route.useLoaderData()
 
   if (loadFailed) return <TemporaryPageLoadError locale="en" title={collection.page.heroTitle} />
 
-  return (
-    <Ps1GamesPage
-      games={games}
-      page={1}
-      pages={pagination.pages}
-      total={pagination.total}
-    />
-  )
+  return <Ps1GamesPage collection={collection} games={games} page={1} pages={pagination.pages} total={pagination.total} />
 }

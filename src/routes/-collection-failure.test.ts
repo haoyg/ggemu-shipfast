@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { applyResponseCachePolicy } from '#/lib/response-cache'
+import type { CollectionPageRequest } from '#/lib/collections/server'
 
 vi.mock('#/lib/ggemu', async importOriginal => {
   const actual = await importOriginal<typeof import('#/lib/ggemu')>()
@@ -8,6 +9,17 @@ vi.mock('#/lib/ggemu', async importOriginal => {
 vi.mock('#/lib/seo', async importOriginal => {
   const actual = await importOriginal<typeof import('#/lib/seo')>()
   return { ...actual, getSeoOrigin: vi.fn(async () => 'https://pokopie.com') }
+})
+// The route loaders ask the server for the collection page. The mock keeps the
+// real server logic but runs it without a request context.
+vi.mock('#/lib/collections/server', async importOriginal => {
+  const actual = await importOriginal<typeof import('#/lib/collections/server')>()
+  return {
+    ...actual,
+    getCollectionPageData: vi.fn((args: { data: CollectionPageRequest }) =>
+      actual.loadCollectionPageData(args.data),
+    ),
+  }
 })
 
 afterEach(() => vi.clearAllMocks())

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
-import { getLocalizedArcadeCollection } from '#/components/arcade-games-page'
-import { getLocalizedPs1Collection } from '#/components/ps1-games-page'
+import { getLocalizedArcadeCollection } from '#/lib/collections/arcade'
+import { getLocalizedPs1Collection } from '#/lib/collections/ps1'
 import { getGameMetaTitle } from '#/lib/game-seo-targets'
 import { getI18n } from '#/lib/i18n'
 import { getAboutCopies } from './$locale.about'

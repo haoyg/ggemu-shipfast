@@ -1,27 +1,29 @@
 import { TemporaryPageLoadError } from '#/components/game-detail-load-error'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, notFound } from '@tanstack/react-router'
 
-import {
-  PlatformGamesPage,
-  platformCollections,
-} from '#/components/platform-games-page'
+import { PlatformGamesPage } from '#/components/platform-games-page'
 import {
   buildPlatformCollectionHead,
-  loadPlatformCollection,
+  loadCollectionPage,
   getPlatformCollectionHeaders,
 } from '#/lib/platform-collection-route'
 
-const collection = platformCollections.gba
-
 export const Route = createFileRoute('/en/gba-games')({
-  loader: () => loadPlatformCollection(collection),
-  head: ({ loaderData }) => buildPlatformCollectionHead(collection, loaderData),
+  loader: async () => {
+    const data = await loadCollectionPage({ locale: 'en', page: 1, platform: 'gba-games' })
+
+    if (!data) throw notFound()
+
+    return data
+  },
+  head: ({ loaderData }) =>
+    loaderData ? buildPlatformCollectionHead(loaderData.collection, loaderData, 'en') : {},
   headers: ({ loaderData }) => getPlatformCollectionHeaders(loaderData),
   component: GbaGamesRoute,
 })
 
 function GbaGamesRoute() {
-  const { games, pagination, loadFailed } = Route.useLoaderData()
+  const { collection, games, pagination, loadFailed } = Route.useLoaderData()
 
   if (loadFailed) return <TemporaryPageLoadError locale="en" title={collection.page.heroTitle} />
 

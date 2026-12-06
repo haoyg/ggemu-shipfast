@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { applyResponseCachePolicy } from './response-cache'
 
-import { getLocalizedPlatformCollection, platformCollections } from '#/components/platform-games-page'
-import { getLocalizedArcadeCollection } from '#/components/arcade-games-page'
+import { getLocalizedPlatformCollection, platformCollections } from '#/lib/collections/platform'
+import { getLocalizedArcadeCollection } from '#/lib/collections/arcade'
 import {
   buildPlatformCollectionHead,
   getPlatformCollectionHeaders,

@@ -14,7 +14,7 @@ export function getEuropeanCollectionCopy(locale: 'fr' | 'de' | 'it', platform: 
         : `Entdecke ${platform}-Spiele auf POKOPIE. Lies Spielinformationen, Steuerung und Kompatibilität, bevor du einen Titel im Browser startest. Teste vorab Speichern und Laden.`,
     schemaName: name, breadcrumbName: name, heroTitle: name, heroDescription: t.home.subtitle,
     ctaLabel: t.home.browsePopular, libraryTitle: name,
-    libraryDescription: (total: number) => `${total} ${french ? 'jeux' : italian ? 'giochi' : 'Spiele'}`,
+    libraryDescription: `{total} ${french ? 'jeux' : italian ? 'giochi' : 'Spiele'}`,
     unavailableMessage: t.home.loadError, featuredLabel: t.home.featured,
     coverAlt: french ? 'Illustration du jeu' : italian ? 'Copertina del gioco' : 'Spielcover',
     articleTitle: t.homeContent.whyTitle, articleParagraphs: [t.homeContent.whyBody],

@@ -1,36 +1,31 @@
 import { TemporaryPageLoadError } from '#/components/game-detail-load-error'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, notFound } from '@tanstack/react-router'
 
-import {
-  ArcadeGamesPage,
-  getLocalizedArcadeCollection,
-} from '#/components/arcade-games-page'
+import { ArcadeGamesPage } from '#/components/arcade-games-page'
 import {
   buildPlatformCollectionHead,
-  loadPlatformCollection,
+  loadCollectionPage,
   getPlatformCollectionHeaders,
 } from '#/lib/platform-collection-route'
 
-const collection = getLocalizedArcadeCollection('en')
-
 export const Route = createFileRoute('/en/arcade-games')({
-  loader: () => loadPlatformCollection(collection),
-  head: ({ loaderData }) => buildPlatformCollectionHead(collection, loaderData),
+  loader: async () => {
+    const data = await loadCollectionPage({ locale: 'en', page: 1, platform: 'arcade-games' })
+
+    if (!data) throw notFound()
+
+    return data
+  },
+  head: ({ loaderData }) =>
+    loaderData ? buildPlatformCollectionHead(loaderData.collection, loaderData, 'en') : {},
   headers: ({ loaderData }) => getPlatformCollectionHeaders(loaderData),
   component: ArcadeGamesRoute,
 })
 
 function ArcadeGamesRoute() {
-  const { games, pagination, loadFailed } = Route.useLoaderData()
+  const { collection, games, pagination, loadFailed } = Route.useLoaderData()
 
   if (loadFailed) return <TemporaryPageLoadError locale="en" title={collection.page.heroTitle} />
 
-  return (
-    <ArcadeGamesPage
-      games={games}
-      page={1}
-      pages={pagination.pages}
-      total={pagination.total}
-    />
-  )
+  return <ArcadeGamesPage collection={collection} games={games} page={1} pages={pagination.pages} total={pagination.total} />
 }

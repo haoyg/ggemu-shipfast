@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
-import { getLocalizedPlatformCollection, getRelatedGuide } from './platform-games-page'
-import { getLocalizedArcadeCollection, getLocalizedArcadePageConfig } from './arcade-games-page'
-import { getLocalizedPs1Collection } from './ps1-games-page'
+import { getRelatedGuide } from './platform-games-page'
+import { getLocalizedPlatformCollection } from '#/lib/collections/platform'
+import { getLocalizedArcadeCollection, getLocalizedArcadePageConfig } from '#/lib/collections/arcade'
+import { getLocalizedPs1Collection } from '#/lib/collections/ps1'
 import { getCollectionCompatibilitySummary } from './game-collection-page'
 
 describe('platform guide links', () => {

@@ -1,5 +1,5 @@
 import type { Locale } from '#/lib/ggemu'
-import type { PlatformCollectionKey } from '#/components/platform-games-page'
+import type { PlatformCollectionKey } from '#/lib/collections/types'
 
 const platformCollectionKeys: Record<string, PlatformCollectionKey> = {
   'gba-games': 'gba',

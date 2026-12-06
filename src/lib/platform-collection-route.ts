@@ -1,14 +1,17 @@
 import { notFound } from '@tanstack/react-router'
 import { temporaryGameDetailHeaders } from '#/lib/game-detail-request'
-import { searchGames } from '#/lib/ggemu'
 import type { Locale, PublicGame } from '#/lib/ggemu'
-import type { GameCollectionPageConfig } from '#/components/game-collection-page'
-import { getSeoLinksFromCanonical, getSeoOrigin } from '#/lib/seo'
+import type { CollectionRouteConfig } from '#/lib/collections/types'
+import { getSeoLinksFromCanonical } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 import { getPlatformCollectionKey } from '#/lib/platform-routes'
+import {
+  getCollectionPageData,
+  type CollectionPageRequest,
+} from '#/lib/collections/server'
 
-export const PLATFORM_COLLECTION_PAGE_SIZE = 48
+export type { CollectionRouteConfig } from '#/lib/collections/types'
 
 export type PlatformCollectionLoaderData = {
   games: Array<PublicGame>
@@ -22,47 +25,23 @@ export type PlatformCollectionLoaderData = {
   }
 }
 
-export type CollectionRouteConfig = {
-  breadcrumbName: string
-  description: string
-  page: GameCollectionPageConfig
-  platform: string
-  routePath: string
-  schemaName: string
-  title: string
+/**
+ * The data of one collection page: the games, the pagination and the copy of
+ * the collection for the current locale.
+ */
+export type CollectionPageData = PlatformCollectionLoaderData & {
+  collection: CollectionRouteConfig
+  locale: Locale
 }
 
-export async function loadPlatformCollection(
-  collection: CollectionRouteConfig,
-  locale: Locale = 'en',
-  page = 1,
-): Promise<PlatformCollectionLoaderData> {
-  const [origin, result] = await Promise.all([
-    getSeoOrigin(),
-    searchGames({
-      data: {
-        limit: PLATFORM_COLLECTION_PAGE_SIZE,
-        locale,
-        page,
-        platform: collection.platform,
-        sort: 'popular',
-      },
-    }).catch(() => null),
-  ])
-
-  return result
-    ? { origin, ...result }
-    : {
-        games: [],
-        loadFailed: true,
-        origin,
-        pagination: {
-          limit: PLATFORM_COLLECTION_PAGE_SIZE,
-          page,
-          pages: 0,
-          total: 0,
-        },
-      }
+/**
+ * Asks the server for one collection page. The server owns the copy of every
+ * locale, so the browser bundle never carries it.
+ */
+export async function loadCollectionPage(
+  request: CollectionPageRequest,
+): Promise<CollectionPageData | undefined> {
+  return (await getCollectionPageData({ data: request })) ?? undefined
 }
 
 export function validatePlatformCollectionPage(data: PlatformCollectionLoaderData, page: number) {

@@ -1,4 +1,4 @@
-import { getI18n } from '#/lib/i18n'
+import { formatCopy, getI18n } from '#/lib/i18n'
 import { trackEvent } from '#/lib/analytics'
 import { Link } from '@tanstack/react-router'
 
@@ -35,7 +35,8 @@ export type GameCollectionPageConfig = {
   ctaLabel: string
   secondaryCta?: { href: string; label: string }
   libraryTitle: string
-  libraryDescription: (total: number) => string
+  /** A `{total}` placeholder that is filled in with the number of listed games. */
+  libraryDescription: string
   unavailableMessage: string
   featuredLabel: string
   coverAlt: string
@@ -177,7 +178,7 @@ export function GameCollectionPage({
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <h2 className="arcade-rule-title arcade-section-title text-3xl font-semibold text-white">{config.libraryTitle}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-white/60">
-            {config.libraryDescription(total)}
+            {formatCopy(config.libraryDescription, { total })}
             {pages > 1 ? locale === 'fr' ? ` Page ${page} sur ${pages}.` : locale === 'de' ? ` Seite ${page} von ${pages}.` : locale === 'zh-CN' ? ` 第 ${page} / ${pages} 页。` : locale === 'es' || locale === 'pt' ? ` Página ${page} de ${pages}.` : ` Page ${page} of ${pages}.` : ''}
           </p>
 
