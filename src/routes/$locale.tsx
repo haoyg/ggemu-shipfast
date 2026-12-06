@@ -1,4 +1,5 @@
 import { prioritizeClassicGames } from '#/lib/home-game-priority'
+import { toGameListPayloads } from '#/lib/game-list-payload'
 import { trackEvent } from '#/lib/analytics'
 import {
   Link,
@@ -312,11 +313,11 @@ export const Route = createFileRoute('/$locale')({
             latestGamesResult.games,
           )
         : [],
-      games,
+      games: toGameListPayloads(games),
       filterOptions,
       layoutSeed: getPokiDailyLayoutSeed(),
       latestBlogPosts,
-      latestGames: latestGamesResult.games,
+      latestGames: toGameListPayloads(latestGamesResult.games),
       seoOrigin,
     }
   },
@@ -788,7 +789,7 @@ function getDefaultHomePlatformSections(
       }).slice(0, 8)
 
       return {
-        games,
+        games: toGameListPayloads(games),
         hasHeroCard: false,
         isSingleRow: true,
         title: platform.title,

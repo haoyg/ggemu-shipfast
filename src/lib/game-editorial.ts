@@ -1991,6 +1991,12 @@ export function getEditorialGameRouteIds() {
   ]
 }
 
+// The reviewed date is the last known change of the reviewed content, so it can
+// be published as the last modification of the game page.
+export function getGameEditorialLastModified(routeId: string) {
+  return editorials[routeId.trim().toLowerCase()]?.reviewedAt
+}
+
 export function getGameEditorial(game: PublicGame, locale: Locale) {
   if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'double-dragon-ii-revenge-nes-1989') {
     return chineseDoubleDragonIiEditorial

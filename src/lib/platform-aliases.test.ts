@@ -1,6 +1,42 @@
 import { describe, expect, it } from 'vitest'
 
+import { getLocalGames } from './local-game-catalog'
 import { getCanonicalPlatformName } from './platform-aliases'
+
+// The platform names the upstream API accepts. A new local platform has to be
+// added here and to the alias table, otherwise its games stay invisible in the
+// platform filters.
+const upstreamPlatformNames = new Set([
+  'Arcade',
+  'Atari Jaguar',
+  'DOS',
+  'FLASH',
+  'Famicom',
+  'Famicom Disk System',
+  'Game Boy',
+  'Game Boy Advance',
+  'Game Boy Color',
+  'Game Gear',
+  'Genesis',
+  'HTML5',
+  'Java',
+  'Master System',
+  'Neo Geo Pocket Color',
+  'Nintendo 64',
+  'Nintendo DS',
+  'Nintendo Switch',
+  'PC Engine',
+  'PlayStation 1',
+  'PlayStation Portable',
+  'SYMBIAN',
+  'Sega 32X',
+  'Sega CD',
+  'Sega Saturn',
+  'Super Famicom',
+  'Virtual Boy',
+  'WonderSwan',
+  'WonderSwan Color',
+])
 
 describe('platform aliases', () => {
   it('maps local catalog names to the upstream platform names', () => {
@@ -48,5 +84,13 @@ describe('platform aliases', () => {
   it('returns an empty string for an empty platform', () => {
     expect(getCanonicalPlatformName('')).toBe('')
     expect(getCanonicalPlatformName('   ')).toBe('')
+  })
+
+  it('maps every local catalog platform to an upstream platform', () => {
+    for (const game of getLocalGames()) {
+      const platform = game.platform ?? ''
+
+      expect(upstreamPlatformNames.has(getCanonicalPlatformName(platform))).toBe(true)
+    }
   })
 })

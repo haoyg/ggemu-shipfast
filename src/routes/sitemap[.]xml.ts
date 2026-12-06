@@ -9,6 +9,7 @@ import {
   isSitemapGameRouteId,
 } from '#/lib/game-route-id'
 import { getIndexableGameLocales, getIndexableGameRouteIds } from '#/lib/game-index-policy'
+import { getGameEditorialLastModified } from '#/lib/game-editorial'
 
 const locales = ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const satisfies ReadonlyArray<Locale>
 const englishCollectionPaths = [
@@ -249,6 +250,7 @@ function buildSitemapEntries(
         loc: toAbsoluteLocalizedUrl(origin, locale, path),
         path,
         changefreq: 'weekly',
+        lastmod: getGameEditorialLastModified(routeId),
         priority: 0.8,
       })
     }
