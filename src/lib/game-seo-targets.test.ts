@@ -34,3 +34,13 @@ describe('GTA: Vice City page copy', () => {
     }
   })
 })
+
+describe('localized game page copy', () => {
+  it('uses the reviewed line of the locale as the meta description', () => {
+    const game = { url_slug: 'rhythm-heaven-nds-2008' }
+
+    expect(getGameMetaDescription(game, 'ja')).toContain('ブラウザ')
+    expect(getGameMetaDescription(game, 'de')).toContain('Browser')
+    expect(getGameMetaDescription(game, 'en')).not.toContain('Browser')
+  })
+})

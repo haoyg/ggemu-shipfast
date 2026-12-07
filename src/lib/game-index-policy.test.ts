@@ -41,13 +41,28 @@ describe('game index policy', () => {
 
   it('keeps generic and untranslated variants out of the index', () => {
     const genericGame = { url_slug: 'unreviewed-template-game' }
-    const englishEditorial = { url_slug: 'geometry-dash-advance-gba-2025' }
 
     expect(getIndexableGameLocales(genericGame)).toEqual([])
-    expect(isIndexableGameDetail(englishEditorial, 'it')).toBe(false)
     const crash = { url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' }
     expect(isIndexableGameDetail(crash, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(crash, 'zh-TW')).toBe(false)
+  })
+
+  it('indexes a game in every locale that has a reviewed description', () => {
+    const game = { url_slug: 'geometry-dash-advance-gba-2025' }
+
+    expect(isIndexableGameDetail(game, 'it')).toBe(true)
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
   })
 
   it('allows localized pages only when they have localized editorial or search content', () => {
@@ -57,12 +72,12 @@ describe('game index policy', () => {
     expect(isIndexableGameDetail(game, 'it')).toBe(false)
   })
 
-  it('indexes a reviewed Chinese alias without changing unsupported locales', () => {
+  it('indexes a reviewed Chinese alias together with the reviewed translations', () => {
     const game = { url_slug: 'contra-nes-1988', name: 'Contra' }
 
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(game, 'zh-TW')).toBe(true)
-    expect(isIndexableGameDetail(game, 'it')).toBe(false)
+    expect(isIndexableGameDetail(game, 'it')).toBe(true)
   })
 
   it.each([

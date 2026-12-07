@@ -54,6 +54,16 @@ describe('sitemap availability', () => {
     expect(xml).not.toMatch(/\/games\/[a-f0-9]{24}</)
   })
 
+  it('submits the reviewed game pages in every language that has copy', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    for (const locale of ['ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/games/contra-nes-1988</loc>`)
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/games/rhythm-heaven-nds-2008</loc>`)
+    }
+  })
+
   it('submits original editorial blogs only in English', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

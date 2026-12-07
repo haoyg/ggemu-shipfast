@@ -1,5 +1,6 @@
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getClassicGameDescription } from '#/lib/classic-game-descriptions'
+import { getLocaleGameDescription, getLocaleGameDescriptionRouteIds } from '#/lib/game-locale-descriptions'
 import { getReviewedChineseGameName } from '#/lib/game-name-aliases'
 import { getCanonicalGameRouteId } from '#/lib/game-route-id'
 
@@ -787,7 +788,8 @@ export function getGameMetaDescription(game: PublicGame, locale: Locale) {
   const routeId = getCanonicalGameRouteId(game).toLowerCase()
   const description =
     reviewedGameMetaDescriptions[locale]?.[routeId] ??
-    getClassicGameDescription(routeId, locale)
+    getClassicGameDescription(routeId, locale) ??
+    getLocaleGameDescription(routeId, locale)
   if (description && routeId === murdokuTargetSlug && game.play_device === 1) {
     return `${description}仅限电脑；手机请前往官方页。`
   }
@@ -824,7 +826,10 @@ export function getGameMetaTitle(game: PublicGame, locale: Locale) {
 }
 
 export function getBingReviewedGameRouteIds() {
-  return Object.values(reviewedGameMetaDescriptions).flatMap((descriptions) => Object.keys(descriptions))
+  return Array.from(new Set([
+    ...Object.values(reviewedGameMetaDescriptions).flatMap((descriptions) => Object.keys(descriptions)),
+    ...getLocaleGameDescriptionRouteIds(),
+  ]))
 }
 
 export function getGameSearchSeo(game: PublicGame, locale: Locale) {
