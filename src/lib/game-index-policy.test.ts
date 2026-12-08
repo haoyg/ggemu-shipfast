@@ -98,11 +98,12 @@ describe('game index policy', () => {
     'the-legend-of-the-condor-heroes-ps1-2000',
     'warriors-of-fate-ii-arcade-1992',
     'warriors-of-fate-ii-sanjiansheng-arcade-1993',
-  ])('indexes the reviewed Chinese Bing page %s without opening other locales', (url_slug) => {
+  ])('indexes the reviewed Chinese and English pages %s without opening the other locales', (url_slug) => {
     const game = { url_slug }
 
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
-    expect(isIndexableGameDetail(game, 'en')).toBe(false)
+    expect(isIndexableGameDetail(game, 'en')).toBe(true)
+    expect(isIndexableGameDetail(game, 'it')).toBe(false)
   })
 
   it('indexes the reviewed Japanese Mother 2 Deluxe page only in Japanese', () => {
@@ -110,6 +111,40 @@ describe('game index policy', () => {
 
     expect(isIndexableGameDetail(game, 'ja')).toBe(true)
     expect(isIndexableGameDetail(game, 'en')).toBe(false)
+  })
+
+  it('indexes Onet Master in every locale that has a reviewed line', () => {
+    const game = { url_slug: 'onet-master-html5' }
+
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'zh-TW',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
+  })
+
+  it('indexes Taiko Web in every locale that has a reviewed line', () => {
+    const game = { url_slug: 'taiko-no-tatsujin-taiko-web-html5-2011' }
+
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'zh-TW',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
   })
 
   it('keeps the GTA page indexable in every locale that has reviewed copy', () => {

@@ -96,10 +96,24 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   'jin-yong-qun-xia-zhuan-dos-1996': {
     name: { en: 'Heroes of Jin Yong' },
   },
+  'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001': {
+    name: {
+      en: 'Sword and Fairy: The Shadow of the Moon',
+      ja: '剣侠情縁 外伝 - 月影伝説',
+      ko: '검협연 외전 - 월영전설',
+    },
+  },
   'magic-tower-flash-2000': {
     name: { en: 'Magic Tower 1.1', ja: 'マジックタワー' },
     developer: 'Fat Mouse Studio',
     releasedYear: '2004',
+  },
+  'mahjong-chao-ji-man-guan-2-arcade-2002': {
+    name: {
+      en: 'Mahjong Chaoji Manguan 2',
+      ja: 'スーパー大満貫 2',
+      ko: '슈퍼 대만관 2',
+    },
   },
   'mahjong-academy-arcade-1989': {
     name: { en: 'Mahjong Academy', ja: '麻雀学院', ko: '마작 학원' },
@@ -203,6 +217,13 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
     name: { en: 'The Killing Blade' },
     developer: 'International Games System',
     releasedYear: '1998',
+  },
+  'the-legend-of-the-condor-heroes-ps1-2000': {
+    name: {
+      en: 'The Legend of the Condor Heroes',
+      ja: '射雕英雄伝',
+      ko: '사조영웅전',
+    },
   },
   'the-legend-of-sword-and-saber-arcade-2003': {
     name: { en: 'The Gladiator', ja: '神剣伏魔録' },

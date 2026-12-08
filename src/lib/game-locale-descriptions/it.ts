@@ -77,6 +77,8 @@ export const it: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" si gioca nel browser. Action game di CyberConnect2 del 2011: combatti contro gruppi di nemici, usa il chakra e completa le missioni della storia.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" si gioca nel browser. Gioco di scherzi del 2003: osserva il giro del vicino, tendi le trappole al momento giusto e lascia la stanza prima che si volti.',
+  'onet-master-html5':
+    'HTML5 "Onet Master" si gioca nel browser. È un rompicapo di coppie: scegli due immagini uguali e collegale con un percorso libero tra gli spazi vuoti che gira al massimo due volte. Inizia dalle coppie ai bordi.',
   'paperboy-n64-1999':
     'N64 "Paperboy" si gioca nel browser. Percorri il giro dei giornali, lancia i giornali nelle cassette postali giuste e schiva auto, cani e altri ostacoli della strada prima che scada il tempo.',
   'pipi-and-bibis-other-1991':
@@ -133,6 +135,8 @@ export const it: Record<string, string> = {
     'NES "Super Mario Bros." si gioca nel browser. Corri e salta, schiaccia i Goomba, raccogli monete e funghi e raggiungi l\'asta con la bandierola alla fine di ognuno degli otto mondi.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
     'SNES "Super Mario Bros.: The Lost Levels Enhanced" si gioca nel browser. Il sequel difficile di Nintendo, qui in edizione SNES del 1993: tocca corto sulle piattaforme strette e cerca i blocchi nascosti.',
+  'taiko-no-tatsujin-taiko-web-html5-2011':
+    'HTML5 "Taiko Web" si gioca nel browser. Scegli il brano e la difficoltà, poi colpisci le note rosse al centro con F/J e quelle blu sul bordo con D/K quando arrivano sulla linea di giudizio. Se non senti l’audio, controlla le impostazioni.',
   'taiwan-mahjong-16-tile-html5':
     'HTML5 "Taiwanese Mahjong — 16 Tiles" si gioca nel browser. Variante del mahjong cinese con sole 16 tessere per mano: completa cinque gruppi e una coppia sulle 17 tessere e controlla il punteggio in tai.',
   'tekken-ps1-1995':

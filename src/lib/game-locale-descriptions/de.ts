@@ -77,6 +77,8 @@ export const de: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" lässt sich im Browser spielen. Ein Aktionsspiel von CyberConnect2 aus dem Jahr 2011: Kämpfe als Naruto gegen ganze Gruppen von Feinden, übe Chakra, Deckung und Austausch und erledige die Story-Missionen.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" lässt sich im Browser spielen. Ein Komödie-Puzzlespiel von 2003: Stelle dem Nachbarn üble Streiche, beobachte seinen Rundgang und setze Haushaltsgegenstände an der richtigen Stelle ein, ohne selbst erwischt zu werden.',
+  'onet-master-html5':
+    'HTML5 "Onet Master" lässt sich im Browser spielen. Ein Zuordnungsrätsel: Wähle zwei gleiche Bilder und verbinde sie mit einem freien Weg durch die leeren Felder, der höchstens zweimal abbiegt. Räume zuerst die Paare am Rand ab.',
   'paperboy-n64-1999':
     'N64 "Paperboy" lässt sich im Browser spielen. Fahre die Zeitungstour, wirf die Zeitungen in die richtigen Briefkästen und weiche Autos, Hunden und anderen Hindernissen aus, bevor die Zeit abläuft.',
   'pipi-and-bibis-other-1991':
@@ -133,6 +135,8 @@ export const de: Record<string, string> = {
     'NES "Super Mario Bros." lässt sich im Browser spielen. Laufe und springe, stampfe auf Goombas, sammle Münzen und Pilze und erreiche am Ende jedes der acht Welten die Flagge.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
     'SNES "Super Mario Bros.: The Lost Levels Enhanced" lässt sich im Browser spielen. Der schwierige Nachfolger von Nintendo, hier als erweiterte SNES-Fassung von 1993: Tippe auf schmalen Podesten kurz, suche versteckte Blöcke und prüfe unbekannte Pilze, bevor du sie einsammelst.',
+  'taiko-no-tatsujin-taiko-web-html5-2011':
+    'HTML5 "Taiko Web" lässt sich im Browser spielen. Wähle Song und Schwierigkeit und schlage dann die roten Mittennoten mit F/J und die blauen Randnoten mit D/K, sobald sie die Trefferlinie erreichen. Wenn kein Ton kommt, prüfe die Audioeinstellungen.',
   'taiwan-mahjong-16-tile-html5':
     'HTML5 "Taiwanese Mahjong — 16 Tiles" lässt sich im Browser spielen. Eine chinesische Mahjongvariante mit nur 16 Steinen pro Hand: Baue fünf Gruppen und ein Paar, beachte die 17 Steine beim Gewinn und prüfe die Tai-Wertung des Spiels.',
   'tekken-ps1-1995':

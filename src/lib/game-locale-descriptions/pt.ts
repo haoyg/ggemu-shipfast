@@ -77,6 +77,8 @@ export const pt: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" pode ser jogado no navegador. É um jogo de ação da CyberConnect2 com batalhas grandes contra grupos de inimigos e chefes de fase; use guarda e substituição em vez de ficar no meio da multidão, e aprenda o alcance de cada técnica.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" pode ser jogado no navegador. É um quebra-cabeça de travessuras de 2003: monte pegadinhas na casa do vizinho sem ser visto; observe a rotina dele por um ciclo inteiro, prepare a fofoca com antecedência e fuja para outro quarto se ele aparecer.',
+  'onet-master-html5':
+    'HTML5 "Onet Master" pode ser jogado no navegador. É um quebra-cabeça de combinar peças iguais: escolha duas imagens e una passagem livre pelo espaço vazio que vire no máximo duas vezes. Comece pelos pares que estão nas bordas.',
   'paperboy-n64-1999':
     'N64 "Paperboy" pode ser jogado no navegador. Faça a rota do jornal, jogue os exemplares nos buzones certos e desvie de carros, cães e outros obstáculos de rua antes que o tempo acabe.',
   'pipi-and-bibis-other-1991':
@@ -133,6 +135,8 @@ export const pt: Record<string, string> = {
     'NES "Super Mario Bros." pode ser jogado no navegador. Corra, pule, pise nos Goombas, junte moedas e cogumelos e chegue no mastro da bandeira no fim de cada um dos oito mundos.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
     'SNES "Super Mario Bros.: The Lost Levels" pode ser jogado no navegador. É a continuação difícil do jogo original, catalogada aqui como edição SNES; pule com toques curtos perto de plataformas estreitas, procure blocos escondidos e desconfie do cogumelo venenoso, que machuca.',
+  'taiko-no-tatsujin-taiko-web-html5-2011':
+    'HTML5 "Taiko Web" pode ser jogado no navegador. Escolha a música e a dificuldade e acerte as notas vermelhas do centro com F/J e as azuis da borda com D/K quando chegarem à linha de acerto. Se o som falhar, revise as configurações de áudio.',
   'taiwan-mahjong-16-tile-html5':
     'HTML5 "Taiwanese Mahjong — 16 Tiles" pode ser jogado no navegador. É uma variante de mahjong taiwanesa com mão de 16 peças: complete cinco grupos e um par, chegando a 17 peças; a pontuação é medida em tai, então confira o valor mínimo exigido antes de declarar a vitória.',
   'tekken-ps1-1995':

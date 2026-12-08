@@ -41,7 +41,9 @@ describe('sitemap availability', () => {
     expect(xml).toContain('<loc>https://pokopie.com/zh-CN/games/the-legend-of-the-condor-heroes-ps1-2000</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/zh-CN/games/warriors-of-fate-ii-arcade-1992</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/zh-CN/games/warriors-of-fate-ii-sanjiansheng-arcade-1993</loc>')
-    expect(xml).not.toContain('/en/games/roadster-rush-html5-2020')
+    expect(xml).toContain('<loc>https://pokopie.com/en/games/roadster-rush-html5-2020</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/ja/games/onet-master-html5</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/fr/games/taiko-no-tatsujin-taiko-web-html5-2011</loc>')
     for (const game of getLocalGames()) {
       for (const locale of ['en', 'zh-CN']) {
         expect(xml.includes(`<loc>https://pokopie.com/${locale}/games/${game.url_slug}</loc>`), game.url_slug).toBe(true)

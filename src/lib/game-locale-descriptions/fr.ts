@@ -133,6 +133,8 @@ export const fr: Record<string, string> = {
     'NES "Super Mario Bros." se joue dans le navigateur. Courez et sautez, écrasez les Goombas, ramassez des pièces et des champignons, puis atteignez le mât de drapeau à la fin de chacun des huit mondes.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
     'SNES "Super Mario Bros.: The Lost Levels Enhanced" se joue dans le navigateur. Cette suite difficile de Nintendo est ici présentée comme une édition SNES de 1993 ; tapez court sur les plateformes étroites, repérez les blocs cachés et regardez les champignons inconnus.',
+  'taiko-no-tatsujin-taiko-web-html5-2011':
+    'HTML5 "Taiko Web" se joue dans le navigateur. Choisissez la chanson et la difficulté, puis frappez les notes rouges du centre avec F/J et les notes bleues du bord avec D/K quand elles atteignent la ligne de jugement. Si le son ne part pas, vérifiez les réglages audio.',
   'taiwan-mahjong-16-tile-html5':
     'HTML5 "Taiwanese Mahjong — 16 Tiles" se joue dans le navigateur. Cette variante du mahjong chinois se joue avec des mains de 16 tuiles ; construisez cinq groupes et une paire, tenez compte des 17 tuiles de la structure gagnante et vérifiez le barème de tai du jeu.',
   'tekken-ps1-1995':

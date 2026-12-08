@@ -77,6 +77,8 @@ export const es: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" se puede jugar en el navegador. Este juego de acción de 2011 pone a Naruto frente a grupos de enemigos. Encadena combos, completa las misiones de la historia y vigila los puntos débiles.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" se puede jugar en el navegador. Este juego de bromas de 2003 pide observar las costumbres del vecino. Tiende las trampas en el momento justo y sal de la habitación antes de que se gire.',
+  'onet-master-html5':
+    'HTML5 "Onet Master" se puede jugar en el navegador. Es un rompecabezas de parejas: selecciona dos imágenes iguales y conéctalas con un camino libre por los espacios vacíos que gire como máximo dos veces. Empieza por los pares de los bordes.',
   'paperboy-n64-1999':
     'N64 "Paperboy" se puede jugar en el navegador. Recorre la ruta del periódico, lanza los ejemplares a los buzones correctos y esquiva coches, perros y otros obstáculos de la calle antes de que se acabe el tiempo.',
   'pipi-and-bibis-other-1991':
@@ -133,6 +135,8 @@ export const es: Record<string, string> = {
     'NES "Super Mario Bros." se puede jugar en el navegador. Corre, salta, pisa a los Goombas, recoge monedas y setas y llega al mástil de la bandera al final de cada uno de los ocho mundos.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
     'SNES "Super Mario Bros.: The Lost Levels Enhanced" se puede jugar en el navegador. Esta versión SNES de 1993 del spin-off difícil de Super Mario Bros. se juega con el teclado. Toca corto en las plataformas estrechas y vigila los bloques ocultos.',
+  'taiko-no-tatsujin-taiko-web-html5-2011':
+    'HTML5 "Taiko Web" se puede jugar en el navegador. Elige la canción y la dificultad, y golpea las notas rojas del centro con F/J y las azules del borde con D/K cuando llegan a la línea de acierto. Si no suena, revisa los ajustes de audio.',
   'taiwan-mahjong-16-tile-html5':
     'HTML5 "Taiwanese Mahjong — 16 Tiles" se puede jugar en el navegador. Esta variante del mahjong chino de Taiwan usa manos de 16 fichas. Construye cinco grupos y una pareja sobre 17 fichas y comprueba el baremo de tai que muestra el juego.',
   'tekken-ps1-1995':

@@ -92,6 +92,38 @@ const localizedGameRouteIds = [
 ]
 
 
+// The two titles that only had copy in some of the translated locales.
+const extraGameRouteIds = {
+  ja: ['onet-master-html5'],
+  ko: ['onet-master-html5', 'taiko-no-tatsujin-taiko-web-html5-2011'],
+  es: ['onet-master-html5', 'taiko-no-tatsujin-taiko-web-html5-2011'],
+  pt: ['onet-master-html5', 'taiko-no-tatsujin-taiko-web-html5-2011'],
+  fr: ['taiko-no-tatsujin-taiko-web-html5-2011'],
+  de: ['onet-master-html5', 'taiko-no-tatsujin-taiko-web-html5-2011'],
+  it: ['onet-master-html5', 'taiko-no-tatsujin-taiko-web-html5-2011'],
+} satisfies Record<(typeof translatedGameLocales)[number], string[]>
+
+const englishGameRouteIds = [
+  'contra-gender-swap-nes-1988',
+  'hikaru-no-go-gba-2002',
+  'international-superstar-soccer-pro-ps1-1997',
+  'jackal-nes-1988',
+  'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001',
+  'king-of-gladiator-arcade-2002',
+  'life-force-nes-1988',
+  'mahjong-chao-ji-man-guan-2-arcade-2002',
+  'new-super-mario-bros-nds-2006',
+  'parasite-eve-ps1-1998',
+  'rainbow-six-rogue-spear-gba-2002',
+  'richman-4-java-2005',
+  'roadster-rush-html5-2020',
+  'saiyuuki-world-nes-1991',
+  'spin-master-arcade-1993',
+  'the-legend-of-the-condor-heroes-ps1-2000',
+  'warriors-of-fate-ii-arcade-1992',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993',
+]
+
 const chineseGameRouteIds = {
   'zh-CN': [
   '1942-cn-nes-1985',
@@ -222,22 +254,51 @@ const chineseGameRouteIds = {
   ],
 } satisfies Record<'zh-CN' | 'zh-TW', string[]>
 
-describe('localized game descriptions', () => {
-  it('covers the same games in every translated locale', () => {
-    for (const locale of translatedGameLocales) {
-      const routeIds = localizedGameRouteIds.filter((routeId) => getLocaleGameDescription(routeId, locale))
+const routeIdsFor = (locale: (typeof translatedGameLocales)[number]) => [
+  ...localizedGameRouteIds,
+  ...extraGameRouteIds[locale],
+]
 
-      expect(routeIds, locale).toEqual(localizedGameRouteIds)
+describe('localized game descriptions', () => {
+  it('covers the reviewed games in every translated locale', () => {
+    for (const locale of translatedGameLocales) {
+      const expected = [...localizedGameRouteIds, ...extraGameRouteIds[locale]].sort()
+
+      expect(getLocaleGameDescriptionRouteIds(locale), locale).toEqual(expected)
+      expect(expected.filter((routeId) => getLocaleGameDescription(routeId, locale)), locale).toEqual(expected)
     }
   })
 
   it('knows only the reviewed games', () => {
     const reviewedRouteIds = Array.from(new Set([
       ...localizedGameRouteIds,
+      ...englishGameRouteIds,
       ...Object.values(chineseGameRouteIds).flat(),
     ])).sort()
 
     expect(getLocaleGameDescriptionRouteIds().sort()).toEqual(reviewedRouteIds)
+  })
+
+  it('covers the reviewed games in English', () => {
+    const routeIds = englishGameRouteIds.filter((routeId) => getLocaleGameDescription(routeId, 'en'))
+
+    expect(routeIds).toEqual(englishGameRouteIds)
+  })
+
+  it('keeps the English copy in English', () => {
+    const wrong: string[] = []
+
+    for (const routeId of englishGameRouteIds) {
+      const description = getLocaleGameDescription(routeId, 'en') ?? ''
+
+      if (/[　-鿿]/.test(description)) wrong.push(routeId)
+      if (/[가-힯]/.test(description)) wrong.push(routeId)
+      if (/[぀-ゟ゠-ヿ]/.test(description)) wrong.push(routeId)
+      if (description.trim().length < 40) wrong.push(routeId)
+      if (!/browser/i.test(description)) wrong.push(routeId)
+    }
+
+    expect(wrong).toEqual([])
   })
 
   it('covers the reviewed games in every Chinese locale', () => {
@@ -286,8 +347,8 @@ describe('localized game descriptions', () => {
   it('keeps the copy in the script of its locale', () => {
     const wrong: string[] = []
 
-    for (const routeId of localizedGameRouteIds) {
-      for (const locale of translatedGameLocales) {
+    for (const locale of translatedGameLocales) {
+      for (const routeId of routeIdsFor(locale)) {
         const description = getLocaleGameDescription(routeId, locale) ?? ''
         const hasHangul = /[가-힯]/.test(description)
         const hasKana = /[぀-ゟ゠-ヿ]/.test(description)
@@ -305,8 +366,8 @@ describe('localized game descriptions', () => {
   it('says the game runs in the browser', () => {
     const missing: string[] = []
 
-    for (const routeId of localizedGameRouteIds) {
-      for (const locale of translatedGameLocales) {
+    for (const locale of translatedGameLocales) {
+      for (const routeId of routeIdsFor(locale)) {
         const description = getLocaleGameDescription(routeId, locale) ?? ''
 
         if (!/browser|Browser|ブラウザー|ブラウザ|브라우저|navegador|navigateur/i.test(description)) {
@@ -321,8 +382,8 @@ describe('localized game descriptions', () => {
   it('keeps every description long enough to read as a page intro', () => {
     const tooShort: string[] = []
 
-    for (const routeId of localizedGameRouteIds) {
-      for (const locale of translatedGameLocales) {
+    for (const locale of translatedGameLocales) {
+      for (const routeId of routeIdsFor(locale)) {
         const description = getLocaleGameDescription(routeId, locale) ?? ''
 
         if (description.trim().length < 40) tooShort.push(`${locale}:${routeId}`)
