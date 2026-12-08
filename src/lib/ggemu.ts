@@ -1004,13 +1004,13 @@ export const getBlogPostDetailPageData = createServerFn({ method: 'GET' })
     locale: normalizeLocale(payload.locale),
   }))
   .handler(async ({ data }) => {
-    const { getEditorialBlogPost } = await import('./editorial-blog-posts')
-    const editorialPost = getEditorialBlogPost(data.id)
+    const { getEditorialBlogPost } = await import('./editorial-blog/posts')
+    const editorialPost = getEditorialBlogPost(data.id, data.locale)
     if (editorialPost) {
       const origin = getCanonicalOrigin(getRequestUrl({ xForwardedHost: false }))
       return {
         blogPost: editorialPost,
-        canonicalUrl: getAbsoluteBlogPostUrl(origin, 'en', editorialPost, data.id),
+        canonicalUrl: getAbsoluteBlogPostUrl(origin, data.locale, editorialPost, data.id),
       } satisfies BlogPostDetailPageData
     }
     const result = await fetchJson<BlogPostDetailResponse>(

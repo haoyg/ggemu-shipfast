@@ -1,7 +1,10 @@
-import { editorialBlogPosts } from './editorial-blog-index'
+import type { EditorialPostCopy, EditorialUiCopy } from '../types'
 
-const contentBySlug: Record<string, string> = {
-  'how-to-play-roms-in-browser': `A browser-based retro game player can run a compatible game without asking you to install a separate desktop emulator. The web page supplies the player interface, while the loaded game still follows the controls, save system and limitations of its original platform. Before starting, check the exact game version, input mapping and save options instead of assuming every page behaves the same way.
+export const enEditorialPosts: Record<string, EditorialPostCopy> = {
+  'how-to-play-roms-in-browser': {
+    title: 'How to Play ROMs in a Browser: Controls, Saves and Compatibility',
+    excerpt: 'Learn how browser-based retro game players work, how to check controls and saves, and what to verify on your device before starting a long play session.',
+    content: `A browser-based retro game player can run a compatible game without asking you to install a separate desktop emulator. The web page supplies the player interface, while the loaded game still follows the controls, save system and limitations of its original platform. Before starting, check the exact game version, input mapping and save options instead of assuming every page behaves the same way.
 
 This guide explains the process without offering ROM downloads. Only use game files and services you are legally allowed to use. POKOPIE game pages provide the available browser entry and version notes; they do not make every original accessory, network service or console feature work in a modern browser.
 
@@ -93,7 +96,11 @@ https://developer.chrome.com/blog/autoplay
 EmulatorJS documents control mapping for players that use EmulatorJS:
 
 https://emulatorjs.org/docs4devs/control-mapping/`,
-  'murdoku-beginner-solving-guide': `Murdoku asks you to reconstruct a crime scene, not fill a grid with numbers. Place every person according to the clues, keeping each person in a different row and column. Once the arrangement works, identify the person alone with the victim in the same area. Start with a definite placement and use it to eliminate possibilities elsewhere.
+  },
+  'murdoku-beginner-solving-guide': {
+    title: 'How to Solve Murdoku: A Beginner’s Deduction Guide',
+    excerpt: 'Learn Murdoku with an original worked example: record candidates, eliminate rows and columns, interpret beside clues and identify who was alone with the victim.',
+    content: `Murdoku asks you to reconstruct a crime scene, not fill a grid with numbers. Place every person according to the clues, keeping each person in a different row and column. Once the arrangement works, identify the person alone with the victim in the same area. Start with a definite placement and use it to eliminate possibilities elsewhere.
 
 This guide uses an invented example rather than an answer to an official case. For the original rules, see Manuel Garand’s printable Courtroom puzzle. The definitions below follow that case; always read the legend for the puzzle you actually open.
 
@@ -148,7 +155,11 @@ https://murdoku.com/pdf/the-courtroom-bw.pdf
 Murdoku by Manuel Garand, including free online and printable cases:
 
 https://murdoku.com/?lang=en`,
-  'browser-game-black-screen-no-sound-controls-fix': `When a browser game stops responding, first identify what is failing: the page, the player, the game’s loading process, audio, or input. Start with reversible checks. Refreshing or deleting site data too early can discard progress and make the problem harder to diagnose.
+  },
+  'browser-game-black-screen-no-sound-controls-fix': {
+    title: 'Browser Game Not Working? Fix Black Screens, Sound and Controls',
+    excerpt: 'Troubleshoot browser games step by step: distinguish loading from a frozen screen, restore audio, focus keyboard input and protect saves before resetting.',
+    content: `When a browser game stops responding, first identify what is failing: the page, the player, the game’s loading process, audio, or input. Start with reversible checks. Refreshing or deleting site data too early can discard progress and make the problem harder to diagnose.
 
 This is a troubleshooting sequence, not a claim that every browser or game has been tested. POKOPIE’s earlier Pokémon Emerald browser checks reached the introduction with desktop keyboard and mobile touch input; that limited result does not establish support for every title, controller or multiplayer mode.
 
@@ -209,7 +220,11 @@ https://developer.chrome.com/blog/autoplay
 EmulatorJS control mapping documentation, relevant to players that actually use that emulator:
 
 https://emulatorjs.org/docs4devs/control-mapping/`,
-  'two-player-browser-retro-games-guide': `For two people sharing a computer, start by checking that the original game offers a simultaneous two-player mode and that the loaded browser player exposes two sets of inputs. A catalog label saying two players is not proof of online multiplayer, and a gamepad being connected is not proof that Player 2 has joined.
+  },
+  'two-player-browser-retro-games-guide': {
+    title: 'Two-Player Retro Games in a Browser: Local Co-op Setup Guide',
+    excerpt: 'Choose a two-player retro game, check both control mappings and distinguish same-device co-op from online play before starting a browser gaming session.',
+    content: `For two people sharing a computer, start by checking that the original game offers a simultaneous two-player mode and that the loaded browser player exposes two sets of inputs. A catalog label saying two players is not proof of online multiplayer, and a gamepad being connected is not proof that Player 2 has joined.
 
 This guide separates original-game features from browser-player checks. It does not present a complete co-op playthrough or promise remote multiplayer. Use the short input test below before committing to a long session.
 
@@ -276,7 +291,11 @@ https://pokopie.com/en/guides/retro-game-controller-guide
 If sound or controls fail before the second player joins:
 
 https://pokopie.com/en/blog/browser-game-black-screen-no-sound-controls-fix`,
-  'best-contra-games-to-play-online': `The best Contra game to start with depends on the kind of session you want. NES Contra is the clearest introduction to the series. Super Contra keeps the eight-bit format but changes the stages and challenge. Contra III: The Alien Wars is the faster 16-bit choice, while Contra: Hard Corps offers branching routes and a different Sega Genesis feel.
+  },
+  'best-contra-games-to-play-online': {
+    title: 'Best Contra Games to Play Online: NES, SNES & Genesis',
+    excerpt: 'Compare Contra on NES, Super Contra, Contra III and Contra: Hard Corps, then choose the right browser game by difficulty, platform and play style.',
+    content: `The best Contra game to start with depends on the kind of session you want. NES Contra is the clearest introduction to the series. Super Contra keeps the eight-bit format but changes the stages and challenge. Contra III: The Alien Wars is the faster 16-bit choice, while Contra: Hard Corps offers branching routes and a different Sega Genesis feel.
 
 This comparison covers the versions currently linked from POKOPIE. Browser availability, control mappings and two-player support can change with the loaded player, so open each game page and test its current controls before beginning a serious run.
 
@@ -341,7 +360,11 @@ https://pokopie.com/en/blog/two-player-browser-retro-games-guide
 Review keyboard, controller and save basics before a longer session:
 
 https://pokopie.com/en/blog/how-to-play-roms-in-browser`,
-  'geometry-dash-advance-controls-levels-practice-guide': `Geometry Dash Advance is a community-made Game Boy Advance demake by AleFunky. In a browser, the most important first step is not memorizing a universal key: it is opening the current player controls and identifying which keyboard or controller input maps to the GBA action button, Start and Select.
+  },
+  'geometry-dash-advance-controls-levels-practice-guide': {
+    title: 'Geometry Dash Advance Controls, Levels and Practice Mode Guide',
+    excerpt: 'Learn how to check the GBA controls, enter practice mode, understand version-dependent levels and troubleshoot Geometry Dash Advance in a browser.',
+    content: `Geometry Dash Advance is a community-made Game Boy Advance demake by AleFunky. In a browser, the most important first step is not memorizing a universal key: it is opening the current player controls and identifying which keyboard or controller input maps to the GBA action button, Start and Select.
 
 The project has stable and nightly releases, while an embedded browser player may load a different build. Level availability, custom content, endless mode and visual effects must therefore be checked in the version you actually open.
 
@@ -408,9 +431,13 @@ https://pokopie.com/en/guides/how-browser-game-saves-work
 7. Protect browser-stored progress before resetting site data.
 
 Geometry Dash Advance is an independent fan project, not an official RobTop Games release. Use the developer repository for project-specific claims and the loaded game menus for the features available in the browser build.`,
+  },
 }
 
-export function getEditorialBlogPost(id: string) {
-  const post = editorialBlogPosts.find(post => post.slug === id)
-  return post ? { ...post, content: contentBySlug[id] } : undefined
+export const enEditorialUi: EditorialUiCopy = {
+  promoEyebrow: 'Start here',
+  promoTitle: 'How to play ROMs in a browser',
+  promoDescription:
+    'Check game versions, controls, saves, browser storage and compatibility before beginning a long retro game session.',
+  promoCta: 'Read the browser ROM guide',
 }

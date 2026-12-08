@@ -1,5 +1,4 @@
 import { getCanonicalOrigin } from '#/lib/canonical-host'
-import { isEditorialBlogPost } from '#/lib/editorial-blog-index'
 import { gtaHubLocales, gtaHubPath } from '#/lib/gta/routes'
 import { createServerFn } from '@tanstack/react-start'
 import { getRequestUrl } from '@tanstack/react-start/server'
@@ -11,7 +10,6 @@ export const seoLocales = ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr',
 export const defaultSeoLocale = 'en' satisfies Locale
 
 export function getAvailableSeoLocales(path: string, locales: ReadonlyArray<Locale> = seoLocales) {
-  if (path.startsWith('/blog/') && isEditorialBlogPost(path.slice('/blog/'.length))) return ['en'] satisfies Locale[]
   // The GTA collection is published in every language, and the list keeps the
   // English page first so the cluster reads from the default language.
   if (path === gtaHubPath) return [...gtaHubLocales]

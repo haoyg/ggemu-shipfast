@@ -70,13 +70,26 @@ describe('sitemap availability', () => {
     }
   })
 
-  it('submits original editorial blogs only in English', async () => {
+  it('submits the original editorial blogs in every language', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()
 
-    expect(xml).toContain('/en/blog/how-to-play-roms-in-browser')
-    expect(xml).toContain('/en/blog/murdoku-beginner-solving-guide')
-    expect(xml).not.toContain('/zh-CN/blog/how-to-play-roms-in-browser')
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/blog/how-to-play-roms-in-browser</loc>`)
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/blog/murdoku-beginner-solving-guide</loc>`)
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/blog/geometry-dash-advance-controls-levels-practice-guide</loc>`)
+    }
+  })
+
+  it('links the editorial blogs of every language to each other', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/blog/how-to-play-roms-in-browser</loc>'))
+
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(entry, locale).toContain(`<xhtml:link rel="alternate" hreflang="${locale}" href="https://pokopie.com/${locale}/blog/how-to-play-roms-in-browser" />`)
+    }
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com/en/blog/how-to-play-roms-in-browser" />')
   })
 
   it('keeps curated collection and guide routes', async () => {

@@ -1,4 +1,5 @@
-import { prependEditorialBlogPosts } from '#/lib/editorial-blog-index'
+import { prependEditorialBlogPosts } from '#/lib/editorial-blog/meta'
+import { getEditorialBlogPostSummaries } from '#/lib/editorial-blog/server'
 import {
   Link,
   Outlet,
@@ -29,7 +30,7 @@ const BLOG_PAGE_SIZE = 12
 export const Route = createFileRoute('/$locale/blog')({
   loader: async ({ params }) => {
     const locale = normalizeLocale(params.locale)
-    const [seoOrigin, result] = await Promise.all([
+    const [seoOrigin, result, editorial] = await Promise.all([
       getSeoOrigin(),
       searchBlogPosts({
         data: {
@@ -37,14 +38,27 @@ export const Route = createFileRoute('/$locale/blog')({
           page: 1,
         },
       }).catch(() => emptyBlogPostSearchResult()),
+      getEditorialBlogPostSummaries({ data: { locale } }),
     ])
 
+    const withEditorial = {
+      ...result,
+      blogPosts: prependEditorialBlogPosts(result.blogPosts, editorial.posts),
+    }
+
     const localizedResult = locale === 'en'
-      ? filterEnglishBlogPosts({ ...result, blogPosts: prependEditorialBlogPosts(result.blogPosts) })
-      : result
+      ? filterEnglishBlogPosts(withEditorial)
+      : {
+          ...withEditorial,
+          pagination: {
+            ...withEditorial.pagination,
+            total: withEditorial.pagination.total + editorial.posts.length,
+          },
+        }
 
     return {
       ...localizedResult,
+      editorialUi: editorial.ui,
       seoOrigin,
     }
   },
@@ -117,7 +131,7 @@ export const Route = createFileRoute('/$locale/blog')({
 })
 
 function BlogListPage() {
-  const { blogPosts, pagination } = Route.useLoaderData()
+  const { blogPosts, editorialUi, pagination } = Route.useLoaderData()
   const { locale } = Route.useParams()
   const pathname = useRouterState({ select: (state) => state.location.pathname })
   const lang = normalizeLocale(locale)
@@ -145,14 +159,14 @@ function BlogListPage() {
 
       <section className="bg-neutral text-neutral-content">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-          {lang === 'en' ? (
+          {editorialUi ? (
             <aside className="mb-8 rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-cyan-300/15 to-blue-500/10 p-6 sm:flex sm:items-center sm:justify-between sm:gap-6">
               <div>
-                <p className="text-xs font-black uppercase tracking-[0.18em] text-cyan-300">Start here</p>
-                <h2 className="mt-2 text-2xl font-black text-white">How to play ROMs in a browser</h2>
-                <p className="mt-2 max-w-3xl leading-7 text-white/70">Check game versions, controls, saves, browser storage and compatibility before beginning a long retro game session.</p>
+                <p className="text-xs font-black uppercase tracking-[0.18em] text-cyan-300">{editorialUi.promoEyebrow}</p>
+                <h2 className="mt-2 text-2xl font-black text-white">{editorialUi.promoTitle}</h2>
+                <p className="mt-2 max-w-3xl leading-7 text-white/70">{editorialUi.promoDescription}</p>
               </div>
-              <Link className="btn btn-primary mt-5 shrink-0 sm:mt-0" params={{ blogId: 'how-to-play-roms-in-browser', locale: 'en' }} preload="intent" to="/$locale/blog/$blogId">Read the browser ROM guide</Link>
+              <Link className="btn btn-primary mt-5 shrink-0 sm:mt-0" params={{ blogId: 'how-to-play-roms-in-browser', locale: lang }} preload="intent" to="/$locale/blog/$blogId">{editorialUi.promoCta}</Link>
             </aside>
           ) : null}
           {blogPosts.length > 0 ? (

@@ -1,4 +1,5 @@
 import type { BlogPost, Locale, PublicGame } from '#/lib/ggemu'
+import { isEditorialBlogPost } from '#/lib/editorial-blog/meta'
 import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 import { getPlatformDisplayName } from '#/lib/platform-names'
 import { getLocaleBundle } from './i18n/registry'
@@ -47,6 +48,12 @@ export function getLocalizedBlogPostExcerpt(
   locale: Locale,
 ) {
   const excerpt = sanitizeBlogExcerpt(blogPost.excerpt)
+
+  // The editorial posts ship their own translated summary, so the generic
+  // sentence below never replaces it.
+  if (isEditorialBlogPost(blogPost.slug ?? '') && excerpt) {
+    return excerpt
+  }
 
   if (locale === 'fr') return `Découvrez ${blogPost.title || 'POKOPIE'} : guides et conseils pour jouer dans le navigateur.`
   if (locale === 'de') return `Entdecke ${blogPost.title || 'POKOPIE'}: Anleitungen und Tipps zum Spielen im Browser.`

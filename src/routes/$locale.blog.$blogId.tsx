@@ -1,5 +1,6 @@
-import { Link, createFileRoute, notFound, redirect } from '@tanstack/react-router'
-import { editorialBlogPosts, isEditorialBlogPost } from '#/lib/editorial-blog-index'
+import { Link, createFileRoute, notFound } from '@tanstack/react-router'
+import { isEditorialBlogPost } from '#/lib/editorial-blog/meta'
+import { getEditorialBlogPostSummaries } from '#/lib/editorial-blog/server'
 import type { ReactNode } from 'react'
 
 import {
@@ -35,11 +36,6 @@ import { buildBrandedTitle } from '#/lib/home-seo'
 import { siteConfig } from '#/lib/site-config'
 
 export const Route = createFileRoute('/$locale/blog/$blogId')({
-  beforeLoad: ({ params }) => {
-    if (params.locale !== 'en' && isEditorialBlogPost(params.blogId)) {
-      throw redirect({ to: '/$locale/blog/$blogId', params: { ...params, locale: 'en' }, statusCode: 301 })
-    }
-  },
   loader: async ({ params }) => {
     const locale = normalizeLocale(params.locale)
     const detail = await getBlogPostDetailPageData({
@@ -67,10 +63,7 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
       ),
       relatedBlogPosts: isEditorialBlogPost(params.blogId)
         ? {
-            blogPosts: editorialBlogPosts
-              .filter((post) => post.slug !== params.blogId)
-              .slice(-4)
-              .reverse(),
+            blogPosts: await loadEditorialRelatedPosts(params.blogId, locale),
           }
         : await getRelatedBlogPosts({
             data: {
@@ -408,6 +401,15 @@ function BlogDetailPage() {
       </div>
     </SiteLayout>
   )
+}
+
+async function loadEditorialRelatedPosts(currentSlug: string, locale: Locale) {
+  const editorial = await getEditorialBlogPostSummaries({ data: { locale } })
+
+  return editorial.posts
+    .filter(post => post.slug !== currentSlug)
+    .slice(-4)
+    .reverse()
 }
 
 async function loadLinkedGames(content: string, locale: Locale) {

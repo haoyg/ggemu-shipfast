@@ -1,8 +1,9 @@
 import { getCanonicalOrigin } from '#/lib/canonical-host'
-import { editorialBlogPosts } from '#/lib/editorial-blog-index'
+import { editorialBlogPostMeta } from '#/lib/editorial-blog/meta'
 import { createFileRoute } from '@tanstack/react-router'
 
-import type { BlogPost, Locale, PublicGame } from '#/lib/ggemu'
+import type { Locale, PublicGame } from '#/lib/ggemu'
+import type { EditorialPostMeta } from '#/lib/editorial-blog/types'
 import { defaultSeoLocale, getAvailableSeoLocales } from '#/lib/seo'
 import {
   getCanonicalGameRouteId,
@@ -82,7 +83,7 @@ export async function getSitemapResponse(request: Request) {
   const games = getIndexableGameRouteIds()
     .filter((routeId) => !unavailableGameRouteIds.has(routeId))
     .map((url_slug) => ({ url_slug }))
-  const xml = buildSitemapXml(buildSitemapEntries(origin, games, editorialBlogPosts))
+  const xml = buildSitemapXml(buildSitemapEntries(origin, games, editorialBlogPostMeta))
 
   return new Response(xml, {
     headers: {
@@ -96,14 +97,10 @@ function getGameRouteId(game: PublicGame) {
   return getCanonicalGameRouteId(game)
 }
 
-function getBlogPostRouteId(blogPost: BlogPost) {
-  return blogPost.slug?.trim() || blogPost._id?.trim() || ''
-}
-
 function buildSitemapEntries(
   origin: string,
   games: Array<PublicGame>,
-  blogPosts: Array<BlogPost>,
+  blogPosts: Array<EditorialPostMeta>,
 ) {
   const entries: Array<SitemapEntry> = []
 
@@ -270,7 +267,7 @@ function buildSitemapEntries(
     }
 
     for (const blogPost of blogPosts) {
-      const blogPostId = encodeURIComponent(getBlogPostRouteId(blogPost))
+      const blogPostId = encodeURIComponent(blogPost.slug)
       const path = `/blog/${blogPostId}`
 
       entries.push({
