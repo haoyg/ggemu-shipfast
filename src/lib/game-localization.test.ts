@@ -98,6 +98,7 @@ describe('localizePublicGame', () => {
     ['metal-gear-2030-cn-gbc', 'Metal Gear 2030 — Unofficial Chinese Version'],
     ['light-and-darkness-crystal-conflict-nes-2003', 'Final Fantasy IV: The Conflict of Light and Dark Crystals — Unlicensed Demake'],
     ['saiyuki-tang-sanzang-nes-1996', 'Zui You Ji: Tang Sanzang — Unlicensed'],
+    ['xiangqi-traveler-html5-2026', 'XiangQi Traveler'],
   ])('uses the reviewed catalog title for %s', (url_slug, expectedName) => {
     expect(localizePublicGame({ url_slug, name: '原始名称' }, 'en').name).toBe(expectedName)
   })
@@ -215,5 +216,95 @@ describe('Latin-language upstream fallback', () => {
     expect(game.name).toBe('Contra')
     expect(game.description).toBeUndefined()
     expect(game.how_to_play).toBeUndefined()
+  })
+})
+
+const chineseCatalogNames: ReadonlyArray<readonly [string, string]> = [
+  ['1942-cn-nes-1985', '1942中文版'],
+  ['1943-the-battle-of-midway-cn-nes-1988', '1943中文版'],
+  ['1944-cn-nes-1988', '1944中文版'],
+  ['chinese-mahjong-html5', '中国标准麻将'],
+  ['chinese-paladin-dos-1995', '仙剑奇侠传'],
+  ['chobits-atashi-dake-no-hito-game-boy-advance-2002', '人形电脑天使心 - 只属于我的人'],
+  ['dad-n-me-flash-2005', '狂扁小朋友'],
+  ['doudizhu-gcoin-html5-2013', '全民斗地主 GCoin'],
+  ['doudizhu-html5-2013', '全民斗地主'],
+  ['fire-emblem-the-blazing-blade-gba-2003', '火焰之纹章：烈火之剑'],
+  ['flame-dragon-knight-2-dos-1995', '炎龙骑士团2'],
+  ['flame-dragon-knights-seal-of-the-evil-god-dos-1994', '炎龙骑士团 邪神之封印'],
+  ['ghost-chaser-densei-snes-1994', '电精'],
+  ['hong-kong-mahjong-html5', '香港麻将'],
+  ['jin-yong-heroes-2-enhanced-flash-2006', '金庸群侠传 2 加强版'],
+  ['jin-yong-heroes-3-flash-2009', '金庸群侠传 3'],
+  ['jin-yong-qun-xia-zhuan-dos-1996', '金庸群侠传'],
+  ['labrador-and-his-friends-nintendo-ds-2009', '拉布拉多犬和它的朋友们'],
+  ['light-and-darkness-crystal-conflict-nes-2003', '光与暗·水晶纷争'],
+  ['magic-tower-flash-2000', '魔塔 1.1'],
+  ['mahjong-academy-arcade-1989', '麻雀学院'],
+  ['maplestory-ds-nds-2010', '冒险岛DS'],
+  ['mario-and-luigi-superstar-saga-gba-2003', '马力欧与路易吉RPG'],
+  ['metal-gear-2030-cn-gbc', '合金装备 2030年汉化版'],
+  ['naruto-shippuden-ultimate-impact-psp-2011', '火影忍者疾风传：究极冲击'],
+  ['pokemon-firered-game-boy-advance-2004', '口袋妖怪 - 火红'],
+  ['pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005', '口袋妖怪不可思议迷宫赤之救助队'],
+  ['professor-layton-and-the-curious-village-nds-2007', '雷顿教授与不可思议的小镇'],
+  ['ra2web-html5-2026', '网页红警 ra2web'],
+  ['rich-man-3-dos-1996', '大富翁 3'],
+  ['richman-2-dos-1993', '大富翁 2'],
+  ['saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988', 'Saint Seiya - Ougon Densetsu Kanketsu Hen 中文版'],
+  ['saiyuki-tang-sanzang-nes-1996', '最游记之唐三藏'],
+  ['san-guo-qun-ying-zhuan-2-html5-1998', '三国群英传2'],
+  ['sanguosha-html5-2011', '三国杀'],
+  ['satomi-hakkenden-cn-nes-1989', 'Satomi Hakkenden 中文版'],
+  ['sichuan-mahjong-html5', '四川麻将 - 血战到底'],
+  ['taiwan-mahjong-16-tile-html5', '台灣麻將 - 16張'],
+  ['the-killing-blade-arcade-1998', '傲剑狂刀'],
+  ['the-legend-of-sword-and-saber-arcade-2003', '神剑伏魔录'],
+  ['xian-jian-qi-xia-zhuan-gba-2001', '仙剑奇侠传 GBA移植版'],
+  ['xiangqi-traveler-html5-2026', '棋路旅人 XiangQi Traveler 试玩版'],
+  ['xuan-yuan-sword-dos-1990', '轩辕剑'],
+  ['xuan-yuan-sword-ii-dos-1994', '轩辕剑 贰'],
+  ['yan-loong-story-flash-2008', '炎龙传说'],
+  ['yanlong-chuanshuo-2-erdu-chongji-flash-2009', '炎龙传说 2 - 二度冲击'],
+  ['yanlong-chuanshuo-2-shuang-long-flash-2009', '炎龙传说 2 - 双龙'],
+  ['yanlong-chuanshuo-3-chifeng-flash-2010', '炎龙传说 3 - 炽凤'],
+  ['yanlong-chuanshuo-3-shuang-yan-flash-2009', '炎龙传说 3 - 双燕'],
+]
+
+describe('translated game titles', () => {
+  it.each(['ko', 'es', 'pt', 'fr', 'de', 'it'] as const)('keeps the Chinese catalog name out of the %s pages', (locale) => {
+    const wrong: string[] = []
+
+    for (const [url_slug, chineseName] of chineseCatalogNames) {
+      const name = localizePublicGame({ url_slug, name: chineseName }, locale).name ?? ''
+
+      if (name === chineseName || /\p{Script=Han}/u.test(name)) wrong.push(`${locale}:${url_slug}`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('replaces the Chinese catalog name on the Japanese pages', () => {
+    const unchanged: string[] = []
+
+    for (const [url_slug, chineseName] of chineseCatalogNames) {
+      const name = localizePublicGame({ url_slug, name: chineseName }, 'ja').name ?? ''
+
+      if (name === chineseName) unchanged.push(url_slug)
+    }
+
+    // A few Chinese board games are known in Japan under the same characters.
+    expect(unchanged).toEqual([
+      'mahjong-academy-arcade-1989',
+      'rich-man-3-dos-1996',
+      'richman-2-dos-1993',
+    ])
+  })
+
+  it('keeps the retail title of the games that were released in Japan and Korea', () => {
+    expect(localizePublicGame({ url_slug: 'mario-and-luigi-superstar-saga-gba-2003' }, 'ja').name).toBe('マリオ&ルイージ スーパースターサガ')
+    expect(localizePublicGame({ url_slug: 'mario-and-luigi-superstar-saga-gba-2003' }, 'ko').name).toBe('마리오&루이지 슈퍼스타 사가')
+    expect(localizePublicGame({ url_slug: 'sanguosha-html5-2011' }, 'ja').name).toBe('三国殺')
+    expect(localizePublicGame({ url_slug: 'sanguosha-html5-2011' }, 'ko').name).toBe('삼국지살')
   })
 })

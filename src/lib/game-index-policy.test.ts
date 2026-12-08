@@ -66,7 +66,7 @@ describe('game index policy', () => {
   })
 
   it('allows localized pages only when they have localized editorial or search content', () => {
-    const game = { url_slug: 'murdoku-html5-2026' }
+    const game = { url_slug: 'warriors-of-fate-ii-arcade-1992' }
 
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(game, 'it')).toBe(false)
