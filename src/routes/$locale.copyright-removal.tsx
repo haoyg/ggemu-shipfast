@@ -1,4 +1,4 @@
-import { createFileRoute, redirect } from '@tanstack/react-router'
+import { createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
@@ -9,9 +9,6 @@ import { buildSeoMeta } from '#/lib/seo-meta'
 import { siteConfig } from '#/lib/site-config'
 
 export const Route = createFileRoute('/$locale/copyright-removal')({
-  beforeLoad: ({ params }) => {
-    if (params.locale === 'fr' || params.locale === 'de' || params.locale === 'it') throw redirect({ href: '/en/copyright-removal', statusCode: 302 })
-  },
   loader: async ({ params }) => {
     const locale = normalizeLocale(params.locale)
 

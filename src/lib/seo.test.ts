@@ -98,10 +98,12 @@ describe('Spanish and Portuguese alternate links', () => {
 })
 
 
-it('advertises new languages only on routes with translated content', () => {
+it('advertises every language on the routes that carry translated content', () => {
   expect(getAvailableSeoLocales('/games/test')).toContain('fr')
   expect(getAvailableSeoLocales('/')).toContain('de')
-  expect(getAvailableSeoLocales('/privacy-policy')).not.toContain('fr')
+  expect(getAvailableSeoLocales('/privacy-policy')).toContain('fr')
+  expect(getAvailableSeoLocales('/terms-of-service')).toContain('it')
+  expect(getAvailableSeoLocales('/copyright-removal')).toContain('de')
   expect(getAvailableSeoLocales('/ps1-compatibility')).toContain('de')
-  expect(getAvailableSeoLocales('/ps1-compatibility')).not.toContain('it')
+  expect(getAvailableSeoLocales('/ps1-compatibility')).toContain('it')
 })

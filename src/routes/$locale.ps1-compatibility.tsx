@@ -8,7 +8,7 @@ import { getSeoOrigin } from '#/lib/seo'
 
 export const Route = createFileRoute('/$locale/ps1-compatibility')({
   loader: async ({ params }) => {
-    if (!['zh-CN', 'zh-TW', 'ja', 'ko', 'es', 'pt', 'fr', 'de'].includes(params.locale)) throw notFound()
+    if (!['zh-CN', 'zh-TW', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'].includes(params.locale)) throw notFound()
 
     const locale = normalizeLocale(params.locale)
 

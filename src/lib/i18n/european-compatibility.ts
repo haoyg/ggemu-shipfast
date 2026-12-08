@@ -42,6 +42,28 @@ export const europeanCompatibilityPage = {
       "Verbinde das Gamepad vor dem Öffnen des Spielers.",
       "Schließe Tabs mit hohem Speicherverbrauch."
     ]
+  },
+  "it": {
+    "title": "Compatibilità PS1 nel browser — POKOPIE",
+    "hero": "Compatibilità PS1 nel browser",
+    "description": "Verifica WebAssembly, WebGL 2, lo spazio di archiviazione, i controller, il pieno schermo e la memoria condivisa usati dagli emulatori PS1 nel tuo browser prima di avviare un gioco.",
+    "intro": "Verifica le funzioni del browser prima di avviare un gioco PlayStation 1 o il tuo file ROM.",
+    "run": "Verifica la compatibilità",
+    "browse": "Vedi i giochi PS1",
+    "results": "Risultati delle funzioni",
+    "local": "I risultati sono calcolati in questo browser. Nessun dato del dispositivo né file ROM viene inviato.",
+    "scoreTitle": "Come viene calcolato il punteggio",
+    "improveTitle": "Migliora la compatibilità",
+    "scopeTitle": "Ambito e limiti del test",
+    "ownTitle": "Prova il tuo file",
+    "ownDescription": "Usa il lettore POKOPIE con un file ROM che hai il diritto di usare.",
+    "openRom": "Apri la mia ROM",
+    "guide": [
+      "Aggiorna il browser.",
+      "Attiva l’accelerazione hardware e riavvia.",
+      "Collega il controller prima di aprire il lettore.",
+      "Chiudi le schede che consumano molta memoria."
+    ]
   }
 }
 
@@ -65,6 +87,16 @@ export const europeanCompatibilityDetails = {
     "score": "WebAssembly und WebGL 2 sind grundlegend. Speicher, gemeinsamer Speicher, Gamepads und Vollbild verbessern Speichern, Leistung oder Bedienung. Der Test prüft verfügbare APIs, nicht die Geschwindigkeit eines Spiels.",
     "scope": "Der Test nutzt Browser-APIs. Er misst weder CPU- noch GPU-Geschwindigkeit, prüft nicht jedes Gamepad und garantiert nicht die volle Geschwindigkeit aller PS1-Spiele.",
     "variability": "Die tatsächlichen Ergebnisse hängen von Emulator, Spiel, Temperatur, Speicher, Erweiterungen und Energiespareinstellungen ab. Teste anschließend das gewünschte Spiel."
+  },
+  "it": {
+    "update": "Metodo di verifica aggiornato: agosto 2026",
+    "capability": "Funzione",
+    "priority": "Priorità",
+    "why": "Utilità",
+    "result": "Risultato",
+    "score": "WebAssembly e WebGL 2 sono essenziali. Spazio di archiviazione, memoria condivisa, controller e pieno schermo migliorano i salvataggi, le prestazioni o l’uso. Questo test verifica le API disponibili, non la velocità di un gioco.",
+    "scope": "Il test usa le API del browser. Non misura la velocità della CPU o della GPU, non verifica tutti i controller e non garantisce che ogni gioco PS1 funzioni alla massima velocità.",
+    "variability": "I risultati effettivi dipendono dall’emulatore, dal gioco, dalla temperatura, dalla memoria, dalle estensioni e dalle impostazioni energetiche. Prova poi il gioco che ti interessa."
   }
 }
 
@@ -84,6 +116,14 @@ export const europeanCompatibilityReadiness = {
     "notReady": "Nicht bereit",
     "browser": "Browserbereitschaft",
     "score": "Der Test prüft Funktionen. Die Leistung hängt von Gerät und Emulator ab."
+  },
+  "it": {
+    "checking": "Verifica in corso",
+    "limited": "Compatibilità parziale",
+    "ready": "Pronto",
+    "notReady": "Non compatibile",
+    "browser": "Stato del browser",
+    "score": "Questo test verifica le funzioni. Le prestazioni dipendono dal dispositivo e dall’emulatore."
   }
 }
 
@@ -97,6 +137,11 @@ export const europeanCompatibilityStatus = {
     "checking": "Prüfung läuft",
     "available": "Verfügbar",
     "unavailable": "Nicht verfügbar"
+  },
+  "it": {
+    "checking": "Verifica in corso",
+    "available": "Disponibile",
+    "unavailable": "Non disponibile"
   }
 }
 
@@ -163,6 +208,38 @@ export const europeanCompatibilityCapabilities = {
       "label": "Gemeinsamer Speicher",
       "description": "Kann Emulatorkerne mit mehreren Threads unterstützen.",
       "requirement": "Empfohlen"
+    }
+  },
+  "it": {
+    "wasm": {
+      "label": "WebAssembly",
+      "description": "Esegue il nucleo dell’emulatore.",
+      "requirement": "Essenziale"
+    },
+    "webgl2": {
+      "label": "WebGL 2",
+      "description": "Permette la grafica accelerata dall’hardware.",
+      "requirement": "Essenziale"
+    },
+    "indexedDb": {
+      "label": "IndexedDB",
+      "description": "Permette lo spazio di archiviazione locale e i salvataggi nei lettori compatibili.",
+      "requirement": "Consigliato"
+    },
+    "gamepad": {
+      "label": "API gamepad",
+      "description": "Permette di controllare il gioco con un controller compatibile.",
+      "requirement": "Facoltativo"
+    },
+    "fullscreen": {
+      "label": "API a schermo intero",
+      "description": "Permette di visualizzare il lettore a schermo intero.",
+      "requirement": "Facoltativo"
+    },
+    "sharedArrayBuffer": {
+      "label": "Memoria condivisa",
+      "description": "Può aiutare i nuclei di emulazione che usano più thread.",
+      "requirement": "Consigliato"
     }
   }
 }

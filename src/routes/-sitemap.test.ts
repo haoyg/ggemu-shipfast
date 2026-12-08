@@ -44,6 +44,10 @@ describe('sitemap availability', () => {
     expect(xml).toContain('<loc>https://pokopie.com/en/games/roadster-rush-html5-2020</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/ja/games/onet-master-html5</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/fr/games/taiko-no-tatsujin-taiko-web-html5-2011</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/de/privacy-policy</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/fr/terms-of-service</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/it/copyright-removal</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/it/ps1-compatibility</loc>')
     for (const game of getLocalGames()) {
       for (const locale of ['en', 'zh-CN']) {
         expect(xml.includes(`<loc>https://pokopie.com/${locale}/games/${game.url_slug}</loc>`), game.url_slug).toBe(true)

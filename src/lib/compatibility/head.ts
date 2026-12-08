@@ -1,7 +1,7 @@
 import type { Ps1CompatibilityCopy } from '#/lib/compatibility/types'
 import type { Locale } from '#/lib/ggemu'
 
-import { getSeoLinksFromCanonical } from '#/lib/seo'
+import { getSeoLinksFromCanonical, seoLocales } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { buildWebPageSchema } from '#/lib/page-schema'
 
@@ -14,7 +14,7 @@ export function buildPs1CompatibilityHead(
   const canonicalUrl = origin ? `${origin}${path}` : path
 
   return {
-    links: getSeoLinksFromCanonical(canonicalUrl, ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de']),
+    links: getSeoLinksFromCanonical(canonicalUrl, seoLocales),
     meta: buildSeoMeta({
       title: copy.page.title,
       description: copy.page.description,

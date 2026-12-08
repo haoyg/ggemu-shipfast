@@ -1,49 +1,23 @@
 import type { Locale } from '#/lib/ggemu'
+import type {
+  AboutCopy,
+  AboutPageCopy,
+  LegalCopy,
+  RemovalCopy,
+} from '#/lib/legal/types'
 
 import { formatCopy } from '#/lib/i18n'
+import { de } from '#/lib/legal/de'
+import { fr } from '#/lib/legal/fr'
+import { it } from '#/lib/legal/it'
 import { siteConfig } from '#/lib/site-config'
 
-export type LegalCopy = {
-  eyebrow: string
-  title: string
-  description: string
-  intro: string
-  sections: Array<{
-    title: string
-    body: string
-    links?: Array<{ href: string; label: string }>
-  }>
-}
+export type { AboutCopy, AboutPageCopy, LegalCopy, RemovalCopy } from '#/lib/legal/types'
 
-export type RemovalCopy = {
-  eyebrow: string
-  title: string
-  description: string
-  intro: string
-  requirementsTitle: string
-  requirements: string[]
-  processTitle: string
-  process: string
-  contactLabel: string
-}
-
-export type AboutCopy = {
-  eyebrow: string
-  title: string
-  description: string
-  keywords: string
-  intro: string
-  platformTitle: string
-  /** A `{platforms}` placeholder that is filled in with the supported platform names. */
-  platformBody: string
-  sections: Array<{ title: string; body: string }>
-}
-
-export type AboutPageCopy = AboutCopy & {
-  provider: { body: string; title: string }
-}
-
-export const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
+export const privacyCopies: Record<Locale, LegalCopy> = {
+  de: de.privacy,
+  fr: fr.privacy,
+  it: it.privacy,
   es: {
   "eyebrow": "Información legal",
   "title": "Política de privacidad",
@@ -436,7 +410,10 @@ export const privacyCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCop
   },
 }
 
-export const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy> = {
+export const termsCopies: Record<Locale, LegalCopy> = {
+  de: de.terms,
+  fr: fr.terms,
+  it: it.terms,
   es: {
   "eyebrow": "Información legal",
   "title": "Condiciones de uso | Reglas y responsabilidades | POKOPIE",
@@ -672,7 +649,10 @@ export const termsCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, LegalCopy>
   },
 }
 
-export const removalCopies: Record<Exclude<Locale, 'fr' | 'de' | 'it'>, RemovalCopy> = {
+export const removalCopies: Record<Locale, RemovalCopy> = {
+  de: de.removal,
+  fr: fr.removal,
+  it: it.removal,
   es: {
   "eyebrow": "Información legal",
   "title": "Revisión de derechos y retirada de contenido",
@@ -1049,15 +1029,15 @@ const platformSearchTerms = supportedPlatforms.join(', ')
  * the browser bundle never ships the languages a visitor does not read.
  */
 export function getPrivacyPolicyCopy(locale: Locale): LegalCopy {
-  return privacyCopies[locale === 'fr' || locale === 'de' || locale === 'it' ? 'en' : locale]
+  return privacyCopies[locale]
 }
 
 export function getTermsCopy(locale: Locale): LegalCopy {
-  return termsCopies[locale === 'fr' || locale === 'de' || locale === 'it' ? 'en' : locale]
+  return termsCopies[locale]
 }
 
 export function getRemovalCopy(locale: Locale): RemovalCopy {
-  return removalCopies[locale === 'fr' || locale === 'de' || locale === 'it' ? 'en' : locale]
+  return removalCopies[locale]
 }
 
 export function getAboutCopy(locale: Locale): AboutPageCopy {

@@ -37,6 +37,7 @@ export function Ps1CompatibilityPage({
       locale={locale}
       localePaths={{
         fr: '/fr/ps1-compatibility', de: '/de/ps1-compatibility',
+        it: '/it/ps1-compatibility',
   es: '/es/ps1-compatibility',
   pt: '/pt/ps1-compatibility',
         'zh-TW': '/zh-TW/ps1-compatibility',

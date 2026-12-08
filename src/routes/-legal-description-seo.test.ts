@@ -17,4 +17,15 @@ describe('legal page SEO descriptions', () => {
     expect(description.length).toBeGreaterThanOrEqual(145)
     expect(description.length).toBeLessThanOrEqual(180)
   })
+
+  it('carries its own copy in every language', () => {
+    for (const locale of ['de', 'fr', 'it'] as const) {
+      expect(privacyCopies[locale].description, locale).not.toBe(privacyCopies.en.description)
+      expect(termsCopies[locale].description, locale).not.toBe(termsCopies.en.description)
+      expect(removalCopies[locale].description, locale).not.toBe(removalCopies.en.description)
+      expect(privacyCopies[locale].sections.length, locale).toBeGreaterThanOrEqual(8)
+      expect(termsCopies[locale].sections.length, locale).toBeGreaterThanOrEqual(6)
+      expect(removalCopies[locale].requirements.length, locale).toBeGreaterThanOrEqual(5)
+    }
+  })
 })

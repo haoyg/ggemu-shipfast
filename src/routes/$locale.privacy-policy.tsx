@@ -1,4 +1,4 @@
-import { createFileRoute, redirect } from '@tanstack/react-router'
+import { createFileRoute } from '@tanstack/react-router'
 
 import { SiteLayout } from '#/components/site-layout'
 import { normalizeLocale } from '#/lib/i18n'
@@ -9,9 +9,6 @@ import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 
 export const Route = createFileRoute('/$locale/privacy-policy')({
-  beforeLoad: ({ params }) => {
-    if (params.locale === 'fr' || params.locale === 'de' || params.locale === 'it') throw redirect({ href: '/en/privacy-policy', statusCode: 302 })
-  },
   loader: async ({ params }) => {
     const locale = normalizeLocale(params.locale)
 

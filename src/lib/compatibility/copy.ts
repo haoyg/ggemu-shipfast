@@ -163,7 +163,7 @@ const capabilityDefinitions: Array<CapabilityDefinition> = [
   },
 ]
 
-const localizedCapabilities: Record<Exclude<Locale, 'it'>, Record<string, { label: string; description: string; requirement: string }>> = {
+const localizedCapabilities: Record<Locale, Record<string, { label: string; description: string; requirement: string }>> = {
   ...europeanCompatibilityCapabilities,
   es: {
   "wasm": {
@@ -265,7 +265,7 @@ const localizedCapabilities: Record<Exclude<Locale, 'it'>, Record<string, { labe
 }
 
 function getCompatibilityDetails(locale: Locale) {
-  return locale === 'fr' || locale === 'de'
+  return locale === 'fr' || locale === 'de' || locale === 'it'
     ? europeanCompatibilityDetails[locale]
     : locale === 'zh-TW' || locale === 'ko' || locale === 'es' || locale === 'pt'
       ? compatibilityDetails[locale]
@@ -273,7 +273,7 @@ function getCompatibilityDetails(locale: Locale) {
 }
 
 function getReadinessLabels(locale: Locale) {
-  if (locale === 'fr' || locale === 'de') return europeanCompatibilityReadiness[locale]
+  if (locale === 'fr' || locale === 'de' || locale === 'it') return europeanCompatibilityReadiness[locale]
   if (locale === 'es') return { checking: 'Comprobando', limited: 'Compatibilidad parcial', ready: 'Preparado', notReady: 'No compatible', browser: 'Estado del navegador', score: 'Solo comprueba funciones. El rendimiento depende del dispositivo y emulador.' }
   if (locale === 'pt') return { checking: 'Verificando', limited: 'Compatibilidade parcial', ready: 'Pronto', notReady: 'Não compatível', browser: 'Estado do navegador', score: 'Verifica apenas recursos. O desempenho depende do dispositivo e emulador.' }
   if (locale === 'ko') return { checking: '검사 중', limited: '일부 지원', ready: '준비 완료', notReady: '지원되지 않음', browser: '브라우저 준비 상태', score: '기능 검사 결과입니다. 실제 성능은 기기와 에뮬레이터에 따라 달라집니다.' }
@@ -284,7 +284,7 @@ function getReadinessLabels(locale: Locale) {
 }
 
 function getStatusLabels(locale: Locale) {
-  if (locale === 'fr' || locale === 'de') return europeanCompatibilityStatus[locale]
+  if (locale === 'fr' || locale === 'de' || locale === 'it') return europeanCompatibilityStatus[locale]
   if (locale === 'es') return { checking: 'Comprobando', available: 'Disponible', unavailable: 'No disponible' }
   if (locale === 'pt') return { checking: 'Verificando', available: 'Disponível', unavailable: 'Indisponível' }
   if (locale === 'ko') return { checking: '검사 중', available: '지원됨', unavailable: '지원되지 않음' }
@@ -299,7 +299,7 @@ function getStatusLabels(locale: Locale) {
  * copy so the browser bundle never ships the languages a visitor does not read.
  */
 export function getPs1CompatibilityCopy(locale: Locale): Ps1CompatibilityCopy {
-  const contentLocale = locale === 'it' ? 'en' : locale
+  const contentLocale = locale
   const copy = compatibilityCopy[contentLocale]
   const capabilityCopy = localizedCapabilities[contentLocale]
 
