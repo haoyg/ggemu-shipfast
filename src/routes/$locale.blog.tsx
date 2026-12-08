@@ -19,6 +19,7 @@ import {
   getLocalizedBlogPostExcerpt,
   normalizeLocale,
 } from '#/lib/i18n'
+import { getBlogPostLinkLocale } from '#/lib/blog-index-policy'
 import { getLocalizedSeoLinks, getSeoOrigin } from '#/lib/seo'
 import { buildBlogListSchema } from '#/lib/page-schema'
 import { buildBrandedTitle } from '#/lib/home-seo'
@@ -247,7 +248,7 @@ function BlogPostCard({
   return (
     <Link
       className="group overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-white/[0.08] hover:shadow-lg"
-      params={{ blogId: id, locale: lang }}
+      params={{ blogId: id, locale: getBlogPostLinkLocale(blogPost, lang) }}
       to="/$locale/blog/$blogId"
     >
       <div className="aspect-[16/9] bg-white/5">

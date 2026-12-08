@@ -30,7 +30,8 @@ import {
   getLocalizedBlogPostExcerpt,
   normalizeLocale,
 } from '#/lib/i18n'
-import { getAlternateLinksFromCanonical } from '#/lib/seo'
+import { getBlogPostLinkLocale, getIndexableBlogPostLocales } from '#/lib/blog-index-policy'
+import { getAlternateLinksFromCanonical, getSelfAlternateLinks } from '#/lib/seo'
 import { buildSeoMeta } from '#/lib/seo-meta'
 import { buildBrandedTitle } from '#/lib/home-seo'
 import { siteConfig } from '#/lib/site-config'
@@ -99,11 +100,20 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
       : getLocalizedBlogPostExcerpt(blogPost, locale)
     const image = blogPost.cover_image_url
     const origin = new URL(canonicalUrl).origin
+    const indexableLocales = getIndexableBlogPostLocales(blogPost)
+    const isIndexable = indexableLocales.includes(locale)
+    const isEditorial = isEditorialBlogPost(blogPost.slug ?? '')
 
     return {
       links: [
         { rel: 'canonical', href: canonicalUrl },
-        ...getAlternateLinksFromCanonical(canonicalUrl),
+        // The editorial posts exist in every language, the upstream posts
+        // carry one body, so only their own language joins the cluster.
+        ...(isEditorial
+          ? getAlternateLinksFromCanonical(canonicalUrl)
+          : isIndexable
+            ? getSelfAlternateLinks(canonicalUrl, locale)
+            : []),
       ],
       meta: [
         ...buildSeoMeta({
@@ -124,6 +134,9 @@ export const Route = createFileRoute('/$locale/blog/$blogId')({
           property: 'article:author',
           content: `${origin}/${locale}/about`,
         },
+        // A copy of an upstream post in another language repeats the same
+        // words, so it stays out of the index and keeps its own address.
+        ...(isIndexable ? [] : [{ name: 'robots', content: 'noindex,follow' }]),
       ],
       scripts: [
         {
@@ -360,7 +373,7 @@ function BlogDetailPage() {
                   <Link
                     className="group overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] transition duration-200 hover:-translate-y-0.5 hover:border-primary/60 hover:bg-white/[0.08] hover:shadow-lg"
                     key={postId}
-                    params={{ blogId: postId, locale: lang }}
+                    params={{ blogId: postId, locale: getBlogPostLinkLocale(post, lang) }}
                     to="/$locale/blog/$blogId"
                   >
                     <div className="aspect-[16/9] bg-white/5">
