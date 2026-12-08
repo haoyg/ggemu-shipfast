@@ -10,6 +10,7 @@ export const ptMessages = {
     "explore": "Explorar",
     "playMyRom": "Jogar minha ROM",
     "blog": "Blog",
+    "guides": "Guias",
     "about": "Sobre",
     "legal": "Informações legais",
     "privacyPolicy": "Política de privacidade",

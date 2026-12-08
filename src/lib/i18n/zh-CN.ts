@@ -8,6 +8,7 @@ export const zhCnMessages = {
     explore: '探索',
     playMyRom: '玩本地 ROM',
     blog: '博客',
+    guides: '指南',
     about: '关于我们',
     legal: '法律',
     privacyPolicy: '隐私政策',

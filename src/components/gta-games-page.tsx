@@ -193,7 +193,7 @@ export function GtaGamesPage({
           </a>
           <aside className="mt-8 max-w-3xl rounded-xl border border-primary/25 bg-primary/10 p-5">
             <p className="text-sm leading-6 text-white/70">{copy.guideBody}</p>
-            <a className="link link-primary mt-3 inline-block font-semibold" href="/en/guides/gta-games-browser-guide">
+            <a className="link link-primary mt-3 inline-block font-semibold" href={`/${locale}/guides/gta-games-browser-guide`}>
               {copy.guideLabel}
             </a>
           </aside>

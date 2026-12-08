@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest'
 
 import { getGtaHubCopy } from '#/lib/gta/collection'
 import { gtaHubLocales } from '#/lib/gta/routes'
-import { guides } from '#/lib/guides/copy'
+import { getGuideCopy } from '#/lib/guides/locales'
 
-const guide = guides['gta-games-browser-guide']!
+const guide = getGuideCopy('en').guides['gta-games-browser-guide']!
 
 describe('GTA browser guide', () => {
   it('targets the browser play questions of the series', () => {

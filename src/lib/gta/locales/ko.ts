@@ -80,9 +80,9 @@ export const ko: GtaHubCopy = {
   ctaTitle: '더 많은 오픈 월드 게임',
   ctaBody:
     'GTA 가족은 PS1 시절의 오픈 월드 액션에 속합니다. PS1 컬렉션에는 그 시절의 다른 타이틀들이 레이싱부터 격투까지 모여 있습니다.',
-  guideLabel: '영어로 읽기: 브라우저에서 GTA 게임을 하는 방법',
+  guideLabel: '가이드 읽기: 브라우저에서 GTA 게임을 하는 방법',
   guideBody:
-    '조작, 세이브, 로딩 시간, 그리고 브라우저 버전이 뺀 것들을 하나의 영어 가이드로 정리했습니다.',
+    '조작, 세이브, 로딩 시간, 그리고 브라우저 버전이 뺀 것들을 하나의 가이드로 정리했습니다.',
   footerNote:
     'POKOPIE는 원본 발매작의 브라우저 포트와 에뮬레이션을 제공합니다. Grand Theft Auto 명칭과 해당 게임의 권리는 Rockstar Games에 있습니다.',
   gameNames: {

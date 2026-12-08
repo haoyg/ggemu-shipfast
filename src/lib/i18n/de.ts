@@ -10,6 +10,7 @@ export const deMessages = {
     "explore": "Entdecken",
     "playMyRom": "Meine ROM spielen",
     "blog": "Blog",
+    "guides": "Guides",
     "about": "Über uns",
     "legal": "Rechtliches",
     "privacyPolicy": "Datenschutz",

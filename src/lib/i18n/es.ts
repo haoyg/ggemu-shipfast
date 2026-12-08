@@ -10,6 +10,7 @@ export const esMessages = {
     "explore": "Explorar",
     "playMyRom": "Jugar mi ROM",
     "blog": "Blog",
+    "guides": "Guías",
     "about": "Acerca de",
     "legal": "Información legal",
     "privacyPolicy": "Política de privacidad",

@@ -8,6 +8,7 @@ export const jaMessages = {
     explore: '探す',
     playMyRom: '自分の ROM で遊ぶ',
     blog: 'ブログ',
+    guides: 'ガイド',
     about: '私たちについて',
     legal: '法的情報',
     privacyPolicy: 'プライバシーポリシー',

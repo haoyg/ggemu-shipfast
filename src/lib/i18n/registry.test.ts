@@ -10,6 +10,7 @@ const frenchBundle: LocaleBundle = {
       explore: 'Explorer',
       playMyRom: 'Jouer ma ROM',
       blog: 'Blog',
+      guides: 'Guides',
       about: 'À propos',
       legal: 'Mentions légales',
       privacyPolicy: 'Confidentialité',

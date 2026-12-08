@@ -222,27 +222,28 @@ function buildSitemapEntries(
           priority: 0.7,
         })
       }
+    }
+
+    // The guides exist in every language, so the index and every guide join
+    // the sitemap in every language and share one hreflang cluster.
+    entries.push({
+      locale,
+      loc: toAbsoluteLocalizedUrl(origin, locale, '/guides'),
+      path: '/guides',
+      changefreq: 'weekly',
+      priority: 0.7,
+    })
+
+    for (const guideSlug of guideSlugs) {
+      const path = `/guides/${guideSlug}`
       entries.push({
-        alternateLocales: ['en'],
         locale,
-        loc: toAbsoluteLocalizedUrl(origin, locale, '/guides'),
-        path: '/guides',
-        changefreq: 'weekly',
+        loc: toAbsoluteLocalizedUrl(origin, locale, path),
+        path,
+        changefreq: 'monthly',
+        lastmod: guideLastModified[guideSlug] ?? guidesLastModified,
         priority: 0.7,
       })
-
-      for (const guideSlug of guideSlugs) {
-        const path = `/guides/${guideSlug}`
-        entries.push({
-          alternateLocales: ['en'],
-          locale,
-          loc: toAbsoluteLocalizedUrl(origin, locale, path),
-          path,
-          changefreq: 'monthly',
-          lastmod: guideLastModified[guideSlug] ?? guidesLastModified,
-          priority: 0.7,
-        })
-      }
     }
 
     for (const game of games) {

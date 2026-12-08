@@ -8,6 +8,7 @@ export const zhTwMessages = {
     explore: '探索',
     playMyRom: '玩本地 ROM',
     blog: '博客',
+    guides: '指南',
     about: '關於我們',
     legal: '法律',
     privacyPolicy: '隱私政策',

@@ -10,6 +10,7 @@ export const frMessages = {
     "explore": "Découvrir",
     "playMyRom": "Jouer à ma ROM",
     "blog": "Blog",
+    "guides": "Guides",
     "about": "À propos",
     "legal": "Informations légales",
     "privacyPolicy": "Confidentialité",

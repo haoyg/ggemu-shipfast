@@ -172,7 +172,7 @@ export function SiteLayout({
                 <li>
                   <Link activeProps={{ className: 'active text-primary' }} params={{ locale }} to="/$locale/guides">
                     <i className="ri-book-open-line" />
-                    {locale === 'es' ? 'Guías (inglés)' : locale === 'pt' ? 'Guias (inglês)' : locale === 'ko' ? '가이드 (영어)' : locale === 'zh-TW' ? '指南（英文）' : 'Guides'}
+                    {t.guides}
                   </Link>
                 </li>
                 <li className="hidden 2xl:block">
@@ -321,7 +321,7 @@ export function SiteLayout({
             />
             <HeaderMobileLink
               icon="ri-book-open-line"
-              label={locale === 'es' ? 'Guías (inglés)' : locale === 'pt' ? 'Guias (inglês)' : locale === 'ko' ? '가이드 (영어)' : locale === 'zh-TW' ? '指南（英文）' : 'Guides'}
+              label={t.guides}
               locale={locale}
               to="/$locale/guides"
             />
@@ -541,7 +541,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               </Link>
               <Link className="link-hover link" params={{ locale }} to="/$locale/guides">
                 <i className="ri-book-open-line mr-1" />
-                {locale === 'es' ? 'Guías (inglés)' : locale === 'pt' ? 'Guias (inglês)' : locale === 'ko' ? '가이드 (영어)' : locale === 'zh-TW' ? '指南（英文）' : 'Guides'}
+                {t.guides}
               </Link>
               <a className="link-hover link" href={`/${locale}/ps1-compatibility`}>
                 <i className="ri-pulse-line mr-1" />

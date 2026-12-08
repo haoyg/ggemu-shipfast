@@ -3,7 +3,7 @@ import type { HomeFaqs, I18nMessages } from './types'
 
 export const koMessages = {
   layout: {
-    games: '홈', live: '라이브', explore: '둘러보기', playMyRom: '내 ROM 실행', blog: '블로그', about: '소개', legal: '법적 안내',
+    games: '홈', live: '라이브', explore: '둘러보기', playMyRom: '내 ROM 실행', blog: '블로그', guides: '가이드', about: '소개', legal: '법적 안내',
     privacyPolicy: '개인정보 처리방침', termsOfService: '이용약관', copyrightRemoval: '저작권 및 삭제 요청', theme: '테마', language: '언어',
  skipToContent: '본문으로 건너뛰기',
     tagline: 'POKOPIE에서 레트로 게임을 즐기세요',

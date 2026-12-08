@@ -106,10 +106,23 @@ describe('sitemap availability', () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()
     const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/guides/gta-games-browser-guide</loc>'))
+    const localizedEntry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/zh-CN/guides/gta-games-browser-guide</loc>'))
 
     expect(entry).toBeTruthy()
     expect(entry).toContain('<lastmod>2026-12-06</lastmod>')
-    expect(xml).not.toContain('/zh-CN/guides/gta-games-browser-guide')
+    expect(localizedEntry).toBeTruthy()
+    expect(localizedEntry).toContain('<lastmod>2026-12-06</lastmod>')
+  })
+
+  it('submits the guides index and every guide in every language', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/guides</loc>`)
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/guides/browser-retro-gaming-guide</loc>`)
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/guides/wasm-arcade-review</loc>`)
+    }
   })
 
   it('lists the indexable live and rom pages for every locale', async () => {
@@ -141,14 +154,23 @@ describe('sitemap availability', () => {
     }
 
     for (const loc of [
-      '/en/guides',
-      '/en/guides/browser-retro-gaming-guide',
       '/en/games/word-ladder',
       '/en/card-games-that-start-with-m',
     ]) {
       expect(entryFor(loc), loc).toContain(`<xhtml:link rel="alternate" hreflang="en" href="https://pokopie.com${loc}" />`)
       expect(entryFor(loc), loc).toContain(`<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com${loc}" />`)
     }
+  })
+
+  it('links the guides of every language to each other', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/guides/browser-retro-gaming-guide</loc>'))
+
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(entry, locale).toContain(`<xhtml:link rel="alternate" hreflang="${locale}" href="https://pokopie.com/${locale}/guides/browser-retro-gaming-guide" />`)
+    }
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com/en/guides/browser-retro-gaming-guide" />')
   })
 
   it('keeps the address of the pages that live outside the locale folders', async () => {

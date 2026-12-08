@@ -79,9 +79,9 @@ export const de: GtaHubCopy = {
   ctaTitle: 'Mehr Open-World Spiele',
   ctaBody:
     'Die GTA Familie gehört zur PS1 Ära des Open-World Actionspiels. Die PS1 Sammlung listet den Rest dieser Generation, von Rennspielen bis zu Kampfspielen.',
-  guideLabel: 'Lesen: How to Play GTA Games in the Browser',
+  guideLabel: 'Lesen: GTA-Spiele im Browser spielen',
   guideBody:
-    'Steuerung, Spielstände, Ladezeiten und was die Browser-Versionen weglassen, in einem englischen Guide.',
+    'Steuerung, Spielstände, Ladezeiten und was die Browser-Versionen weglassen, in einem Guide.',
   footerNote:
     'POKOPIE hostet Browser-Ports und Emulationen der Originalveröffentlichungen. Der Name Grand Theft Auto und die Spiele gehören Rockstar Games.',
   gameNames: {

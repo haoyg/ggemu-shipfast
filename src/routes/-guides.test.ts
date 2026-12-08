@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
-import { guides } from '#/lib/guides/copy'
+import { getGuideCopy } from '#/lib/guides/locales'
 
 describe('editorial guides', () => {
   it('keeps the WASM Arcade review independent and evidence-based', () => {
-    const guide = guides['wasm-arcade-review']
+    const guide = getGuideCopy('en').guides['wasm-arcade-review']!
 
     expect(guide.seoTitle).toContain('WASM Arcade Review')
     expect(guide.notice).toContain('not affiliated')

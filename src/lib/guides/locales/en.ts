@@ -1,21 +1,6 @@
-export type Guide = {
-  title: string
-  seoTitle?: string
-  description: string
-  facts: Array<string>
-  faqs: Array<{ question: string; answer: string }>
-  sources?: Array<{ label: string; href: string }>
-  heroImage?: { alt: string; src: string }
-  notice?: string
-  externalLink?: { href: string; label: string }
-  comparison?: Array<{ item: string; officialDescription: string; practicalNote: string }>
-  publishedAt: string
-  updatedAt: string
-  sections: Array<{ heading: string; paragraphs: Array<string> }>
-  links: Array<{ label: string; href: string }>
-}
+import type { Guide, GuidesUiCopy } from '#/lib/guides/types'
 
-export const guides: Record<string, Guide> = {
+export const enGuides: Record<string, Guide> = {
   'browser-retro-gaming-guide': {
     title: 'Browser Retro Gaming Guide: Start Playing in Minutes',
     description: 'Get started with retro games in your browser. Pick a platform for the time you have, choose keyboard or gamepad controls, and check how to save progress.',
@@ -289,18 +274,23 @@ export const guides: Record<string, Guide> = {
   },
 }
 
-/**
- * The guide pages carry the full editorial text. The server owns the guides so
- * the browser bundle never ships the pages a visitor does not open.
- */
-export function getGuide(guideId: string): Guide | undefined {
-  return guides[guideId]
-}
-
-export function getGuideList(): Array<{ description: string; id: string; title: string }> {
-  return Object.entries(guides).map(([id, guide]) => ({
-    description: guide.description,
-    id,
-    title: guide.title,
-  }))
+export const enUi: GuidesUiCopy = {
+  indexTitle: 'Retro Game Guides',
+  indexDescription:
+    'Read POKOPIE guides to retro game platforms, keyboard and controller setup, browser saves and compatibility. Compare options before choosing your next game.',
+  indexIntro: 'Clear, practical references for playing classic games in a browser.',
+  readGuide: 'Read guide',
+  breadcrumbHome: 'Home',
+  breadcrumbGuides: 'Guides',
+  byline: 'By POKOPIE Editorial Team · Updated {date}',
+  catalogTitle: 'Catalog snapshot',
+  catalogNote: 'Official public listings checked on {date}. Counts and availability may change.',
+  columnCollection: 'Collection',
+  columnOfficial: 'Official listing',
+  columnPractical: 'Practical note',
+  faqTitle: 'Frequently asked questions',
+  relatedTitle: 'Explore related pages',
+  sourcesTitle: 'Sources',
+  disclaimer:
+    'Browser behavior, controls, and save support depend on the current embedded player and the individual game.',
 }

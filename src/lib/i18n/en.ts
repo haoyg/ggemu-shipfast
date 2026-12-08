@@ -8,6 +8,7 @@ export const enMessages = {
     explore: 'Explore',
     playMyRom: 'Play My ROM',
     blog: 'Blog',
+    guides: 'Guides',
     about: 'About Us',
     legal: 'Legal',
     privacyPolicy: 'Privacy Policy',

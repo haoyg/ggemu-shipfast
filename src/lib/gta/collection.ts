@@ -132,7 +132,7 @@ const englishCopy: GtaHubCopy = {
     'The GTA family belongs to the PS1 era of open-world action. The PS1 collection lists the rest of that generation, from the driving games to the fighting games.',
   guideLabel: 'Read: How to Play GTA Games in the Browser',
   guideBody:
-    'Controls, saves, load times and what the browser versions leave out, in one English guide.',
+    'Controls, saves, load times and what the browser versions leave out, in one guide.',
   footerNote:
     'POKOPIE hosts browser ports and emulations of the original releases. The Grand Theft Auto name and the games belong to Rockstar Games.',
   gameNames: {
@@ -233,8 +233,8 @@ const simplifiedChineseCopy: GtaHubCopy = {
   ctaTitle: '更多开放世界游戏',
   ctaBody:
     'GTA 系列属于 PS1 时代的开放世界动作游戏。PS1 合集里还有那一代的其他作品，从竞速游戏到格斗游戏都能找到。',
-  guideLabel: '阅读英文指南：如何在浏览器里玩 GTA',
-  guideBody: '一篇英文指南，讲清操作、存档、加载时间，以及浏览器版本和原版的差别。',
+  guideLabel: '阅读指南：如何在浏览器里玩 GTA',
+  guideBody: '一篇指南，讲清操作、存档、加载时间，以及浏览器版本和原版的差别。',
   footerNote:
     'POKOPIE 提供原版作品的浏览器移植与模拟运行。《侠盗猎车手》系列名称与相关游戏版权归 Rockstar Games 所有。',
   gameNames: {
@@ -335,8 +335,8 @@ const traditionalChineseCopy: GtaHubCopy = {
   ctaTitle: '更多開放世界遊戲',
   ctaBody:
     'GTA 系列屬於 PS1 時代的開放世界動作遊戲。PS1 合集裡還有那一代的其他作品，從競速遊戲到格鬥遊戲都能找到。',
-  guideLabel: '閱讀英文指南：如何在瀏覽器裡玩 GTA',
-  guideBody: '一篇英文指南，講清操作、存檔、載入時間，以及瀏覽器版本和原版的差別。',
+  guideLabel: '閱讀指南：如何在瀏覽器裡玩 GTA',
+  guideBody: '一篇指南，講清操作、存檔、載入時間，以及瀏覽器版本和原版的差別。',
   footerNote:
     'POKOPIE 提供原版作品的瀏覽器移植與模擬執行。《俠盜獵車手》系列名稱與相關遊戲版權屬 Rockstar Games 所有。',
   gameNames: {

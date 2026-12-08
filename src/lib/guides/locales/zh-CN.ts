@@ -1,0 +1,296 @@
+import type { Guide, GuidesUiCopy } from '#/lib/guides/types'
+
+export const zhCnGuides: Record<string, Guide> = {
+  'browser-retro-gaming-guide': {
+    title: '浏览器复古游戏指南：几分钟内开始游玩',
+    description: '在浏览器里开始玩复古游戏：按你可支配的时间选择平台，选定键盘或手柄操作，并了解如何保存进度。',
+    publishedAt: '2026-09-06', updatedAt: '2026-09-06',
+    facts: ['NES 是一系列 8 位家用主机；SNES 则升级到了 16 位设计。', 'Game Boy Advance 于 2001 年推出，围绕短时间的掌上游玩体验而设计。', '浏览器兼容性取决于内置播放器和具体游戏，因此不同作品的适配情况会有差别。'],
+    faqs: [
+      { question: '我需要下载模拟器吗？', answer: '不需要。支持的作品可以直接在浏览器中打开。具体的播放器、操作方式和设备支持情况会因游戏而异。' },
+      { question: '短时间游玩选哪个平台最好？', answer: 'NES、街机和许多 GBA 游戏通常更容易快速上手；而体量更大的 PS1 和 N64 游戏往往更适合用手柄，并留出更多时间。' },
+    ],
+    sources: [
+      { label: '任天堂主机历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+      { label: 'Game Boy Advance 历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance/Game-Boy-Advance-627139.html' },
+    ],
+    sections: [
+      { heading: '选择合适的平台', paragraphs: ['想短时间玩一局时，可以从 NES、SNES、Game Boy Advance 或街机游戏入手。PlayStation 1 和 Nintendo 64 的游戏通常需要更长的加载时间，在稳定网络下体验更好。', '先用平台合集对比操作方式、游戏时长和可玩的风格，再决定打开哪一款作品。'] },
+      { heading: '让浏览器游玩更稳定', paragraphs: ['使用较新版本的 Chrome、Edge、Safari 或 Firefox。游戏占用内存较多时，关掉不用的标签页；启动过程中让播放器标签页保持可见。', '动作类游戏接上蓝牙或 USB 手柄会方便很多。解谜、卡牌和回合制游戏用键盘通常就够了。'] },
+      { heading: '保存你的进度', paragraphs: ['许多播放器都自带存档菜单。离开页面前先存档，如果你希望浏览器存档继续可用，就不要清除站点存储。'] },
+    ],
+    links: [{ label: '浏览 NES 游戏', href: '/$locale/nes-games' }, { label: '浏览 GBA 游戏', href: '/$locale/gba-games' }, { label: '阅读手柄指南', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
+  'retro-game-controller-guide': {
+    title: '浏览器游玩的复古游戏手柄指南',
+    description: '为浏览器复古游戏选择键盘、触屏或手柄操作，了解摇杆与肩键何时派上用场，以及输入失灵时该排查什么。',
+    publishedAt: '2026-09-06', updatedAt: '2026-09-06',
+    facts: ['NES 和 Game Boy 的按键布局需要一个方向键加少量正面按键。', 'SNES 增加了 X、Y、L、R 键，这让实体手柄更实用。', 'PlayStation 和 N64 的游戏更依赖模拟摇杆，用手柄体验更好。'],
+    faqs: [
+      { question: '我的手柄为什么没有反应？', answer: '先点击游戏播放器内部，再重新连接手柄，然后查看播放器的操作菜单。如果手柄在游戏启动前就已连接，浏览器通常能更稳定地识别它。' },
+      { question: '必须用手柄才能玩吗？', answer: '不必。很多游戏用键盘就能玩，但对手柄肩键、模拟移动或需要快速方向输入的游戏来说，手柄更舒服。' },
+    ],
+    sources: [{ label: '任天堂手柄发展历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' }],
+    sections: [
+      { heading: '键盘与触屏操作', paragraphs: ['键盘操作适合快速开局。当游戏需要肩键或多个按键同时按下时，建议使用全尺寸键盘。在移动设备上，触屏操作更适合节奏较慢的游戏和菜单界面。', '开始挑战难度较高的关卡前，先打开播放器菜单确认按键布局。不同平台之间的小差异，会改变 Start、Select 或肩键分别对应哪个按键。'] },
+      { heading: '挑选手柄', paragraphs: ['标准 XInput 或蓝牙手柄已经能覆盖大多数现代浏览器。对于 NES、SNES 和 Game Boy 的作品，十字方向键通常比模拟摇杆更舒服。', '如果你在意输入延迟，优先选择有线连接。打开播放器前先保持手柄连接，让浏览器稳定识别到它。'] },
+      { heading: '排查输入问题', paragraphs: ['如果按键毫无反应，先点击播放器内部，检查浏览器的权限提示，并重新连接手柄。再测试另一款作品，判断问题是否只出现在某个平台上。'] },
+    ],
+    links: [{ label: '玩 SNES 游戏', href: '/$locale/snes-games' }, { label: '玩街机游戏', href: '/$locale/arcade-games' }, { label: '了解浏览器游玩的原理', href: '/$locale/guides/browser-retro-gaming-guide' }],
+  },
+  'nes-vs-snes-games': {
+    title: 'NES 与 SNES 游戏对比：哪套经典游戏库更适合你？',
+    description: '从手柄布局、画面风格和单局时长比较 NES 与 SNES 游戏，看看哪套游戏库更适合快速挑战或更长的冒险。',
+    publishedAt: '2026-09-06', updatedAt: '2026-09-06',
+    facts: ['任天堂于 1990 年在日本推出 Super Famicom，SNES 这个名称随后才在其他市场使用。', 'SNES 的 Game Pak 卡带可以内置 Super FX 等增强芯片，让部分作品呈现出多边形效果。', '两套游戏库在手柄布局、音画表现和游戏体量上都有明显差异。'],
+    faqs: [
+      { question: 'SNES 游戏一定比 NES 游戏更长吗？', answer: '不一定。两边都有短小精悍的街机式作品和长线冒险，只是 SNES 库中有更多围绕额外按键和更大音画规模设计的游戏。' },
+      { question: '同一只手柄能兼顾两者吗？', answer: '可以。现代手柄能为两者映射按键，不过 SNES 游戏常用到的正面键和肩键通常比 NES 更多。' },
+    ],
+    sources: [{ label: '任天堂 Super Nintendo 历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Super-Nintendo/Super-Nintendo-627040.html' }],
+    sections: [
+      { heading: 'NES 有什么不同？', paragraphs: ['NES 游戏强调简单的操作、清晰的目标和紧凑的关卡。想快速来一局，或者想让别人初次接触 8 位游戏设计时，它都是一个不错的选择。', '较小的按键布局让键盘游玩很直接，不过平台跳跃类游戏用手柄仍然更舒服。'] },
+      { heading: '什么时候该选 SNES', paragraphs: ['SNES 带来更丰富的色彩、更细腻的音效，以及围绕四个正面键和肩键设计的游戏。它的游戏库很适合更长的游玩时间和经典双人合作作品。', '当你想体验更多探索、更深的战斗系统，或是想玩更丰富的角色扮演和竞速游戏时，就选择 SNES。'] },
+      { heading: '一个简单的判断方法', paragraphs: ['想快速挑战就先用 NES，想探索更大世界或更复杂操作时再转向 SNES。两个合集都可以按类型和名称轻松浏览。'] },
+    ],
+    links: [{ label: '探索 NES 游戏', href: '/$locale/nes-games' }, { label: '探索 SNES 游戏', href: '/$locale/snes-games' }, { label: '比较其他平台', href: '/$locale/guides/retro-platform-comparison' }],
+  },
+  'retro-platform-comparison': {
+    title: '复古平台对比：NES、GBA、PS1 与 N64',
+    description: '比较 NES、SNES、GBA、PS1 与 N64 在浏览器中的游玩体验，看看操作方式、单局时长和设备兼容性如何帮你选定下一款游戏。',
+    publishedAt: '2026-09-06', updatedAt: '2026-09-06',
+    facts: ['Game Boy Advance 于 2001 年推出，是任天堂的下一代掌上主机系统。', '初代 PlayStation 于 1994 年 12 月 3 日在日本上市，采用 CD-ROM 软件。', 'Nintendo 64 是基于卡带的 3D 主机，其模拟摇杆是许多游戏的核心操作。'],
+    faqs: [
+      { question: '哪个平台用键盘最容易玩？', answer: 'NES 和 GBA 游戏通常需要的组合按键更少。N64 以及许多 PlayStation 游戏因为有模拟移动和更多按键，用手柄会更舒服。' },
+      { question: '平台能决定浏览器兼容性吗？', answer: '单看平台并不能。兼容性取决于具体作品和内置播放器，所以别想当然地认为同一平台的表现完全一致，动手前先看看每个游戏的页面。' },
+    ],
+    sources: [
+      { label: 'Game Boy Advance 历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Advance/Game-Boy-Advance-627139.html' },
+      { label: 'PlayStation 1994 年历史', href: 'https://www.playstation.com/en-us/playstation-history/1994-ps-one/' },
+    ],
+    sections: [
+      { heading: 'NES 与 SNES', paragraphs: ['NES 适合简洁的 8 位动作和街机式挑战。SNES 则带来更多按键、更丰富的音画设计和更长的冒险流程。'] },
+      { heading: 'Game Boy Advance', paragraphs: ['GBA 是一个多面手的中庸之选：掌机大小的单局时长、出色的平台跳跃作品以及庞大的角色扮演游戏库。它的游戏在手机和笔记本上都很容易上手。'] },
+      { heading: 'PlayStation 1 与 Nintendo 64', paragraphs: ['PS1 和 N64 带来更大的 3D 世界和更复杂的操作，更适合在桌面端、稳定网络下手柄游玩。如果某款作品需要特殊处理，记得查看兼容性页面。'] },
+    ],
+    links: [{ label: '浏览 GBA 游戏', href: '/$locale/gba-games' }, { label: '浏览 PS1 游戏', href: '/$locale/ps1-games' }, { label: '浏览 N64 游戏', href: '/$locale/n64-games' }],
+  },
+  'how-browser-game-saves-work': {
+    title: '浏览器游戏存档是如何运作的',
+    description: '了解游戏内存档与模拟器存档状态的区别，弄清浏览器配置文件和清除站点数据为何重要，以及何时可以导出备份。',
+    publishedAt: '2026-09-06', updatedAt: '2026-09-06',
+    facts: ['游戏内存档由游戏自带的存档系统写入；存档状态则把某一时刻的模拟器内存整体记录下来。', '浏览器存储按站点和浏览器配置文件隔离，所以无痕浏览或清除站点数据都可能让本地进度消失。', '当内置模拟器或游戏核心更新时，存档状态的兼容性也可能随之改变。'],
+    faqs: [
+      { question: '我的存档能跟着我换到另一个浏览器吗？', answer: '通常不能。浏览器存储一般按浏览器配置文件和站点分别隔离。如果播放器提供了导出功能，建议用它来备份。' },
+      { question: '存档状态和游戏内存档是一回事吗？', answer: '不是。游戏内存档使用原版游戏的存档系统；存档状态则是在某个精确瞬间对模拟器做的快照，在不同播放器版本之间可移植性较差。' },
+    ],
+    sections: [
+      { heading: '游戏内存档与存档状态', paragraphs: ['游戏内存档由原版游戏创建，通常出现在检查点、菜单或存档点。存档状态记录的是当前模拟器会话，在挑战困难段落之前保存很有用。', '长期进度尽量用游戏内存档来保存，而存档状态更适合单次游玩期间的便利操作。'] },
+      { heading: '让存档保持可用', paragraphs: ['浏览器存档通常保存在站点存储中。如果你想继续同一份进度，就不要使用无痕浏览、不要清除站点数据，也不要更换浏览器。', '如果播放器提供导出选项，请把备份文件保存在安全的位置，并且只通过播放器菜单导入。'] },
+      { heading: '存档不见了怎么办', paragraphs: ['先确认你使用的是同一个浏览器和同一个域名，然后重新加载游戏并查看存档菜单。如果上游播放器有变更，旧版存档格式可能已经不再兼容。'] },
+    ],
+    links: [{ label: '玩 GBA 游戏', href: '/$locale/gba-games' }, { label: '玩 PS1 游戏', href: '/$locale/ps1-games' }, { label: '返回复古游戏指南', href: '/$locale/guides/browser-retro-gaming-guide' }],
+  },
+  'wasm-arcade-review': {
+    title: 'WASM Arcade 评测：游戏、兼容性与替代选择',
+    seoTitle: 'WASM Arcade 评测：游戏、兼容性与替代选择 | POKOPIE',
+    description: '独立评测 WASM Arcade，涵盖其游戏目录、浏览器兼容性、本地存档、广告、局限，以及 POKOPIE 上的替代选择。',
+    publishedAt: '2026-10-13', updatedAt: '2026-10-13',
+    heroImage: {
+      alt: '原创插画：WebAssembly 游戏运行在桌面浏览器中',
+      src: '/guide-art/wasm-arcade-review.webp',
+    },
+    notice: '独立编辑页面。POKOPIE 与 WASM Arcade 无隶属关系，也未获得其认可或赞助。本页面不托管也不嵌入其游戏。',
+    externalLink: { href: 'https://wasmarcade.com/', label: '访问 WASM Arcade 官网' },
+    facts: [
+      'WASM Arcade 自称是一个免费、非官方的浏览器游戏档案库，而不是商店或官方发行服务。',
+      '2026 年 10 月 13 日，其公开目录显示共有 1,082 个条目，涵盖 PC、Neo Geo、Capcom 街机、经典街机和 Flash 等合集。',
+      '目录总数、单个构建版本、广告行为和浏览器支持都可能变化；在依赖某款具体游戏之前，请先查看官方页面。',
+    ],
+    comparison: [
+      { item: 'PC 游戏', officialDescription: '共列出五个条目：GTA V、GTA: Vice City、GTA III、The Simpsons: Hit & Run 和 Minecraft。', practicalNote: '这些条目的要求最高，主要面向当前的桌面浏览器。' },
+      { item: 'Neo Geo', officialDescription: '目录显示有 90 款游戏。', practicalNote: '该分区以模拟运行的街机合集形式组织，并不是一批原生 PC 移植版。' },
+      { item: 'Capcom 街机', officialDescription: '目录显示有 62 款 CPS1、CPS2 和 CPS3 作品。', practicalNote: '操作手感和性能取决于浏览器、设备以及模拟器的配置。' },
+      { item: '经典街机', officialDescription: '目录显示包含来自多个街机硬件家族的 75 款游戏。', practicalNote: '键盘可能够用，但很多街机游戏用手柄会更舒服。' },
+      { item: 'Flash 游戏', officialDescription: '目录显示有 850 款通过 Ruffle 运行的游戏。', practicalNote: 'Ruffle 的兼容性会有差异，因为部分原版 Flash 特性并未在每款游戏中都得到实现。' },
+    ],
+    sections: [
+      {
+        heading: 'WASM Arcade 是什么？',
+        paragraphs: [
+          'WASM Arcade 是一个第三方网站，把多类可在浏览器中游玩的游戏归拢在同一个目录里。这个名字指的是 WebAssembly——一种能在网页中运行编译代码的浏览器技术。网站称其合集包含原生或重新实现的游戏引擎、街机模拟，以及通过 Ruffle 运行的 Flash 游戏。',
+          '这个区分很重要。并不是每个条目都采用同一种技术路线：PC 分区列出了 re3、reVC、EaglercraftX 等 WebAssembly 构建项目，街机目录使用 EmulatorJS 与 FinalBurn Neo，而 Flash 分区则使用 Ruffle。因此，“WASM Arcade”是这个网站的名称，而不是某个通用的模拟器或游戏引擎。',
+        ],
+      },
+      {
+        heading: 'WASM Arcade 上收录了哪些游戏？',
+        paragraphs: [
+          '本页评测于 2026 年 10 月 13 日，届时官方目录显示共有 1,082 个条目。其中大部分是 Flash 游戏，其次是 Neo Geo、Capcom 以及其他街机作品。体量较小的 PC 分区因为列出了一些知名的 3D 和沙盒游戏而格外引人关注。',
+          '请把这些数字当作带日期的快照，而不是永久承诺。评测期间网站仍在变动：不同的官方页面一度显示过不同总数，目录也可能新增、移除或重新分类游戏。请以官方合集页面查看当前列表，不要假定这里提到的每款作品都会一直提供。',
+        ],
+      },
+      {
+        heading: '浏览器兼容性与设备要求',
+        paragraphs: [
+          '官方 PC 合集建议使用较新版本的 Chrome、Edge 或 Firefox，在台式机或笔记本电脑上配键盘鼠标或手柄游玩。其关于页面也提到通用 WebAssembly 与 WebGL 2 支持需要 Safari 15.4 及以上版本，但同时指出桌面版 Chrome、Edge 和 Firefox 更适合运行 GTA 系列的构建版本。',
+          '实际性能无法仅凭浏览器支持情况来判断。一个页面可能通过了 WebAssembly 检测，却因为 CPU 速度、显卡驱动、可用内存、温度限制、扩展程序或游戏数据体积而运行缓慢。POKOPIE 未对 WASM Arcade 的构建版本做独立性能测试，因此本评测不给出帧率或加载速度的评分。',
+        ],
+      },
+      {
+        heading: '加载、缓存与本地存档行为',
+        paragraphs: [
+          'WASM Arcade 表示游戏数据可以在浏览器中流式传输并缓存，这意味着首次访问等待的数据量会多于再次访问。加载时间没有单一可靠的参考数值，因为游戏体积、服务器状况、连接速度、缓存状态和设备性能都会影响结果。',
+          '据网站的隐私政策和关于页面说明，存档保存在浏览器存储中，部分游戏页面提供 Save Manager 用于导出和导入。清除站点数据、换用其他浏览器配置文件或更换设备都可能让你无法访问本地进度。在提供导出选项时，请及时导出重要存档，而不要把浏览器存储当成永久备份。',
+        ],
+      },
+      {
+        heading: '广告与隐私的取舍',
+        paragraphs: [
+          '据网站说明，浏览和游玩都不需要注册账号。它的隐私政策称通过广告支持托管成本，并列出了 Google AdSense 和 Monetag 作为合作伙伴。政策还指出，点击 Play 可能会在新标签页中打开赞助商页面，浏览页面后也可能打开广告标签页。',
+          '在打开游戏之前，这一点值得留意，尤其是在共用设备时。请查阅当前的隐私政策，保持浏览器的弹窗控制处于开启状态，遇到意外的赞助商标签页请直接关闭，不要在其中输入任何信息。POKOPIE 无法核实或控制第三方网站展示的广告。',
+        ],
+      },
+      {
+        heading: '所有权、移植版与可用性',
+        paragraphs: [
+          'WASM Arcade 声明自己是非官方站点，不拥有所列游戏，也与其发行商或权利方无关联，同时公布了版权与下架处理流程。开源引擎的工作并不会自动让某款游戏的原画、音频、地图或其他数据变得可以自由再分发。',
+          '对访客来说，实用原则很简单：不要认为能在浏览器里玩就等于解决了所有权或授权问题。请遵守各个构建版本所列出的要求，只在你有权使用这些文件时使用它们，并预期当维护者或权利方改变可用性时，相关条目会下架。',
+        ],
+      },
+      {
+        heading: 'POKOPIE 上 WASM Arcade 的替代选择',
+        paragraphs: [
+          'POKOPIE 并不镜像 WASM Arcade 的游戏库。它提供的是另一条浏览器游戏路径：NES、SNES、GBA、PS1、N64、Genesis 和街机作品的平台合集，另有关于 LibreQuake 和 Surfd 的独立验证链接，以及一款原创的 Word Ladder 游戏。',
+          '如果你特别想查看它当前的 PC、街机或 Flash 目录，就选择 WASM Arcade；如果你想要按平台发现游戏、查看单个游戏的详细信息、兼容性建议和相关复古游戏推荐，就选择 POKOPIE。当某个作品必须通过官方商业发行获得时，两者都不应被视为替代方案。',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'WASM Arcade 是 POKOPIE 的一部分吗？', answer: '不是。WASM Arcade 是一个独立的第三方网站。POKOPIE 不运营它、不托管它的目录，也无法控制它的可用性和广告。' },
+      { question: '我能在手机上玩 WASM Arcade 的游戏吗？', answer: '支持情况因游戏而异。网站建议 PC 合集使用桌面版 Chrome、Edge 或 Firefox，不过它也提到部分 GTA 构建版本提供触屏操作。手机支持 WebAssembly 并不等于就能流畅运行。' },
+      { question: 'WASM Arcade 需要下载吗？', answer: '网站把游戏呈现为无需传统安装程序即可在浏览器中游玩。但游戏数据仍然需要传输到浏览器，并可能在本地缓存，所以“不下载”并不等于完全没有网络流量或存储占用。' },
+      { question: 'WASM Arcade 的存档保存在哪里？', answer: '网站说明存档保存在浏览器中，主要通过 IndexedDB 实现，部分设置则使用本地存储。清除站点数据会移除存档，因此请在可用时使用它提供的导出功能。' },
+      { question: 'WASM Arcade 上的每款游戏都是原生 WebAssembly 移植版吗？', answer: '不是。该目录混合了多种路线，包括引擎移植或重新实现、通过 EmulatorJS 与 FinalBurn Neo 进行的街机模拟，以及通过 Ruffle 实现的 Flash 播放。' },
+      { question: 'POKOPIE 测试了每一款 WASM Arcade 游戏吗？', answer: '没有。本页评测基于截至 2026 年 10 月 13 日的公开目录与官方文档，并不声称对每个游戏构建版本做过独立性能测试。' },
+    ],
+    sources: [
+      { label: 'WASM Arcade 官方首页与当前目录', href: 'https://wasmarcade.com/' },
+      { label: 'WASM Arcade PC 游戏合集', href: 'https://wasmarcade.com/pc-games' },
+      { label: 'WASM Arcade 关于页面与技术概览', href: 'https://wasmarcade.com/about' },
+      { label: 'WASM Arcade 隐私政策', href: 'https://wasmarcade.com/privacy' },
+      { label: 'WASM Arcade 服务条款', href: 'https://wasmarcade.com/terms' },
+      { label: 'Google 以人为本的内容指南', href: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content' },
+    ],
+    links: [
+      { label: '在线玩 Freedoom', href: '/en/games/freedoom-online' },
+      { label: '浏览 POKOPIE 街机游戏', href: '/$locale/arcade-games' },
+      { label: '阅读浏览器复古游戏指南', href: '/$locale/guides/browser-retro-gaming-guide' },
+      { label: '查看浏览器兼容性', href: '/$locale/ps1-compatibility' },
+    ],
+  },
+  'gta-games-browser-guide': {
+    title: '如何在浏览器里玩 GTA：操作、存档与性能',
+    seoTitle: '如何在浏览器中在线玩 GTA 游戏 | POKOPIE',
+    description: '放心地在浏览器里玩 GTA：设置好操作、保存进度、了解加载时间，并为自己的设备挑选合适的 Grand Theft Auto 作品。',
+    publishedAt: '2026-12-06', updatedAt: '2026-12-06',
+    notice: 'POKOPIE 托管原版作品的浏览器移植版与模拟版本。Grand Theft Auto 及本文涉及的游戏名称均归 Rockstar Games 所有。本指南为独立内容，与 Rockstar Games 无隶属关系，也未获得其认可。',
+    facts: [
+      'GTA: Vice City 在 POKOPIE 上以基于 revcDOS 代码库的 HTML5 移植版运行，打开浏览器标签页即可游玩，地图会随你开车边走边加载，而不是先下载整份主机游戏。',
+      '这个移植版保留了 2002 年原版的全部任务，并加入了存档管理器，既能上传来自 PC 或 PS2 的既有 .b 存档文件，也能下载备份。',
+      'Grand Theft Auto、Grand Theft Auto 2 和 London 1969 是系列中俯视角的 PlayStation 作品，而 Chinatown Wars 是 Nintendo DS 平台的作品。',
+      '浏览器游玩依赖 WebAssembly 和 WebGL 2。IndexedDB、共享内存、手柄输入和全屏支持能让存档、性能和操作更顺畅，但并非启动游戏的必要条件。',
+    ],
+    sections: [
+      {
+        heading: '为你的浏览器选对 GTA',
+        paragraphs: [
+          'GTA: Vice City 是网页上最顺滑的入门选择。它是原生浏览器移植版而非主机模拟，地图随你开车边走边加载，原版的每一个任务都完整保留。如果你想要开放世界又不想等很久的首次加载，就从这里开始。',
+          '另外四款作品更早、规模也更小，但各有个性。Grand Theft Auto 和 Grand Theft Auto 2 是俯视角的 PlayStation 游戏，城市本身就是谜题：你在电话亭接活、开着车穿行街道，还要甩掉警察的追踪。London 1969 把同样的玩法搬到 1960 年代的伦敦，随后把你送到郊外。Chinatown Wars 是围绕 Liberty City 短任务展开的掌机作品，最初就是为触屏设计的。',
+          '这五款今天都能在浏览器里玩。差别在于准备成本，而非能否游玩：主机作品需要多一点加载时间和更大的屏幕，而 HTML5 移植版几乎立刻就能开始。',
+        ],
+      },
+      {
+        heading: '在第一个任务前先设置好操作',
+        paragraphs: [
+          '在 GTA: Vice City 中，方向盘、油门和手刹都绑定在键盘上。用方向键或 A、D 键转向，用 W 键或上方向键加速，按空格键拉手刹。先点击游戏画面内部，因为如果焦点落在搜索框或地址栏上，页面就会吃掉按键而不是车辆响应。',
+          '手柄同样可用，但映射方式取决于具体作品和浏览器。请在游戏启动前连接手柄，好让播放器识别到它，并在出发前于播放器操作菜单中确认方向键、确认键、取消键、Start 和 Select 的对应关系。PlayStation 系列作品是围绕肩键和正面键设计的，所以手柄比键盘更接近原版手感。',
+          '俯视角游戏需要的输入比看上去要少。移动靠方向键，一个按键即可确认电话亭任务，通缉等级也只要求你换辆车或者甩掉巡逻。先用键盘熟悉城市，之后长时间自由探索时再换手柄。',
+        ],
+      },
+      {
+        heading: '保存进度并留好备份',
+        paragraphs: [
+          'Vice City 移植版保留了 2002 年原版的存档系统，并在游戏菜单中加入存档管理器。你可以在这个菜单里上传来自 PC 或 PS2 的既有 .b 存档文件，也能下载当前进度的备份，所以进度丢失并不等于故事结束。',
+          '在长时间游玩前，先测试一次存档和一次读档。读档成功说明存储状态良好，你可以放心继续；如果不行，立刻导出备份，因为下次访问时可能已经找不到本地存档了。',
+          '主机作品的进度则保存在模拟层里，所以请像对待任何浏览器游戏那样处理：存档位于你所用浏览器配置文件的站点存储中。清除站点数据、更换浏览器或打开无痕窗口都会让你无法访问它。播放器提供导出功能时请导出备份，并把文件放在安全的地方。',
+        ],
+      },
+      {
+        heading: '了解加载时间',
+        paragraphs: [
+          '浏览器游戏照样需要获取数据。Vice City 移植版几秒钟就能加载出 WebAssembly 引擎，并随你开车流式加载地图，所以第一个任务远早于整座城市就绪。PlayStation 作品需要在首帧之前载入更多素材，因此网络较慢时出现短暂停顿很正常，并不代表游戏加载失败。',
+          '游戏出现卡顿时，原因通常在浏览器而不是游戏本身。关掉不用的标签页，启动过程中让播放器标签页保持前台显示，并在浏览器设置中开启硬件加速。会改写页面的扩展程序和省电模式都会白白消耗帧数。',
+          '本站的 PS1 兼容性检测会报告你的浏览器实际支持哪些特性，这样你就能把“缺少 WebAssembly 或 WebGL 2 实现”和“磁盘太慢”区分开来。开始长时间游玩之前先跑一次检测，而不是等第一次卡顿之后再说。',
+        ],
+      },
+      {
+        heading: '把早期 PlayStation 与 DS 作品玩好',
+        paragraphs: [
+          '前三款游戏是俯视角的，这会改变你的玩法。你不是跟在车后追着摄像机走，而是整条街一眼看尽，这也正是地图布局比速度更重要的原因。先摸清电话亭与喷漆车库之间的捷径，再去接更难的活。',
+          'London 1969 把贿赂物品藏在城市各处。它们能降低通缉等级而无需追逐，是“两分钟完成一单”和“五分钟才能逃脱”之间的差别。在 Chinatown Wars 中，同样的功能交给喷漆店来完成——它会改变你车身的颜色，相当于掌机版的车库。',
+          'Chinatown Wars 还大量依赖触屏来完成撬车和投掷燃烧瓶等操作。在桌面设备上，这些动作对应键盘或鼠标输入，所以在开始帮派任务前先查看播放器的操作菜单。这游戏以短任务为核心，适合作为第二次游玩的安排，而不是通宵达旦的打卡。',
+        ],
+      },
+      {
+        heading: '了解浏览器版本舍弃了什么',
+        paragraphs: [
+          'Vice City 的 HTML5 移植版保留了原版的任务和开放世界。它无法复刻的是游戏周围的硬件：PlayStation 时代的记忆卡、原声 CD 配乐，以及 Nintendo DS 的第二块屏幕和触控笔。',
+          '这是浏览器游玩的常见限制，而不是移植版的缺陷。这也意味着本指南中关于存档、操作和性能的建议比在主机上更重要，因为浏览器是你唯一真正能调整的环节。更新浏览器、让播放器保持前台、长时间游玩前先存档并导出备份，剩下的体验就会相当贴近原始设计。',
+        ],
+      },
+    ],
+    faqs: [
+      { question: '我能在浏览器里玩 GTA 游戏吗？', answer: '可以。GTA: Vice City 以 HTML5 移植版的形式在浏览器标签页中运行，Grand Theft Auto、Grand Theft Auto 2、London 1969 和 Chinatown Wars 则通过 POKOPIE 播放器打开。无需主机，也无需下载，不过主机作品需要片刻时间加载素材才能出现首帧。' },
+      { question: '我应该先玩哪一款 GTA？', answer: '从 GTA: Vice City 开始。它是这一组中现代感最强的开放世界，几乎立刻就能开玩，还自带存档管理器。之后再玩 Grand Theft Auto 或 Grand Theft Auto 2，看看系列的开端是什么样子：俯视角城市，以及后来每款作品都在模仿的通缉星系统。' },
+      { question: '如何在浏览器里保存 GTA: Vice City？', answer: '这个移植版保留了 2002 年原版的存档菜单，并在游戏菜单中加入存档管理器。它可以上传来自 PC 或 PS2 的既有 .b 存档文件，也能下载进度备份。长时间游玩前先存一次、读一次，并且记住清除浏览器数据会移除本地存档。' },
+      { question: 'PlayStation 版 GTA 在手机上能玩吗？', answer: '可以玩，但需要更大的屏幕和稳定的连接。俯视角的 PlayStation 作品和 Chinatown Wars 都围绕显示设备与手柄设计，用键盘或手柄的桌面设备体验更好。Vice City 移植版在移动端提供触屏操作。' },
+      { question: '为什么 GTA 在我的浏览器里运行很慢？', answer: '多数卡顿来自浏览器而不是游戏。关掉不用的标签页，启动过程中让播放器标签页保持前台，开启硬件加速，并检查那些会修改页面的浏览器扩展。本站的 PS1 兼容性检测会显示 WebAssembly、WebGL 2 以及浏览器支持的其他特性是否真的可用。' },
+    ],
+    sources: [
+      { label: 'Rockstar Games 官方 Grand Theft Auto 中心', href: 'https://www.rockstargames.com/gta' },
+      { label: 'Grand Theft Auto（1997 年电子游戏）介绍', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)' },
+      { label: 'Grand Theft Auto 2 介绍', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto_2' },
+      { label: 'Grand Theft Auto: London 1969 介绍', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969' },
+      { label: 'Grand Theft Auto: Vice City 介绍', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City' },
+      { label: 'Grand Theft Auto: Chinatown Wars 介绍', href: 'https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Chinatown_Wars' },
+    ],
+    links: [
+      { label: '浏览全部 GTA 游戏', href: '/$locale/gta-games' },
+      { label: '在线玩 GTA: Vice City', href: '/$locale/games/vice-city-html5-2002' },
+      { label: '浏览 PS1 游戏', href: '/$locale/ps1-games' },
+      { label: '浏览器游戏存档如何运作', href: '/$locale/guides/how-browser-game-saves-work' },
+      { label: '复古游戏手柄指南', href: '/$locale/guides/retro-game-controller-guide' },
+    ],
+  },
+}
+
+export const zhCnUi: GuidesUiCopy = {
+  indexTitle: '复古游戏指南',
+  indexDescription:
+    '阅读 POKOPIE 关于复古游戏平台、键盘与手柄设置、浏览器存档和兼容性的指南，在选择下一款游戏之前先做比较。',
+  indexIntro: '清晰、实用的参考资料，帮你直接在浏览器里玩经典游戏。',
+  readGuide: '阅读指南',
+  breadcrumbHome: '首页',
+  breadcrumbGuides: '指南',
+  byline: 'POKOPIE 编辑团队 · 更新于 {date}',
+  catalogTitle: '目录快照',
+  catalogNote: '官方公开目录核对于 {date}，数量与可用性可能变化。',
+  columnCollection: '合集',
+  columnOfficial: '官方列表',
+  columnPractical: '实用提示',
+  faqTitle: '常见问题',
+  relatedTitle: '浏览相关页面',
+  sourcesTitle: '来源',
+  disclaimer:
+    '浏览器的实际表现、操作方式与存档支持情况，取决于当前内置播放器和具体游戏。',
+}

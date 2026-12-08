@@ -79,9 +79,9 @@ export const pt: GtaHubCopy = {
   ctaTitle: 'Mais jogos de mundo aberto',
   ctaBody:
     'A família GTA pertence à era PS1 da ação em mundo aberto. A coleção de PS1 reúne o resto dessa geração, dos jogos de direção aos jogos de luta.',
-  guideLabel: 'Leia em inglês: Como jogar os jogos de GTA no navegador',
+  guideLabel: 'Leia: Como jogar os jogos de GTA no navegador',
   guideBody:
-    'Controles, saves, tempos de carga e o que as versões de navegador deixam de fora, em um guia em inglês.',
+    'Controles, saves, tempos de carga e o que as versões de navegador deixam de fora, em um guia.',
   footerNote:
     'O POKOPIE hospeda ports de navegador e emulações dos lançamentos originais. O nome Grand Theft Auto e os jogos pertencem à Rockstar Games.',
   gameNames: {

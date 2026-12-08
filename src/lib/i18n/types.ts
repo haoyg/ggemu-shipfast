@@ -5,6 +5,7 @@ export type I18nMessages = {
     explore: string
     playMyRom: string
     blog: string
+    guides: string
     about: string
     legal: string
     privacyPolicy: string
