@@ -45,7 +45,10 @@ describe('game index policy', () => {
     expect(getIndexableGameLocales(genericGame)).toEqual([])
     const crash = { url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' }
     expect(isIndexableGameDetail(crash, 'zh-CN')).toBe(true)
-    expect(isIndexableGameDetail(crash, 'zh-TW')).toBe(false)
+    expect(isIndexableGameDetail(crash, 'zh-TW')).toBe(true)
+    const warriors = { url_slug: 'warriors-of-fate-ii-arcade-1992' }
+    expect(isIndexableGameDetail(warriors, 'zh-CN')).toBe(true)
+    expect(isIndexableGameDetail(warriors, 'zh-TW')).toBe(false)
   })
 
   it('indexes a game in every locale that has a reviewed description', () => {
@@ -54,6 +57,7 @@ describe('game index policy', () => {
     expect(isIndexableGameDetail(game, 'it')).toBe(true)
     expect(getIndexableGameLocales(game)).toEqual([
       'zh-CN',
+      'zh-TW',
       'en',
       'ja',
       'ko',
@@ -70,6 +74,14 @@ describe('game index policy', () => {
 
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(game, 'it')).toBe(false)
+  })
+
+  it('indexes the Chinese catalog pages in Chinese once they carry reviewed copy', () => {
+    const game = { url_slug: 'sanguosha-html5-2011' }
+
+    expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
+    expect(isIndexableGameDetail(game, 'zh-TW')).toBe(true)
+    expect(isIndexableGameDetail(game, 'en')).toBe(true)
   })
 
   it('indexes a reviewed Chinese alias together with the reviewed translations', () => {

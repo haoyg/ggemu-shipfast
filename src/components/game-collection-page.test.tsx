@@ -68,7 +68,7 @@ describe('collection game cards', () => {
       'en',
     )
     const [traditionalChineseGame] = markIndexableGames(
-      [{ url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' }],
+      [{ url_slug: 'warriors-of-fate-ii-arcade-1992' }],
       'zh-TW',
     )
 
