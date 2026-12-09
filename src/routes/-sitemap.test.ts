@@ -101,6 +101,39 @@ describe('sitemap availability', () => {
     expect(entry).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com/en/blog/how-to-play-roms-in-browser" />')
   })
 
+  it('submits the upstream articles in the language they are written in', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).toContain('<loc>https://pokopie.com/en/blog/play-minecraft-in-browser</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/en/blog/play-cadillacs-and-dinosaurs-online-with-friends</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/en/blog/retro-horror-games-play-in-browser</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/blog/free-online-nes-classic-games</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/blog/classic-arcade-games-recommendations</loc>')
+    // The body of an upstream article stays in the language of the article, so
+    // the other languages keep their address out of the index and out of here.
+    expect(xml).not.toContain('/en/blog/free-online-nes-classic-games')
+    expect(xml).not.toContain('/fr/blog/play-minecraft-in-browser')
+  })
+
+  it('declares one language for the upstream articles', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/blog/play-minecraft-in-browser</loc>'))
+
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="en" href="https://pokopie.com/en/blog/play-minecraft-in-browser" />')
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com/en/blog/play-minecraft-in-browser" />')
+    expect(entry).not.toContain('hreflang="zh-CN"')
+  })
+
+  it('keeps every address in the sitemap once', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])
+
+    expect(new Set(locations).size).toBe(locations.length)
+  })
+
   it('keeps curated collection and guide routes', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

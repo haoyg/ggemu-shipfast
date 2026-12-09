@@ -11,6 +11,7 @@ import {
 } from '#/lib/game-route-id'
 import { getIndexableGameLocales, getIndexableGameRouteIds } from '#/lib/game-index-policy'
 import { getGameEditorialLastModified } from '#/lib/game-editorial'
+import { upstreamBlogPostMeta } from '#/lib/upstream-blog-posts'
 import {
   classicGameDescriptionsLastModified,
   getClassicGameDescription,
@@ -140,6 +141,22 @@ function buildSitemapEntries(
       changefreq: 'weekly',
       lastmod: '2026-10-28',
       priority: 0.8,
+    })
+  }
+
+  // The upstream articles carry one body in one language, so only the page in
+  // the language of the article can enter the index.
+  for (const blogPost of upstreamBlogPostMeta) {
+    const path = `/blog/${encodeURIComponent(blogPost.slug)}`
+
+    entries.push({
+      alternateLocales: [blogPost.locale],
+      locale: blogPost.locale,
+      loc: toAbsoluteLocalizedUrl(origin, blogPost.locale, path),
+      path,
+      changefreq: 'weekly',
+      lastmod: blogPost.updated_at || blogPost.created_at,
+      priority: 0.6,
     })
   }
 
