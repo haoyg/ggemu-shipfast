@@ -129,6 +129,17 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   'metal-gear-2030-cn-gbc': {
     name: { en: 'Metal Gear 2030 — Unofficial Chinese Version', ja: 'メタルギア 2030 中国語版' },
   },
+  'mother-2-deluxe-snes-1994': {
+    name: { en: 'Mother 2 Deluxe', ja: 'マザー2 デラックス', ko: '마더 2 델럭스' },
+    description: {
+      en: 'Mother 2 Deluxe is an unofficial expansion of Mother 2 built on the North American EarthBound ROM. It adds new areas, bosses and difficulty options to the classic turn-based role-playing game instead of replacing it, so the towns, the PSI battles and the familiar music all stay in place.',
+    },
+    howToPlay: {
+      en: 'Walk between the towns and dungeons, talk to the people you meet and check the drawers and shelves for items. Battles turn on PSI and items: open with a normal attack, spend PP on a spell, and use a healing item before a tough boss. The catalog entry still lists the Super Famicom details of the 1994 original, so confirm the version and the language on the title screen before you start.',
+    },
+    developer: 'Messianic (unofficial ROM hack)',
+    releasedYear: null,
+  },
   'naruto-shippuden-ultimate-impact-psp-2011': {
     name: { en: 'Naruto Shippuden: Ultimate Ninja Impact', ja: 'NARUTO ナルト 疾風伝', ko: '나루토 선풍전' },
     developer: 'CyberConnect2',

@@ -87,6 +87,8 @@ export const de: Record<string, string> = {
     'GBA "Mario & Luigi: Superstar Saga" lässt sich im Browser spielen. Ein Action-Rollenspiel im Bohnenreich: Steuere beide Brüder, löse die Rätsel der Bros. und nutze zeitgenaue Angriffe, um die gestohlene Stimme von Prinzessin Peach zurückzuholen.',
   'metal-gear-2030-cn-gbc':
     'GBC "Metal Gear 2030" lässt sich im Browser spielen. Eine inoffizielle chinesische Fassung für Game Boy Color, deren genaue Vorlage nicht feststeht: Prüfe Titelbildschirm und Credits der geladenen Fassung und warte im Gefecht lieber ab, statt blind anzugreifen.',
+  'mother-2-deluxe-snes-1994':
+    'SNES "Mother 2 Deluxe" lässt sich im Browser spielen. Es ist die inoffizielle Erweiterung von EarthBound, ein Fan-Hack, der dem klassischen Rollenspiel neue Gebiete, Bosse und Schwierigkeitsgrade hinzufügt, und keine offizielle Nintendo-Veröffentlichung. Der Katalog führt noch die Super-Famicom-Daten des Originals von 1994, prüfe also vor dem Start den Titelbildschirm für Version und Sprache.',
   'murdoku-html5-2026':
     'HTML5 "Murdoku" lässt sich im Browser spielen. Ein Deduktionsrätsel von Manuel Garand: Platziere jede Person anhand der Hinweise in eine eigene Zeile und Spalte, eliminiere unmögliche Felder und finde am Ende die Person, die allein mit dem Opfer war.',
   'naruto-shippuden-ultimate-impact-psp-2011':

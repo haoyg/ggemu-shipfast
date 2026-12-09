@@ -87,6 +87,8 @@ export const fr: Record<string, string> = {
     'GBA "Mario et Luigi: Superstar Saga" se joue dans le navigateur. Ce RPG d\'action se déroule dans le royaume Beanbean ; pilotez les deux frères à la fois, résolvez les énigmes des Bros et déclenchez les attaques chronométrées pour rendre la voix de la princesse Peach.',
   'metal-gear-2030-cn-gbc':
     'GBC "Metal Gear 2030" se joue dans le navigateur. Ce portage non officiel en chinois pour Game Boy Color n\'est pas une sortie Metal Gear officielle et son origine exacte n\'est pas documentée ; vérifiez l\'écran-titre et la version chargée avant d\'appliquer un guide.',
+  'mother-2-deluxe-snes-1994':
+    'SNES "Mother 2 Deluxe" se joue dans le navigateur. Il s\'agit de l\'extension non officielle d\'EarthBound, un hack de fans qui ajoute de nouvelles zones, de nouveaux boss et des choix de difficulté au jeu de rôle classique, et non une sortie officielle de Nintendo. Le catalogue affiche encore les données Super Famicom de l\'original de 1994, alors vérifiez l\'écran-titre pour la version et la langue avant de commencer.',
   'murdoku-html5-2026':
     'HTML5 "Murdoku" se joue dans le navigateur. Ce jeu de déduction de Manuel Garand place des personnes sur une scène de crime ; lisez tous les indices et la légende, placez chacun dans une ligne et une colonne uniques, éliminez les cases impossibles puis désignez le coupable.',
   'naruto-shippuden-ultimate-impact-psp-2011':

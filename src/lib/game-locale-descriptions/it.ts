@@ -87,6 +87,8 @@ export const it: Record<string, string> = {
     'GBA "Mario & Luigi: Superstar Saga" si gioca nel browser. RPG d\'azione nel Regno dei Fagioli: muovi entrambi i fratelli, risolvi gli enigmi dei Bros. e usa gli attacchi a tempo per recuperare la voce di Peach.',
   'metal-gear-2030-cn-gbc':
     'GBC "Metal Gear 2030" si gioca nel browser. Voce non ufficiale che usa una ROM cinese, cioè una versione tradotta per Game Boy Color, di origine non certa: controlla la schermata del titolo e la versione caricata prima di seguire una guida.',
+  'mother-2-deluxe-snes-1994':
+    'SNES "Mother 2 Deluxe" si gioca nel browser. È l\'espansione non ufficiale di EarthBound, una modifica di fan che aggiunge nuove aree, boss e livelli di difficoltà al classico gioco di ruolo, e non è un rilascio ufficiale di Nintendo. Il catalogo mostra ancora i dati Super Famicom dell\'originale del 1994, quindi controlla la schermata del titolo per versione e lingua prima di iniziare.',
   'murdoku-html5-2026':
     'HTML5 "Murdoku" si gioca nel browser. Puzzle di deduzione di Manuel Garand: colloca ogni persona in una riga e una colonna uniche, elimina le caselle impossibili e indica chi era solo con la vittima.',
   'naruto-shippuden-ultimate-impact-psp-2011':

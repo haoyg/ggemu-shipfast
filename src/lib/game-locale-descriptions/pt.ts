@@ -87,6 +87,8 @@ export const pt: Record<string, string> = {
     'GBA "Mario e Luigi: Superstar Saga" pode ser jogado no navegador. É um RPG de ação no Reino dos Cogumelos: resolva os enigmas dos irmãos e recupere a voz da princesa Peach; toque o botão do irmão certo na hora certa para os ataques cronometrados e gaste pontos Bros. com calma.',
   'metal-gear-2030-cn-gbc':
     'GBC "Metal Gear 2030" pode ser jogado no navegador. É uma versão não oficial traduzida para o chinês de um jogo de Game Boy Color, e não um lançamento oficial da Konami; verifique a tela de título do ROM carregado e observe os guardas para evitar a detecção.',
+  'mother-2-deluxe-snes-1994':
+    'SNES "Mother 2 Deluxe" pode ser jogado no navegador. É a expansão não oficial de EarthBound, um hack feito por fãs que adiciona novas áreas, chefes e opções de dificuldade ao clássico jogo de RPG, e não é um lançamento oficial da Nintendo. O catálogo ainda mostra os dados de Super Famicom do original de 1994, então confira a tela de título para verificar a versão e o idioma antes de começar.',
   'murdoku-html5-2026':
     'HTML5 "Murdoku" pode ser jogado no navegador. É um quebra-cabeça de dedução de Manuel Garand em que cada pessoa ocupa uma linha e uma coluna diferentes de uma cena de crime; leia as pistas e a legenda, elimine as casas impossíveis e identifique quem ficou sozinho com a vítima.',
   'naruto-shippuden-ultimate-impact-psp-2011':

@@ -46,9 +46,9 @@ describe('game index policy', () => {
     const crash = { url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' }
     expect(isIndexableGameDetail(crash, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(crash, 'zh-TW')).toBe(true)
-    const mother = { url_slug: 'mother-2-deluxe-snes-1994' }
-    expect(isIndexableGameDetail(mother, 'zh-CN')).toBe(false)
-    expect(isIndexableGameDetail(mother, 'zh-TW')).toBe(false)
+    const englishOnly = { url_slug: 'naruto-rpg-gba-2003' }
+    expect(isIndexableGameDetail(englishOnly, 'zh-CN')).toBe(false)
+    expect(isIndexableGameDetail(englishOnly, 'zh-TW')).toBe(false)
   })
 
   it('indexes a game in every locale that has a reviewed description', () => {
@@ -75,10 +75,10 @@ describe('game index policy', () => {
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(game, 'it')).toBe(true)
 
-    const japaneseOnly = { url_slug: 'mother-2-deluxe-snes-1994' }
+    const englishOnly = { url_slug: 'naruto-rpg-gba-2003' }
 
-    expect(isIndexableGameDetail(japaneseOnly, 'ja')).toBe(true)
-    expect(isIndexableGameDetail(japaneseOnly, 'it')).toBe(false)
+    expect(isIndexableGameDetail(englishOnly, 'ja')).toBe(false)
+    expect(isIndexableGameDetail(englishOnly, 'it')).toBe(false)
   })
 
   it('indexes the Chinese catalog pages in Chinese once they carry reviewed copy', () => {
@@ -120,11 +120,21 @@ describe('game index policy', () => {
     ])
   })
 
-  it('indexes the reviewed Japanese Mother 2 Deluxe page only in Japanese', () => {
+  it('indexes the reviewed Mother 2 Deluxe page in every language', () => {
     const game = { url_slug: 'mother-2-deluxe-snes-1994' }
 
-    expect(isIndexableGameDetail(game, 'ja')).toBe(true)
-    expect(isIndexableGameDetail(game, 'en')).toBe(false)
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'zh-TW',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
   })
 
   it('indexes Onet Master in every locale that has a reviewed line', () => {

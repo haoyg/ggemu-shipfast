@@ -683,6 +683,7 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'grand-theft-auto-2-ps1-1999': '在浏览器中游玩《侠盗猎车手 2》。俯视角续作，舞台是 Vice City：组建队伍、保护帮派，随着城市升温随时更换武器。页面介绍版本信息、按键说明与游玩入口。',
   'grand-theft-auto-london-1969-ps1-1999': '在浏览器中游玩《侠盗猎车手：伦敦 1969》。系列最早的开放世界作品，舞台是 1969 年的伦敦：偷车完成任务，先跑完伦敦的委托，再挑战前往郊外的长途运送。页面介绍版本、操作按键与游玩入口。',
   'grand-theft-auto-chinatown-wars-nds-2009': '在浏览器中游玩《侠盗猎车手：唐人街战争》。NDS 掌机作品，舞台是自由城：为各路帮派跑腿送信，在城市里自由驾驶。页面介绍版本信息、按键说明、设备兼容提示与游玩入口。',
+  'mother-2-deluxe-snes-1994': '在浏览器中游玩 SNES《地球冒险2 豪华版》。这是一款以北美版 EarthBound 为基础制作的非官方扩展版，为经典回合制角色扮演游戏加入了新的场景、首领与难度选项，并不是任天堂的官方作品。目录中的平台与发行年份仍沿用 1994 年原版的信息，开始前请先核对标题画面确认版本与语言。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -709,11 +710,11 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'grand-theft-auto-2-ps1-1999': '在瀏覽器玩《俠盜獵車手 2》。俯視角續作，舞台是 Vice City：組建隊伍、保護幫派，隨著城市升溫隨時更換武器。頁面介紹版本資訊、按鍵說明與遊玩入口。',
   'grand-theft-auto-london-1969-ps1-1999': '在瀏覽器玩《俠盜獵車手：倫敦 1969》。系列最早的開放世界作品，舞台是 1969 年的倫敦：偷車完成任務，先跑完倫敦的委託，再挑戰前往郊外的長途運送。頁面介紹版本、操作按鍵與遊玩入口。',
   'grand-theft-auto-chinatown-wars-nds-2009': '在瀏覽器玩《俠盜獵車手：唐人街戰爭》。NDS 掌機作品，舞台是自由城：為各路幫派跑腿送信，在城市裡自由駕駛。頁面介紹版本資訊、按鍵說明、裝置相容提示與遊玩入口。',
+  'mother-2-deluxe-snes-1994': '在瀏覽器玩 SNES《地球冒險2 豪華版》。這是一款以北美版 EarthBound 為基礎製作的非官方擴充版，為經典回合制角色扮演遊戲加入了新的場景、首領與難度選項，並不是任天堂的官方作品。目錄中的平臺與發行年份仍沿用 1994 年原版的資訊，開始前請先核對標題畫面確認版本與語言。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
   ja: {
-    'mother-2-deluxe-snes-1994': 'Mother 2 Deluxe は、北米版 EarthBound をベースにしたファン制作の改造版です。町を探索して仲間を集め、戦闘では PSI やアイテムを使い分けます。ブラウザーで始める前に、操作方法とセーブの扱いを確認しましょう。',
     'vice-city-html5-2002': 'GTA: Vice City は、2002 年に登場したオープンワールド型のアクションゲームです。1980 年代のマイiami を思わせる街を走り、依頼をこなしながら警察の追尾をさけます。ブラウザーで始める前に、方向・アクセル・ハンドブレーキのキー割り当てと、キーボードやゲームパッドへの対応を確認しましょう。',
   },
   ko: {

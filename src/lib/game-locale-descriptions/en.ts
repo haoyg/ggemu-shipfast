@@ -17,6 +17,8 @@ export const en: Record<string, string> = {
     'NES "Life Force" can be played in the browser. This Konami shooter, known as Salamander outside Japan, pilots the Vic Viper through horizontal and vertical stages of organic alien scenery. Collect the power-ups, keep an eye on the life force meter and reach the boss ships.',
   'mahjong-chao-ji-man-guan-2-arcade-2002':
     'HTML5 "Mahjong Chaoji Manguan 2" can be played in the browser. The catalog entry carries the Chinese title of Super Daman 2, so confirm the title screen before you treat it as the arcade original. Draw and discard the tiles, build a legal hand and check the scoring rules on the table.',
+  'mother-2-deluxe-snes-1994':
+    'SNES "Mother 2 Deluxe" can be played in the browser. This is the unofficial Mother 2 Deluxe expansion of EarthBound, a fan-made hack that adds new areas, bosses and difficulty options to the classic role-playing game instead of an official Nintendo release. The catalog still carries the Super Famicom details of the 1994 original, so confirm the version and the language on the title screen before you start.',
   'new-super-mario-bros-nds-2006':
     'NDS "New Super Mario Bros." can be played in the browser. This 2006 Nintendo DS entry modernises the classic Mario formula with new power-ups and multiplayer. Stomp the enemies, collect the star coins and use the giant mushroom to reach the flagpole.',
   'parasite-eve-ps1-1998':

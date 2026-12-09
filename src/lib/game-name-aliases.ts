@@ -56,6 +56,21 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     'zh-TW': '俠盜獵車手：唐人街戰爭',
     searchAliases: ['GTA唐人街战争', 'GTA 唐人街戰爭', 'GTA Chinatown Wars', '侠盗猎车手唐人街战争', '俠盜獵車手唐人街戰爭'],
   },
+  'mother-2-deluxe-snes-1994': {
+    en: 'Mother 2 Deluxe',
+    'zh-CN': '地球冒险2 豪华版',
+    'zh-TW': '地球冒險2 豪華版',
+    searchAliases: [
+      '地球冒险',
+      '地球冒險',
+      '地球冒险2',
+      '地球冒險2',
+      '地球冒险2豪华版',
+      '地球冒險2豪華版',
+      '妈妈2',
+      '媽媽2',
+    ],
+  },
 }
 
 export function getReviewedChineseGameRouteIds() {

@@ -44,3 +44,26 @@ describe('localized game page copy', () => {
     expect(getGameMetaDescription(game, 'en')).not.toContain('Browser')
   })
 })
+
+describe('Mother 2 Deluxe page copy', () => {
+  const game = { url_slug: 'mother-2-deluxe-snes-1994' }
+
+  it('uses the reviewed Chinese name on the Chinese pages', () => {
+    const simplified = getGameSearchSeo(game, 'zh-CN')
+    const traditional = getGameSearchSeo(game, 'zh-TW')
+
+    expect(simplified?.title).toContain('地球冒险2 豪华版')
+    expect(simplified?.description).toContain('EarthBound')
+    expect(traditional?.title).toContain('地球冒險2 豪華版')
+    expect(traditional?.description).toContain('EarthBound')
+  })
+
+  it('keeps a reviewed description in every locale', () => {
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const) {
+      const description = getGameMetaDescription(game, locale)
+
+      expect(description, locale).toBeTruthy()
+      expect(description?.length, locale).toBeGreaterThan(60)
+    }
+  })
+})

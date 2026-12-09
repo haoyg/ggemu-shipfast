@@ -70,6 +70,15 @@ describe('sitemap availability', () => {
     }
   })
 
+  it('submits the Mother 2 Deluxe page in every language that has copy', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    for (const locale of ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it']) {
+      expect(xml, locale).toContain(`<loc>https://pokopie.com/${locale}/games/mother-2-deluxe-snes-1994</loc>`)
+    }
+  })
+
   it('submits the original editorial blogs in every language', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

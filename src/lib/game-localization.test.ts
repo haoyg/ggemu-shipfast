@@ -96,6 +96,7 @@ describe('localizePublicGame', () => {
     ['labrador-and-his-friends-nintendo-ds-2009', 'Nintendogs: Labrador & Friends — Chinese Translation'],
     ['pokemon-team-rocket-game-boy-advance-2000', 'Pokémon Team Rocket — Unofficial ROM Hack'],
     ['metal-gear-2030-cn-gbc', 'Metal Gear 2030 — Unofficial Chinese Version'],
+    ['mother-2-deluxe-snes-1994', 'Mother 2 Deluxe'],
     ['light-and-darkness-crystal-conflict-nes-2003', 'Final Fantasy IV: The Conflict of Light and Dark Crystals — Unlicensed Demake'],
     ['saiyuki-tang-sanzang-nes-1996', 'Zui You Ji: Tang Sanzang — Unlicensed'],
     ['xiangqi-traveler-html5-2026', 'XiangQi Traveler'],
@@ -178,6 +179,24 @@ describe('localizePublicGame', () => {
       developer: 'TOSE',
       released_year: '2004',
     })
+  })
+
+  it('replaces the catalog text of the Mother 2 Deluxe entry', () => {
+    const game = localizePublicGame({
+      url_slug: 'mother-2-deluxe-snes-1994',
+      name: 'Mother 2 Deluxe',
+      description: 'Ninten uses PK Fire, the telephones and the trash cans to help the people of Nintenland.',
+      how_to_play: 'Use PK Fire on the enemies, call home on the telephone and check the trash cans.',
+      developer: 'Ape Inc., HAL Laboratory',
+      released_year: '1994',
+    }, 'en')
+
+    expect(game.name).toBe('Mother 2 Deluxe')
+    expect(game.description).toContain('EarthBound')
+    expect(game.description).not.toContain('Ninten')
+    expect(game.how_to_play).toContain('PSI')
+    expect(game.developer).toBe('Messianic (unofficial ROM hack)')
+    expect(game.released_year).toBeUndefined()
   })
 
   it('drops source copy that does not match the requested locale', () => {
