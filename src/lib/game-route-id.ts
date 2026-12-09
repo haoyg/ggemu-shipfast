@@ -48,8 +48,17 @@ export function getCanonicalGameRouteId(game: PublicGame) {
     || id
 }
 
+/**
+ * The upstream renamed a catalog entry, so the address that the site already
+ * published has to lead to the new one. The old address answers with a
+ * permanent redirect to the page that carries the reviewed copy.
+ */
+const renamedGameRouteIds: Readonly<Record<string, string>> = {
+  'naruto-rpg-gba-2003': 'naruto-rpg-cn-gba-2003',
+}
+
 export function getUpstreamGameRouteId(routeId: string) {
-  return upstreamGameRouteOverrides[routeId] || routeId
+  return upstreamGameRouteOverrides[routeId] || renamedGameRouteIds[routeId] || routeId
 }
 
 export function isSitemapGameRouteId(routeId: string) {

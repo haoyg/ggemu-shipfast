@@ -478,7 +478,7 @@ const targetedGameSeoBySlug = {
     description: 'Play the unofficial GBA port of The Legend of Sword and Fairy. Learn how this fan adaptation differs from Softstar’s official DOS RPG.',
     keywords: 'Legend of Sword and Fairy GBA, unofficial 仙劍奇俠傳 port, Chinese GBA RPG, Li Xiaoyao game',
   },
-  'naruto-rpg-gba-2003': {
+  'naruto-rpg-cn-gba-2003': {
     heading: 'Play Naruto RPG: Uketsugareshi Hi no Ishi Online',
     title: 'Naruto RPG Online | Chinese GBA Translation V3',
     description: 'Play the Chinese V3 translation of Naruto RPG: Uketsugareshi Hi no Ishi, TOSE’s 2004 GBA role-playing game with turn-based ninja battles.',

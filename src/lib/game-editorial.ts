@@ -1461,11 +1461,11 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'Softstar history of the original 1995 release', href: 'https://km.softstar.com.tw/topic.aspx?tid=483' },
     ],
   },
-  'naruto-rpg-gba-2003': {
+  'naruto-rpg-cn-gba-2003': {
     summary: 'Naruto RPG: Uketsugareshi Hi no Ishi is TOSE’s 2004 Game Boy Advance role-playing game, published by Tomy in Japan. This catalog entry uses a Chinese translation labeled V3.',
     description: [
       'The game adapts early Naruto story material into exploration and turn-based party battles. It should not be confused with the later Nintendo DS localization titled Naruto: Path of the Ninja.',
-      'The old slug says 2003, but release records place the Japanese GBA game on July 22, 2004. The displayed metadata now uses 2004 while the URL remains unchanged to preserve existing links.',
+      'The catalog slug says 2003, but release records place the Japanese GBA game on July 22, 2004. The displayed metadata now uses 2004 while the address keeps the catalog slug.',
     ],
     howToPlay: [
       'Check the GBA control mapping and review the translated party menu. Speak with characters and follow mission objectives before moving into a new combat area.',

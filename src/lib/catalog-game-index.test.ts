@@ -47,4 +47,10 @@ describe('catalog game index', () => {
       expect(routeIds.has(routeId)).toBe(true)
     }
   })
+
+  it('keeps the debug records of the upstream out of the batch', () => {
+    for (const routeId of getCatalogGameRouteIds()) {
+      expect(routeId).not.toMatch(/\b(test|sdk|demo|beta|sample|trial)\b/)
+    }
+  })
 })

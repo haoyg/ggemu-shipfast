@@ -288,10 +288,25 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   'xiangqi-traveler-html5-2026': {
     name: { en: 'XiangQi Traveler' },
   },
-  'naruto-rpg-gba-2003': {
+  'naruto-rpg-cn-gba-2003': {
     name: { en: 'Naruto RPG: Uketsugareshi Hi no Ishi — Chinese Translation V3' },
     developer: 'TOSE',
     releasedYear: '2004',
+  },
+  'dr-stanley-s-home-flash-2009': {
+    name: { en: "Dr. Stanley's Home" },
+  },
+  'dr-stanley-s-home-2-flash-2011': {
+    name: { en: "Dr. Stanley's Home 2" },
+  },
+  'simcity-2000-dos-1993': {
+    name: { en: 'SimCity 2000' },
+  },
+  'q-jiang-shui-hu-ta-fang-wu-shuang-hd-java-2012': {
+    name: { en: 'Water Margin Tower Defense HD' },
+  },
+  'z-snes-1995': {
+    name: { en: 'Dragon Ball Z: Super Goku Den - Totsugeki Hen' },
   },
 }
 

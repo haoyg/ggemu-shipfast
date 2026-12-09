@@ -1,10 +1,11 @@
 // Builds the static list of catalog games whose English detail page can enter
 // the index.
 //
-// A game qualifies when it can be played in the browser, when the upstream
-// record carries a real English description, when its route id is readable and
-// when no other playable game shares its title. The list stays static so the
-// sitemap never has to call the upstream API.
+// A game qualifies when it runs in the browser, when the upstream record
+// carries a real English description and how-to-play text, when its title is
+// not shared with another playable game, and when the site does not already
+// cover it with reviewed copy. The list stays static so the sitemap never has
+// to call the upstream API.
 //
 // Usage: npm run generate-catalog-index [-- --limit 500 --per-platform 36]
 
@@ -12,16 +13,33 @@ import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 
 const UPSTREAM_SEARCH_URL = 'https://ggemu.com/api/games/search'
-const TARGET_FILE = 'src/lib/catalog-game-index.ts'
 const SOURCE_DIRECTORY = 'src'
+// The file holds the reviewed English names and the metadata of the catalog
+// games, not the copy that puts a page into the index. A game that only has a
+// reviewed name there is still new to the index.
+const OVERRIDE_FILE = 'src/lib/game-localization.ts'
+// The list of this file is the result of the run, so a new run starts from the
+// upstream catalog again instead of keeping the games of the last run.
+const TARGET_FILE = 'src/lib/catalog-game-index.ts'
 const PAGE_SIZE = 100
 const MIN_DESCRIPTION_LENGTH = 120
+const MIN_HOW_TO_PLAY_LENGTH = 80
 const DEFAULT_TOTAL_LIMIT = 500
 const DEFAULT_PLATFORM_LIMIT = 36
 
 const objectIdPattern = /^[0-9a-f]{24}$/
 const routeIdPattern = /^[a-z0-9][a-z0-9-]*$/
-// Latin script, digits and the punctuation the catalog uses.
+const quotedSlugPattern = /'([a-z0-9][a-z0-9-]{2,60})'/g
+const articleWords = new Set(['a', 'an', 'the'])
+// The upstream keeps test builds and demos next to the real games.
+const unwantedTitlePattern = /\b(test|sdk|demo|beta|sample|trial)\b/
+
+function readOption(name, fallback) {
+  const index = process.argv.indexOf(`--${name}`)
+
+  return index === -1 ? fallback : Number(process.argv[index + 1])
+}
+
 // The catalog descriptions stay in Latin script, so the English page does not
 // carry copy written in another language.
 function hasNonLatinCharacter(text) {
@@ -36,14 +54,6 @@ function hasNonLatinCharacter(text) {
   }
 
   return false
-}
-
-const quotedSlugPattern = /'([a-z0-9][a-z0-9-]{2,60})'/g
-
-function readOption(name, fallback) {
-  const index = process.argv.indexOf(`--${name}`)
-
-  return index === -1 ? fallback : Number(process.argv[index + 1])
 }
 
 async function fetchPlayableGames() {
@@ -85,12 +95,14 @@ async function collectSourceFiles(directory) {
   return files
 }
 
-// The games that the site already references stay out of the batch, so the
-// list only holds games that are new to the index.
+// The games that the site already covers stay out of the batch, so the list
+// only holds games that are new to the index.
 async function collectReferencedRouteIds(routeIds) {
   const referenced = new Set()
 
   for (const file of await collectSourceFiles(SOURCE_DIRECTORY)) {
+    if (file === OVERRIDE_FILE || file === TARGET_FILE) continue
+
     const source = await readFile(file, 'utf8')
 
     for (const match of source.matchAll(quotedSlugPattern)) {
@@ -101,8 +113,27 @@ async function collectReferencedRouteIds(routeIds) {
   return referenced
 }
 
-function normalizeTitle(name) {
-  return (name ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '')
+// The reviewed English names of the catalog games live in the override file.
+async function collectReviewedEnglishNames() {
+  const source = await readFile(OVERRIDE_FILE, 'utf8')
+  const names = new Map()
+
+  for (const block of source.split(/\n  '/).slice(1)) {
+    const routeId = block.slice(0, block.indexOf("'"))
+    const match = block.match(/name:\s*\{[^}]*en:\s*(?:'([^']*)'|"([^"]*)")/)
+
+    if (routeId && match) names.set(routeId, match[1] ?? match[2])
+  }
+
+  return names
+}
+
+// Two games share a title when they carry the same words, even when one of
+// them adds an article or a region marker.
+function getTitleKey(name) {
+  const words = (name ?? '').toLowerCase().match(/[a-z0-9]+/g) ?? []
+
+  return words.filter((word) => !articleWords.has(word)).sort().join(' ')
 }
 
 function collectRouteIdGames(games) {
@@ -118,29 +149,26 @@ function collectRouteIdGames(games) {
   return byRouteId
 }
 
-export function selectCatalogRouteIds(games, referencedRouteIds, { totalLimit, platformLimit }) {
+export function selectCatalogRouteIds(games, referencedRouteIds, reviewedEnglishNames, { totalLimit, platformLimit, publishedRouteIds = [] }) {
   const byRouteId = collectRouteIdGames(games)
-  const titleCounts = new Map()
-
-  for (const game of byRouteId.values()) {
-    const title = normalizeTitle(game.name)
-
-    titleCounts.set(title, (titleCounts.get(title) ?? 0) + 1)
-  }
-
+  const published = new Set(publishedRouteIds)
   const candidates = []
 
   for (const [routeId, game] of byRouteId) {
-    if (referencedRouteIds.has(routeId)) continue
     if (game.is_gcoin_game) continue
 
     const description = (game.description ?? '').trim()
+    const howToPlay = (game.how_to_play ?? '').trim()
+    const title = reviewedEnglishNames.get(routeId) ?? game.name
 
-    if (description.length < MIN_DESCRIPTION_LENGTH) continue
-    if (hasNonLatinCharacter(description)) continue
-    if (titleCounts.get(normalizeTitle(game.name)) > 1) continue
+    // A game whose title is not in Latin script needs a reviewed English name.
+    if (hasNonLatinCharacter(title)) continue
+    // The upstream keeps test builds and demos next to the real games.
+    if (unwantedTitlePattern.test(routeId) || unwantedTitlePattern.test(game.name ?? '')) continue
+    if (description.length < MIN_DESCRIPTION_LENGTH || hasNonLatinCharacter(description)) continue
+    if (howToPlay.length < MIN_HOW_TO_PLAY_LENGTH || hasNonLatinCharacter(howToPlay)) continue
 
-    candidates.push({ routeId, game })
+    candidates.push({ routeId, game, titleKey: getTitleKey(title) })
   }
 
   candidates.sort((left, right) =>
@@ -148,15 +176,53 @@ export function selectCatalogRouteIds(games, referencedRouteIds, { totalLimit, p
     || (right.game.views_count ?? 0) - (left.game.views_count ?? 0)
     || left.game.name.localeCompare(right.game.name))
 
-  const platformCounts = new Map()
-  const selected = []
+  // The upstream keeps a few games twice, and only one of the copies can hold
+  // the place of the game in the index. A game that shares its title with
+  // another game on another platform is a different game, so it stays.
+  const groups = new Map()
 
   for (const candidate of candidates) {
+    const key = `${candidate.titleKey}|${candidate.game.platform || 'Other'}`
+
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(candidate)
+  }
+
+  const representatives = []
+
+  for (const members of groups.values()) {
+    representatives.push(pickGroupRepresentative(members))
+  }
+
+  // A page that is already in the index keeps its place, so a new run only
+  // adds games and never drops a page that the search engines know.
+  const selected = []
+  const platformCounts = new Map()
+  const usedKeys = new Set()
+
+  for (const candidate of representatives) {
+    if (!published.has(candidate.routeId)) continue
+
+    const key = `${candidate.titleKey}|${candidate.game.platform || 'Other'}`
+    const platform = candidate.game.platform || 'Other'
+
+    usedKeys.add(key)
+    platformCounts.set(platform, (platformCounts.get(platform) ?? 0) + 1)
+    selected.push(candidate.routeId)
+  }
+
+  for (const candidate of representatives) {
+    const key = `${candidate.titleKey}|${candidate.game.platform || 'Other'}`
+
+    if (usedKeys.has(key)) continue
+    if (referencedRouteIds.has(candidate.routeId)) continue
+
     const platform = candidate.game.platform || 'Other'
     const used = platformCounts.get(platform) ?? 0
 
     if (used >= platformLimit) continue
 
+    usedKeys.add(key)
     platformCounts.set(platform, used + 1)
     selected.push(candidate.routeId)
 
@@ -166,15 +232,29 @@ export function selectCatalogRouteIds(games, referencedRouteIds, { totalLimit, p
   return selected.sort()
 }
 
+// Two records of one game differ in the way the upstream names them, so the
+// record that already carries a Latin name holds the place of the game.
+function pickGroupRepresentative(members) {
+  return members.reduce((best, member) => {
+    const bestHasLatinName = !hasNonLatinCharacter(best.game.name ?? '')
+    const memberHasLatinName = !hasNonLatinCharacter(member.game.name ?? '')
+
+    if (memberHasLatinName !== bestHasLatinName) return memberHasLatinName ? member : best
+
+    return (member.game.plays_count ?? 0) > (best.game.plays_count ?? 0) ? member : best
+  })
+}
+
 function buildModule(routeIds) {
   const entries = routeIds.map((routeId) => `  '${routeId}',`).join('\n')
 
   return `import type { Locale, PublicGame } from '#/lib/ggemu'
 
 // The upstream catalog holds many playable games whose detail page already
-// shows a real English description, so those pages have enough content to
-// enter the index. This batch adds them to the English cluster; the other
-// languages stay out until they carry reviewed copy of their own.
+// shows a real English description and how-to-play text, so those pages have
+// enough content to enter the index. This batch adds them to the English
+// cluster; the other languages stay out until they carry reviewed copy of
+// their own.
 //
 // The list comes from \`npm run generate-catalog-index\` and stays static so
 // the sitemap never has to call the upstream API.
@@ -202,13 +282,33 @@ export function isCatalogIndexableGame(game: PublicGame, locale: Locale) {
 `
 }
 
+// The list of the last run holds the pages that the site already publishes, so
+// a new run keeps their place and only fills the open slots.
+async function collectPublishedRouteIds() {
+  let source = ''
+
+  try {
+    source = await readFile(TARGET_FILE, 'utf8')
+  } catch {
+    return []
+  }
+
+  return [...source.matchAll(/^  '([^']+)',/gm)].map((match) => match[1])
+}
+
 async function main() {
   const totalLimit = readOption('limit', DEFAULT_TOTAL_LIMIT)
   const platformLimit = readOption('per-platform', DEFAULT_PLATFORM_LIMIT)
   const games = await fetchPlayableGames()
   const byRouteId = collectRouteIdGames(games)
   const referencedRouteIds = await collectReferencedRouteIds(new Set(byRouteId.keys()))
-  const routeIds = selectCatalogRouteIds(games, referencedRouteIds, { totalLimit, platformLimit })
+  const reviewedEnglishNames = await collectReviewedEnglishNames()
+  const publishedRouteIds = await collectPublishedRouteIds()
+  const routeIds = selectCatalogRouteIds(games, referencedRouteIds, reviewedEnglishNames, {
+    totalLimit,
+    platformLimit,
+    publishedRouteIds,
+  })
 
   await writeFile(TARGET_FILE, buildModule(routeIds), 'utf8')
   console.log(`Wrote ${routeIds.length} catalog route ids to ${TARGET_FILE}.`)

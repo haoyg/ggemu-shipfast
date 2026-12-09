@@ -46,7 +46,7 @@ describe('game index policy', () => {
     const crash = { url_slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997' }
     expect(isIndexableGameDetail(crash, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(crash, 'zh-TW')).toBe(true)
-    const englishOnly = { url_slug: 'naruto-rpg-gba-2003' }
+    const englishOnly = { url_slug: 'naruto-rpg-cn-gba-2003' }
     expect(isIndexableGameDetail(englishOnly, 'zh-CN')).toBe(false)
     expect(isIndexableGameDetail(englishOnly, 'zh-TW')).toBe(false)
   })
@@ -75,7 +75,7 @@ describe('game index policy', () => {
     expect(isIndexableGameDetail(game, 'zh-CN')).toBe(true)
     expect(isIndexableGameDetail(game, 'it')).toBe(true)
 
-    const englishOnly = { url_slug: 'naruto-rpg-gba-2003' }
+    const englishOnly = { url_slug: 'naruto-rpg-cn-gba-2003' }
 
     expect(isIndexableGameDetail(englishOnly, 'ja')).toBe(false)
     expect(isIndexableGameDetail(englishOnly, 'it')).toBe(false)

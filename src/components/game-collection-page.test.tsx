@@ -68,7 +68,7 @@ describe('collection game cards', () => {
       'en',
     )
     const [traditionalChineseGame] = markIndexableGames(
-      [{ url_slug: 'naruto-rpg-gba-2003' }],
+      [{ url_slug: 'naruto-rpg-cn-gba-2003' }],
       'zh-TW',
     )
 

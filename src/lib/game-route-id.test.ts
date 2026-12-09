@@ -57,4 +57,9 @@ describe('game route ids', () => {
     expect(isSitemapGameRouteId('69d19a43eb21396d6195a021')).toBe(false)
     expect(isSitemapGameRouteId('crash-bandicoot-ps1-1996')).toBe(true)
   })
+
+  it('sends the old address of a renamed game to the new one', () => {
+    expect(getUpstreamGameRouteId('naruto-rpg-gba-2003')).toBe('naruto-rpg-cn-gba-2003')
+    expect(getUpstreamGameRouteId('naruto-rpg-cn-gba-2003')).toBe('naruto-rpg-cn-gba-2003')
+  })
 })
