@@ -19,6 +19,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "generate-catalog-index": "node scripts/generate-catalog-index.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
     "indexnow:full": "node scripts/submit-indexnow.mjs --full",
     "deploy:dry-run": "npm run build && wrangler deploy --dry-run",

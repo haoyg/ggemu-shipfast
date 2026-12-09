@@ -70,6 +70,18 @@ describe('sitemap availability', () => {
     }
   })
 
+  it('submits the catalog games in English only', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+    const entry = xml.split('<url>').find((item) => item.includes('<loc>https://pokopie.com/en/games/007-golden-eye-n64-1997</loc>'))
+
+    expect(entry).toBeTruthy()
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="en" href="https://pokopie.com/en/games/007-golden-eye-n64-1997" />')
+    expect(entry).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://pokopie.com/en/games/007-golden-eye-n64-1997" />')
+    expect(xml).not.toContain('/zh-CN/games/007-golden-eye-n64-1997')
+    expect(xml).not.toContain('/ja/games/007-golden-eye-n64-1997')
+  })
+
   it('submits the Mother 2 Deluxe page in every language that has copy', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const xml = await (await getSitemapResponse(request())).text()

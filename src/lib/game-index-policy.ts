@@ -3,6 +3,7 @@ import { getEditorialGameRouteIds, getGameEditorial } from '#/lib/game-editorial
 import { getBingReviewedGameRouteIds, getGameMetaDescription, getGameSearchSeo, getGameSeoRouteIds } from '#/lib/game-seo-targets'
 import { getReviewedChineseGameRouteIds } from '#/lib/game-name-aliases'
 import { getClassicGameRouteIds, isClassicIndexableGame } from '#/lib/classic-game-index'
+import { getCatalogGameRouteIds, isCatalogIndexableGame } from '#/lib/catalog-game-index'
 
 const gameLocales = ['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const satisfies ReadonlyArray<Locale>
 
@@ -11,7 +12,8 @@ export function isIndexableGameDetail(game: PublicGame, locale: Locale) {
     getGameEditorial(game, locale) ||
     getGameSearchSeo(game, locale) ||
     getGameMetaDescription(game, locale) ||
-    isClassicIndexableGame(game, locale),
+    isClassicIndexableGame(game, locale) ||
+    isCatalogIndexableGame(game, locale),
   )
 }
 
@@ -26,6 +28,7 @@ export function getIndexableGameRouteIds() {
     ...getReviewedChineseGameRouteIds(),
     ...getBingReviewedGameRouteIds(),
     ...getClassicGameRouteIds(),
+    ...getCatalogGameRouteIds(),
   ])).sort()
 }
 
