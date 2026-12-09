@@ -17,6 +17,8 @@ export const pt: Record<string, string> = {
     'GBA "Chobits" pode ser jogado no navegador. É uma aventura de desenvolvimento de personagem lançada só no Japão em 2002, baseada na série Chobits; alterna conversas, exercícios de imitação de botões e treinos do dia a dia; escolha as respostas de diálogo e siga os avisos da tela.',
   'commandos-dos-1998':
     'DOS "Commandos: Behind Enemy Lines" pode ser jogado no navegador. É um jogo de tática em tempo real da Pyro Studios, com missões de infiltração na Europa e no Norte da África; combine as habilidades de cada especialista, observe as rondas e leve os sobreviventes à extração.',
+  'contra-gender-swap-nes-1988':
+    'NES "Contra Gender Swap" pode ser jogado no navegador. Esta entrada do catálogo é uma variante feita por fãs do clássico de tiro e corrida da Konami de 1988, com os sprites dos personagens redesenhados, e não um lançamento oficial. Corra, salte e atire pelas mesmas fases de selva e base, e confira a tela de título antes de começar.',
   'contra-nes-1988':
     'NES "Contra" pode ser jogado no navegador. Avance pela selva atirando, salte os desníveis, pegue as armas que melhoram o tiro e entre nas bases que rolam na vertical; aceita dois jogadores ao mesmo tempo.',
   'crash-bandicoot-2-cortex-strikes-back-ps1-1997':
@@ -47,16 +49,28 @@ export const pt: Record<string, string> = {
     'SNES "Ghost Chaser" pode ser jogado no navegador. É a briga em rolagem lateral da Winkysoft e da Bandai, a versão Super Famicom de Denjin Makai; escolha um lutador e atravesse fases com socos, golpes especiais e arremessos; alinhe-se verticalmente com os inimigos.',
   'harry-potter-and-the-philosopher-s-stone-ps1-2001':
     'PS1 "Harry Potter e a Pedra filosofal" pode ser jogado no navegador. Explore Hogwarts, acompanhe seus professores, aprenda feitiços, junte as cartas de bruxo e jogue Quidditch.',
+  'hikaru-no-go-gba-2002':
+    'GBA "Hikaru no Go" pode ser jogado no navegador. Este jogo de Game Boy Advance de 2002 acompanha Hikaru Shindo, que encontra um tabuleiro de go na escola e o estuda com Fujiwara. Leia o tabuleiro, estude as partidas gravadas e avance nas partidas classificadas uma a uma.',
   'hong-kong-mahjong-html5':
     'HTML5 "Hong Kong Mahjong" pode ser jogado no navegador. É uma variante de mahjong para quatro jogadores, pontuada em fan; compre e descarte peças, forme quatro grupos e um par, e confira na tela de regras o mínimo de fan exigido por esta versão.',
+  'international-superstar-soccer-pro-ps1-1997':
+    'PS1 "International Superstar Soccer Pro" pode ser jogado no navegador. Esta é a entrada de 1997 para PlayStation da série de futebol da Konami, conhecida pelo ritmo rápido e pelos jogadores animados. Escolha um time, defina a formação e treine passes, chutes e defesas antes de uma partida completa.',
+  'jackal-nes-1988':
+    'NES "Jackal" pode ser jogado no navegador. Esta conversão de arcade de tiro e corrida com câmera de cima da Konami manda um jipe para a base inimiga a fim de resgatar prisioneiros de guerra. Atravesse o acampamento, elimine os inimigos com a metralhadora e as granadas e leve os reféns até o helicóptero.',
+  'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001':
+    'HTML5 "Sword and Fairy: The Shadow of the Moon" pode ser jogado no navegador. Esta edição para navegador do RPG wuxia chinês acompanha o espadachim Yang Yingfeng numa viagem pela China antiga. Treine as artes marciais, converse com quem encontrar e empurre a história adiante.',
   'jin-yong-heroes-2-enhanced-flash-2006':
     'Flash "Heroes of Jin Yong 2 — Enhanced Edition" pode ser jogado no navegador. É um RPG de artes marciais chinês feito por Guo Lei, inspirado nos romances de Jin Yong; explore o jianghu, treine técnicas e escolha facções conforme as decisões; leia os atributos antes de gastar.',
   'jin-yong-heroes-3-flash-2009':
     'Flash "Heroes of Jin Yong 3" pode ser jogado no navegador. É um RPG de artes marciais chinês não oficial criado por Guo Lei: crie o personagem, entre numa escola e treine meridianos; cada escolha inicial altera o build, então leia as respostas antes de distribuir os atributos.',
   'jin-yong-qun-xia-zhuan-dos-1996':
     'DOS "Heroes of Jin Yong" pode ser jogado no navegador. É um RPG wuxia chinês da Heluo Studio com mundo aberto: recrute companheiros e procure os catorze livros ligados às novelas de Jin Yong; as pistas chegam pelas conversas, então explore e fale com todos antes de partir.',
+  'king-of-gladiator-arcade-2002':
+    'Arcade "King of Gladiator" pode ser jogado no navegador. Este beat em up 2D de rolagem lateral leva você por fases urbanas e industriais contra grandes grupos de inimigos. Use o ataque leve e o pesado, o salto e os golpes especiais, e pegue as armas que encontrar pelo caminho.',
   'labrador-and-his-friends-nintendo-ds-2009':
     'NDS "Nintendogs: Labrador & Friends" pode ser jogado no navegador. Esta é a tradução em chinês da simulação de bichos da Nintendo, e cuide do filhote, alimente, tosquie e ensine comandos de voz; use a tela de toque e o microfone do DS, mas confira o microfone no navegador.',
+  'life-force-nes-1988':
+    'NES "Life Force" pode ser jogado no navegador. Este shooter da Konami, conhecido como Salamander fora do Japão, pilota o Vic Viper por fases horizontais e verticais de cenário orgânico alienígena. Recolha os power-ups, fique de olho no medidor de força vital e alcance as naves chefes.',
   'light-and-darkness-crystal-conflict-nes-2003':
     'NES "Final Fantasy IV: The Conflict of Light and Dark Crystals" pode ser jogado no navegador. É uma demake de 8 bits sem licença atribuída a Nanquim, e não um lançamento oficial de Square; explore cidades e rotas, gerencie o grupo no menu e use comandos de batalha; salve sempre.',
   'lilo-stitch-trouble-in-paradise-ps1-2002':
@@ -65,6 +79,8 @@ export const pt: Record<string, string> = {
     'Flash "Magic Tower 1.1" pode ser jogado no navegador. É um RPG de estratégia chinês em que se sobe uma torre de 24 andares; compare o custo em vida de cada inimigo antes de atacar e guarde as chaves amarelas, azuis e vermelhas para os andares seguintes.',
   'mahjong-academy-arcade-1989':
     'Arcade "Academia de Mahjong" pode ser jogado no navegador. É um mahjong riichi japonês de arcade, jogado por meio de emulador; insira crédito, monte quatro grupos e um par e confira o título na tela inicial antes de seguir qualquer guia específico da série.',
+  'mahjong-chao-ji-man-guan-2-arcade-2002':
+    'HTML5 "Mahjong Chaoji Manguan 2" pode ser jogado no navegador. A entrada do catálogo traz o título chinês de Super Daman 2, então confirme a tela de título antes de tratá-la como o original de arcade. Puxe e descarte as peças, monte uma mão legal e confira as regras de pontuação na mesa.',
   'maplestory-ds-nds-2010':
     'NDS "MapleStory DS" pode ser jogado no navegador. É um RPG de ação para Nintendo DS com quatro classes, Guerreiro, Ladino, Arqueiro e Mago, e histórias conectadas; verifique o idioma carregado e aprenda o alcance do ataque da classe nas primeiras fases.',
   'mario-and-luigi-superstar-saga-gba-2003':
@@ -77,10 +93,14 @@ export const pt: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" pode ser jogado no navegador. É um jogo de ação da CyberConnect2 com batalhas grandes contra grupos de inimigos e chefes de fase; use guarda e substituição em vez de ficar no meio da multidão, e aprenda o alcance de cada técnica.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" pode ser jogado no navegador. É um quebra-cabeça de travessuras de 2003: monte pegadinhas na casa do vizinho sem ser visto; observe a rotina dele por um ciclo inteiro, prepare a fofoca com antecedência e fuja para outro quarto se ele aparecer.',
+  'new-super-mario-bros-nds-2006':
+    'NDS "New Super Mario Bros." pode ser jogado no navegador. Esta entrada de 2006 para Nintendo DS moderniza a fórmula clássica de Mario com novos power-ups e modo multijogador. Pise nos inimigos, colete as moedas de estrela e use o cogumelo gigante para chegar na haste da bandeira.',
   'onet-master-html5':
     'HTML5 "Onet Master" pode ser jogado no navegador. É um quebra-cabeça de combinar peças iguais: escolha duas imagens e una passagem livre pelo espaço vazio que vire no máximo duas vezes. Comece pelos pares que estão nas bordas.',
   'paperboy-n64-1999':
     'N64 "Paperboy" pode ser jogado no navegador. Faça a rota do jornal, jogue os exemplares nos buzones certos e desvie de carros, cães e outros obstáculos de rua antes que o tempo acabe.',
+  'parasite-eve-ps1-1998':
+    'PS1 "Parasite Eve" pode ser jogado no navegador. Este RPG de terror de sobrevivência da Square de 1998 acompanha a novata do NYPD Aya Brea enquanto ela investiga um teatro em Nova York onde as pessoas pegam fogo. Explore a cidade, enfrente os combates por turnos e reúna os itens que a história exige.',
   'pipi-and-bibis-other-1991':
     'Arcade "Pipi e Bibis" pode ser jogado no navegador. É um jogo de ação da Toaplan em que se plantam bombas e se escapa de cada prédio; use o Shredder Beam para derrubar inimigos e abra um caminho de fuga antes de acender a última bomba.',
   'pixeltris-html5-2026':
@@ -105,6 +125,8 @@ export const pt: Record<string, string> = {
     'NDS "Professor Layton and the Curious Village" pode ser jogado no navegador. É uma aventura de puzzles do Nintendo DS em que se investiga o segredo da Maçã Dourada em St. Mystere; examine as cenas e converse com os moradores para achar puzzles extras, e arraste objetos.',
   'ra2web-html5-2026':
     'HTML5 "RA2WEB" pode ser jogado no navegador. É um projeto de navegador inspirado em Command & Conquer: Red Alert 2, e não um lançamento da EA; construa a base, garanta energia e recursos e produza unidades; algumas versões pedem que você importe os arquivos originais do jogo.',
+  'rainbow-six-rogue-spear-gba-2002':
+    'GBA "Rogue Spear" pode ser jogado no navegador. Esta adaptação para Game Boy Advance do shooter tático Rainbow Six transforma as missões em operações por turnos. Planeje a entrada, mova o esquadrão pelo prédio e cumpra os objetivos um a um.',
   'rhythm-heaven-nds-2008':
     'NDS "Rhythm Heaven" pode ser jogado no navegador. São minijogos de ritmo com controles bem simples (toque, deslize, sacuda) em que você precisa seguir o compasso e não ficar fora do tempo.',
   'rhythm-tengoku-japan-gba-2006':
@@ -113,12 +135,18 @@ export const pt: Record<string, string> = {
     'DOS "Richman 3" pode ser jogado no navegador. É a terceira versão do jogo de tabuleiro chinês da Softstar: propriedades, pedágios e cartas bagunçam a partida; role os dados, compre e melhore espaços, leia o que cada carta faz e guarde reserva para as taxas.',
   'richman-2-dos-1993':
     'DOS "Richman 2" pode ser jogado no navegador. É um jogo de tabuleiro chinês da Softstar sobre comprar e melhorar propriedades, cartas e eventos aleatórios; role os dados e compre espaços úteis, mas guarde dinheiro para as taxas do tabuleiro e observe a posição dos adversários.',
+  'richman-4-java-2005':
+    'Java "Richman 4" pode ser jogado no navegador. Esta edição móvel do jogo de tabuleiro da Softstar rola os dados, compra terrenos e constrói casas enquanto cartas e eventos mexem no dinheiro. É um lançamento em Java, então a interface difere das versões de computador conhecidas.',
+  'roadster-rush-html5-2020':
+    'HTML5 "Roadster Rush" pode ser jogado no navegador. Este jogo de direção de arcade coloca carros clássicos num trânsito intenso. Desvie entre os veículos, fuja dos obstáculos e colete os bônus antes que a estrada termine.',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS "Romance of the Three Kingdoms IV: Wall of Fire" pode ser jogado no navegador. É um jogo de estratégia histórica da Koei: governe as cidades e componha os generais; inspecione oficiais, tropas e economia, atribua cada um ao trabalho interno ou militar e use fogo e defesas.',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     'NES "Saint Seiya: Ougon Densetsu Kanketsu Hen" pode ser jogado no navegador. Esta é a tradução para o chinês do RPG de ação de 1988: atravesse as Doze Casas do Santuário; escolha um Santo, controle os recursos de Vida e Cosmo e leia as opções de menu traduzidas.',
   'saiyuki-tang-sanzang-nes-1996':
     'NES "Zui You Ji: Tang Sanzang" pode ser jogado no navegador. É um RPG chinês sem licença inspirado na Jornada para o Oeste, e não um jogo oficial de Saiyuki; explore com o direcional, gerencie ataques, itens e vida nos comandos por turno e prepare suprimentos antes de sair.',
+  'saiyuuki-world-nes-1991':
+    'NES "Saiyuuki World" pode ser jogado no navegador. Esta aventura de ação de rolagem lateral é baseada em Journey to the West e acompanha a jornada do rei macaco. O ano do catálogo e o título traduzido mudam entre lançamentos, então confira a tela de título primeiro e depois confirme os botões de movimento, ataque e salto.',
   'san-guo-qun-ying-zhuan-2-html5-1998':
     'HTML5 "Heroes of the Three Kingdoms 2" pode ser jogado no navegador. É um jogo de estratégia chinês da Odin Soft que mistura mapa de campanha com batalhas em tempo real; recrute generais, organize as forças antes de atacar uma fronteira e combine formações e habilidades no campo.',
   'sanguosha-html5-2011':
@@ -131,6 +159,8 @@ export const pt: Record<string, string> = {
     'HTML5 "Sichuan Mahjong: Xue Zhan Dao Di" pode ser jogado no navegador. É uma variante de mahjong de Chengdu com 108 peças numeradas, sem ventos nem dragões; descarte uma peça antes de vencer, pontuar e kongar não são permitidos, e a partida continua depois do primeiro vencedor.',
   'space-is-key-flash-2011':
     'Flash "Space Is Key" pode ser jogado no navegador. É um plataforma de um botão só, em que o bloco anda sozinho e você decide o momento do salto; aperte Espaço uma vez por obstáculo e observe uma sequência completa antes de tentar de novo.',
+  'spin-master-arcade-1993':
+    'Arcade "Spin Master" pode ser jogado no navegador. Este plataforma de arcade da Data East de 1993 acompanha o palhaço Joe e o cachorro Poochy, que brigam com yoyos. Lance o yoyo, salte as armadilhas e pegue os itens de força enquanto avança pelas fases.',
   'super-mario-bros-nes-1985':
     'NES "Super Mario Bros." pode ser jogado no navegador. Corra, pule, pise nos Goombas, junte moedas e cogumelos e chegue no mastro da bandeira no fim de cada um dos oito mundos.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
@@ -147,10 +177,16 @@ export const pt: Record<string, string> = {
     'Arcade "The Killing Blade" pode ser jogado no navegador. É um jogo de luta da IGS em que cada lutador tem armas e golpes especiais próprios; controle a distância entre os dois, use ataques rápidos para interromper aproximações e veja o que acontece depois de um golpe bloqueado.',
   'the-legend-of-sword-and-saber-arcade-2003':
     'Arcade "The Gladiator" pode ser jogado no navegador. É uma briga em rolagem vertical da IGS, de origem taiwanesa, com grupos de inimigos e chefes; teste o ataque normal, o salto e o botão de ação especial, mova-se na vertical para não ficar no centro do grupo e pegue armas.',
+  'the-legend-of-the-condor-heroes-ps1-2000':
+    'PS1 "The Legend of the Condor Heroes" pode ser jogado no navegador. Este RPG de 2000 para PlayStation adapta o romance wuxia de Jin Yong e abre com Guo Jing. Converse com os personagens, treine as artes marciais e atravesse a história diante dos fundos pré-renderizados.',
   'theme-hospital-dos-1997':
     'DOS "Theme Hospital" pode ser jogado no navegador. Construa e administre o hospital: posicione as salas, contrate médicos, enfermeiras, um auxiliar de manutenção e uma faxineira, diagnostique as doenças fictícias e cuide da reputação e do caixa.',
   'three-wonders-arcade-1991':
     'Arcade "Three Wonders" pode ser jogado no navegador. É uma coleção da Capcom com três jogos: a plataforma Midnight Wanderers, o shooter Chariot e o puzzle de empurrar blocos; insira crédito, escolha um dos três na tela inicial e confira os controles, que mudam entre os modos.',
+  'warriors-of-fate-ii-arcade-1992':
+    'Arcade "Warriors of Fate II" pode ser jogado no navegador. Este beat em up de rolagem lateral da IGS leva cinco guerreiros pela China feudal para resgatar uma princesa sequestrada. O catálogo traz duas entradas com nomes parecidos, então confira a tela de título antes de jogar.',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993':
+    'Arcade "Warriors of Fate II - Sanjiansheng" pode ser jogado no navegador. Esta é a entrada de 1993 da mesma série da IGS, com o nome próximo de Warriors of Fate II. Confirme a tela de título e os créditos dentro do jogo antes de comparar as duas versões.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" pode ser jogado no navegador. É um RPG de fantasia chinês da Softstar, neste caso um port não oficial para GBA feito por fãs e não publicado pela empresa; explore as vilas, fale com os personagens e gerencie a vida do grupo.',
   'xiangqi-traveler-html5-2026':

@@ -13,6 +13,8 @@ export const zhTW: Record<string, string> = {
     'DOS《仙劍奇俠傳》可在瀏覽器中遊玩。這是大宇 1995 年的中國武俠角色扮演遊戲，李逍遙與趙靈兒、林月茹、安努同行，戰鬥按指令選招，注意招式的消耗與效果再出手。頁面提供 DOS 版操作與存檔說明。',
   'chobits-atashi-dake-no-hito-game-boy-advance-2002':
     'GBA《人形電腦天使心 - 只屬於我的人》可在瀏覽器中遊玩。這是 2002 年日本限定的養成冒險作品，透過與女主角的對話和訓練提升關係，選項會改變劇情走向。頁面提供按鍵與裝置相容說明。',
+  'contra-gender-swap-nes-1988':
+    'NES《Contra Gender Swap》可在瀏覽器中遊玩。這是玩家為 Konami 1988 年經典跑轟射擊《魂斗羅》製作的粉絲改版，重新設計了角色造型，並非官方發行作品。奔跑、跳躍與開火的路線和原版相同，開始前先核對標題畫面。',
   'crash-bandicoot-2-cortex-strikes-back-ps1-1997':
     'PS1《Crash Bandicoot 2: Cortex Strikes Back》可在瀏覽器中遊玩。這是 1997 年 PlayStation 平台的動作跳躍作品，蒐集水晶、敲破木箱，還要探索傳送空間才能找到出口。頁面提供按鍵與裝置相容說明。',
   'crash-bandicoot-ps1-1996':
@@ -37,16 +39,28 @@ export const zhTW: Record<string, string> = {
     'SNES《電精》可在瀏覽器中遊玩。這是 Winkysoft 與萬代南夢宮 1994 年的橫版清版格鬥作品，先選擇角色，再用普通攻擊、必殺技和摔技打穿各個關卡。頁面提供按鍵與裝置相容說明。',
   'harry-potter-and-the-philosopher-s-stone-ps1-2001':
     'PS1《Harry Potter and the Philosopher’s Stone》可在瀏覽器中遊玩。這是 2001 年 PlayStation 的魔法冒險作品，探索霍格華茲城堡、學習咒語，並靠推理解開謎題。頁面提供按鍵與裝置相容說明。',
+  'hikaru-no-go-gba-2002':
+    'GBA《棋魂》可在瀏覽器中遊玩。這是 2002 年 Game Boy Advance 的作品，主角進藤光在學校發現棋盤，之後跟著藤原老師學棋。讀懂棋盤、研究棋譜，再一局一局破解有段位的正式對局。',
   'hong-kong-mahjong-html5':
     'HTML5《香港麻將》可在瀏覽器中遊玩。四人摸打牌的香港麻將，湊成四組面子加一對雀將後按番數計分，這個網頁版本可能使用自己的最低番數與派彩設定，開始前可先查看計分畫面。',
+  'international-superstar-soccer-pro-ps1-1997':
+    'PS1《International Superstar Soccer Pro》可在瀏覽器中遊玩。這是 Konami 足球系列 1997 年的 PlayStation 版本，以快節奏和會動的球員著稱。挑選一支球隊、安排陣型，先練習傳球、射門與防守，再打一場完整比賽。',
+  'jackal-nes-1988':
+    'NES《Jackal》可在瀏覽器中遊玩。這是 Konami 街機俯視射擊遊戲《Jackal》的主機移植版，玩家駕著吉普車進入敵方基地救援戰俘。突破營區、用機槍和手榴彈清掉敵人，再把俘虜送到直升機上。',
+  'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001':
+    'HTML5《劍俠情緣外傳：月影傳說》可在瀏覽器中遊玩。這是中國武俠角色扮演遊戲的瀏覽器版本，故事跟著劍客楊影風在古代中國四處闖蕩。修練武功、與遇到的人交談，一步步推動劇情。',
   'jin-yong-heroes-2-enhanced-flash-2006':
     'Flash《金庸群俠傳 2 加強版》可在瀏覽器中遊玩。這是郭磊以「半瓶醋」為筆名製作的非官方武俠角色扮演遊戲，在江湖中探索、修煉武功，不同的選擇會開啟不同事件。頁面提供操作與存檔說明。',
   'jin-yong-heroes-3-flash-2009':
     'Flash《金庸群俠傳 3》可在瀏覽器中遊玩。這是郭磊 2009 年的非官方 Flash 武俠 RPG，可以自創角色、拜入門派、修煉內功並結伴闖蕩江湖。頁面提供操作與存檔說明。',
   'jin-yong-qun-xia-zhuan-dos-1996':
     'DOS《金庸群俠傳》可在瀏覽器中遊玩。這是河洛工作室 1996 年的開放江湖武俠 RPG，可以自由探索地圖、招募同伴，並尋找與金庸小說相關的十四部書。頁面提供 DOS 版操作與存檔說明。',
+  'king-of-gladiator-arcade-2002':
+    'Arcade《King of Gladiator》可在瀏覽器中遊玩。這是 2D 橫向卷軸的清版格鬥作品，玩家要穿過都市與工業區的關卡，面對大批敵人。輕攻擊、重攻擊、跳躍與必殺技各有用途，沿途還能撿起武器使用。',
   'labrador-and-his-friends-nintendo-ds-2009':
     'Nintendo DS《拉布拉多犬和牠的朋友們》可在瀏覽器中遊玩。這是任天堂 2005 年寵物模擬作品的中文翻譯版，照顧幼犬、教牠口令，並參加服從賽或敏捷賽。頁面提供按鍵與裝置相容說明。',
+  'life-force-nes-1988':
+    'NES《沙羅曼蛇》可在瀏覽器中遊玩。這是 Konami 的射擊作品，在日本以外以 Salamander 之名聞名，玩家操控 Vic Viper 穿越水平與垂直的有機外星場景。收集強化道具、留意生命能量表，一路飛向敵方母艦。',
   'light-and-darkness-crystal-conflict-nes-2003':
     '紅白機《光與暗·水晶紛爭》可在瀏覽器中遊玩。這是一款未獲授權的《最終幻想 IV》八位重製作品，流傳於南京一帶，並不是史克威爾或任天堂發行的正式作品。開始前可先核對版本畫面。',
   'lilo-stitch-trouble-in-paradise-ps1-2002':
@@ -55,6 +69,8 @@ export const zhTW: Record<string, string> = {
     'Flash《魔塔 1.1》可在瀏覽器中遊玩。這是胖鼠工作室 2004 年推出的中文 Flash 策略 RPG 擴充版，一層層向上爬塔，戰鬥消耗固定，要留好鑰匙、血量、攻擊與防禦給後面的樓層。',
   'mahjong-academy-arcade-1989':
     '街機《麻雀學院》可在瀏覽器中遊玩。這是一款透過模擬器執行的日本街機立直麻將作品，先熟悉取牌、吃碰槓與聽牌，再確認標題畫面對應的具體系列作品。頁面提供按鍵與裝置相容說明。',
+  'mahjong-chao-ji-man-guan-2-arcade-2002':
+    'HTML5《Mahjong Chaoji Manguan 2》可在瀏覽器中遊玩。目錄條目沿用的是 Super Daman 2 的中文名稱，與街機原版未必是同一款作品，當成原版之前請先核對標題畫面。摸牌、捨牌，湊出合法牌型，再依桌面上的計分規則算分。',
   'maplestory-ds-nds-2010':
     'Nintendo DS《冒險島DS》可在瀏覽器中遊玩。這是 NEXON 與任天堂 2010 年為韓國掌機市場開發的單機動作 RPG，可以選擇戰士、盜賊、弓手或魔法師四個職業，體驗相互關聯的四條故事線。',
   'mario-and-luigi-superstar-saga-gba-2003':
@@ -67,10 +83,14 @@ export const zhTW: Record<string, string> = {
     'PSP《火影忍者疾風傳：究極衝擊》可在瀏覽器中遊玩。這是 CyberConnect2 2011 年的掌機動作作品，操控鳴人與同伴在群戰中擊退大量敵人並推進劇情任務。頁面提供按鍵與裝置相容說明。',
   'neighbours-from-hell-flash-2003':
     'Flash《Neighbours From Hell》可在瀏覽器中遊玩。這是一款 2003 年的惡作劇解謎作品，要觀察鄰居的作息規律，在不被發現的前提下布置陷阱，每一關都考驗觀察與時機。',
+  'new-super-mario-bros-nds-2006':
+    'NDS《新超級瑪利兄弟》可在瀏覽器中遊玩。這是 2006 年 Nintendo DS 的作品，沿用經典瑪利玩法並加入新的道具與多人同樂。踩扁敵人、收集星星金幣，再用巨大蘑菇頂到旗杆。',
   'onet-master-html5':
     'HTML5《Onet Master》可在瀏覽器中遊玩。這是消除類益智遊戲，連接相同的方塊，最多拐兩個彎就能配對成功，把整個版面清空即可過關。頁面提供操作說明。',
   'paperboy-n64-1999':
     'N64《Paperboy》可在瀏覽器中遊玩。這是 1999 年 Nintendo 64 的送報動作遊戲，騎車送報時要避開街道上的車輛與障礙，還要留心路線與分數。頁面提供按鍵與裝置相容說明。',
+  'parasite-eve-ps1-1998':
+    'PS1《寄生魔》可在瀏覽器中遊玩。這是 Square 1998 年的生存恐怖角色扮演作品，主角是紐約警局的菜鳥 Aya Brea，她調查一間有人陸續起火燃燒的劇場。探索城市、用回合制戰鬥迎敵，並收集劇情所需的道具。',
   'pipi-and-bibis-other-1991':
     '街機《Pipi & Bibi’s》可在瀏覽器中遊玩。這是 Toaplan 的街機動作作品，又名 Whoopee!!，目標是在每一棟大樓安置炸彈，再安全逃離爆炸範圍。頁面提供按鍵與裝置相容說明。',
   'pixeltris-html5-2026':
@@ -87,6 +107,8 @@ export const zhTW: Record<string, string> = {
     'Nintendo DS《雷頓教授與不可思議的小鎮》可在瀏覽器中遊玩。這是一款解謎冒險作品，與雷頓教授和 Luke 一起在聖米斯托村調查金蘋果的秘密，謎題需要動腦推理。',
   'ra2web-html5-2026':
     'HTML5《網頁紅警 ra2web》可在瀏覽器中遊玩。這是受《命令與征服：紅色警戒 2》啟發的非官方網頁專案，並非 EA 的正式發行，部分部署還需要玩家自行匯入原版遊戲檔案。',
+  'rainbow-six-rogue-spear-gba-2002':
+    'GBA《虹彩六號：Rogue Spear》可在瀏覽器中遊玩。這是把《虹彩六號》戰術射擊系列改編到 Game Boy Advance 的版本，任務改以回合制進行。規劃進入路線、帶隊穿過建物，再逐一完成目標。',
   'rhythm-heaven-nds-2008':
     'Nintendo DS《Rhythm Heaven》可在瀏覽器中遊玩。這是音樂節奏動作作品，依照音效與畫面提示做出點按與滑動的動作，小節奏遊戲練熟後會逐步解鎖。頁面提供按鍵與裝置相容說明。',
   'rhythm-tengoku-japan-gba-2006':
@@ -95,12 +117,18 @@ export const zhTW: Record<string, string> = {
     'DOS《大富翁 3》可在瀏覽器中遊玩。這是大宇 1996 年的地產類桌遊作品，用錢買下有價值的地產、應對卡片與事件，並留出現金應付過路費。頁面提供 DOS 版操作說明。',
   'richman-2-dos-1993':
     'DOS《大富翁 2》可在瀏覽器中遊玩。這是大宇 1993 年的地產類桌遊作品，擲骰子前進、買下地產，遇到卡片和隨機事件時再決定花錢還是省錢。頁面提供 DOS 版操作說明。',
+  'richman-4-java-2005':
+    'Java《大富翁 4》可在瀏覽器中遊玩。這是 Softstar 地產類桌遊的 Java 手機版本，擲骰子買地、蓋房子，卡牌與事件則讓現金增減。它是 Java 發行版本，介面和熟悉的電腦版不太一樣。',
+  'roadster-rush-html5-2020':
+    'HTML5《Roadster Rush》可在瀏覽器中遊玩。這是街機風格的駕駛遊戲，讓經典跑車擠在車流中行駛。在車陣間穿梭、避開障礙，並在道路結束前收集獎勵。',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS《Romance of the Three Kingdoms IV: Wall of Fire》可在瀏覽器中遊玩。這是 Koei 1994 年的歷史策略遊戲，治理城池、任命武將、外交交涉，並在戰役中調度大軍作戰。頁面提供 DOS 版操作與存檔說明。',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     '紅白機《Saint Seiya - Ougon Densetsu Kanketsu Hen 中文版》可在瀏覽器中遊玩。這是 TOSE 開發、萬代發行 1988 年的聖鬥士星矢動作 RPG 中文翻譯版，一路挑戰十二宮。',
   'saiyuki-tang-sanzang-nes-1996':
     '紅白機《最遊記之唐三藏》可在瀏覽器中遊玩。這是一款目錄收錄於南京的中文未授權紅白機 RPG，並非世嘉等公司發行的正式西遊記作品，開始前可先核對標題畫面。',
+  'saiyuuki-world-nes-1991':
+    'NES《西遊記》可在瀏覽器中遊玩。這是以《西遊記》為題材的橫向卷軸動作冒險，跟著孫悟空踏上旅途。目錄年份與譯名在不同版本間並不一致，先核對標題畫面，再確認移動、攻擊與跳躍的按鍵。',
   'san-guo-qun-ying-zhuan-2-html5-1998':
     'HTML5《三國群英傳2》可在瀏覽器中遊玩。這是 Odin Soft 的三國策略遊戲，以瀏覽器改編版呈現，在戰略地圖上管理武將與城池，再直接指揮大規模戰鬥。頁面提供玩法說明。',
   'sanguosha-html5-2011':
@@ -113,6 +141,8 @@ export const zhTW: Record<string, string> = {
     'HTML5《四川麻將 - 血戰到底》可在瀏覽器中遊玩。四川規則的四人麻將，需要湊齊三種數牌與字牌、缺一門不能吃牌，首家胡牌後其他人繼續打。頁面提供玩法說明。',
   'space-is-key-flash-2011':
     'Flash《Space Is Key》可在瀏覽器中遊玩。這是 Chris Jeff 2011 年的單鍵平台遊戲，方塊會自動前進，按空白鍵讓它跳過障礙並完成一段段關卡。頁面提供按鍵說明。',
+  'spin-master-arcade-1993':
+    'Arcade《Spin Master》可在瀏覽器中遊玩。這是 Data East 1993 年的街機平台作品，小丑 Joe 與他的狗 Poochy 用悠悠球對付敵人。丟出悠悠球、跳過陷阱，一邊前進一邊撿起提升能力的道具。',
   'taiko-no-tatsujin-taiko-web-html5-2011':
     'HTML5《Taiko Web》可在瀏覽器中遊玩。這是太鼓的網頁節奏版本，跟著節拍敲擊紅色與藍色音符，可挑選曲目與難度挑戰。頁面提供鍵盤操作說明。',
   'taiwan-mahjong-16-tile-html5':
@@ -125,6 +155,12 @@ export const zhTW: Record<string, string> = {
     '街機《傲劍狂刀》可在瀏覽器中遊玩。這是 IGS 1998 年 PGM 平台的武器格鬥作品，選擇角色後要掌握與對手的間距，並判斷何時使出絕招。頁面提供瀏覽器操作說明。',
   'the-legend-of-sword-and-saber-arcade-2003':
     '街機《神劍伏魔錄》可在瀏覽器中遊玩。這是鈊象國際 2003 年 PGM 平台的橫版清版動作作品，也稱 The Gladiator，選擇角色後用武功與武器打穿各個場景。',
+  'the-legend-of-the-condor-heroes-ps1-2000':
+    'PS1《射雕英雄傳》可在瀏覽器中遊玩。這是 2000 年 PlayStation 的武俠角色扮演作品，改編自金庸的小說，故事從郭靖展開。和角色對話、練習武功，在預先繪製的背景前一路打過劇情。',
+  'warriors-of-fate-ii-arcade-1992':
+    'Arcade《Warriors of Fate II》可在瀏覽器中遊玩。這是 IGS 的橫向卷軸清版格鬥作品，五名武將穿越中國封建時代，要救出被擄走的公主。目錄中有兩個名稱相近的項目，開始前請先核對標題畫面。',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993':
+    'Arcade《Warriors of Fate II - Sanjiansheng》可在瀏覽器中遊玩。這是 IGS 同系列 1993 年的 Sanjiansheng 版本，名稱和《Warriors of Fate II》十分接近。比較兩個版本之前，請先確認標題畫面與遊戲內的製作名單。',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA《仙劍奇俠傳 GBA移植版》可在瀏覽器中遊玩。這是玩家為 DOS 版《仙劍奇俠傳》製作的非官方掌機移植，並非大宇 2001 年的正式 GBA 發行版，開始前可先核對版本。',
   'xiangqi-traveler-html5-2026':

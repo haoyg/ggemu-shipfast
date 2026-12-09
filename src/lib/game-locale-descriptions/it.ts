@@ -17,6 +17,8 @@ export const it: Record<string, string> = {
     'GBA "Chobits" si gioca nel browser. Storia GBA del 2002 uscita solo in Giappone: parla con Chi, porti avanti le sue attività di allenamento e osserva come le tue scelte cambiano gli episodi.',
   'commandos-dos-1998':
     'DOS "Commandos: Behind Enemy Lines" si gioca nel browser. Gioco di tattica in tempo reale del 1998: invia specialisti in missioni di sabotaggio e soccorso, osserva prima le ronde e preferisci l\'infiltrazione allo scontro aperto.',
+  'contra-gender-swap-nes-1988':
+    'NES "Contra Gender Swap" si gioca nel browser. Questa voce è una variante amatoriale del classico run and gun di Konami del 1988, con gli sprite dei personaggi ridisegnati, e non una pubblicazione ufficiale. Corri, salta e spara attraverso gli stessi livelli nella giungla e nelle basi, e controlla la schermata del titolo prima di iniziare.',
   'contra-nes-1988':
     'NES "Contra" si gioca nel browser. Corri e spara attraverso i livelli nella giungla, salta, raccogli le armi potenziate e assalta le basi che scorrono in verticale; si può giocare in due insieme.',
   'crash-bandicoot-2-cortex-strikes-back-ps1-1997':
@@ -47,16 +49,28 @@ export const it: Record<string, string> = {
     'SNES "Ghost Chaser" si gioca nel browser. Beat \'em up a scorrimento laterale di Winkysoft e Banpresto del 1994: scegli il lottatore, impara le mosse speciali e le prese mentre attraversi i livelli.',
   'harry-potter-and-the-philosopher-s-stone-ps1-2001':
     'PS1 "Harry Potter and the Philosopher\'s Stone" si gioca nel browser. Esplora Hogwarts, segui i tuoi professori, impara gli incantesimi, raccogli le carte dei maghi e gioca a Quidditch.',
+  'hikaru-no-go-gba-2002':
+    'GBA "Hikaru no Go" si gioca nel browser. Questo gioco per Game Boy Advance del 2002 segue Hikaru Shindo, che trova un goban a scuola e lo studia sotto Fujiwara. Leggi la scacchiera, studia le partite registrate e affronta gli incontri a livelli uno dopo l\'altro.',
   'hong-kong-mahjong-html5':
     'HTML5 "Hong Kong Mahjong" si gioca nel browser. Variante del mahjong cinese a quattro giocatori: pesca, scarta, completa quattro gruppi e una coppia e controlla quanti fan servono in questa versione browser.',
+  'international-superstar-soccer-pro-ps1-1997':
+    'PS1 "International Superstar Soccer Pro" si gioca nel browser. Questo è l\'ingresso del 1997 per PlayStation della serie calcistica di Konami, nota per il ritmo veloce e per i giocatori animati. Scegli una squadra, imposta il modulo e allenati a passare, tirare e difendere prima di una partita completa.',
+  'jackal-nes-1988':
+    'NES "Jackal" si gioca nel browser. Questa conversione arcade dall\'alto verso il basso di Konami manda una jeep in una base nemica per liberare i prigionieri di guerra. Abbatti il campo, elimina i nemici con la mitraglia e le granate e porta gli ostaggi all\'elicottero.',
+  'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001':
+    'HTML5 "Sword and Fairy: The Shadow of the Moon" si gioca nel browser. Questa edizione browser del role playing wuxia cinese segue lo spadaccino Yang Yingfeng in un viaggio nell\'antica Cina. Allena le arti marziali, parla con chi incontri e fai avanzare la storia.',
   'jin-yong-heroes-2-enhanced-flash-2006':
     'Flash "Heroes of Jin Yong 2 — Enhanced Edition" si gioca nel browser. RPG d\'arte marziale cinese non ufficiale di Guo Lei: esplora il jianghu, allena le tecniche e scegli la frazione che apre eventi diversi.',
   'jin-yong-heroes-3-flash-2009':
     'Flash "Heroes of Jin Yong 3" si gioca nel browser. RPG d\'arte marziale cinese del 2009: crea il tuo personaggio, entra in una scuola, allena i meridiani e recluta compagni mentre esplori il jianghu.',
   'jin-yong-qun-xia-zhuan-dos-1996':
     'DOS "Heroes of Jin Yong" si gioca nel browser. RPG wuxia cinese di Heluo Studio del 1996: esplora il mondo aperto, recluta compagni e cerca i quattordici libri legati ai romanzi di Jin Yong.',
+  'king-of-gladiator-arcade-2002':
+    'Arcade "King of Gladiator" si gioca nel browser. Questo beat \'em up a scorrimento laterale in 2D ti porta attraverso livelli urbani e industriali contro gruppi di nemici. Usa l\'attacco leggero e quello pesante, il salto e le mosse speciali, e raccogli le armi che trovi lungo il cammino.',
   'labrador-and-his-friends-nintendo-ds-2009':
     'NDS "Nintendogs: Labrador & Friends" si gioca nel browser. Simulazione di animale Nintendo, qui in traduzione cinese: accudisci il cucciolo, insegnagli i comandi vocali e partecipa alle gare di obbedienza e di agilità.',
+  'life-force-nes-1988':
+    'NES "Life Force" si gioca nel browser. Questo sparatutto di Konami, conosciuto come Salamander fuori dal Giappone, pilota il Vic Viper attraverso livelli orizzontali e verticali di paesaggi alieni organici. Raccogli i potenziamenti, tieni d\'occhio il misuratore della forza vitale e raggiungi le navi boss.',
   'light-and-darkness-crystal-conflict-nes-2003':
     'NES "Final Fantasy IV: The Conflict of Light and Dark Crystals" si gioca nel browser. Ricostruzione 8 bit non licenziata, non una pubblicazione Square: esplora i dungeon, combatti a turni e raccogli i sistemi di cristallo.',
   'lilo-stitch-trouble-in-paradise-ps1-2002':
@@ -65,6 +79,8 @@ export const it: Record<string, string> = {
     'Flash "Magic Tower 1.1" si gioca nel browser. RPG strategico cinese: sali la torre confrontando i costi fissi dei combattimenti e risparmia chiavi, vita, attacco e difesa per i piani superiori.',
   'mahjong-academy-arcade-1989':
     'Arcade "Accademia di Mahjong" si gioca nel browser. Variante arcade giapponese del mahjong riichi: leggi i comandi delle tessere, completa una mano valida e controlla sul titolo iniziale quale capitolo è caricato.',
+  'mahjong-chao-ji-man-guan-2-arcade-2002':
+    'HTML5 "Mahjong Chaoji Manguan 2" si gioca nel browser. La voce del catalogo porta il titolo cinese di Super Daman 2, quindi controlla la schermata del titolo prima di trattarla come l\'originale arcade. Pesca e scarta le tessere, completa una mano valida e verifica le regole di punteggio sul tavolo.',
   'maplestory-ds-nds-2010':
     'NDS "MapleStory DS" si gioca nel browser. RPG d\'azione del 2010 per il DS coreano: segui quattro storie collegate come Guerriero, Ladro, Arciere o Mago e cambia classe a seconda del capitolo.',
   'mario-and-luigi-superstar-saga-gba-2003':
@@ -77,10 +93,14 @@ export const it: Record<string, string> = {
     'PSP "Naruto Shippuden: Ultimate Ninja Impact" si gioca nel browser. Action game di CyberConnect2 del 2011: combatti contro gruppi di nemici, usa il chakra e completa le missioni della storia.',
   'neighbours-from-hell-flash-2003':
     'Flash "Neighbours from Hell" si gioca nel browser. Gioco di scherzi del 2003: osserva il giro del vicino, tendi le trappole al momento giusto e lascia la stanza prima che si volti.',
+  'new-super-mario-bros-nds-2006':
+    'NDS "New Super Mario Bros." si gioca nel browser. Questo titolo Nintendo DS del 2006 modernizza la formula classica di Mario con nuovi potenziamenti e con il multiplayer. Schiaccia i nemici, raccogli le monete stella e usa il fungo gigante per raggiungere l\'asta.',
   'onet-master-html5':
     'HTML5 "Onet Master" si gioca nel browser. È un rompicapo di coppie: scegli due immagini uguali e collegale con un percorso libero tra gli spazi vuoti che gira al massimo due volte. Inizia dalle coppie ai bordi.',
   'paperboy-n64-1999':
     'N64 "Paperboy" si gioca nel browser. Percorri il giro dei giornali, lancia i giornali nelle cassette postali giuste e schiva auto, cani e altri ostacoli della strada prima che scada il tempo.',
+  'parasite-eve-ps1-1998':
+    'PS1 "Parasite Eve" si gioca nel browser. Questo role playing horror sopravvivenza di Square del 1998 segue la recluta della NYPD Aya Brea mentre indaga su un teatro di New York dove le persone prendono fuoco. Esplora la città, combatti a turni e raccogli gli oggetti che servono alla storia.',
   'pipi-and-bibis-other-1991':
     'Arcade "Pipi e Bibis" si gioca nel browser. Gioco d\'azione arcade di Toaplan: piazza una bomba in ogni edificio e scappa in tempo, usando lo Shredder Beam per aprirti un varco.',
   'pixeltris-html5-2026':
@@ -105,6 +125,8 @@ export const it: Record<string, string> = {
     'NDS "Professor Layton and the Curious Village" si gioca nel browser. Avventura a rompicapo del 2007: esplora St. Mystere con Layton e Luke, risolvi enigmi logici e indaga sul segreto della mela d\'oro.',
   'ra2web-html5-2026':
     'HTML5 "RA2WEB" si gioca nel browser. Progetto browser non ufficiale ispirato a Command & Conquer: Red Alert 2: costruisci la base, raccogli risorse e controlla che i file originali del gioco siano richiesti.',
+  'rainbow-six-rogue-spear-gba-2002':
+    'GBA "Rogue Spear" si gioca nel browser. Questo adattamento per Game Boy Advance dello sparatutto tattico Rainbow Six trasforma le missioni in operazioni a turni. Pianifica l\'ingresso, muovi la tua squadra nell\'edificio e completa gli obiettivi uno alla volta.',
   'rhythm-heaven-nds-2008':
     'NDS "Rhythm Heaven" si gioca nel browser. Una raccolta di minigiochi ritmici con comandi molto semplici (tocca, scorri, scuoti) in cui devi seguire il ritmo e reagire alla musica.',
   'rhythm-tengoku-japan-gba-2006':
@@ -113,12 +135,18 @@ export const it: Record<string, string> = {
     'DOS "Richman 3" si gioca nel browser. Gioco da tavolo cinese della Softstar del 1996: compra proprietà utili, gioca le carte al momento giusto e conserva contanti per pedaggi ed eventi improvvisi.',
   'richman-2-dos-1993':
     'DOS "Richman 2" si gioca nel browser. Gioco da tavolo cinese della Softstar del 1993: tira i dadi, compra le caselle che ti servono e mette da parte denaro per pedaggi ed eventi casuali.',
+  'richman-4-java-2005':
+    'Java "Richman 4" si gioca nel browser. Questa edizione mobile del gioco da tavolo di Softstar tira i dadi, compra i terreni e costruisce case mentre carte ed eventi spostano il denaro. È una release Java, quindi l\'interfaccia è diversa dalle versioni per computer più note.',
+  'roadster-rush-html5-2020':
+    'HTML5 "Roadster Rush" si gioca nel browser. Questo gioco arcade di guida mette le roadster d\'epoca nel traffico pesante. Sterza fra le auto, schiva gli ostacoli e raccogli i bonus prima che finisca la strada.',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS "Romance of the Three Kingdoms IV: Wall of Fire" si gioca nel browser. Gioco di strategia storica cinese di Koei del 1994: governa le città, nomina gli ufficiali e assegna ciascuno a compiti civili o militari.',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     'NES "Saint Seiya: Ougon Densetsu Kanketsu Hen" si gioca nel browser. L\'action RPG Famicom di TOSE e Bandai del 1988 in traduzione cinese: attraversa le dodici case e attenzione alla portata dei tuoi colpi.',
   'saiyuki-tang-sanzang-nes-1996':
     'NES "Zui You Ji: Tang Sanzang" si gioca nel browser. RPG cinese non licenziato per Famicom, da non confondere con i giochi Saiyuki ufficiali: raccogli compagni, scegli le armi in battaglia e controlla l\'equipaggiamento.',
+  'saiyuuki-world-nes-1991':
+    'NES "Saiyuuki World" si gioca nel browser. Questo action adventure a scorrimento laterale è basato sul Viaggio in occidente e segue il viaggio della scimmia re. L\'anno di catalogo e il titolo tradotto cambiano fra una release e l\'altra, quindi controlla prima la schermata del titolo e poi i pulsanti di movimento, attacco e salto.',
   'san-guo-qun-ying-zhuan-2-html5-1998':
     'HTML5 "Heroes of the Three Kingdoms 2" si gioca nel browser. Simulazione strategica cinese di Odin Soft del 1999 in versione browser: gestisci città e generali sulla mappa, addestra eserciti e comanda le grandi battaglie.',
   'sanguosha-html5-2011':
@@ -131,6 +159,8 @@ export const it: Record<string, string> = {
     'HTML5 "Sichuan Mahjong: Xue Zhan Dao Di" si gioca nel browser. Variante rapida del mahjong cinese: libera un seme mancante, ricorda che il chow è vietato e la partita continua anche dopo la prima vittoria.',
   'space-is-key-flash-2011':
     'Flash "Space Is Key" si gioca nel browser. Piattaforma a un solo tasto di Chris Jeff: il blocco avanza da solo, premi la barra spaziatrice per saltare e guarda una sequenza di ostacoli prima di decidere.',
+  'spin-master-arcade-1993':
+    'Arcade "Spin Master" si gioca nel browser. Questo platformer arcade di Data East del 1993 segue il clown Joe e il suo cane Poochy, che combattono con i yo-yoy. Lancia il yo-yoy, salta gli ostacoli e raccogli gli oggetti di forza mentre attraversi i livelli.',
   'super-mario-bros-nes-1985':
     'NES "Super Mario Bros." si gioca nel browser. Corri e salta, schiaccia i Goomba, raccogli monete e funghi e raggiungi l\'asta con la bandierola alla fine di ognuno degli otto mondi.',
   'super-mario-bros-the-lost-levels-enhanced-snes-1993':
@@ -147,10 +177,16 @@ export const it: Record<string, string> = {
     'Arcade "The Killing Blade" si gioca nel browser. Fighter basato sulle armi di IGS del 1998: scegli il combattente, mantieni la distanza e impara le mosse speciali prima di attaccare.',
   'the-legend-of-sword-and-saber-arcade-2003':
     'Arcade "The Gladiator: Road of the Sword" si gioca nel browser. Beat \'em up a scorrimento di IGS del 2003: scegli il personaggio, combatti fra i livelli e usa le armi che raccogli lungo il cammino.',
+  'the-legend-of-the-condor-heroes-ps1-2000':
+    'PS1 "The Legend of the Condor Heroes" si gioca nel browser. Questo role playing per PlayStation del 2000 adatta il romanzo wuxia di Jin Yong e si apre con Guo Jing. Parla con i personaggi, allena le arti marziali e affronta la storia davanti a sfondi prerenderizzati.',
   'theme-hospital-dos-1997':
     'DOS "Theme Hospital" si gioca nel browser. Costruisci e gestisci un ospedale: colloca le stanze, assumi medici, infermiere, un manutentore e un addetto alle pulizie, fai diagnosi, cura le malattie e tieni alta la reputazione e la cassa.',
   'three-wonders-arcade-1991':
     'Arcade "Three Wonders" si gioca nel browser. Raccolta arcade di Capcom del 1991: inserisci la moneta, scegli fra Midnight Wanderers, Chariot e Don\'t Pull e ricorda che i pulsanti cambiano in ogni gioco.',
+  'warriors-of-fate-ii-arcade-1992':
+    'Arcade "Warriors of Fate II" si gioca nel browser. Questo beat \'em up a scorrimento laterale di IGS manda cinque guerrieri nella Cina feudale per liberare una principessa rapita. Il catalogo contiene due voci con un nome simile, quindi controlla la schermata del titolo prima di giocare.',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993':
+    'Arcade "Warriors of Fate II - Sanjiansheng" si gioca nel browser. Questo è l\'ingresso Sanjiansheng del 1993 della stessa serie IGS, e il nome è vicino a Warriors of Fate II. Verifica la schermata del titolo e i titoli di testa nel gioco prima di confrontare le due versioni.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" si gioca nel browser. Porting amatoriale non ufficiale dell\'RPG cinese della Softstar: guida Li Xiaoyao nel mondo fantasy cinese e confronta i dialoghi con l\'originale.',
   'xiangqi-traveler-html5-2026':
