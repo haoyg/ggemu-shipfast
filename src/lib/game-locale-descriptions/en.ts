@@ -1,8 +1,14 @@
 // Reviewed descriptions of the games that need a line in this language before
 // their page can enter the index.
 export const en: Record<string, string> = {
+  'animal-crossing-wild-world-nds-2005':
+    'NDS "Animal Crossing: Wild World" can be played in the browser. This 2005 Nintendo DS life simulation settles you in a small village of animal neighbors where you fish, catch bugs, gather fruit and pay off the loan on your house with the bells you earn. The village runs in real time, so the fish, the bugs and the events change with the season and the hour. Talk to the villagers, take on their errands and fill the museum, and carry a rod and a net on every trip.',
   'contra-gender-swap-nes-1988':
     'NES "Contra Gender Swap" can be played in the browser. This catalog entry is a fan-made variant of Konami\'s 1988 run-and-gun classic with reworked character sprites, not an official release. Run, jump and fire through the same jungle and base stages, and check the title screen before you start.',
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Jaguar "Double Dragon V: The Shadow Falls" can be played in the browser. This 1994 Atari Jaguar fighting game closes the Double Dragon series with a one-on-one tournament against the Shadow Master. Learn two or three reliable combos, block what you cannot dodge and punish the openings your opponent gives you instead of attacking at random.',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES "From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!" can be played in the browser. This 1995 Super Famicom basketball game follows the anime and puts you in charge of a high school team in the Inter-High tournament. Move with the D-pad, pass and shoot, steal the ball and use the turbo button for short sprints, and take your shots close to the basket.',
   'hikaru-no-go-gba-2002':
     'GBA "Hikaru no Go" can be played in the browser. This 2002 Game Boy Advance game follows Hikaru Shindo, who finds a go board in his school and studies it under Fujiwara. Read the board, study the recorded games and work through the graded matches one by one.',
   'international-superstar-soccer-pro-ps1-1997':
@@ -29,12 +35,18 @@ export const en: Record<string, string> = {
     'Java "Richman 4" can be played in the browser. This mobile edition of Softstar\'s property board game rolls the dice, buys land and builds houses while the cards and events push the cash around. It is a Java release, so the interface differs from the familiar computer versions.',
   'roadster-rush-html5-2020':
     'HTML5 "Roadster Rush" can be played in the browser. This arcade driving game puts classic roadsters in heavy traffic. Steer between the cars, dodge the obstacles and collect the bonuses before the road ends.',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC "Saint Seiya: Ougon Densetsu Hen - Perfect Edition" can be played in the browser. This 2003 WonderSwan Color action game is based on the Saint Seiya anime and sends the Bronze Saints through side-scrolling stages against the Gold Saints. Every fighter has a life bar and a Cosmo meter, so build the meter on the lesser enemies and spend it on the special moves in the boss fights.',
   'saiyuuki-world-nes-1991':
     'NES "Saiyuuki World" can be played in the browser. This side-scrolling action adventure is based on Journey to the West and follows the journey of the monkey king. The catalog year and the translated title differ between releases, so check the title screen first and then confirm the movement, attack and jump buttons.',
+  'spider-man-2-nds-2004':
+    'NDS "Spider-Man 2" can be played in the browser. This 2004 Nintendo DS action adventure follows the film and lets you swing through an open Manhattan, stop the street crimes between the story missions and fight the villains with web moves and dodges. Keep the swing timing even to hold your speed over the skyline, and learn the boss patterns before you try to counter them.',
   'spin-master-arcade-1993':
     'Arcade "Spin Master" can be played in the browser. This 1993 Data East arcade platformer follows the clown Joe and his dog Poochy, who fight with yo-yos. Throw the yo-yo, jump over the traps and pick up the strength items while you move through the stages.',
   'the-legend-of-the-condor-heroes-ps1-2000':
     'PS1 "The Legend of the Condor Heroes" can be played in the browser. This 2000 PlayStation role-playing game adapts Jin Yong\'s wuxia novel and opens with Guo Jing. Talk to the characters, train the martial arts and fight through the story in front of the pre-rendered backgrounds.',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1 "Tom and Jerry in House Trap" can be played in the browser. This 2000 PlayStation platformer puts you inside the house as Jerry the mouse. Collect the cheese, climb the furniture and set traps that hold Tom up for a moment while you gather what the room needs. Nibbles and Tuffy come with the game, and each of them opens a different way through a stage.',
   'warriors-of-fate-ii-arcade-1992':
     'Arcade "Warriors of Fate II" can be played in the browser. This side-scrolling beat \'em up from IGS sends five warriors through feudal China to rescue a kidnapped princess. The catalog carries two entries with a similar name, so check the title screen before you play.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':

@@ -684,6 +684,12 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'grand-theft-auto-london-1969-ps1-1999': '在浏览器中游玩《侠盗猎车手：伦敦 1969》。系列最早的开放世界作品，舞台是 1969 年的伦敦：偷车完成任务，先跑完伦敦的委托，再挑战前往郊外的长途运送。页面介绍版本、操作按键与游玩入口。',
   'grand-theft-auto-chinatown-wars-nds-2009': '在浏览器中游玩《侠盗猎车手：唐人街战争》。NDS 掌机作品，舞台是自由城：为各路帮派跑腿送信，在城市里自由驾驶。页面介绍版本信息、按键说明、设备兼容提示与游玩入口。',
   'mother-2-deluxe-snes-1994': '在浏览器中游玩 SNES《地球冒险2 豪华版》。这是一款以北美版 EarthBound 为基础制作的非官方扩展版，为经典回合制角色扮演游戏加入了新的场景、首领与难度选项，并不是任天堂的官方作品。目录中的平台与发行年份仍沿用 1994 年原版的信息，开始前请先核对标题画面确认版本与语言。',
+  'animal-crossing-wild-world-nds-2005': '在浏览器中游玩 NDS《动物森友岛 欢迎光临》。在动物邻居的小村钓鱼、捉虫、采果，用赚到的铃铛还清房贷；村中按真实时间运行，鱼类和事件随季节变化。打开页面前可查看方向键、触控操作与设备兼容说明。',
+  'double-dragon-v-the-shadow-falls-jaguar-1994': '在浏览器中游玩 Atari Jaguar《双截龙V 暗影之光》。这是一场一对一的擂台赛，练熟连招、格挡躲不开的攻击，再抓对手的破绽反击。启动前可查看攻击、跳跃与投币键的设置。',
+  'from-tv-animation-slam-dunk-2-snes-1995': '在浏览器中游玩 SNES《从TV动画 灌篮高手2 - IH 预选完全版》。跟随动画设定，在高中篮球锦标赛中带队作战，十字键走位、传球投篮，并使用加速按钮跑短距离冲刺。开始前可查看按键与设备支持。',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': '在浏览器中游玩 WSC《圣斗士星矢 黄金魂篇 究极版》。改编自同名动画，青铜圣斗士在横版关卡挑战黄金圣斗士；角色各有体力与小宇宙槽，在杂兵身上蓄满再于首领战放出必杀技。开玩前可查看方向与攻击按键。',
+  'spider-man-2-nds-2004': '在浏览器中游玩 NDS《漫威蜘蛛侠2》。在开放的马哈顿荡蛛丝穿行，处理主线任务之间的街头案件，用蛛网招式与闪避迎战恶人。启动前可查看触控与方向键的操作说明。',
+  'tom-and-jerry-in-house-trap-ps1-2000': '在浏览器中游玩 PS1《猫和老鼠 捕鼠陷阱》。扮演小老鼠杰瑞在屋内奔跑，收集奶酪、爬上家具，并用陷阱拖住汤姆片刻。开始前可查看方向、跳跃与道具按键。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -711,6 +717,12 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'grand-theft-auto-london-1969-ps1-1999': '在瀏覽器玩《俠盜獵車手：倫敦 1969》。系列最早的開放世界作品，舞台是 1969 年的倫敦：偷車完成任務，先跑完倫敦的委託，再挑戰前往郊外的長途運送。頁面介紹版本、操作按鍵與遊玩入口。',
   'grand-theft-auto-chinatown-wars-nds-2009': '在瀏覽器玩《俠盜獵車手：唐人街戰爭》。NDS 掌機作品，舞台是自由城：為各路幫派跑腿送信，在城市裡自由駕駛。頁面介紹版本資訊、按鍵說明、裝置相容提示與遊玩入口。',
   'mother-2-deluxe-snes-1994': '在瀏覽器玩 SNES《地球冒險2 豪華版》。這是一款以北美版 EarthBound 為基礎製作的非官方擴充版，為經典回合制角色扮演遊戲加入了新的場景、首領與難度選項，並不是任天堂的官方作品。目錄中的平臺與發行年份仍沿用 1994 年原版的資訊，開始前請先核對標題畫面確認版本與語言。',
+  'animal-crossing-wild-world-nds-2005': '在瀏覽器玩 NDS《動物森友島 歡迎光臨》。在動物邻居的小村釣魚、捉蟲、採果，用賺到的鈴鐺還清房貸；村中按真實時間運行，魚類與事件隨季節變化。開玩前可查看方向鍵、觸控操作與裝置相容資訊。',
+  'double-dragon-v-the-shadow-falls-jaguar-1994': '在瀏覽器玩 Atari Jaguar《雙截龍V 暗影之光》。這是一場一對一的擂台賽，練熟連招、格擋躲不開的攻擊，再抓對手的破綻反擊。啟動前可查看攻擊、跳躍與投幣鍵的設定。',
+  'from-tv-animation-slam-dunk-2-snes-1995': '在瀏覽器玩 SNES《從TV動畫 灌籃高手2 - IH 預選完全版》。跟隨動畫設定，在高中籃球錦標賽中帶隊作戰，十字鍵走位、傳球投籃，並用加速按鈕跑短距離衝刺。開始前可查看按鍵與裝置支援。',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': '在瀏覽器玩 WSC《聖鬥士星矢 黃金魂篇 究極版》。改編自同名動畫，青銅聖鬥士在橫向捲軸關卡挑戰黃金聖鬥士；角色各有體力與小宇宙槽，在雜兵身上蓄滿再於首領戰放出必殺技。開玩前可查看方向與攻擊按鍵。',
+  'spider-man-2-nds-2004': '在瀏覽器玩 NDS《漫威蜘蛛俠2》。在開放的馬哈頓盪蛛絲穿行，處理主線任務之間的街頭案件，用蛛網招式與閃避迎戰惡人。啟動前可查看觸控與方向鍵的操作說明。',
+  'tom-and-jerry-in-house-trap-ps1-2000': '在瀏覽器玩 PS1《貓和老鼠 捕鼠陷阱》。扮演小老鼠傑瑞在屋內奔跑，收集乳酪、爬上傢俱，並用陷阱拖住湯姆片刻。開始前可查看方向、跳躍與道具按鍵。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {

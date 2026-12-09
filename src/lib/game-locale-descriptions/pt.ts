@@ -7,6 +7,8 @@ export const pt: Record<string, string> = {
     'NES "1943: The Battle of Midway" pode ser jogado no navegador. A página usa a ROM traduzida para o chinês do shooter vertical da Capcom de 1988, e não um lançamento chinês à parte; voe sobre o oceano, recolha melhorias e vigie a energia do avião antes dos alvos grandes.',
   '1944-cn-nes-1988':
     'NES "1944" pode ser jogado no navegador. É a edição em chinês e uma modificação não oficial de "1943: The Battle of Midway", não uma continuação oficial da Capcom; voie entre ondas, colete melhorias e guarde energia para os navios e os chefes.',
+  'animal-crossing-wild-world-nds-2005':
+    'NDS "Animal Crossing: Wild World" pode ser jogado no navegador. Esta simulação de vida de 2005 do Nintendo DS te instala numa pequena aldeia de vizinhos animais, onde você pesca, captura insetos, colhe frutas e quita o empréstimo da sua casa com os sinos que ganha. A aldeia funciona em tempo real, então os peixes, os insetos e os eventos mudam com a estação e a hora. Converse com os vizinhos, aceite as tarefas deles e encha o museu, levando sempre uma vara e uma rede.',
   'battle-city-nes-1985':
     'NES "Battle City" pode ser jogado no navegador. Controle o tanque, atire através dos tijolos, pare as ondas de tanques inimigos e proteja a base da águia; os itens dão Granada, pá e blindagem extra.',
   'chinese-mahjong-html5':
@@ -31,6 +33,8 @@ export const pt: Record<string, string> = {
     'NES "Donkey Kong" pode ser jogado no navegador. É a adaptação para o console do jogo de escalada da Nintendo: leve o Mario pelas plataformas e escadas até o topo enquanto barris descem; alinhe-se com a escada antes de subir e observe a direção do barril antes de saltar.',
   'double-dragon-ii-revenge-nes-1989':
     "NES \"Double Dragon II\" pode ser jogado no navegador. É um beat 'em up de rolagem lateral com cooperative para dois jogadores: encadeie socos e chutes e abra caminho pela cidade em cada missão.",
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Jaguar "Double Dragon V: The Shadow Falls" pode ser jogado no navegador. Este jogo de luta de 1994 para Atari Jaguar encerra a série Double Dragon com um torneio um contra um contra o Mestre das Sombras. Aprenda dois ou três combos confiáveis, bloqueie o que não consegue desviar e puna as falhas do adversário em vez de atacar no acaso.',
   'doudizhu-gcoin-html5-2013':
     'HTML5 "Dou Dizhu — GCoin Edition" pode ser jogado no navegador. É um jogo de cartas chinês para três pessoas, em que um jogador disputa contra uma dupla; lance os lances para escolher o papel de landlord, receba as três cartas reservadas e esvazie a sua mão antes dos adversários.',
   'doudizhu-html5-2013':
@@ -41,6 +45,8 @@ export const pt: Record<string, string> = {
     'DOS "Flame Dragon Knights II: Legend of the Golden Castle" pode ser jogado no navegador. É um RPG tático chinês da Han Tang em que o grupo avança por batalhas em turnos; procure itens escondidos e lojas, mas inspecione o alcance dos aliados e dos inimigos antes de mover.',
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     'DOS "Flame Dragon Knights: Seal of the Evil God" pode ser jogado no navegador. É um RPG tático chinês em que o combate acontece por turnos e o posicionamento decide o resultado; avance com o grupo inteiro, revise alcance e vida de cada unidade e salve antes de lutar.',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES "From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!" pode ser jogado no navegador. Este jogo de basquete de 1995 para Super Famicom segue o anime e coloca você no comando de um time de escola no torneio Inter-High. Mova o jogador com o direcional, passe e chute, roube a bola e use o turbo para arrancadas curtas, e procure o arremesso perto da cesta.',
   'gals-panic-arcade':
     'Arcade "Gals Panic" pode ser jogado no navegador. É um jogo de captura de área da Kaneko: desenhe linhas a partir de uma borda segura e feche áreas da tela; contorne os inimigos enquanto a linha está exposta, porque encostar no próprio traço custa uma vida.',
   'geometry-dash-advance-gba-2025':
@@ -143,6 +149,8 @@ export const pt: Record<string, string> = {
     'HTML5 "Roadster Rush" pode ser jogado no navegador. Este jogo de direção de arcade coloca carros clássicos num trânsito intenso. Desvie entre os veículos, fuja dos obstáculos e colete os bônus antes que a estrada termine.',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS "Romance of the Three Kingdoms IV: Wall of Fire" pode ser jogado no navegador. É um jogo de estratégia histórica da Koei: governe as cidades e componha os generais; inspecione oficiais, tropas e economia, atribua cada um ao trabalho interno ou militar e use fogo e defesas.',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC "Saint Seiya: Ougon Densetsu Hen - Perfect Edition" pode ser jogado no navegador. Este jogo de ação de 2003 para WonderSwan Color é baseado no anime Saint Seiya e leva os Santos de Bronze por fases de rolagem lateral contra os Santos de Ouro. Cada lutador tem uma barra de vida e um medidor de Cosmo, então encha o medidor nos inimigos menores e gaste-o nos golpes especiais das lutas contra os chefes.',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     'NES "Saint Seiya: Ougon Densetsu Kanketsu Hen" pode ser jogado no navegador. Esta é a tradução para o chinês do RPG de ação de 1988: atravesse as Doze Casas do Santuário; escolha um Santo, controle os recursos de Vida e Cosmo e leia as opções de menu traduzidas.',
   'saiyuki-tang-sanzang-nes-1996':
@@ -161,6 +169,8 @@ export const pt: Record<string, string> = {
     'HTML5 "Sichuan Mahjong: Xue Zhan Dao Di" pode ser jogado no navegador. É uma variante de mahjong de Chengdu com 108 peças numeradas, sem ventos nem dragões; descarte uma peça antes de vencer, pontuar e kongar não são permitidos, e a partida continua depois do primeiro vencedor.',
   'space-is-key-flash-2011':
     'Flash "Space Is Key" pode ser jogado no navegador. É um plataforma de um botão só, em que o bloco anda sozinho e você decide o momento do salto; aperte Espaço uma vez por obstáculo e observe uma sequência completa antes de tentar de novo.',
+  'spider-man-2-nds-2004':
+    'NDS "Spider-Man 2" pode ser jogado no navegador. Esta aventura de ação de 2004 para Nintendo DS segue o filme e deixa você se balancear por um Manhattan aberto, resolver os crimes de rua entre as missões da história e enfrentar os vilões com movimentos de teia e esquivas. Mantenha o ritmo do balanceio para conservar a velocidade sobre o skyline e aprenda os padrões dos chefes antes de contra-atacar.',
   'spin-master-arcade-1993':
     'Arcade "Spin Master" pode ser jogado no navegador. Este plataforma de arcade da Data East de 1993 acompanha o palhaço Joe e o cachorro Poochy, que brigam com yoyos. Lance o yoyo, salte as armadilhas e pegue os itens de força enquanto avança pelas fases.',
   'super-mario-bros-nes-1985':
@@ -185,6 +195,8 @@ export const pt: Record<string, string> = {
     'DOS "Theme Hospital" pode ser jogado no navegador. Construa e administre o hospital: posicione as salas, contrate médicos, enfermeiras, um auxiliar de manutenção e uma faxineira, diagnostique as doenças fictícias e cuide da reputação e do caixa.',
   'three-wonders-arcade-1991':
     'Arcade "Three Wonders" pode ser jogado no navegador. É uma coleção da Capcom com três jogos: a plataforma Midnight Wanderers, o shooter Chariot e o puzzle de empurrar blocos; insira crédito, escolha um dos três na tela inicial e confira os controles, que mudam entre os modos.',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1 "Tom and Jerry in House Trap" pode ser jogado no navegador. Este plataforma de 2000 para PlayStation coloca você dentro da casa como Jerry, o rato. Junte o queijo, escale os móveis e arme armadilhas que prendem o Tom por um instante enquanto você junta o que o cômodo pede. Nibbles e Tuffy vêm com o jogo, e cada um abre um jeito diferente de passar a fase.',
   'warriors-of-fate-ii-arcade-1992':
     'Arcade "Warriors of Fate II" pode ser jogado no navegador. Este beat em up de rolagem lateral da IGS leva cinco guerreiros pela China feudal para resgatar uma princesa sequestrada. O catálogo traz duas entradas com nomes parecidos, então confira a tela de título antes de jogar.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':

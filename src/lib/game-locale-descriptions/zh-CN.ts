@@ -7,6 +7,8 @@ export const zhCN: Record<string, string> = {
     '红白机《1943中文版》可在浏览器中游玩。这是卡普空 1988 年纵版射击《1943：中途岛海战》的中文翻译版，飞机能量会随时间下降，先用 ADS 补满再进攻，地面目标则适合用炸弹一次清掉。页面提供按键与设备兼容说明。',
   '1944-cn-nes-1988':
     '红白机《1944中文版》可在浏览器中游玩。这是玩家为卡普空《1943：中途岛海战》制作的非官方 ROM 改版，中文界面，关卡与敌机配置和原作并不相同，也不是卡普空发行的正式续作。开始前可先核对版本画面。',
+  'animal-crossing-wild-world-nds-2005':
+    'NDS《Animal Crossing: Wild World》可在浏览器中游玩。这是一款 2005 年任天堂 DS 上的生活模拟游戏，你将住进一个住着动物邻居的小村庄，钓鱼、捕捉昆虫、采集水果，用赚到的铃铛还清房贷。村庄按真实时间运转，鱼、昆虫和事件都会随季节和时段变化。和村民聊天、接下他们的委托、把博物馆填满，每次出门都带上鱼竿和捕虫网。',
   'chinese-mahjong-html5':
     'HTML5《中国标准麻将》可在浏览器中游玩。四人摸打牌的中国标准麻将，摸牌后打出不要的牌，把牌凑成四组面子加一对雀将就成牌。计分规则请以页面里的结算画面为准，开始前可先看清操作方式。',
   'chinese-paladin-dos-1995':
@@ -17,6 +19,8 @@ export const zhCN: Record<string, string> = {
     'PS1《Crash Bandicoot》可在浏览器中游玩。这是 1996 年 PlayStation 平台的动作跳跃作品，在关卡中向前跑跳、旋转变速，躲开敌人并收集金果。页面提供按键与设备兼容说明。',
   'dad-n-me-flash-2005':
     'Flash《狂扁小朋友》可在浏览器中游玩。这是 2005 年 Newgrounds 的横版格斗作品，由 Tom Fulp 编写、Dan Paladin 绘制，用轻攻击、重攻击和连招打穿街区。页面提供按键与设备兼容说明。',
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Atari Jaguar《Double Dragon V: The Shadow Falls》可在浏览器中游玩。这是一款 1994 年阿塔利捷豹主机上的格斗游戏，以一场一对一的擂台赛为双截龙系列收尾，对手是影王。练熟两三个稳定连招，挡下实在躲不开的攻击，等对手露出破绽再反击，不要乱挥。',
   'doudizhu-gcoin-html5-2013':
     'HTML5《全民斗地主 GCoin》可在浏览器中游玩。三人斗地主的网页版本，可以当地主对抗两位农民，也可以与队友配合先出完手牌。页面提供玩法说明与开局前的准备提示。',
   'doudizhu-html5-2013':
@@ -27,6 +31,8 @@ export const zhCN: Record<string, string> = {
     'DOS《炎龙骑士团2》可在浏览器中游玩。汉堂国际资讯 1995 年的战棋角色扮演游戏，在回合制战场上规划移动与攻击范围，同时在地图上寻找隐藏道具、商店与支线路径。页面提供 DOS 版操作与存档说明。',
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     'DOS《炎龙骑士团 邪神之封印》可在浏览器中游玩。汉堂国际资讯 1994 年的战棋角色扮演游戏，在格状战场上指挥小队行动，战斗之间培养队员的等级与能力。页面提供 DOS 版操作与存档说明。',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES《From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!》可在浏览器中游玩。这是一款 1995 年超级任天堂上的篮球游戏，以动画《灌篮高手》为题材，让你在高中篮球联赛中带队作战。用十字键移动队员，传球、投篮、抢断，用加速按钮跑短距离冲刺，尽量在篮下完成出手。',
   'ghost-chaser-densei-snes-1994':
     'SNES《电精》可在浏览器中游玩。这是 Winkysoft 与万代南梦宫 1994 年的横版清版格斗作品，先选择角色，再用普通攻击、必杀技和投技打穿各个关卡。页面提供按键与设备兼容说明。',
   'hong-kong-mahjong-html5':
@@ -73,6 +79,8 @@ export const zhCN: Record<string, string> = {
     'DOS《大富翁 3》可在浏览器中游玩。这是大宇 1996 年的地产类桌游作品，用钱买下有价值的地产、应对卡片与事件，并留出现金应付过路费。页面提供 DOS 版操作说明。',
   'richman-2-dos-1993':
     'DOS《大富翁 2》可在浏览器中游玩。这是大宇 1993 年的地产类桌游作品，掷骰子前进、买下地产，遇到卡片和随机事件时再决定花钱还是省钱。页面提供 DOS 版操作说明。',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC《Saint Seiya: Ougon Densetsu Hen - Perfect Edition》可在浏览器中游玩。这是一款 2003 年 WonderSwan 彩色版上的动作游戏，改编自漫画《圣斗士星矢》，青铜圣斗士要在横版关卡中对抗黄金圣斗士。每名角色都有生命值与小宇宙槽，在小怪身上攒满，再在首领战里放出必杀技。',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     '红白机《Saint Seiya - Ougon Densetsu Kanketsu Hen 中文版》可在浏览器中游玩。这是 TOSE 开发、万代发行 1988 年的圣斗士星矢动作 RPG 中文翻译版，一路挑战十二宫。',
   'saiyuki-tang-sanzang-nes-1996':
@@ -85,10 +93,14 @@ export const zhCN: Record<string, string> = {
     'GBA《Shonen Jump\'s - One Piece》可在浏览器中游玩。这是 2005 年 GBA 平台的海贼王动作作品，操控路飞战斗并推进剧情。页面提供键盘与手柄支持说明，无需下载即可开始。',
   'sichuan-mahjong-html5':
     'HTML5《四川麻将 - 血战到底》可在浏览器中游玩。四川规则的四人麻将，需要凑齐三种数牌与字牌、缺一门不能吃牌，首家胡牌后其他人继续打。页面提供玩法说明。',
+  'spider-man-2-nds-2004':
+    'NDS《Spider-Man 2》可在浏览器中游玩。这是一款 2004 年任天堂 DS 上的动作冒险游戏，改编自同名电影，你可以在开放的马哈顿自由荡蛛丝，在主线任务之间处理街上的案件，用蛛网招式和闪避与恶人交手。保持甩蛛节奏才能维持速度，先记住首领的动作规律再反击。',
   'taiwan-mahjong-16-tile-html5':
     'HTML5《台灣麻將 - 16張》可在浏览器中游玩。台湾 16 张麻将，通常由五组面子加一对雀将组成，完整一手共 17 张，计台的规则请以游戏内的设定为准。',
   'the-legend-of-sword-and-saber-arcade-2003':
     '街机《神剑伏魔录》可在浏览器中游玩。这是鈊象国际 2003 年 PGM 平台的横版清版动作作品，也称 The Gladiator，选择角色后用武功与武器打穿各个场景。',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1《Tom and Jerry in House Trap》可在浏览器中游玩。这是一款 2000 年 PlayStation 上的平台动作游戏，你扮演小老鼠 Jerry 在屋里四处奔跑。收集奶酪、爬上家具，布下能困住汤姆片刻的陷阱，再把房间要的东西凑齐。Nibbles 和 Tuffy 也会一起登场，各自有不同的过关方式。',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA《仙剑奇侠传 GBA移植版》可在浏览器中游玩。这是玩家为 DOS 版《仙剑奇侠传》制作的非官方掌机移植，并非大宇 2001 年的正式 GBA 发行版，开始前可先核对版本。',
   'xiangqi-traveler-html5-2026':

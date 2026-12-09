@@ -71,6 +71,42 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
       '媽媽2',
     ],
   },
+  'animal-crossing-wild-world-nds-2005': {
+    en: 'Animal Crossing: Wild World',
+    'zh-CN': '动物森友岛 欢迎光临',
+    'zh-TW': '動物森友島 歡迎光臨',
+    searchAliases: ['动物森友岛', '動物森友島', '动森', '動森'],
+  },
+  'double-dragon-v-the-shadow-falls-jaguar-1994': {
+    en: 'Double Dragon V: The Shadow Falls',
+    'zh-CN': '双截龙V 暗影之光',
+    'zh-TW': '雙截龍V 暗影之光',
+    searchAliases: ['双截龙5', '雙截龍5', '双截龙V', '雙截龍V'],
+  },
+  'from-tv-animation-slam-dunk-2-snes-1995': {
+    en: 'From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!',
+    'zh-CN': '从TV动画 灌篮高手2 - IH 预选完全版',
+    'zh-TW': '從TV動畫 灌籃高手2 - IH 預選完全版',
+    searchAliases: ['从TV动画灌篮高手2', '從TV動畫灌籃高手2', '灌篮高手2', '灌籃高手2'],
+  },
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': {
+    en: 'Saint Seiya: Ougon Densetsu Hen - Perfect Edition',
+    'zh-CN': '圣斗士星矢 黄金魂篇 究极版',
+    'zh-TW': '聖鬥士星矢 黃金魂篇 究極版',
+    searchAliases: ['圣斗士星矢究极版', '聖鬥士星矢究極版', '黄金魂篇', '黃金魂篇'],
+  },
+  'spider-man-2-nds-2004': {
+    en: 'Spider-Man 2',
+    'zh-CN': '漫威蜘蛛侠2',
+    'zh-TW': '漫威蜘蛛俠2',
+    searchAliases: ['蜘蛛侠2', '蜘蛛俠2', 'Marvel Spider-Man 2'],
+  },
+  'tom-and-jerry-in-house-trap-ps1-2000': {
+    en: 'Tom and Jerry in House Trap',
+    'zh-CN': '猫和老鼠 捕鼠陷阱',
+    'zh-TW': '貓和老鼠 捕鼠陷阱',
+    searchAliases: ['猫和老鼠', '貓和老鼠', 'Tom and Jerry'],
+  },
 }
 
 export function getReviewedChineseGameRouteIds() {

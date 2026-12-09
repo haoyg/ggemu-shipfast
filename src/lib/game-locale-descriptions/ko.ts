@@ -7,6 +7,8 @@ export const ko: Record<string, string> = {
     "NES '1943: The Battle of Midway 중국어판'을 브라우저에서 즐겨보세요. 카프컴의 1988년 세로 스크롤 슈팅 원작의 중국어 번역본으로 적 편성기를 격추합니다. 기체 에너지를 아끼려면 상대를 맞히기 전에 보너스를 노리세요.",
   '1944-cn-nes-1988':
     "NES '1944 중국어판'을 브라우저에서 즐겨보세요. 카프컴의 '1943: The Battle of Midway'를 고친 비공식 변형 ROM이며 공식 속편이 아닙니다. 처음에 나오는 적의 배치를 먼저 살펴본 뒤 움직이세요.",
+  'animal-crossing-wild-world-nds-2005':
+    "NDS 'Animal Crossing: Wild World'는 브라우저에서 놀 수 있습니다. 2005년 닌텐도 DS용 생활 시뮬레이션으로, 동물들이 사는 작은 마을에 들어서게 됩니다. 낚시와 곤충 잡기, 과일 모으기로 벨을 모아 집의 대출을 갚고, 마을은 실제 시간으로 흘러가니 물고기와 곤충, 이벤트가 계절과 시간대에 따라 달라집니다. 마을 사람과 대화하고 심부름을 맡아 박물관을 채우면서 낚싯대와 곤충 채집망을 늘 가져다니세요.",
   'battle-city-nes-1985':
     "NES '배틀 시티'를 브라우저에서 즐겨보세요. 탱크를 몰며 벽돌 벽을 뚫고 적 탱크의 물결을 막아 독수리 기지를 지키세요. 아이템으로 수류탄과 삽, 추가 방어구가 나오니 빈틈없이 챙기세요.",
   'chinese-mahjong-html5':
@@ -31,6 +33,8 @@ export const ko: Record<string, string> = {
     "NES '도널드 콩'을 브라우저에서 즐겨보세요. 닌도가 1983년 가로 콘솔에 옮긴 올라가기 게임으로 마리오가 발판과 사다리를 넘어 굴러오는 통을 피하며 꼭대기에 오릅니다. 통이 굴러오는 길을 먼저 보고 사다리에 손을 대세요.",
   'double-dragon-ii-revenge-nes-1989':
     "NES '더블 드래곤 II'를 브라우저에서 즐겨보세요. 2인 협동으로 주먹과 발 차기 콤보를 이어 붙이며 도시를 가로질러 임무를 수행하세요. 콤보를 넣는 타이밍을 익혀 두면 적이 더 빨리 쓰러집니다.",
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    "Jaguar 'Double Dragon V: The Shadow Falls'는 브라우저에서 놀 수 있습니다. 1994년 아타리 재거용 격투 게임으로, 더블 드래곤 시리즈를 마무리하는 일대일 토너먼트를 벌입니다. 확실히 나오는 콤보 두세 개를 익히고, 피할 수 없는 공격은 가드로 막은 뒤, 상대가 준 틈을 노리세요.",
   'doudizhu-gcoin-html5-2013':
     "HTML5 '더우디즈후 GCoin판'을 브라우저에서 즐겨보세요. 세 사람이 즐기는 중국 카드 게임으로 지주와 두 농민이 맞서 집패를 먼저 비웁니다. 처음에는 자기 패를 보고 역할을 고른 뒤 한 장만 내보세요.",
   'doudizhu-html5-2013':
@@ -41,6 +45,8 @@ export const ko: Record<string, string> = {
     "DOS 'Flame Dragon Knights II: Legend of the Golden Castle'를 브라우저에서 즐겨보세요. 한탕인터내셔널의 1995년 중국 전술 RPG로 파티를 늘리며 턴제 전투를 벌입니다. 지도에서 장비 상점과 우회로를 찾아보세요.",
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     "DOS 'Flame Dragon Knights: Seal of the Evil God'를 브라우저에서 즐겨보세요. 대만 한탕인터내셔널의 1994년 중국 전술 RPG로 격자 전장을 가로지르며 싸워봅니다. 전투 전에 공격 거리부터 살펴보세요.",
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    "SNES 'From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!'는 브라우저에서 놀 수 있습니다. 1995년 슈퍼패밀리콘용 농구 게임으로, 전국 고등학교 농구 대회를 무대로 한 만화 슬램 덩크의 게임입니다. 방향키로 선수를 움직이고 패스와 슛, 스틸을 쓰며, 터보 버튼으로 짧게 질주하고 골문 가까이에서 슛을 넣으세요.",
   'gals-panic-arcade':
     "Arcade '걸즈 패닉'을 브라우저에서 즐겨보세요. 카네코의 1990년 영역 점령 게임으로 안전 경계에서 선을 그어 구역을 둘러쌉니다. 선이 드러난 동안 적이 오니 짧은 길로 잇고 빨리 닫으세요.",
   'geometry-dash-advance-gba-2025':
@@ -143,6 +149,8 @@ export const ko: Record<string, string> = {
     "HTML5 'Roadster Rush'를 브라우저에서 즐겨보세요. 클래식 로드스터를 꽉 찬 교통량 속에서 몰아 가는 아케이드 드라이빙 게임입니다. 차 사이를 방향을 틀어 통과하고 장애물을 피하며 도로가 끝나기 전에 보너스를 모으세요.",
   'romance-of-the-three-kingdoms-iv-dos-1994':
     "DOS 'Romance of the Three Kingdoms IV: Wall of Fire'를 브라우저에서 즐겨보세요. 쾨이가 1994년 만든 중국사 전략 게임으로 도시를 다스리고 장수를 임명해 원정과 협상을 지휘합니다. 도시마다 장수의 능력을 보고 내무와 군사 일을 나눠 주세요.",
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    "WSC 'Saint Seiya: Ougon Densetsu Hen - Perfect Edition'는 브라우저에서 놀 수 있습니다. 2003년 원더스완 컬러용 액션 게임으로, 만화 '성투사 성의'를 무대로 청동 성투사가 가로 스크롤 스테이지를 지나 금색 성투사와 맞서갑니다. 캐릭터마다 체력 게이지와 코스모 게이지가 있으니 약한 적에게서 게이지를 채우고 보스전에서 필살기를 사용하세요.",
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     "NES 'Saint Seiya: Ougon Densetsu Kanketsu Hen'을 브라우저에서 즐겨보세요. 1988년 토세 개발 반다이 발매 액션 RPG의 중국어 번역본으로 열두 궁을 차례로 넘습니다. 공격이 닿는 거리를 확인하며 싸우세요.",
   'saiyuki-tang-sanzang-nes-1996':
@@ -161,6 +169,8 @@ export const ko: Record<string, string> = {
     "HTML5 '사천 마작'을 브라우저에서 즐겨보세요. 숫자패를 중심으로 빠르게 진행되는 사천 마작 변종으로 한 가지 패를 채워야 하고 먹기를 할 수 없습니다. 첫 승자가 나와도 계속 이어지니 손패를 세고 버릴 패를 정하세요.",
   'space-is-key-flash-2011':
     "Flash 'Space Is Key'를 브라우저에서 즐겨보세요. 크리스 제프의 2011년 버튼 하나로 하는 플랫포머로 블록이 알아서 움직입니다. 장애물 배열을 하나 본 뒤 타이밍을 맞춰 스페이스를 누르세요.",
+  'spider-man-2-nds-2004':
+    "NDS 'Spider-Man 2'는 브라우저에서 놀 수 있습니다. 2004년 닌텐도 DS용 액션 어드벤처로, 영화를 바탕으로 맨해튼을 자유롭게 거닐며 이야기 사이에 일어나는 사건을 처리하고 웹 기술과 회피로 악당을 상대합니다. 하늘을 가르는 속도를 유지하려면 던지는 타이밍을 일정하게 두고, 보스의 공격 패턴을 익힌 뒤 반격하세요.",
   'spin-master-arcade-1993':
     "Arcade 'Spin Master'를 브라우저에서 즐겨보세요. 1993년 데이터 이스트 아케이드 플랫포머로 우스꾼 조와 개 푸치가 요요로 싸웁니다. 요요를 던져 함정을 넘고 이동하며 힘 보너스를 주워 챙기세요.",
   'super-mario-bros-nes-1985':
@@ -185,6 +195,8 @@ export const ko: Record<string, string> = {
     "DOS '테마 호스피탈'을 브라우저에서 즐겨보세요. 방을 배치하고 의사, 간호사, 정비원, 청소부를 고용해 가상의 질병을 진단하고 치료하며 평판과 현금 흐름을 지키세요. 수술실과 대기실 배치를 먼저 잡으면 환자가 빨리 옵니다.",
   'three-wonders-arcade-1991':
     "Arcade '스리 원더스'을 브라우저에서 즐겨보세요. 카프컴의 1991년 아케이드 합작으로 플랫폼 액션과 횡스크롤 슈팅 블록 퍼즐 세기가 모입니다. 크레딧을 넣고 시작을 누른 뒤 세 게임 중 하나를 고르세요.",
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    "PS1 'Tom and Jerry in House Trap'는 브라우저에서 놀 수 있습니다. 2000년 플레이스테이션용 플랫폼 액션으로, 생쥐 제리를 조종해 집 안을 누비게 됩니다. 치즈를 모으고 가구를 오르며, Tom을 한동안 붙잡아 두는 덫을 놓고 방에 필요한 물건을 모으세요. Nibbles와 Tuffy도 함께 등장해 각자 다른 방식으로 스테이지를 넘깁니다.",
   'warriors-of-fate-ii-arcade-1992':
     "Arcade 'Warriors of Fate II'를 브라우저에서 즐겨보세요. 국제게임시스템의 횡스크롤 격투 액션으로 다섯 전사가 유구의 중국을 가로질러 납치된 공주를 구하러 나섭니다. 비슷한 이름의 항목이 둘이니 타이틀 화면을 확인하세요.",
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':

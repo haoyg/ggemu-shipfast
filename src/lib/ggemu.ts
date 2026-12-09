@@ -449,7 +449,9 @@ async function fetchGames(params: URLSearchParams, options?: FetchJsonOptions) {
   const result = await fetchJson<GameSearchResponse>('/api/games/search', params, options)
 
   return {
-    games: normalizePublicGames(result.data),
+    // The upstream catalog holds a few games twice, and the site shows one
+    // card for one game.
+    games: dedupeGames(normalizePublicGames(result.data)),
     pagination: result.pagination,
   } satisfies GameSearchResult
 }
@@ -461,6 +463,9 @@ function normalizePublicGames(games: Array<PublicGame>) {
 function normalizePublicGame(game: PublicGame) {
   return {
     ...game,
+    // A few games of the upstream catalog have no address of their own, so
+    // every link of the site uses the address that the catalog gives them.
+    url_slug: getCanonicalGameRouteId(game),
     game_cover: normalizeImageUrl(game.game_cover) ?? getPs1CoverFallback(game.url_slug),
   }
 }
@@ -529,7 +534,9 @@ function dedupeGames(games: Array<PublicGame>) {
   const seen = new Set<string>()
 
   return games.filter((game) => {
-    const id = getGameId(game)
+    // The address of a game is the same for every record of that game, so two
+    // records of one game never show up as two games.
+    const id = getCanonicalGameRouteId(game)
 
     if (!id || seen.has(id)) {
       return false

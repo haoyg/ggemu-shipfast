@@ -7,6 +7,8 @@ export const zhTW: Record<string, string> = {
     '紅白機《1943中文版》可在瀏覽器中遊玩。這是卡普空 1988 年縱版射擊《1943：中途島海戰》的中文翻譯版，飛機能量會隨時間下降，先用 ADS 補滿再進攻，地面目標則適合用炸彈一次清掉。頁面提供按鍵與裝置相容說明。',
   '1944-cn-nes-1988':
     '紅白機《1944中文版》可在瀏覽器中遊玩。這是玩家為卡普空《1943：中途島海戰》製作的非官方 ROM 改版，中文介面，關卡與敵機配置和原作並不相同，也不是卡普空發行的正式續作。開始前可先核對版本畫面。',
+  'animal-crossing-wild-world-nds-2005':
+    'NDS《Animal Crossing: Wild World》可在瀏覽器中遊玩。這是一款 2005 年任天堂 DS 上的生活模擬遊戲，你將住進一個住著動物鄰居的小村莊，釣魚、捕捉昆蟲、採集水果，用賺到的鈴鐺還清房貸。村莊按真實時間運轉，魚、昆蟲和事件都會隨季節與時段變化。和村民聊天、接下他們的委託、把博物館填滿，每次出門都帶上釣竿與捕蟲網。',
   'chinese-mahjong-html5':
     'HTML5《中國標準麻將》可在瀏覽器中遊玩。四人摸打牌的中國標準麻將，摸牌後打出不要的牌，把牌湊成四組面子加一對雀將就成牌。計分規則請以頁面裡的結算畫面為準，開始前可先看清操作方式。',
   'chinese-paladin-dos-1995':
@@ -21,6 +23,8 @@ export const zhTW: Record<string, string> = {
     'PS1《Crash Bandicoot》可在瀏覽器中遊玩。這是 1996 年 PlayStation 平台的動作跳躍作品，在關卡中向前跑跳、旋轉變速，躲開敵人並收集金果。頁面提供按鍵與裝置相容說明。',
   'dad-n-me-flash-2005':
     'Flash《狂扁小朋友》可在瀏覽器中遊玩。這是 2005 年 Newgrounds 的橫版格鬥作品，由 Tom Fulp 編寫、Dan Paladin 繪製，用輕攻擊、重攻擊和連招打穿街區。頁面提供按鍵與裝置相容說明。',
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Atari Jaguar《Double Dragon V: The Shadow Falls》可在瀏覽器中遊玩。這是一款 1994 年阿塔利捷豹主機上的格鬥遊戲，以一場一對一的擂台賽為雙截龍系列收尾，對手是影王。練熟兩三個穩定連招，擋下實在躲不開的攻擊，等對手露出破綻再反擊，不要亂揮。',
   'doudizhu-gcoin-html5-2013':
     'HTML5《全民斗地主 GCoin》可在瀏覽器中遊玩。三人斗地主的網頁版本，可以當地主對抗兩位農民，也可以與隊友配合先出完手牌。頁面提供玩法說明與開局前的準備提示。',
   'doudizhu-html5-2013':
@@ -31,6 +35,8 @@ export const zhTW: Record<string, string> = {
     'DOS《炎龍騎士團2》可在瀏覽器中遊玩。漢堂國際資訊 1995 年的戰棋角色扮演遊戲，在回合制戰場上規劃移動與攻擊範圍，同時在地圖上尋找隱藏道具、商店與支線路徑。頁面提供 DOS 版操作與存檔說明。',
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     'DOS《炎龍騎士團 邪神之封印》可在瀏覽器中遊玩。漢堂國際資訊 1994 年的戰棋角色扮演遊戲，在格狀戰場上指揮小隊行動，戰鬥之間培養隊員的等級與能力。頁面提供 DOS 版操作與存檔說明。',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES《From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!》可在瀏覽器中遊玩。這是一款 1995 年超級任天堂上的籃球遊戲，以動畫《灌籃高手》為題材，讓你在高中籃球聯賽中帶隊作戰。用十字鍵移動球員，傳球、投籃、搶斷，用加速按鈕跑短距離衝刺，盡量在籃下完成出手。',
   'gals-panic-arcade':
     '街機《Gals Panic》可在瀏覽器中遊玩。這是 Kaneko 1990 年的街機圈地作品，從安全的邊界畫出線段，再接回來圍住場地面積，線段暴露時要小心敵人。頁面提供按鍵與裝置相容說明。',
   'geometry-dash-advance-gba-2025':
@@ -125,6 +131,8 @@ export const zhTW: Record<string, string> = {
     'HTML5《Roadster Rush》可在瀏覽器中遊玩。這是街機風格的駕駛遊戲，讓經典跑車擠在車流中行駛。在車陣間穿梭、避開障礙，並在道路結束前收集獎勵。',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS《Romance of the Three Kingdoms IV: Wall of Fire》可在瀏覽器中遊玩。這是 Koei 1994 年的歷史策略遊戲，治理城池、任命武將、外交交涉，並在戰役中調度大軍作戰。頁面提供 DOS 版操作與存檔說明。',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC《Saint Seiya: Ougon Densetsu Hen - Perfect Edition》可在瀏覽器中遊玩。這是一款 2003 年 WonderSwan 彩色版上的動作遊戲，改編自漫畫《聖鬥士星矢》，青銅聖鬥士要在橫版關卡中對抗黃金聖鬥士。每名角色都有生命值與小宇宙槽，在小怪身上攢滿，再在首領戰裡放出必殺技。',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     '紅白機《Saint Seiya - Ougon Densetsu Kanketsu Hen 中文版》可在瀏覽器中遊玩。這是 TOSE 開發、萬代發行 1988 年的聖鬥士星矢動作 RPG 中文翻譯版，一路挑戰十二宮。',
   'saiyuki-tang-sanzang-nes-1996':
@@ -143,6 +151,8 @@ export const zhTW: Record<string, string> = {
     'HTML5《四川麻將 - 血戰到底》可在瀏覽器中遊玩。四川規則的四人麻將，需要湊齊三種數牌與字牌、缺一門不能吃牌，首家胡牌後其他人繼續打。頁面提供玩法說明。',
   'space-is-key-flash-2011':
     'Flash《Space Is Key》可在瀏覽器中遊玩。這是 Chris Jeff 2011 年的單鍵平台遊戲，方塊會自動前進，按空白鍵讓它跳過障礙並完成一段段關卡。頁面提供按鍵說明。',
+  'spider-man-2-nds-2004':
+    'NDS《Spider-Man 2》可在瀏覽器中遊玩。這是一款 2004 年任天堂 DS 上的動作冒險遊戲，改編自同名電影，你可以在開放的馬哈頓自由盪蛛絲，在主線任務之間處理街上的案件，用蛛網招式和閃避與惡人交手。保持甩蛛節奏才能維持速度，先記住首領的動作規律再反擊。',
   'spin-master-arcade-1993':
     'Arcade《Spin Master》可在瀏覽器中遊玩。這是 Data East 1993 年的街機平台作品，小丑 Joe 與他的狗 Poochy 用悠悠球對付敵人。丟出悠悠球、跳過陷阱，一邊前進一邊撿起提升能力的道具。',
   'taiko-no-tatsujin-taiko-web-html5-2011':
@@ -159,6 +169,8 @@ export const zhTW: Record<string, string> = {
     '街機《神劍伏魔錄》可在瀏覽器中遊玩。這是鈊象國際 2003 年 PGM 平台的橫版清版動作作品，也稱 The Gladiator，選擇角色後用武功與武器打穿各個場景。',
   'the-legend-of-the-condor-heroes-ps1-2000':
     'PS1《射雕英雄傳》可在瀏覽器中遊玩。這是 2000 年 PlayStation 的武俠角色扮演作品，改編自金庸的小說，故事從郭靖展開。和角色對話、練習武功，在預先繪製的背景前一路打過劇情。',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1《Tom and Jerry in House Trap》可在瀏覽器中遊玩。這是一款 2000 年 PlayStation 上的平台動作遊戲，你扮演小老鼠 Jerry 在屋裡四處奔跑。收集乳酪、爬上傢俱，佈下能困住湯姆片刻的陷阱，再把房間要的東西湊齊。Nibbles 和 Tuffy 也會一起出場，各自有不同的過關方式。',
   'warriors-of-fate-ii-arcade-1992':
     'Arcade《Warriors of Fate II》可在瀏覽器中遊玩。這是 IGS 的橫向卷軸清版格鬥作品，五名武將穿越中國封建時代，要救出被擄走的公主。目錄中有兩個名稱相近的項目，開始前請先核對標題畫面。',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':

@@ -7,6 +7,8 @@ export const de: Record<string, string> = {
     'NES "1943: The Battle of Midway" lässt sich im Browser spielen. Auch dieser Eintrag nutzt einen ins Chinesische übersetzten ROM von Capcom statt einer eigenen Veröffentlichung: Verwalte die Flugzeugenergie, sammle Nachladeboni und vergleiche die Fassung mit dem Arcade-Original.',
   '1944-cn-nes-1988':
     'NES "1944" lässt sich im Browser spielen. Der Cartridge-Eintrag ist eine inoffiziell modifizierte, chinesisch übersetzte Fassung von Capcoms "1943: The Battle of Midway" und kein offizieller Nachfolger: Fliege wie im Original, sammle Nachladeboni und halte die Gegner auf Abstand.',
+  'animal-crossing-wild-world-nds-2005':
+    'NDS "Animal Crossing: Wild World" lässt sich im Browser spielen. Diese Lebenssimulation von 2005 für die Nintendo DS bringt dich in ein kleines Dorf voller tierischer Nachbarn, in dem du fischst, Käfer fängst, Früchte sammelst und den Kredit für dein Haus mit den verdienten Bellen abzahlst. Das Dorf läuft in Echtzeit, deshalb ändern sich Fische, Käfer und Ereignisse mit Jahreszeit und Tageszeit. Sprich mit den Nachbarn, übernimm ihre Aufträge und fülle das Museum, und nimm immer eine Angel und ein Netz mit.',
   'battle-city-nes-1985':
     'NES "Battle City" lässt sich im Browser spielen. Steuere einen Panzer, schieße durch Ziegelwände, halte Wellen von Panzern auf und beschütze deine Adler-Base, mit Granate, Schaufel und Extra-Panzerung als Boni.',
   'chinese-mahjong-html5':
@@ -31,6 +33,8 @@ export const de: Record<string, string> = {
     'NES "Donkey Kong" lässt sich im Browser spielen. Nintendos Konsolenfassung des Arcade-Klassikers von 1983: Führe Mario über Podeste und Leitern, warte auf rollende Fässer und springe bewusst, statt in ein bewegtes Hindernis zu rennen.',
   'double-dragon-ii-revenge-nes-1989':
     'NES "Double Dragon II" lässt sich im Browser spielen. Ein Beat-\'em-up mit seitlichem Scrollen und Zwei-Spieler-Koop, kombiniere Punch- und Kick-Ketten und erledige deinen Auftrag durch die Stadt.',
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Jaguar "Double Dragon V: The Shadow Falls" lässt sich im Browser spielen. Dieses Kampfspiel von 1994 für den Atari Jaguar beendet die Double-Dragon-Reihe mit einem Einzelturnier gegen den Schattenmeister. Lerne zwei oder drei sichere Combos, blocke, was du nicht ausweichen kannst, und nutze die Fehler deines Gegners, statt aufs Geratewohl anzugreifen.',
   'doudizhu-gcoin-html5-2013':
     'HTML5 "Dou Dizhu — GCoin Edition" lässt sich im Browser spielen. Ein chinesisches Kartenspiel für drei Personen: Biete für die Rolle des Landlords, lege nur zulässige Kombinationen ab und arbeite als Bauer mit deinem Partner gegen den Landlord.',
   'doudizhu-html5-2013':
@@ -41,6 +45,8 @@ export const de: Record<string, string> = {
     'DOS "Flame Dragon Knights II: Legend of the Golden Castle" lässt sich im Browser spielen. Ein chinesisches taktisches Rollenspiel von 1995: Führe eine wachsende Gruppe durch rundenbasierte Kämpfe und suche auf der Karte nach Ausrüstung, Läden und Nebenwegen.',
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     'DOS "Flame Dragon Knights: Seal of the Evil God" lässt sich im Browser spielen. Ein chinesisches taktisches Rollenspiel von 1994: Bewege deine Truppe über Rasterfelder, prüfe die Angriffsreichweiten und entwickle die Kämpfer zwischen den Gefechten weiter.',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES "From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!" lässt sich im Browser spielen. Dieses Basketballspiel von 1995 für das Super Famicom folgt dem Anime und stellt dich an die Seite einer Highschool-Mannschaft im Inter-High-Turnier. Bewege den Spieler mit dem Steuerkreuz, passen und werfen, stiehlt den Ball und nutze den Turbo für kurze Sprints, und suche den Abschluss nahe am Korb.',
   'gals-panic-arcade':
     'Arcade "Gals Panic" lässt sich im Browser spielen. Ein Arcade-Spiel von Kaneko aus dem Jahr 1990: Ziehe Linien von einem Rand des Spielfelds, verbinde sie zu geschlossenen Flächen und umschließe Bereiche, ohne dabei von Gegnern getroffen zu werden.',
   'geometry-dash-advance-gba-2025':
@@ -143,6 +149,8 @@ export const de: Record<string, string> = {
     'HTML5 "Roadster Rush" lässt sich im Browser spielen. Dieses Arcade-Fahrspiel setzt klassische Roadster in den dichten Verkehr. Lenke zwischen den Autos hindurch, weiche den Hindernissen aus und sammle die Boni, bevor die Straße endet.',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS "Romance of the Three Kingdoms IV: Wall of Fire" lässt sich im Browser spielen. Ein historisches Strategiespiel von Koei aus dem Jahr 1994: Verwalte Städte, ernenne Offiziere und führe Feldzüge im alten China, und teile Beamte nach ihren Stärken auf.',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC "Saint Seiya: Ougon Densetsu Hen - Perfect Edition" lässt sich im Browser spielen. Dieses Action-Spiel von 2003 für den WonderSwan Color beruht auf dem Anime und schickt die Bronzenen Heiligen durch seitwärts scrollende Stufen gegen die Goldenen Heiligen. Jeder Kämpfer hat eine Lebensleiste und eine Cosmo-Anzeige, fülle die Anzeige bei den schwächeren Gegnern und setze sie in den Bosskämpfen für die Spezialtechniken ein.',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     'NES "Saint Seiya: Ougon Densetsu Kanketsu Hen" lässt sich im Browser spielen. Das Action-Rollenspiel von TOSE und Bandai aus dem Jahr 1988, hier in chinesischer Übersetzung: Kämpfe dich durch die zwölf Tempel und achte dabei auf deine Angriffsreichweite.',
   'saiyuki-tang-sanzang-nes-1996':
@@ -161,6 +169,8 @@ export const de: Record<string, string> = {
     'HTML5 "Sichuan Mahjong: Xue Zhan Dao Di" lässt sich im Browser spielen. Eine schnelle chinesische Mahjongvariante: Räume eine fehlende Farbe ab, beachte die Regel ohne Chow und spiele im Modus Xue Zhan Dao Di weiter, auch wenn der erste Gewinner die Partie verlässt.',
   'space-is-key-flash-2011':
     'Flash "Space Is Key" lässt sich im Browser spielen. Ein Ein-Tasten-Plattformspiel von Chris Jeff: Der Block läuft automatisch, und du drückst nur die Leertaste zum Springen, also beobachte erst eine Hindernisreihe und tippe dann bewusst.',
+  'spider-man-2-nds-2004':
+    'NDS "Spider-Man 2" lässt sich im Browser spielen. Dieses Action-Adventure von 2004 für die Nintendo DS folgt dem Film und lässt dich durch ein offenes Manhattan schwingen, die Straßenverbrechen zwischen den Story-Missionen erledigen und die Schurken mit Spinnentechniken und Ausweichmanövern bekämpfen. Halte den Schwung regelmäßig, um die Geschwindigkeit über den Skyline zu halten, und lerne die Muster der Bosse, bevor du konterst.',
   'spin-master-arcade-1993':
     'Arcade "Spin Master" lässt sich im Browser spielen. Dieses Arcade-Plattformspiel von Data East aus dem Jahr 1993 erzählt von dem Clown Joe und seinem Hund Poochy, die mit Jojos kämpfen. Wirf das Jojo, springe über die Fallen und hebe die Stärkegegenstände auf, während du durch die Level ziehst.',
   'super-mario-bros-nes-1985':
@@ -185,6 +195,8 @@ export const de: Record<string, string> = {
     'DOS "Theme Hospital" lässt sich im Browser spielen. Baue und betreibe ein Krankenhaus: Platziere Räume, stelle Ärzte, Pflegekräfte, einen Hausmeister und einen Putzmann ein, diagnostiziere und heile die erfundenen Krankheiten und halte Ruf und Einnahmen in Balance.',
   'three-wonders-arcade-1991':
     'Arcade "Three Wonders" lässt sich im Browser spielen. Capcoms Sammlung von 1991 mit drei Spielen: Wähle zwischen Midnight Wanderers, Chariot und Don\'t Pull, und merke dir, dass Richtung und Aktionsknopf in jedem Teil andere Bedeutung haben.',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1 "Tom and Jerry in House Trap" lässt sich im Browser spielen. Dieser Platformer von 2000 für die PlayStation versetzt dich als Maus Jerry in das Haus. Sammle den Käse, klettere auf die Möbel und stelle Fallen, die Tom einen Moment festhalten, während du holst, was der Raum verlangt. Nibbles und Tuffy sind auch dabei, und jeder öffnet einen anderen Weg durch das Level.',
   'warriors-of-fate-ii-arcade-1992':
     'Arcade "Warriors of Fate II" lässt sich im Browser spielen. Dieses seitlich scrollende Brutal-Action-Spiel von IGS schickt fünf Krieger durch das feudale China, um eine entführte Prinzessin zu retten. Der Katalog führt zwei Einträge mit ähnlichem Namen, prüfe also den Titelbildschirm, bevor du spielst.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':

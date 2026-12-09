@@ -7,6 +7,8 @@ export const fr: Record<string, string> = {
     'NES "1943: The Battle of Midway" se joue dans le navigateur. Cette page utilise une ROM traduite en chinois du tireur vertical de Capcom de 1988 ; gérez l\'énergie de votre avion et récupérez les bonus.',
   '1944-cn-nes-1988':
     'NES "1944" se joue dans le navigateur. Cette cartouche est une modification non officielle en traduction chinoise de "1943: The Battle of Midway", un hack de ROM et non une suite Capcom ; volez dans les airs, restez mobile et évitez les chasseurs ennemis.',
+  'animal-crossing-wild-world-nds-2005':
+    'NDS "Animal Crossing: Wild World" se joue dans le navigateur. Cette simulation de vie de 2005 sur Nintendo DS vous installe dans un petit village de voisins animaux où vous pêchez, attrapez des insectes, cueillez des fruits et remboursez le prêt de votre maison avec les bells que vous gagnez. Le village avance en temps réel, donc les poissons, les insectes et les événements changent avec la saison et l\'heure. Parlez aux habitants, acceptez leurs petites missions et remplissez le musée, en emportant toujours une canne et un filet.',
   'battle-city-nes-1985':
     'NES "Battle City" se joue dans le navigateur. Pilotez un char, tirez à travers les murs de briques, arrêtez les vagues de chars ennemis et protégez la base de votre aigle, avec grenade, pelle et blindage en bonus.',
   'chinese-mahjong-html5':
@@ -31,6 +33,8 @@ export const fr: Record<string, string> = {
     'NES "Donkey Kong" se joue dans le navigateur. Cette adaptation sur console du jeu d\'arcade de Nintendo date de 1983 ; guidez Mario sur les plateformes et les échelles, regardez la trajectoire d\'un tonneau avant de monter et utilisez des sauts mesurés.',
   'double-dragon-ii-revenge-nes-1989':
     'NES "Double Dragon II" se joue dans le navigateur. Beat\'em up à défilement latéral jouable à deux, enchaînez les combos de coups de poing et de pied et menez votre mission à travers la ville.',
+  'double-dragon-v-the-shadow-falls-jaguar-1994':
+    'Jaguar "Double Dragon V: The Shadow Falls" se joue dans le navigateur. Ce jeu de combat de 1994 sur Atari Jaguar clôt la série Double Dragon avec un tournoi un contre un contre le Maître des Ombres. Apprenez deux ou trois combos sûrs, bloquez ce que vous ne pouvez pas esquiver et punissez les erreurs de votre adversaire au lieu d\'attaquer au hasard.',
   'doudizhu-gcoin-html5-2013':
     'HTML5 "Dou Dizhu — GCoin Edition" se joue dans le navigateur. Ce jeu de cartes chinois à trois joueurs, appelé aussi Fight the Landlord, oppose un landlord à deux paysans ; enchérissez pour prendre le rôle, former des combinaisons légales et vider votre main en premier.',
   'doudizhu-html5-2013':
@@ -41,6 +45,8 @@ export const fr: Record<string, string> = {
     'DOS "Flame Dragon Knights II: Legend of the Golden Castle" se joue dans le navigateur. Ce RPG tactique chinois de Han Tang, sorti en 1995, fait progresser un groupe croissant ; comparez les coûts fixes de combat, gardez des clés et cherchez les passages cachés.',
   'flame-dragon-knights-seal-of-the-evil-god-dos-1994':
     'DOS "Flame Dragon Knights: Seal of the Evil God" se joue dans le navigateur. Ce RPG tactique chinois de Han Tang, daté de 1994, se joue au tour par tour sur une grille ; déplacez votre groupe, vérifiez les portées d\'attaque et développez vos combattants.',
+  'from-tv-animation-slam-dunk-2-snes-1995':
+    'SNES "From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!" se joue dans le navigateur. Ce jeu de basket de 1995 sur Super Famicom suit l\'anime et vous met aux commandes d\'une équipe de lycée dans le tournoi Inter-High. Déplacez le joueur avec la croix directionnelle, passez et tirez, vollez le ballon et utilisez le turbo pour de courts sprints, puis visez près du panier.',
   'gals-panic-arcade':
     'Arcade "Gals Panic" se joue dans le navigateur. Ce jeu de capture de zones de Kaneko date de 1990 ; tracez une ligne depuis une bordure sûre, reliez-la pour enfermer une zone et évitez les ennemis, sachant que l\'original contient des images adultes.',
   'geometry-dash-advance-gba-2025':
@@ -141,6 +147,8 @@ export const fr: Record<string, string> = {
     'HTML5 "Roadster Rush" se joue dans le navigateur. Ce jeu de conduite arcade met des roadsters classiques dans un trafic dense. Slalomez entre les voitures, évitez les obstacles et ramassez les bonus avant la fin de la route.',
   'romance-of-the-three-kingdoms-iv-dos-1994':
     'DOS "Romance of the Three Kingdoms IV: Wall of Fire" se joue dans le navigateur. Ce jeu de stratégie historique chinois de Koei, sorti en 1994, vous fait gouverner des villes ; examinez les officiers, les troupes et l\'économie, puis affectez chacun à l\'intérieur ou au combat.',
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
+    'WSC "Saint Seiya: Ougon Densetsu Hen - Perfect Edition" se joue dans le navigateur. Ce jeu d\'action de 2003 sur WonderSwan Color est tiré de l\'anime Saint Seiya et conduit les Saints de Bronze à travers des niveaux à défilement horizontal face aux Saints d\'Or. Chaque combattant a une barre de vie et une jauge de Cosmo, alors remplissez la jauge sur les ennemis mineurs et dépensez-la sur les techniques spéciales lors des combats de boss.',
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988':
     'NES "Saint Seiya: Ougon Densetsu Kanketsu Hen" se joue dans le navigateur. Ce RPG d\'action Famicom de TOSE et Bandai, sorti en 1988, est ici proposé en traduction chinoise ; traversez les Douze Maisons, affrontez les Chevaliers du Zodiaque et vérifiez votre portée d\'attaque.',
   'saiyuki-tang-sanzang-nes-1996':
@@ -159,6 +167,8 @@ export const fr: Record<string, string> = {
     'HTML5 "Sichuan Mahjong: Xue Zhan Dao Di" se joue dans le navigateur. Cette variante rapide du mahjong chinois se joue à quatre et repose sur les familles numérotées ; dégagez la famille manquante, respectez l\'interdiction du chow et continuez après la première victoire.',
   'space-is-key-flash-2011':
     'Flash "Space Is Key" se joue dans le navigateur. Ce jeu de plateforme à un seul bouton de Chris Jeff date de 2011 ; le cube avance tout seul, appuyez sur Espace au bon moment, observez une séquence d\'obstacles et gardez vos erreurs dans le jeu.',
+  'spider-man-2-nds-2004':
+    'NDS "Spider-Man 2" se joue dans le navigateur. Cette aventure d\'action de 2004 sur Nintendo DS suit le film et vous laisse vous balancer au-dessus d\'un Manhattan ouvert, régler les crimes de la rue entre les missions du scénario et affronter les villains avec les techniques de toile et les esquives. Gardez un rythme régulier de balancement pour conserver votre vitesse au-dessus de la skyline et apprenez les patrons des boss avant de riposter.',
   'spin-master-arcade-1993':
     'Arcade "Spin Master" se joue dans le navigateur. Ce jeu de plateforme arcade de Data East de 1993 suit le clown Joe et son chien Poochy, qui combattent avec des yo-yos. Lancez le yo-yo, sautez par-dessus les pièges et ramassez les objets de force en traversant les niveaux.',
   'super-mario-bros-nes-1985':
@@ -183,6 +193,8 @@ export const fr: Record<string, string> = {
     'DOS "Theme Hospital" se joue dans le navigateur. Construisez un hôpital : placez les salles, embauchez médecins, infirmières, un homme à tout faire et un agent de propreté, soignez les maladies fictives, gardez la réputation et la trésorerie.',
   'three-wonders-arcade-1991':
     'Arcade "Three Wonders" se joue dans le navigateur. Cette collection de Capcom de 1991 réunit Midnight Wanderers, Chariot et Don\'t Pull ; ajoutez un crédit, appuyez sur Start et choisissez entre le jeu de plates-formes, le tireur à défilement et le puzzle de blocs.',
+  'tom-and-jerry-in-house-trap-ps1-2000':
+    'PS1 "Tom and Jerry in House Trap" se joue dans le navigateur. Ce jeu de plateforme de 2000 sur PlayStation vous place dans la maison en tant que Jerry la souris. Ramassez le fromage, grimpez sur les meubles et tendez des pièges qui retiennent Tom un instant pendant que vous récupérez ce que la pièce demande. Nibbles et Tuffy viennent avec le jeu, et chacun ouvre une autre façon de franchir le niveau.',
   'warriors-of-fate-ii-arcade-1992':
     'Arcade "Warriors of Fate II" se joue dans le navigateur. Ce beat \'em up à défilement latéral d\'IGS envoie cinq guerriers à travers la Chine féodale pour délivrer une princesse enlevée. Le catalogue présente deux entrées au nom similaire, alors vérifiez l\'écran-titre avant de jouer.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
