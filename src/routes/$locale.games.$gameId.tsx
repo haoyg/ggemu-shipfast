@@ -42,6 +42,7 @@ import {
   getLocalizedCategoryLabels,
   getLocalizedPlatformLabel,
   normalizeLocale,
+  truncateText,
 } from '#/lib/i18n'
 import {
   getGameSeoInternalLinks,
@@ -182,11 +183,7 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
     const { canonicalUrl, editorial, game, indexableLocales, metaDescription, metaTitle, searchSeo } = loaderData
     const locale = normalizeLocale(params.locale)
     const baseSeo = searchSeo ?? buildGameDetailSeo(game, locale)
-    const seo = {
-      ...baseSeo,
-      description: metaDescription ?? baseSeo.description,
-      title: metaTitle ?? baseSeo.title,
-    }
+    const seo = buildGameDetailMetaSeo(baseSeo, metaDescription, metaTitle)
     const image = getSocialImageUrl(game.game_cover)
     const faqItems = getGameFaqs(game, locale, editorial)
     const platformLabel = getLocalizedPlatformLabel(game.platform, locale)
@@ -329,6 +326,23 @@ function formatEditorialReviewDate(reviewedAt: string) {
     timeZone: 'UTC',
     year: 'numeric',
   }).format(new Date(`${reviewedAt}T00:00:00Z`))
+}
+
+/**
+ * The reviewed line is the intro copy of the page and the meta description of
+ * the search result, so the description is cut to the length a search result
+ * can show.
+ */
+export function buildGameDetailMetaSeo(
+  baseSeo: { description: string; keywords: string; title: string },
+  metaDescription: string | undefined,
+  metaTitle: string | undefined,
+) {
+  return {
+    ...baseSeo,
+    description: truncateText(metaDescription ?? baseSeo.description, 155),
+    title: metaTitle ?? baseSeo.title,
+  }
 }
 
 export function buildGameStructuredData({

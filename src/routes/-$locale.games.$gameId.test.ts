@@ -1,6 +1,48 @@
 import { describe, expect, it } from 'vitest'
 
-import { buildGameStructuredData, getRelatedGuideForGame } from './$locale.games.$gameId'
+import {
+  buildGameDetailMetaSeo,
+  buildGameStructuredData,
+  getRelatedGuideForGame,
+} from './$locale.games.$gameId'
+
+describe('buildGameDetailMetaSeo', () => {
+  it('cuts a long reviewed description to the length a search result shows', () => {
+    const reviewed = `SNES "Mother 2 Deluxe" can be played in the browser. This is the unofficial Mother 2 Deluxe expansion of EarthBound, a fan-made hack that adds new areas, bosses and difficulty options to the classic role-playing game instead of an official Nintendo release.`
+
+    const seo = buildGameDetailMetaSeo(
+      { description: 'Play it online.', keywords: 'Mother 2 Deluxe', title: 'Mother 2 Deluxe' },
+      reviewed,
+      undefined,
+    )
+
+    expect(seo.description.length).toBeLessThanOrEqual(155)
+    expect(seo.description.startsWith('SNES "Mother 2 Deluxe" can be played in the browser.')).toBe(true)
+    expect(seo.description.endsWith('...')).toBe(true)
+    expect(seo.title).toBe('Mother 2 Deluxe')
+  })
+
+  it('keeps a short description and a reviewed title', () => {
+    const seo = buildGameDetailMetaSeo(
+      { description: 'Play it online.', keywords: 'Mother 2 Deluxe', title: 'Mother 2 Deluxe' },
+      'Play Contra online in your browser.',
+      'Contra Online | POKOPIE',
+    )
+
+    expect(seo.description).toBe('Play Contra online in your browser.')
+    expect(seo.title).toBe('Contra Online | POKOPIE')
+  })
+
+  it('falls back to the generated description of the page', () => {
+    const seo = buildGameDetailMetaSeo(
+      { description: 'Play it online.', keywords: 'Mother 2 Deluxe', title: 'Mother 2 Deluxe' },
+      undefined,
+      undefined,
+    )
+
+    expect(seo.description).toBe('Play it online.')
+  })
+})
 
 describe('game-related guides', () => {
   it('links verified card games to the directory even when the upstream genre is inaccurate', () => {

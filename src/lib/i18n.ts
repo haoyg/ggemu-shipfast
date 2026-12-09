@@ -498,7 +498,7 @@ function compactText(value: string) {
   return value.replace(/\s+/g, ' ').trim()
 }
 
-function truncateText(value: string, maxLength: number) {
+export function truncateText(value: string, maxLength: number) {
   if (value.length <= maxLength) {
     return value
   }
