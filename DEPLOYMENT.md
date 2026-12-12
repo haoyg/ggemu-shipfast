@@ -74,6 +74,7 @@ npm run deploy
 ## 注意事项
 
 - 游戏数据、博客数据、直播房和游戏 iframe 依赖 `https://ggemu.com`。
+- 站点地图会实时读取上游的文章列表，上游不可用时回退到本地列表；边缘缓存 1 小时，上游发布新文章后 sitemap 会自动跟上。
 - 游戏播放页和直播房链接会携带 GGEMU 推荐码 `v2pRNT`。
 - `/api/health` 同时检查 POKOPIE Worker 和 GGEMU 上游服务，并返回上游延迟。
 - Cloudflare Workers Observability 已启用完整 invocation logs，可在 Cloudflare Dashboard 查询生产日志。

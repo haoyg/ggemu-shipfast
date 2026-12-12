@@ -6,7 +6,9 @@ let fetchMock: ReturnType<typeof vi.fn>
 
 beforeEach(() => {
   vi.resetModules()
-  fetchMock = vi.fn()
+  // The sitemap reads the articles of the upstream feed, and the local list
+  // keeps it complete while the upstream does not answer.
+  fetchMock = vi.fn().mockRejectedValue(new Error('The upstream does not answer'))
   vi.stubGlobal('fetch', fetchMock)
 })
 
@@ -15,15 +17,15 @@ afterEach(() => {
 })
 
 describe('sitemap availability', () => {
-  it('builds a focused sitemap without waiting for GGEMU', async () => {
+  it('builds a focused sitemap while the upstream does not answer', async () => {
     const { getSitemapResponse } = await import('./sitemap[.]xml')
     const response = await getSitemapResponse(request())
     const xml = await response.text()
 
     expect(response.status).toBe(200)
     expect(response.headers.get('Cache-Control')).toContain('s-maxage=86400')
+    expect(response.headers.get('Cloudflare-CDN-Cache-Control')).toContain('max-age=3600')
     expect(response.headers.get('Content-Type')).toContain('application/xml')
-    expect(fetchMock).not.toHaveBeenCalled()
     expect(xml).toContain('/en/games/contra-nes-1988')
     expect(xml).toContain('/zh-CN/games/roadster-rush-html5-2020')
     expect(xml).toContain('<loc>https://pokopie.com/zh-CN/games/initial-d-ps1-1998</loc>')
@@ -121,12 +123,61 @@ describe('sitemap availability', () => {
     expect(xml).toContain('<loc>https://pokopie.com/en/blog/play-minecraft-in-browser</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/en/blog/play-cadillacs-and-dinosaurs-online-with-friends</loc>')
     expect(xml).toContain('<loc>https://pokopie.com/en/blog/retro-horror-games-play-in-browser</loc>')
-    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/blog/free-online-nes-classic-games</loc>')
-    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/blog/classic-arcade-games-recommendations</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/en/blog/ported2browser-games-play-classic-games-in-browser</loc>')
     // The body of an upstream article stays in the language of the article, so
     // the other languages keep their address out of the index and out of here.
-    expect(xml).not.toContain('/en/blog/free-online-nes-classic-games')
     expect(xml).not.toContain('/fr/blog/play-minecraft-in-browser')
+  })
+
+  it('leaves the articles that the upstream dropped out of the sitemap', async () => {
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).not.toContain('/blog/free-online-nes-classic-games')
+    expect(xml).not.toContain('/blog/classic-arcade-games-recommendations')
+    expect(xml).not.toContain('/blog/top-5-nes-games-that-maxed-out-the-hardware')
+  })
+
+  it('submits the articles that the upstream publishes right away', async () => {
+    fetchMock.mockResolvedValue({
+      ok: true,
+      json: async () => ({
+        success: true,
+        blogPosts: [
+          {
+            slug: 'a-new-upstream-article',
+            title: 'A New Upstream Article',
+            excerpt: 'A short summary in English.',
+            created_at: '2026-12-11T04:06:57.595Z',
+            updated_at: '2026-12-11T04:06:57.597Z',
+          },
+          {
+            slug: '上游新文章',
+            title: '上游新文章',
+            excerpt: '一篇新的中文文章。',
+            created_at: '2026-12-11T05:06:57.595Z',
+            updated_at: '2026-12-11T05:06:57.597Z',
+          },
+          {
+            slug: 'how-to-play-roms-in-browser',
+            title: 'How to Play ROMs Online in Your Browser',
+            excerpt: 'The article that this site publishes on its own.',
+            created_at: '2026-12-11T06:06:57.595Z',
+            updated_at: '2026-12-11T06:06:57.597Z',
+          },
+        ],
+      }),
+    })
+
+    const { getSitemapResponse } = await import('./sitemap[.]xml')
+    const xml = await (await getSitemapResponse(request())).text()
+
+    expect(xml).toContain('<loc>https://pokopie.com/en/blog/a-new-upstream-article</loc>')
+    expect(xml).toContain('<loc>https://pokopie.com/zh-CN/blog/%E4%B8%8A%E6%B8%B8%E6%96%B0%E6%96%87%E7%AB%A0</loc>')
+    // The article that this site publishes on its own stays in its own list.
+    expect(
+      xml.split('<loc>https://pokopie.com/en/blog/how-to-play-roms-in-browser</loc>').length - 1,
+    ).toBe(1)
   })
 
   it('declares one language for the upstream articles', async () => {

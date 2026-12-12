@@ -11,7 +11,7 @@ import {
 } from '#/lib/game-route-id'
 import { getIndexableGameLocales, getIndexableGameRouteIds } from '#/lib/game-index-policy'
 import { getGameEditorialLastModified } from '#/lib/game-editorial'
-import { upstreamBlogPostMeta } from '#/lib/upstream-blog-posts'
+import type { UpstreamBlogPostMeta } from '#/lib/upstream-blog-posts'
 import {
   classicGameDescriptionsLastModified,
   getClassicGameDescription,
@@ -81,11 +81,20 @@ export async function getSitemapResponse(request: Request) {
   const url = new URL(request.url)
   const origin = getCanonicalOrigin(url)
   const games = getIndexableGameRouteIds().map((url_slug) => ({ url_slug }))
-  const xml = buildSitemapXml(buildSitemapEntries(origin, games, editorialBlogPostMeta))
+  // The articles of the upstream feed are read live, so an article that the
+  // upstream publishes later joins the sitemap without waiting for a deploy.
+  const { getUpstreamBlogPostMetaList } = await import('#/lib/upstream-blog-feed')
+  const upstreamBlogPosts = await getUpstreamBlogPostMetaList()
+  const xml = buildSitemapXml(
+    buildSitemapEntries(origin, games, editorialBlogPostMeta, upstreamBlogPosts),
+  )
 
   return new Response(xml, {
     headers: {
       'Cache-Control': 'public, max-age=3600, s-maxage=86400',
+      // The edge keeps the sitemap for an hour and refreshes it in the
+      // background, so the search engines read a sitemap that stays current.
+      'Cloudflare-CDN-Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
       'Content-Type': 'application/xml; charset=utf-8',
     },
   })
@@ -99,6 +108,7 @@ function buildSitemapEntries(
   origin: string,
   games: Array<PublicGame>,
   blogPosts: Array<EditorialPostMeta>,
+  upstreamBlogPosts: Array<UpstreamBlogPostMeta>,
 ) {
   const entries: Array<SitemapEntry> = []
 
@@ -143,7 +153,7 @@ function buildSitemapEntries(
 
   // The upstream articles carry one body in one language, so only the page in
   // the language of the article can enter the index.
-  for (const blogPost of upstreamBlogPostMeta) {
+  for (const blogPost of upstreamBlogPosts) {
     const path = `/blog/${encodeURIComponent(blogPost.slug)}`
 
     entries.push({
@@ -152,7 +162,7 @@ function buildSitemapEntries(
       loc: toAbsoluteLocalizedUrl(origin, blogPost.locale, path),
       path,
       changefreq: 'weekly',
-      lastmod: blogPost.updated_at || blogPost.created_at,
+      lastmod: blogPost.updated_at || blogPost.created_at || undefined,
       priority: 0.6,
     })
   }

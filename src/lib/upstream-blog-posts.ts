@@ -15,12 +15,19 @@ export type UpstreamBlogPostMeta = {
  * copy in the language of the article can enter the index, so the sitemap
  * lists every article once, in its own language.
  *
- * The list mirrors the upstream feed. An article that the upstream publishes
- * later joins the sitemap when its address is added here. The article that
- * shares its address with an editorial post stays out of this list, because
- * this site publishes its own version of that article in every language.
+ * The list mirrors the upstream feed and keeps the sitemap complete while the
+ * upstream does not answer. The article that shares its address with an
+ * editorial post stays out of this list, because this site publishes its own
+ * version of that article in every language.
  */
 export const upstreamBlogPostMeta: UpstreamBlogPostMeta[] = [
+  {
+    slug: 'ported2browser-games-play-classic-games-in-browser',
+    title: 'Ported2Browser Games: Play Classic Games Ported to Your Browser, Free and With No Download',
+    locale: 'en',
+    created_at: '2026-12-10T04:06:57.595Z',
+    updated_at: '2026-12-10T04:06:57.597Z',
+  },
   {
     slug: 'play-cadillacs-and-dinosaurs-online-with-friends',
     title: 'Where Can I Play Cadillacs and Dinosaurs Online? With Friends or AI',
@@ -41,55 +48,6 @@ export const upstreamBlogPostMeta: UpstreamBlogPostMeta[] = [
     locale: 'en',
     created_at: '2026-06-11T00:37:48.691Z',
     updated_at: '2026-06-11T00:37:48.701Z',
-  },
-  {
-    slug: 'why-windows-3d-pinball-space-cadet-removed',
-    title: '为什么 Windows 里的《3D Pinball: Space Cadet》不见了？',
-    locale: 'zh-CN',
-    created_at: '2026-06-10T10:22:08.242Z',
-    updated_at: '2026-07-03T04:01:34.676Z',
-  },
-  {
-    slug: 'classic-arcade-games-recommendations',
-    title: '经典街机游戏推荐：重回投币时代的热血与爽感',
-    locale: 'zh-CN',
-    created_at: '2026-05-15T16:36:05.304Z',
-    updated_at: '2026-05-15T16:36:05.306Z',
-  },
-  {
-    slug: 'free-online-nes-classic-games',
-    title: '小霸王其乐无穷 🎮',
-    locale: 'zh-CN',
-    created_at: '2026-05-15T16:00:41.609Z',
-    updated_at: '2026-05-15T16:00:41.612Z',
-  },
-  {
-    slug: 'classic-football-games-world-cup-2026',
-    title: '2026 美加墨世界杯前夜：这些经典足球游戏，才是真正的“电子足球青春”',
-    locale: 'zh-CN',
-    created_at: '2026-05-15T03:56:36.412Z',
-    updated_at: '2026-05-15T03:56:36.416Z',
-  },
-  {
-    slug: 'fc-era-friendship-ending-games',
-    title: '小霸王时代的“双人成行”，“分手厨房”？你玩过吗？',
-    locale: 'zh-CN',
-    created_at: '2026-04-30T05:40:10.811Z',
-    updated_at: '2026-04-30T05:52:27.612Z',
-  },
-  {
-    slug: 'fc-hidden-gem-games-childhood-classics',
-    title: 'FC冷门神作盘点！这些游戏才是真·童年天花板',
-    locale: 'zh-CN',
-    created_at: '2026-04-20T02:12:09.246Z',
-    updated_at: '2026-04-20T02:12:09.251Z',
-  },
-  {
-    slug: 'top-5-nes-games-that-maxed-out-the-hardware',
-    title: '榨干机能FC红白机上五款最强游戏',
-    locale: 'zh-CN',
-    created_at: '2026-03-31T10:33:43.144Z',
-    updated_at: '2026-03-31T10:33:43.153Z',
   },
 ]
 
