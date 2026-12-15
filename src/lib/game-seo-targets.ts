@@ -596,11 +596,27 @@ const targetedGameSeoBySlug = {
     keywords:
       'Taiko Web, Taiko Web online, play Taiko Web, Taiko no Tatsujin online, browser rhythm game',
   },
+  'grand-theft-auto-ps1-1997': {
+    heading: 'Play Grand Theft Auto Online',
+    title: 'Grand Theft Auto Online Free | Play GTA 1 Online | POKOPIE',
+    description:
+      'Play the original Grand Theft Auto online free in your browser. Steal cars in Liberty City, take missions and keep the wanted stars low. No download.',
+    keywords:
+      'Grand Theft Auto, Grand Theft Auto online, GTA 1, GTA 1 online, play GTA 1, Grand Theft Auto PS1 game',
+  },
+  'grand-theft-auto-2-ps1-1999': {
+    heading: 'Play Grand Theft Auto 2 Online',
+    title: 'Grand Theft Auto 2 Online Free | Play GTA 2 Online | POKOPIE',
+    description:
+      'Play Grand Theft Auto 2 online free in your browser. The top-down sequel set in Vice City, where you build a crew, protect your gang and switch weapons.',
+    keywords:
+      'Grand Theft Auto 2, GTA 2, GTA 2 online, play GTA 2, Grand Theft Auto 2 browser game, top-down GTA game',
+  },
   'grand-theft-auto-london-1969-ps1-1999': {
     heading: 'Play Grand Theft Auto: London 1969 Online',
     title: 'GTA London 1969 Online Free | Play Grand Theft Auto | POKOPIE',
     description:
-      'Play Grand Theft Auto: London 1969 online free in your browser. The first Grand Theft Auto, set in 1969 London, with the car theft missions and the long run to the countryside.',
+      'Play Grand Theft Auto: London 1969 online free in your browser. The first Grand Theft Auto of the series, set in 1969 London, with car theft missions.',
     keywords:
       'Grand Theft Auto London 1969, GTA London 1969 online, play GTA London, GTA 1 browser game, Grand Theft Auto 1969',
   },
@@ -608,7 +624,7 @@ const targetedGameSeoBySlug = {
     heading: 'Play GTA: Chinatown Wars Online',
     title: 'GTA: Chinatown Wars Online Free | Nintendo DS | POKOPIE',
     description:
-      'Play GTA: Chinatown Wars online free in your browser. The Nintendo DS entry of the series, set in Liberty City, with the gang missions and the open world errands.',
+      'Play GTA: Chinatown Wars online free in your browser. The Nintendo DS entry of the series, set in Liberty City, with gang missions and open world errands.',
     keywords:
       'GTA Chinatown Wars, Grand Theft Auto Chinatown Wars online, play GTA Chinatown Wars, Chinatown Wars browser game',
   },

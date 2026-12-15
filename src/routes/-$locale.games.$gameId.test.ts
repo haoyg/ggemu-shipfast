@@ -104,22 +104,24 @@ describe('buildGameStructuredData', () => {
     expect(englishSchema[0]).not.toHaveProperty('alternateName')
   })
 
-  it('lists the short English names of a GTA title in the schema', () => {
+  it.each([
+    ['vice-city-html5-2002', 'GTA: Vice City', ['Grand Theft Auto Vice City', 'GTA VC', 'Vice City']],
+    ['grand-theft-auto-ps1-1997', 'Grand Theft Auto', ['Grand Theft Auto 1', 'GTA 1', 'GTA1']],
+    ['grand-theft-auto-2-ps1-1999', 'Grand Theft Auto 2', ['GTA 2', 'GTA2']],
+  ])('lists the short English names of a GTA title in the schema', (url_slug, name, alternateName) => {
     const englishSchema = buildGameStructuredData({
-      canonicalUrl: 'https://pokopie.com/en/games/vice-city-html5-2002',
+      canonicalUrl: `https://pokopie.com/en/games/${url_slug}`,
       faqItems: [],
-      game: { name: 'GTA: Vice City', url_slug: 'vice-city-html5-2002' },
+      game: { name, url_slug },
       locale: 'en',
       seo: {
-        description: 'Play GTA: Vice City online.',
-        keywords: 'GTA Vice City',
-        title: 'Play GTA: Vice City Online',
+        description: 'Play it online.',
+        keywords: 'GTA',
+        title: 'Play it online',
       },
     })
 
-    expect(englishSchema[0]).toMatchObject({
-      alternateName: ['Grand Theft Auto Vice City', 'GTA VC', 'Vice City'],
-    })
+    expect(englishSchema[0]).toMatchObject({ alternateName })
   })
 
   it('uses the general platform name in the video game schema', () => {

@@ -49,6 +49,20 @@ describe('GTA: Vice City page copy', () => {
   })
 })
 
+describe('GTA family page copy', () => {
+  it.each([
+    ['grand-theft-auto-ps1-1997', 'Grand Theft Auto'],
+    ['grand-theft-auto-2-ps1-1999', 'Grand Theft Auto 2'],
+    ['grand-theft-auto-london-1969-ps1-1999', 'Grand Theft Auto: London 1969'],
+    ['grand-theft-auto-chinatown-wars-nds-2009', 'Grand Theft Auto: Chinatown Wars'],
+  ])('keeps the English description of %s inside the length a search result shows', (url_slug, name) => {
+    const seo = getGameSearchSeo({ url_slug, name }, 'en')
+
+    expect(seo?.description.length, url_slug).toBeLessThanOrEqual(155)
+    expect(seo?.description.endsWith('...'), url_slug).toBe(false)
+  })
+})
+
 describe('localized game page copy', () => {
   it('uses the reviewed line of the locale as the meta description', () => {
     const game = { url_slug: 'rhythm-heaven-nds-2008' }

@@ -187,4 +187,24 @@ describe('game index policy', () => {
       'it',
     ])
   })
+
+  it.each([
+    ['grand-theft-auto-ps1-1997', 'Grand Theft Auto'],
+    ['grand-theft-auto-2-ps1-1999', 'Grand Theft Auto 2'],
+  ])('indexes the English page of the GTA title %s in every language', (url_slug, name) => {
+    const game = { url_slug, name }
+
+    expect(getIndexableGameLocales(game)).toEqual([
+      'zh-CN',
+      'zh-TW',
+      'en',
+      'ja',
+      'ko',
+      'es',
+      'pt',
+      'fr',
+      'de',
+      'it',
+    ])
+  })
 })
