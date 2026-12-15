@@ -26,11 +26,11 @@ const searchOnlyGameSeoBySlug = {
 const targetedGameSeoBySlug = {
   'vice-city-html5-2002': {
     heading: 'Play GTA: Vice City Online',
-    title: 'GTA: Vice City Online Free | Play GTA Vice City | POKOPIE',
+    title: 'GTA: Vice City Online Free | Grand Theft Auto Vice City | POKOPIE',
     description:
-      'Play GTA: Vice City online free in your browser. Drive through Vice City, take missions, avoid the police and learn the controls of the 2002 open-world classic. No download needed.',
+      'Play GTA: Vice City online free in your browser with no download. Drive the 1980s Miami city, take missions, dodge the police and switch between cars.',
     keywords:
-      'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA Vice City browser game',
+      'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA VC, GTA Vice City browser game',
   },
   'neighbours-from-hell-flash-2003': {
     heading: 'Play Neighbours from Hell Online',

@@ -80,7 +80,7 @@ describe('game-related guides', () => {
 })
 
 describe('buildGameStructuredData', () => {
-  it('adds reviewed Chinese names without changing English schema', () => {
+  it('adds the reviewed names of the page language to the schema', () => {
     const chineseSchema = buildGameStructuredData({
       canonicalUrl: 'https://pokopie.com/zh-CN/games/contra-nes-1988',
       faqItems: [],
@@ -102,6 +102,24 @@ describe('buildGameStructuredData', () => {
     })
     expect(englishSchema[0]).toMatchObject({ name: 'Contra' })
     expect(englishSchema[0]).not.toHaveProperty('alternateName')
+  })
+
+  it('lists the short English names of a GTA title in the schema', () => {
+    const englishSchema = buildGameStructuredData({
+      canonicalUrl: 'https://pokopie.com/en/games/vice-city-html5-2002',
+      faqItems: [],
+      game: { name: 'GTA: Vice City', url_slug: 'vice-city-html5-2002' },
+      locale: 'en',
+      seo: {
+        description: 'Play GTA: Vice City online.',
+        keywords: 'GTA Vice City',
+        title: 'Play GTA: Vice City Online',
+      },
+    })
+
+    expect(englishSchema[0]).toMatchObject({
+      alternateName: ['Grand Theft Auto Vice City', 'GTA VC', 'Vice City'],
+    })
   })
 
   it('uses the general platform name in the video game schema', () => {

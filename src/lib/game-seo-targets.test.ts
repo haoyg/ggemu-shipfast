@@ -17,6 +17,20 @@ describe('GTA: Vice City page copy', () => {
     expect(seo?.description.length).toBeLessThanOrEqual(180)
   })
 
+  it('covers the short English names of the title', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.title).toContain('Grand Theft Auto Vice City')
+    expect(seo?.keywords).toContain('GTA VC')
+  })
+
+  it('keeps the English description inside the length a search result shows', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.description.length).toBeLessThanOrEqual(155)
+    expect(seo?.description.endsWith('...')).toBe(false)
+  })
+
   it('uses the Chinese name of the title on the Chinese pages', () => {
     const seo = getGameSearchSeo(game, 'zh-CN')
 

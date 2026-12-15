@@ -53,7 +53,7 @@ const localGames = [
     how_to_play: 'Open the browser player and test the controls before the first mission. Steer with the arrow keys or A and D, accelerate with W or the Up arrow, and press Space to handbrake. Watch the wanted level and pick up the health and weapon pickups before you start a job. The port keeps every mission of the 2002 release and adds a save manager, so you can back up your progress from the game menu.',
     developer: 'Rockstar North',
     released_year: '2002',
-    keywords: 'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA Vice City browser game',
+    keywords: 'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA VC, GTA Vice City browser game',
     platform: 'HTML5',
     platform_slug: 'html5',
     categories: ['Action', 'Adventure'],

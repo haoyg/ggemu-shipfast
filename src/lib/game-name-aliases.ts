@@ -109,6 +109,16 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
   },
 }
 
+// The English pages carry the same alias coverage as the Chinese ones, so a
+// search for a short form such as "GTA VC" finds the same title.
+const englishGameAliases: Readonly<Record<string, string[]>> = {
+  'vice-city-html5-2002': ['Grand Theft Auto Vice City', 'GTA VC', 'Vice City'],
+  'grand-theft-auto-ps1-1997': ['Grand Theft Auto 1', 'GTA 1', 'GTA1'],
+  'grand-theft-auto-2-ps1-1999': ['GTA 2', 'GTA2'],
+  'grand-theft-auto-london-1969-ps1-1999': ['GTA London 1969', 'Grand Theft Auto London 1969'],
+  'grand-theft-auto-chinatown-wars-nds-2009': ['GTA Chinatown Wars', 'Grand Theft Auto Chinatown Wars'],
+}
+
 export function getReviewedChineseGameRouteIds() {
   return Object.keys(chineseGameNames)
 }
@@ -127,6 +137,10 @@ export function getReviewedChineseGameName(game: PublicGame, locale: Locale) {
 }
 
 export function getGameAlternateNames(game: PublicGame, locale: Locale) {
+  if (locale === 'en') {
+    return englishGameAliases[getGameNameKey(game)] ?? []
+  }
+
   const entry = getReviewedChineseGameName(game, locale)
   return entry ? [entry.localizedName, entry.englishName, ...entry.searchAliases] : []
 }
