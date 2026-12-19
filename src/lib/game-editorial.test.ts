@@ -168,6 +168,37 @@ describe('reviewed English game content', () => {
     expect(editorial?.description.join(' ')).toContain('DOS')
   })
 
+  it.each([
+    ['zh-CN', '帝国时代2', '黑暗时代'],
+    ['zh-TW', '帝國時代2', '黑暗時代'],
+  ] as const)('publishes the reviewed %s copy of the Age of Empires II page', (locale, expectedName, expectedText) => {
+    const game = { url_slug: 'age-of-empires-ii-dos-1999', description: 'Upstream copy', how_to_play: 'Upstream guide' }
+    const editorial = getGameEditorial(game, locale)!
+
+    expect(editorial.summary).toContain(expectedName)
+    expect([editorial.summary, ...editorial.description].join(' ')).toContain(expectedText)
+    expect(editorial.description.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.howToPlay.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.tips.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.faq.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.faq.some((faq) => faq.question.includes('Definitive Edition'))).toBe(true)
+    expect(editorial.sources.length).toBeGreaterThan(0)
+    expect(editorial.sources.every((source) => new URL(source.href).protocol === 'https:')).toBe(true)
+    expect(editorial.reviewedAt).toBe('2026-12-19')
+    expect(getGameDescriptionParagraphs(game, locale, editorial)).toEqual([editorial.summary, ...editorial.description])
+    expect(getGameHowToPlayParagraphs(game, locale, editorial)).toEqual(editorial.howToPlay)
+    expect(getGameFaqs(game, locale, editorial)).toEqual(editorial.faq)
+  })
+
+  it('keeps the Chinese sidebar headings in Chinese', () => {
+    const game = { url_slug: 'age-of-empires-ii-dos-1999' }
+    const editorial = getGameEditorial(game, 'zh-CN')!
+
+    expect(getGameSidebarContent(game, 'zh-CN', editorial).backgroundTitle).toBe('游戏背景')
+    expect(getGameSidebarContent(game, 'zh-CN', editorial).tipsTitle).toBe('游玩技巧')
+    expect(getGameSidebarContent(game, 'en', getGameEditorial(game, 'en')).backgroundTitle).toBe('About this version')
+  })
+
   it('uses the Chinese Three Kingdoms guide without replacing other locales', () => {
     const game = { url_slug: 'san-guo-qun-ying-zhuan-2-html5-1998', description: 'Original localized copy' }
     const editorial = getGameEditorial(game, 'zh-CN')!

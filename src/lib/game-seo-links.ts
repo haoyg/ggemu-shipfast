@@ -134,6 +134,7 @@ const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: '三国群英传 2 在线玩与存档说明', slug: 'san-guo-qun-ying-zhuan-2-html5-1998' },
     { label: '三国志 IV 游戏详情', slug: 'romance-of-the-three-kingdoms-iv-dos-1994' },
     { label: '三国杀网页版游戏详情', slug: 'sanguosha-html5-2011' },
+    { label: '帝国时代2 在线玩与玩法说明', slug: 'age-of-empires-ii-dos-1999' },
   ],
   [
     { label: '魂斗罗 NES 游戏详情', slug: 'contra-nes-1988' },

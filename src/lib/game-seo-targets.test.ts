@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import {
   getGameMetaDescription,
+  getGameMetaTitle,
   getGameSearchSeo,
 } from './game-seo-targets'
 
@@ -115,6 +116,22 @@ describe('Age of Empires II page copy', () => {
     expect(seo?.description).toContain('Dark Age')
     expect(seo?.description.length).toBeLessThanOrEqual(155)
     expect(seo?.description.endsWith('...')).toBe(false)
+  })
+
+  it('uses the Chinese name and copy on the Chinese pages', () => {
+    const simplified = getGameSearchSeo(game, 'zh-CN')
+    const traditional = getGameSearchSeo(game, 'zh-TW')
+
+    expect(simplified?.title).toContain('帝国时代2')
+    expect(simplified?.title).toContain('Age of Empires II')
+    expect(simplified?.keywords).toContain('帝国时代2')
+    expect(simplified?.description).toContain('即时战略')
+    expect(simplified?.description.length).toBeLessThanOrEqual(155)
+    expect(traditional?.title).toContain('帝國時代2')
+    expect(traditional?.description).toContain('即時戰略')
+    expect(traditional?.description.length).toBeLessThanOrEqual(155)
+    expect(getGameMetaTitle(game, 'zh-CN')).toContain('帝国时代2')
+    expect(getGameMetaTitle(game, 'zh-TW')).toContain('帝國時代2')
   })
 })
 

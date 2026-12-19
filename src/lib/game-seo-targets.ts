@@ -722,6 +722,7 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': '在浏览器中游玩 WSC《圣斗士星矢 黄金魂篇 究极版》。改编自同名动画，青铜圣斗士在横版关卡挑战黄金圣斗士；角色各有体力与小宇宙槽，在杂兵身上蓄满再于首领战放出必杀技。开玩前可查看方向与攻击按键。',
   'spider-man-2-nds-2004': '在浏览器中游玩 NDS《漫威蜘蛛侠2》。在开放的马哈顿荡蛛丝穿行，处理主线任务之间的街头案件，用蛛网招式与闪避迎战恶人。启动前可查看触控与方向键的操作说明。',
   'tom-and-jerry-in-house-trap-ps1-2000': '在浏览器中游玩 PS1《猫和老鼠 捕鼠陷阱》。扮演小老鼠杰瑞在屋内奔跑，收集奶酪、爬上家具，并用陷阱拖住汤姆片刻。开始前可查看方向、跳跃与道具按键。',
+  'age-of-empires-ii-dos-1999': '帝国时代2是 Ensemble Studios 于 1999 年推出的即时战略网页游戏。采集食物、木材、金币和石头，把文明从黑暗时代推进到帝王时代；早期侦察比早期军队更值钱，步兵、弓箭手、骑兵和攻城器械各有用武之地。页面提供浏览器免下载入口、玩法步骤、版本说明和常见问题。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -755,6 +756,7 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': '在瀏覽器玩 WSC《聖鬥士星矢 黃金魂篇 究極版》。改編自同名動畫，青銅聖鬥士在橫向捲軸關卡挑戰黃金聖鬥士；角色各有體力與小宇宙槽，在雜兵身上蓄滿再於首領戰放出必殺技。開玩前可查看方向與攻擊按鍵。',
   'spider-man-2-nds-2004': '在瀏覽器玩 NDS《漫威蜘蛛俠2》。在開放的馬哈頓盪蛛絲穿行，處理主線任務之間的街頭案件，用蛛網招式與閃避迎戰惡人。啟動前可查看觸控與方向鍵的操作說明。',
   'tom-and-jerry-in-house-trap-ps1-2000': '在瀏覽器玩 PS1《貓和老鼠 捕鼠陷阱》。扮演小老鼠傑瑞在屋內奔跑，收集乳酪、爬上傢俱，並用陷阱拖住湯姆片刻。開始前可查看方向、跳躍與道具按鍵。',
+  'age-of-empires-ii-dos-1999': '帝國時代2是 Ensemble Studios 於 1999 年推出的即時戰略網頁遊戲。採集食物、木材、金幣和石頭，把文明從黑暗時代推進到帝王時代；早期偵察比早期軍隊更值錢，步兵、弓箭手、騎兵和攻城器械各有用武之地。頁面提供瀏覽器免下載入口、玩法步驟、版本說明和常見問題。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
@@ -857,10 +859,12 @@ const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
   'lilo-stitch-trouble-in-paradise-ps1-2002': 'Lilo & Stitch: Trouble in Paradise 在线玩 | PS1 | POKOPIE',
   'romance-of-the-three-kingdoms-iv-dos-1994': 'Romance of the Three Kingdoms IV 在线玩 | DOS | POKOPIE',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000': 'Tenchu 2: Birth of the Stealth Assassins 在线玩 | PS1',
+  'age-of-empires-ii-dos-1999': '帝国时代2在线玩（Age of Empires II）｜即时战略网页版｜POKOPIE',
 }
 
 const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
   'contra-nes-1988': '魂斗羅在線玩（Contra）｜紅白機經典射擊遊戲｜POKOPIE',
+  'age-of-empires-ii-dos-1999': '帝國時代2在線玩（Age of Empires II）｜即時戰略網頁版｜POKOPIE',
 }
 
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {

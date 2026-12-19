@@ -107,13 +107,23 @@ export function getBrowserPlayGuide(locale: Locale, _game?: PublicGame, _editori
   }
 }
 
+// A reviewed page in a local language needs its sidebar headings in that
+// language, otherwise the Chinese page shows an English label above Chinese
+// copy.
+const editorialSidebarTitles: Partial<Record<Locale, { background: string; tips: string }>> = {
+  'zh-CN': { background: '游戏背景', tips: '游玩技巧' },
+  'zh-TW': { background: '遊戲背景', tips: '遊玩技巧' },
+  ja: { background: 'ゲームの背景', tips: 'プレイのヒント' },
+}
+
 export function getGameSidebarContent(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (locale === 'es' || locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') {
     const guide = getBrowserPlayGuide(locale, game, editorial)
     return { backgroundTitle: getI18n(locale).detail.details, background: getGameDetailSummary(game, locale), tipsTitle: guide.title, tips: guide.paragraphs }
   }
   if (editorial) {
-    return { backgroundTitle: 'About this version', background: editorial.description[0], tipsTitle: 'Play tips', tips: editorial.tips }
+    const titles = editorialSidebarTitles[locale] ?? { background: 'About this version', tips: 'Play tips' }
+    return { backgroundTitle: titles.background, background: editorial.description[0], tipsTitle: titles.tips, tips: editorial.tips }
   }
   const name = game.name?.trim() || getFallbackName(locale)
   const playerTip = getPlayerTip(name, game.players, locale)

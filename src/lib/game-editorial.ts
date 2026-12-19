@@ -2046,6 +2046,72 @@ const chineseMurdokuEditorial: GameEditorial = {
   ],
 }
 
+const chineseAgeOfEmpiresIiEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '帝国时代2（Age of Empires II）是 Ensemble Studios 于 1999 年推出的即时战略游戏。规划村落，采集食物、木材、金币和石头，把文明从黑暗时代推进到帝王时代，最后由仍然站着一方决定胜负。',
+  description: [
+    '即时战略游戏不会等你。村民在你决定建什么、派去哪里、派谁出村侦察的时候继续干活，每一条指令都要占用你并不充裕的注意力。',
+    '四种资源决定每一局。食物维持人口，木材和石头铺开聚落，金币支付高级兵种和开启下一个时代的技术。城镇中心既是经济的中心，也是研究技术的地方，最先被忽略的那座建筑，往往正是拖慢其余一切的起点。',
+    '每个时代都会扩兵。步兵顶住战线，弓箭手在后方削弱对手，骑兵用血量换速度，攻城器械负责拆掉挡住早期进攻的城墙。早期侦察比早期军队更值钱，因为知道你位置的人可以袭击你换不起的村民。',
+    '本页的目录条目对应 1999 年的 DOS 版，浏览器里运行的是该版本的上游 DOS 封装。条目标记为单人游戏，所以零售原版的联机功能需要你在当前播放器中自行确认，不要当成现成条件。这一作今天的对应版本是《帝国时代2：Definitive Edition》，其中有四十多个文明、三个官方扩展、场景编辑器和在线联机。',
+  ],
+  howToPlay: [
+    '打开播放器后先点击游戏画面，让鼠标输入进入游戏。即时战略游戏靠鼠标驱动，读单位按钮的时候世界不会停下来。',
+    '先用好手上的农民。优先采集食物，再转向木材，攒够资源就把农民送进城镇中心研究技术，因为每次研究都会开启下一个时代。',
+    '在造第二座军事建筑之前，先派一个侦察单位摸清地图边缘。早点找到对方的金币和石头往往能决定胜负，晚一步通常就来不及了。',
+    '只有经济撑得住时才进阶。空着金库冲时代，会输给慢慢攒满资源的对手。',
+  ],
+  tips: [
+    '早期把城镇中心和它下面的农民放在安全位置。一次袭击损失三个农民，代价高过赢下那场战斗的军队。',
+    '不要一有钱就盖满房子。人口上限是持续成本，花在房子上的金币就是兵力缺席的金币。',
+    '把升时代当成一个决定，而不是时间表。资源已经花光时，这个时代给你的兵种也发挥不了作用。',
+  ],
+  faq: [
+    { question: '帝国时代2 可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器后点击游戏画面就能开始。实际可玩的内容和存档方式以加载后的版本为准。' },
+    { question: '帝国时代2 有哪些资源？', answer: '四种：食物、木材、金币和石头。食物供农民吃饭，木材和石头建起聚落，金币购买高级兵种和推进时代的技术。' },
+    { question: '帝国时代2 一共有几个时代？', answer: '四个。游戏从黑暗时代一路走到帝王时代，中间要靠城镇中心研究升级才能过去。' },
+    { question: '帝国时代2 支持多人联机吗？', answer: '本页对应的目录条目标记为单人游戏，所以浏览器版本没有对外说明联机功能。零售原版支持网络对战，《帝国时代2：Definitive Edition》支持在线联机，打算联机前请先确认当前播放器的菜单。' },
+    { question: '这里玩的是《帝国时代2：Definitive Edition》吗？', answer: '不是。本页对应的是 Ensemble Studios 的 1999 年 DOS 版。它的现代对应版本是《帝国时代2：Definitive Edition》，其中有四十多个文明、三个官方扩展、场景编辑器和在线联机。' },
+  ],
+  sources: [
+    { label: 'Steam：帝国时代2 Definitive Edition', href: 'https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/' },
+    { label: '微软：帝国时代2 Definitive Edition 官方扩展介绍', href: 'https://www.ageofempires.com/age-of-empires-ii-de-expansions/' },
+  ],
+}
+
+const traditionalChineseAgeOfEmpiresIiEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '帝國時代2（Age of Empires II）是 Ensemble Studios 於 1999 年推出的即時戰略遊戲。規劃村落，採集食物、木材、金幣和石頭，把文明從黑暗時代推進到帝王時代，最後由仍然站著的一方決定勝負。',
+  description: [
+    '即時戰略遊戲不會等你。村民在你決定建什麼、派去哪裡、派誰出村偵察的時候繼續幹活，每一條指令都要佔用你並不充裕的注意力。',
+    '四種資源決定每一局。食物維持人口，木材和石頭鋪開聚落，金幣支付高級兵種和開啟下一個時代的技術。城鎮中心既是經濟的中心，也是研究技術的地方，最先被忽略的那座建築，往往正是拖慢其餘一切的起點。',
+    '每個時代都會擴兵。步兵頂住戰線，弓箭手在後方削弱對手，騎兵用血量換速度，攻城器械負責拆掉擋住早期進攻的城牆。早期偵察比早期軍隊更值錢，因為知道你位置的人可以襲擊你換不起的村民。',
+    '本頁的目錄條目對應 1999 年的 DOS 版，瀏覽器裡執行的是該版本的上游 DOS 封裝。條目標記為單人遊戲，所以零售原版的連線功能需要你在目前播放器中自行確認，不要當成現成條件。這一作今天的對應版本是《帝國時代2：Definitive Edition》，其中有四十多個文明、三個官方擴充、場景編輯器和線上連線。',
+  ],
+  howToPlay: [
+    '開啟播放器後先點擊遊戲畫面，讓滑鼠輸入進入遊戲。即時戰略遊戲靠滑鼠驅動，讀取單位按鈕的時候世界不會停下來。',
+    '先用好手上的農民。優先採集食物，再轉向木材，攢夠資源就把農民送進城鎮中心研究技術，因為每次研究都會開啟下一個時代。',
+    '在蓋第二座軍事建築之前，先派一個偵察單位摸清地圖邊緣。早點找到對方的金幣和石頭往往能決定勝負，晚一步通常就來不及了。',
+    '只有經濟撐得住時才進階。空著金庫衝時代，會輸給慢慢攢滿資源的對手。',
+  ],
+  tips: [
+    '早期把城鎮中心和它下面的農民放在安全位置。一次襲擊損失三個農民，代價高過贏下那場戰鬥的軍隊。',
+    '不要一有錢就蓋滿房子。人口上限是持續成本，花在房子上的金幣就是兵力缺席的金幣。',
+    '把升時代當成一個決定，而不是時間表。資源已經花光時，這個時代給你的兵種也發揮不了作用。',
+  ],
+  faq: [
+    { question: '帝國時代2 可以線上玩嗎？', answer: '可以。本頁提供瀏覽器入口，開啟播放器後點擊遊戲畫面就能開始。實際可玩的內容和存檔方式以載入後的版本為準。' },
+    { question: '帝國時代2 有哪些資源？', answer: '四種：食物、木材、金幣和石頭。食物供農民吃飯，木材和石頭建起聚落，金幣購買高級兵種和推進時代的技術。' },
+    { question: '帝國時代2 一共有幾個時代？', answer: '四個。遊戲從黑暗時代一路走到帝王時代，中間要靠城鎮中心研究升級才能過去。' },
+    { question: '帝國時代2 支援多人連線嗎？', answer: '本頁對應的目錄條目標記為單人遊戲，所以瀏覽器版本沒有對外說明連線功能。零售原版支援網路對戰，《帝國時代2：Definitive Edition》支援線上連線，打算連線前請先確認目前播放器的選單。' },
+    { question: '這裡玩的是《帝國時代2：Definitive Edition》嗎？', answer: '不是。本頁對應的是 Ensemble Studios 的 1999 年 DOS 版。它的現代對應版本是《帝國時代2：Definitive Edition》，其中有四十多個文明、三個官方擴充、場景編輯器和線上連線。' },
+  ],
+  sources: [
+    { label: 'Steam：帝國時代2 Definitive Edition', href: 'https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/' },
+    { label: '微軟：帝國時代2 Definitive Edition 官方擴充介紹', href: 'https://www.ageofempires.com/age-of-empires-ii-de-expansions/' },
+  ],
+}
+
 export function getEditorialGameRouteIds() {
   return [
     ...Object.keys(editorials),
@@ -2066,6 +2132,13 @@ export function getGameEditorial(game: PublicGame, locale: Locale) {
     return chineseDoubleDragonIiEditorial
   }
   if (locale !== 'en') {
+    if (game.url_slug?.trim().toLowerCase() === 'age-of-empires-ii-dos-1999') {
+      return locale === 'zh-TW'
+        ? traditionalChineseAgeOfEmpiresIiEditorial
+        : locale === 'zh-CN'
+          ? chineseAgeOfEmpiresIiEditorial
+          : undefined
+    }
     if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'murdoku-html5-2026') {
       return chineseMurdokuEditorial
     }

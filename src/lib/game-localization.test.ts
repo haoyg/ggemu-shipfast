@@ -31,10 +31,17 @@ describe('localizePublicGame', () => {
     expect(resolveChineseGameSearchQuery('黑五滑板游戏', 'zh-CN')).toBe('BFCM 2026 Skate')
   })
 
-  it('maps the Chinese search terms of a strategy title that is not in the Chinese index yet', () => {
-    expect(resolveChineseGameSearchQuery('帝国时代2', 'zh-CN')).toBe('Age of Empires II')
-    expect(resolveChineseGameSearchQuery('帝國時代2', 'zh-TW')).toBe('Age of Empires II')
-    expect(resolveChineseGameSearchQuery('AOE2', 'zh-CN')).toBe('Age of Empires II')
+  it('maps the Chinese search terms of a strategy title to the spelling the upstream catalog knows', () => {
+    expect(resolveChineseGameSearchQuery('帝国时代2', 'zh-CN')).toBe('Age of Empires 2')
+    expect(resolveChineseGameSearchQuery('帝國時代2', 'zh-TW')).toBe('Age of Empires 2')
+    expect(resolveChineseGameSearchQuery('AOE2', 'zh-CN')).toBe('Age of Empires 2')
+  })
+
+  it('shows the retail name of the strategy title on the Chinese pages', () => {
+    const game = { url_slug: 'age-of-empires-ii-dos-1999', name: 'Age of Empires 2' }
+
+    expect(localizePublicGame(game, 'zh-CN').name).toBe('帝国时代2（Age of Empires II）')
+    expect(localizePublicGame(game, 'zh-TW').name).toBe('帝國時代2（Age of Empires II）')
   })
 
   it('uses the retail name of a strategy title and normalizes its developer', () => {

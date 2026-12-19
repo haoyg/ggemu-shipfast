@@ -5,6 +5,10 @@ type ChineseGameName = {
   'zh-CN': string
   'zh-TW': string
   searchAliases?: string[]
+  // The upstream catalog can spell the title differently from the retail name.
+  // The site search asks the upstream catalog, so it has to send the spelling
+  // the upstream knows.
+  searchName?: string
 }
 
 const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
@@ -107,6 +111,13 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     'zh-TW': '貓和老鼠 捕鼠陷阱',
     searchAliases: ['猫和老鼠', '貓和老鼠', 'Tom and Jerry'],
   },
+  'age-of-empires-ii-dos-1999': {
+    en: 'Age of Empires II',
+    'zh-CN': '帝国时代2',
+    'zh-TW': '帝國時代2',
+    searchAliases: ['帝国时代', '帝國時代', '帝国时代II', '帝國時代II', 'AOE2', 'AOE 2'],
+    searchName: 'Age of Empires 2',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a
@@ -128,10 +139,6 @@ const chineseSearchOnlyAliases: Readonly<Record<string, { en: string; aliases: s
   'bfcm-2026-skate-html5-2026': {
     en: 'BFCM 2026 Skate',
     aliases: ['BFCM 2026 滑板', 'BFCM滑板', '黑五滑板游戏', 'Shopify 滑板游戏'],
-  },
-  'age-of-empires-ii-dos-1999': {
-    en: 'Age of Empires II',
-    aliases: ['帝国时代2', '帝国时代II', '帝國時代2', '帝國時代II', 'AOE2', 'AOE 2', '帝国时代'],
   },
 }
 
@@ -167,7 +174,9 @@ export function resolveChineseGameSearchQuery(query: string, locale: Locale) {
 
   for (const entry of Object.values(chineseGameNames)) {
     const aliases = [entry['zh-CN'], entry['zh-TW'], entry.en, ...(entry.searchAliases ?? [])]
-    if (aliases.some((alias) => normalizeSearch(alias) === normalized)) return entry.en
+    if (aliases.some((alias) => normalizeSearch(alias) === normalized)) {
+      return entry.searchName ?? entry.en
+    }
   }
 
   for (const entry of Object.values(chineseSearchOnlyAliases)) {
