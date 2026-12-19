@@ -137,6 +137,62 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     // spelling the upstream knows.
     searchName: 'Plants VS Zombies',
   },
+  'kartrider-html5-2026': {
+    en: 'KartRider',
+    'zh-CN': '跑跑卡丁车',
+    'zh-TW': '跑跑卡丁車',
+    searchAliases: ['卡丁车', '卡丁車', '泡泡卡丁车', '泡泡卡丁車', 'Kart Rider', 'PopKart'],
+    // The upstream catalog answers with the Latin spelling of this game and
+    // with the Chinese one, but the Latin spelling points at a single record.
+    searchName: 'KartRider',
+  },
+  'tarzan-chuan-tian-guan-2-arcade-1998': {
+    en: 'Tarzan 2',
+    'zh-CN': '泰山闯天关2',
+    'zh-TW': '泰山闖天關2',
+    searchAliases: ['泰山', '泰山闯天关', '泰山闖天關', '水果机', 'Tarzan'],
+    // The Latin spelling of this title also answers with the games of the
+    // series and with the Disney films, so the search asks for the Chinese
+    // spelling the upstream knows.
+    searchName: '泰山闯天关2',
+  },
+  'mahjong-denshi-kiban-html5-1981': {
+    en: 'Mahjong Denshi Kiban',
+    'zh-CN': '电子基盘',
+    'zh-TW': '電子基盤',
+    searchAliases: ['电子基盘', '電子基盤', '电子麻将', '電子麻將', 'Denshi Kiban'],
+    searchName: 'Mahjong Denshi Kiban',
+  },
+  'xin-jian-xia-qing-yuan-html5-2001': {
+    en: 'Xin Jian Xia Qing Yuan',
+    'zh-CN': '新剑侠情缘',
+    'zh-TW': '新劍俠情緣',
+    searchAliases: ['剑侠情缘', '劍俠情緣', '剑侠1', '独孤剑', '獨孤劍', 'Swordsman Love'],
+    // The Latin spelling without the first character answers with two games of
+    // the series, so the search asks for the Chinese spelling.
+    searchName: '新剑侠情缘',
+  },
+  'jianxia-qingyuan-2-html5-2000': {
+    en: 'Jianxia Qingyuan 2',
+    'zh-CN': '剑侠情缘 - 贰',
+    'zh-TW': '劍俠情緣 - 貳',
+    searchAliases: ['剑侠情缘2', '劍俠情緣2', '剑侠2', '南宫飞云', '南宮飛雲'],
+    searchName: 'Jianxia Qingyuan',
+  },
+  'chao-ji-dou-di-zhu-arcade-2007': {
+    en: 'Super Dou Dizhu',
+    'zh-CN': '超级斗地主',
+    'zh-TW': '超級斗地主',
+    searchAliases: ['超級鬥地主', '斗地主', '斗地主2', 'DDZ', 'Doudizhu'],
+    searchName: 'Dou Dizhu',
+  },
+  'long-hu-bang-2-arcade-1996': {
+    en: 'Long Hu Bang 2',
+    'zh-CN': '龙虎榜 2',
+    'zh-TW': '龍虎榜 2',
+    searchAliases: ['龙虎榜', '龍虎榜', '龙虎', '龍虎', '水果机', '水果機', 'Dragon Tiger Board 2'],
+    searchName: 'Long Hu Bang',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a

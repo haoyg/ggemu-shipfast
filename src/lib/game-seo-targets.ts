@@ -733,6 +733,13 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'age-of-empires-ii-dos-1999': '帝国时代2是 Ensemble Studios 于 1999 年推出的即时战略网页游戏。采集食物、木材、金币和石头，把文明从黑暗时代推进到帝王时代；早期侦察比早期军队更值钱，步兵、弓箭手、骑兵和攻城器械各有用武之地。页面提供浏览器免下载入口、玩法步骤、版本说明和常见问题。',
   'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版是 2024 年的浏览器改编塔防游戏。把两种以上原版植物合成杂交植物，收阳光、选卡片、点击草坪格子种下，抵挡新增的僵尸类型。页面提供免下载入口、玩法步骤、版本说明和常见问题。',
   'plants-vs-zombies-html5-2009': '植物大战僵尸是 PopCap Games 于 2009 年推出的塔防游戏。收集阳光换取植物，在草坪上种下向日葵、豌豆射手和坚果墙，挡住一波又一波走向房子的僵尸。页面提供免下载入口、玩法步骤、版本说明和常见问题。',
+  'kartrider-html5-2026': '跑跑卡丁车是 2026 年的浏览器卡丁车竞速游戏。按住漂移键过弯、出弯松手加速，捡道具箱拿到导弹和护盾。目录标记该游戏仅支持电脑端，手机请前往官方页面。',
+  'tarzan-chuan-tian-guan-2-arcade-1998': '泰山闯天关2是鈊象 1998 年的街机投注游戏，也就是水果机。选符号下注，开奖由随机数决定，命中组合才有倍率或奖励小游戏。页面提供玩法步骤、版本说明和常见问题。',
+  'mahjong-denshi-kiban-html5-1981': '电子基盘是日商（Nichibutsu）的街机麻将游戏，也是最早把两人对局做成独立机台的作品之一。网页版沿用日本立直麻将规则：四组面子加一对雀牌和牌，可以吃、碰、杠和立直。',
+  'xin-jian-xia-qing-yuan-html5-2001': '新剑侠情缘是西山居 2001 年的武侠动作角色扮演游戏，主角独孤剑在宋代闯荡。探索城镇与野外、和 NPC 对话接任务，在地图上实时挥剑战斗，管理血瓶与装备。',
+  'jianxia-qingyuan-2-html5-2000': '剑侠情缘 - 贰是西山居 2000 年的武侠动作角色扮演游戏，主角南宫飞云。俯视角的江湖地图上实时挥剑，用内功心法压制对手，边打边采集药材维持血量和内力。',
+  'chao-ji-dou-di-zhu-arcade-2007': '超级斗地主是 2007 年的三人斗地主网页游戏，一副 54 张牌，一名地主加两名农民。开局叫地主，地主拿三张底牌，用顺子、连对和炸弹抢先出完手牌。',
+  'long-hu-bang-2-arcade-1996': '龙虎榜 2是鈊象 1996 年的中式街机投注游戏，走水果机加网格下注的路子。押龙、虎或各种图案，等灯号停下按赔率表结算。页面提供玩法步骤、版本说明和常见问题。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -769,6 +776,13 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'age-of-empires-ii-dos-1999': '帝國時代2是 Ensemble Studios 於 1999 年推出的即時戰略網頁遊戲。採集食物、木材、金幣和石頭，把文明從黑暗時代推進到帝王時代；早期偵察比早期軍隊更值錢，步兵、弓箭手、騎兵和攻城器械各有用武之地。頁面提供瀏覽器免下載入口、玩法步驟、版本說明和常見問題。',
   'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版是 2024 年的瀏覽器改編塔防遊戲。把兩種以上原版植物合成雜交植物，收陽光、選卡片、點擊草坪格子種下，抵擋新增的殭屍類型。頁面提供免下載入口、玩法步驟、版本說明和常見問題。',
   'plants-vs-zombies-html5-2009': '植物大戰殭屍是 PopCap Games 於 2009 年推出的塔防遊戲。收集陽光換取植物，在草坪上種下向日葵、豌豆射手和堅果牆，擋住一波又一波走向房子的殭屍。頁面提供免下載入口、玩法步驟、版本說明和常見問題。',
+  'kartrider-html5-2026': '跑跑卡丁車是 2026 年的瀏覽器卡丁車競速遊戲。按住漂移鍵過彎、出彎鬆手加速，撿道具箱拿到飛彈和護盾。目錄標記該遊戲僅支援電腦端，手機請前往官方頁面。',
+  'tarzan-chuan-tian-guan-2-arcade-1998': '泰山闖天關2是鈊象 1998 年的街機投注遊戲，也就是水果機。選符號下注，開獎由隨機數決定，命中組合才有倍率或獎勵小遊戲。頁面提供玩法步驟、版本說明和常見問題。',
+  'mahjong-denshi-kiban-html5-1981': '電子基盤是日商（Nichibutsu）的街機麻將遊戲，也是最早把兩人對局做成獨立機台的作品之一。網頁版沿用日本立直麻將規則：四組面子加一對雀牌和牌，可以吃、碰、槓和立直。',
+  'xin-jian-xia-qing-yuan-html5-2001': '新劍俠情緣是西山居 2001 年的武俠動作角色扮演遊戲，主角獨孤劍在宋代闖蕩。探索城鎮與野外、和 NPC 對話接任務，在地圖上實時揮劍戰鬥，管理血瓶與裝備。',
+  'jianxia-qingyuan-2-html5-2000': '劍俠情緣 - 貳是西山居 2000 年的武俠動作角色扮演遊戲，主角南宮飛雲。俯視角的江湖地圖上實時揮劍，用內功心法壓制對手，邊打邊採集藥材維持血量和內力。',
+  'chao-ji-dou-di-zhu-arcade-2007': '超級斗地主是 2007 年的三人斗地主網頁遊戲，一副 54 張牌，一名地主加兩名農民。開局叫地主，地主拿三張底牌，用順子、連對和炸彈搶先出完手牌。',
+  'long-hu-bang-2-arcade-1996': '龍虎榜 2是鈊象 1996 年的中式街機投注遊戲，走水果機加網格下注的路子。押龍、虎或各種圖案，等燈號停下按賠率表結算。頁面提供玩法步驟、版本說明和常見問題。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
@@ -875,6 +889,13 @@ const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
   'age-of-empires-ii-dos-1999': '帝国时代2在线玩（Age of Empires II）｜即时战略网页版｜POKOPIE',
   'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版在线玩（PvZ Hybrid）｜浏览器免下载塔防游戏｜POKOPIE',
   'plants-vs-zombies-html5-2009': '植物大战僵尸在线玩（Plants vs. Zombies）｜浏览器免下载塔防游戏｜POKOPIE',
+  'kartrider-html5-2026': '跑跑卡丁车在线玩（KartRider）｜浏览器免下载卡丁车竞速游戏｜POKOPIE',
+  'tarzan-chuan-tian-guan-2-arcade-1998': '泰山闯天关2在线玩（Tarzan 2）｜浏览器街机投注游戏说明｜POKOPIE',
+  'mahjong-denshi-kiban-html5-1981': '电子基盘在线玩（Mahjong Denshi Kiban）｜浏览器免下载街机麻将｜POKOPIE',
+  'xin-jian-xia-qing-yuan-html5-2001': '新剑侠情缘在线玩（Xin Jian Xia Qing Yuan）｜浏览器免下载武侠动作扮演｜POKOPIE',
+  'jianxia-qingyuan-2-html5-2000': '剑侠情缘 - 贰在线玩（Jianxia Qingyuan 2）｜浏览器免下载武侠动作扮演｜POKOPIE',
+  'chao-ji-dou-di-zhu-arcade-2007': '超级斗地主在线玩（Super Dou Dizhu）｜浏览器免下载三人斗地主｜POKOPIE',
+  'long-hu-bang-2-arcade-1996': '龙虎榜 2在线玩（Long Hu Bang 2）｜浏览器街机投注游戏说明｜POKOPIE',
 }
 
 const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
@@ -882,6 +903,13 @@ const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
   'age-of-empires-ii-dos-1999': '帝國時代2在線玩（Age of Empires II）｜即時戰略網頁版｜POKOPIE',
   'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版在線玩（PvZ Hybrid）｜瀏覽器免下載塔防遊戲｜POKOPIE',
   'plants-vs-zombies-html5-2009': '植物大戰殭屍在線玩（Plants vs. Zombies）｜瀏覽器免下載塔防遊戲｜POKOPIE',
+  'kartrider-html5-2026': '跑跑卡丁車在線玩（KartRider）｜瀏覽器免下載卡丁車競速遊戲｜POKOPIE',
+  'tarzan-chuan-tian-guan-2-arcade-1998': '泰山闖天關2在線玩（Tarzan 2）｜瀏覽器街機投注遊戲說明｜POKOPIE',
+  'mahjong-denshi-kiban-html5-1981': '電子基盤在線玩（Mahjong Denshi Kiban）｜瀏覽器免下載街機麻將｜POKOPIE',
+  'xin-jian-xia-qing-yuan-html5-2001': '新劍俠情緣在線玩（Xin Jian Xia Qing Yuan）｜瀏覽器免下載武俠動作扮演｜POKOPIE',
+  'jianxia-qingyuan-2-html5-2000': '劍俠情緣 - 貳在線玩（Jianxia Qingyuan 2）｜瀏覽器免下載武俠動作扮演｜POKOPIE',
+  'chao-ji-dou-di-zhu-arcade-2007': '超級斗地主在線玩（Super Dou Dizhu）｜瀏覽器免下載三人斗地主｜POKOPIE',
+  'long-hu-bang-2-arcade-1996': '龍虎榜 2在線玩（Long Hu Bang 2）｜瀏覽器街機投注遊戲說明｜POKOPIE',
 }
 
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {

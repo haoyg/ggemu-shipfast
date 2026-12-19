@@ -161,6 +161,22 @@ const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: '宝可梦红宝石 GBA 游戏详情', slug: 'pokemon-ruby-gba-2002' },
     { label: '宝可梦叶绿 GBA 游戏详情', slug: 'pokemon-leafgreen-game-boy-advance-2004' },
   ],
+  [
+    { label: '跑跑卡丁车在线玩与玩法说明', slug: 'kartrider-html5-2026' },
+    { label: '头文字 D 游戏详情', slug: 'initial-d-ps1-1998' },
+    { label: 'Roadster Rush 网页版游戏详情', slug: 'roadster-rush-html5-2020' },
+  ],
+  [
+    { label: '新剑侠情缘在线玩与玩法说明', slug: 'xin-jian-xia-qing-yuan-html5-2001' },
+    { label: '剑侠情缘 - 贰在线玩与玩法说明', slug: 'jianxia-qingyuan-2-html5-2000' },
+    { label: '剑侠情缘外传：月影传说游戏详情', slug: 'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001' },
+  ],
+  [
+    { label: '超级斗地主在线玩与玩法说明', slug: 'chao-ji-dou-di-zhu-arcade-2007' },
+    { label: '电子基盘在线玩与玩法说明', slug: 'mahjong-denshi-kiban-html5-1981' },
+    { label: '泰山闯天关2游戏详情', slug: 'tarzan-chuan-tian-guan-2-arcade-1998' },
+    { label: '龙虎榜 2游戏详情', slug: 'long-hu-bang-2-arcade-1996' },
+  ],
 ]
 
 export function getGameSeoInternalLinks(game: PublicGame, locale: Locale) {
