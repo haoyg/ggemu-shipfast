@@ -1,5 +1,9 @@
 {
   "include": ["**/*.ts", "**/*.tsx"],
+  // The release workflow leaves unpacked copies of the site next to the
+  // repository. They repeat the source of every file, so they must stay out
+  // of the type check.
+  "exclude": ["node_modules", "dist", "**/*.local"],
   "compilerOptions": {
     "target": "ES2022",
     "jsx": "react-jsx",
