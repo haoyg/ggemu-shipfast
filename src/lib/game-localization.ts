@@ -25,6 +25,10 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
     developer: 'Unknown (unofficial ROM hack)',
     releasedYear: null,
   },
+  'age-of-empires-ii-dos-1999': {
+    name: { en: 'Age of Empires II' },
+    developer: 'Ensemble Studios',
+  },
   'chinese-paladin-dos-1995': {
     name: { en: 'The Legend of Sword and Fairy' },
     developer: 'Softstar Entertainment',

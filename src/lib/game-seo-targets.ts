@@ -24,6 +24,14 @@ const searchOnlyGameSeoBySlug = {
 } as const
 
 const targetedGameSeoBySlug = {
+  'age-of-empires-ii-dos-1999': {
+    heading: 'Play Age of Empires II Online',
+    title: 'Play Age of Empires II Online | Real-Time Strategy | POKOPIE',
+    description:
+      'Play Age of Empires II online in your browser with no download. Lead an empire from the Dark Age to the Imperial Age, gather resources and outplay rivals.',
+    keywords:
+      'Age of Empires II online, AoE2 online, play Age of Empires 2, Age of Empires 2 browser game, real-time strategy game, DOS strategy game',
+  },
   'vice-city-html5-2002': {
     heading: 'Play GTA: Vice City Online',
     title: 'GTA: Vice City Online Free | Grand Theft Auto Vice City | POKOPIE',

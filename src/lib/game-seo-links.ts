@@ -23,6 +23,7 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: 'Plan pranks in Neighbours from Hell', slug: 'neighbours-from-hell-flash-2003' },
   ],
   [
+    { label: 'Play Age of Empires II online', slug: 'age-of-empires-ii-dos-1999' },
     { label: 'Play Commandos: Behind Enemy Lines online', slug: 'commandos-dos-1998' },
     { label: 'Play Theme Hospital online', slug: 'theme-hospital-dos-1997' },
     { label: 'Play Romance of the Three Kingdoms IV online', slug: 'romance-of-the-three-kingdoms-iv-dos-1994' },

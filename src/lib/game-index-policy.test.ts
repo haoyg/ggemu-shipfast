@@ -213,4 +213,10 @@ describe('game index policy', () => {
 
     expect(getIndexableGameLocales(game)).toEqual(['en'])
   })
+
+  it('indexes the Age of Empires II page in English only until it carries Chinese copy', () => {
+    const game = { url_slug: 'age-of-empires-ii-dos-1999', name: 'Age of Empires II' }
+
+    expect(getIndexableGameLocales(game)).toEqual(['en'])
+  })
 })

@@ -96,6 +96,28 @@ describe('BFCM 2026 Skate page copy', () => {
   })
 })
 
+describe('Age of Empires II page copy', () => {
+  const game = { url_slug: 'age-of-empires-ii-dos-1999', name: 'Age of Empires II' }
+
+  it('targets the search terms of the title', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.heading).toBe('Play Age of Empires II Online')
+    expect(seo?.title).toContain('Real-Time Strategy')
+    expect(seo?.keywords).toContain('AoE2 online')
+    expect(seo?.keywords).toContain('Age of Empires 2')
+  })
+
+  it('keeps the English description inside the length a search result shows', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.description).toContain('no download')
+    expect(seo?.description).toContain('Dark Age')
+    expect(seo?.description.length).toBeLessThanOrEqual(155)
+    expect(seo?.description.endsWith('...')).toBe(false)
+  })
+})
+
 describe('Mother 2 Deluxe page copy', () => {
   const game = { url_slug: 'mother-2-deluxe-snes-1994' }
 

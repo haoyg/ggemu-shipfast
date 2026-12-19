@@ -30,6 +30,25 @@ describe('localizePublicGame', () => {
     expect(resolveChineseGameSearchQuery('BFCM 2026 滑板', 'zh-CN')).toBe('BFCM 2026 Skate')
     expect(resolveChineseGameSearchQuery('黑五滑板游戏', 'zh-CN')).toBe('BFCM 2026 Skate')
   })
+
+  it('maps the Chinese search terms of a strategy title that is not in the Chinese index yet', () => {
+    expect(resolveChineseGameSearchQuery('帝国时代2', 'zh-CN')).toBe('Age of Empires II')
+    expect(resolveChineseGameSearchQuery('帝國時代2', 'zh-TW')).toBe('Age of Empires II')
+    expect(resolveChineseGameSearchQuery('AOE2', 'zh-CN')).toBe('Age of Empires II')
+  })
+
+  it('uses the retail name of a strategy title and normalizes its developer', () => {
+    const game = localizePublicGame({
+      url_slug: 'age-of-empires-ii-dos-1999',
+      name: 'Age of Empires 2',
+      developer: 'ENSEMBLE STUDIOS',
+      released_year: '1999',
+    }, 'en')
+
+    expect(game.name).toBe('Age of Empires II')
+    expect(game.developer).toBe('Ensemble Studios')
+    expect(game.released_year).toBe('1999')
+  })
   it('uses a reviewed English title override across the game object', () => {
     const game = localizePublicGame({
       url_slug: 'pokemon-emerald-gba-2004',

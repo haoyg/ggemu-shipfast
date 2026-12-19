@@ -7,9 +7,22 @@ describe('game SEO internal links', () => {
     const links = getGameSeoInternalLinks({ url_slug: 'commandos-dos-1998' }, 'en')
 
     expect(links.map((link) => link.slug)).toEqual([
+      'age-of-empires-ii-dos-1999',
       'theme-hospital-dos-1997',
       'romance-of-the-three-kingdoms-iv-dos-1994',
     ])
+  })
+
+  it('links the strategy page that had no incoming link', () => {
+    const links = getGameSeoInternalLinks({ url_slug: 'age-of-empires-ii-dos-1999' }, 'en')
+
+    expect(links.map((link) => link.slug)).toEqual([
+      'commandos-dos-1998',
+      'theme-hospital-dos-1997',
+      'romance-of-the-three-kingdoms-iv-dos-1994',
+    ])
+    expect(getGameSeoInternalLinks({ url_slug: 'theme-hospital-dos-1997' }, 'en')
+      .some((link) => link.slug === 'age-of-empires-ii-dos-1999')).toBe(true)
   })
 
   it('cross-links Chinese strategy pages without self-links or English labels', () => {

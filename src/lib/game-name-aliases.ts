@@ -118,6 +118,7 @@ const englishGameAliases: Readonly<Record<string, string[]>> = {
   'grand-theft-auto-london-1969-ps1-1999': ['GTA London 1969', 'Grand Theft Auto London 1969'],
   'grand-theft-auto-chinatown-wars-nds-2009': ['GTA Chinatown Wars', 'Grand Theft Auto Chinatown Wars'],
   'bfcm-2026-skate-html5-2026': ['BFCM Skate', 'Black Friday Skate', 'Shopify BFCM Skate'],
+  'age-of-empires-ii-dos-1999': ['Age of Empires 2', 'AoE 2', 'AOE2'],
 }
 
 // Chinese search terms for the games whose Chinese pages are still outside the
@@ -127,6 +128,10 @@ const chineseSearchOnlyAliases: Readonly<Record<string, { en: string; aliases: s
   'bfcm-2026-skate-html5-2026': {
     en: 'BFCM 2026 Skate',
     aliases: ['BFCM 2026 滑板', 'BFCM滑板', '黑五滑板游戏', 'Shopify 滑板游戏'],
+  },
+  'age-of-empires-ii-dos-1999': {
+    en: 'Age of Empires II',
+    aliases: ['帝国时代2', '帝国时代II', '帝國時代2', '帝國時代II', 'AOE2', 'AOE 2', '帝国时代'],
   },
 }
 
