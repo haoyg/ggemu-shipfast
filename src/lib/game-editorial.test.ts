@@ -146,6 +146,77 @@ describe('reviewed English game content', () => {
   })
 
   it.each([
+    ['mario-in-the-multiverse-n64-2024', 'Super Mario 64 hack for the Nintendo 64'],
+    ['super-mario-bros-4-the-undiscovered-zones-v2-nes-2017', 'Super Mario Bros. hack for the NES'],
+    ['yu-gi-oh-duel-monsters-gb-1998', 'top-down world'],
+    ['yu-gi-oh-duel-monsters-iii-tri-holy-god-advent-gb-2000', 'Yu-Gi-Oh! Dark Duel Stories'],
+    ['yu-gi-oh-monster-capsule-gb-gb-1998', 'two ten-sided dice'],
+    ['yu-gi-oh-duel-monsters-4-battle-of-great-duelist-kaiba-deck-gb-2000', 'Obelisk the Tormentor'],
+    ['yu-gi-oh-duel-monsters-4-battle-of-great-duelist-yugi-deck-gb-2000', 'Slifer the Sky Dragon'],
+    ['yu-gi-oh-duel-monsters-4-battle-of-great-duelist-jounouchi-deck-gb-2000', 'The Winged Dragon of Ra'],
+    ['yu-gi-oh-world-championship-2008-nds-2008', 'Duel World mode'],
+    ['yu-gi-oh-5d-s-world-championship-2011-over-the-nexus-nds-2011', 'Turbo Duels'],
+  ])('provides reviewed content for the shared upstream page %s', (url_slug, expectedText) => {
+    const editorial = getGameEditorial({ url_slug }, 'en')
+
+    expect(editorial?.summary).toContain(expectedText)
+    expect(editorial?.description.length).toBeGreaterThanOrEqual(3)
+    expect(editorial?.howToPlay.length).toBeGreaterThanOrEqual(4)
+    expect(editorial?.tips.length).toBeGreaterThanOrEqual(3)
+    expect(editorial?.faq.length).toBeGreaterThanOrEqual(4)
+    expect(editorial?.sources.length).toBeGreaterThan(0)
+    expect(editorial?.sources.every((source) => new URL(source.href).protocol === 'https:')).toBe(true)
+    expect(editorial?.reviewedAt).toBe('2026-12-20')
+  })
+
+  it('writes its own copy for every page that used to share the upstream sentences', () => {
+    const url_slugs = [
+      'mario-in-the-multiverse-n64-2024',
+      'super-mario-bros-4-the-undiscovered-zones-v2-nes-2017',
+      'yu-gi-oh-duel-monsters-gb-1998',
+      'yu-gi-oh-duel-monsters-iii-tri-holy-god-advent-gb-2000',
+      'yu-gi-oh-monster-capsule-gb-gb-1998',
+      'yu-gi-oh-duel-monsters-4-battle-of-great-duelist-kaiba-deck-gb-2000',
+      'yu-gi-oh-duel-monsters-4-battle-of-great-duelist-yugi-deck-gb-2000',
+      'yu-gi-oh-duel-monsters-4-battle-of-great-duelist-jounouchi-deck-gb-2000',
+      'yu-gi-oh-world-championship-2008-nds-2008',
+      'yu-gi-oh-5d-s-world-championship-2011-over-the-nexus-nds-2011',
+    ]
+    const editorials = url_slugs.map((url_slug) => getGameEditorial({ url_slug }, 'en')!)
+
+    // The summaries are the lines the search results show, so no two of
+    // these pages may show the same one.
+    expect(new Set(editorials.map((editorial) => editorial.summary)).size).toBe(url_slugs.length)
+
+    // The same rule holds for the sentences of the body of the pages.
+    const sentences = editorials.flatMap((editorial) => [
+      editorial.summary,
+      ...editorial.description,
+      ...editorial.howToPlay,
+      ...editorial.tips,
+    ])
+    expect(new Set(sentences).size).toBe(sentences.length)
+  })
+
+  it('corrects the wrong details the upstream record gave for the Yu-Gi-Oh! pages', () => {
+    const duelMonsters = getGameEditorial({ url_slug: 'yu-gi-oh-duel-monsters-gb-1998' }, 'en')!
+    const darkDuelStories = getGameEditorial({ url_slug: 'yu-gi-oh-duel-monsters-iii-tri-holy-god-advent-gb-2000' }, 'en')!
+    const capsule = getGameEditorial({ url_slug: 'yu-gi-oh-monster-capsule-gb-gb-1998' }, 'en')!
+
+    // The upstream called the 1998 Game Boy game a platformer.
+    expect(duelMonsters.description.join(' ')).toContain('The catalog describes this entry as an action game with platforming stages')
+    expect(duelMonsters.faq.some((item) => item.question === 'Is this a platform game?')).toBe(true)
+
+    // The upstream called the 2000 Game Boy Color game a real-time action game.
+    expect(darkDuelStories.description.join(' ')).toContain('The upstream record calls this entry a real-time action game')
+    expect(darkDuelStories.faq.some((item) => item.question === 'Is this a real-time action game?')).toBe(true)
+
+    // The upstream dated Monster Capsule GB to 1998 and called it an action game.
+    expect(capsule.description.join(' ')).toContain('13 April 2000')
+    expect(capsule.faq.some((item) => item.question === 'Is the year in the catalog record right?')).toBe(true)
+  })
+
+  it.each([
     ['lilo-stitch-trouble-in-paradise-ps1-2002', 'action platform'],
     ['prince-of-persia-the-sands-of-time-java-2003', '2D action-platform'],
     ['age-of-empires-ii-dos-1999', 'real-time strategy'],
