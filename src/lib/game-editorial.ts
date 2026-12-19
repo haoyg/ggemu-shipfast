@@ -1849,6 +1849,38 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'Official BFCM 2026 skate game by Shopify', href: 'https://bfcm.shop/skate' },
     ],
   },
+  'age-of-empires-ii-dos-1999': {
+    reviewedAt: '2026-12-19',
+    summary: 'Age of Empires II is Ensemble Studios’ 1999 real-time strategy game. Settle a village, gather food, wood, gold and stone, push your civilisation from the Dark Age to the Imperial Age, and decide who is still standing when the last enemy falls.',
+    description: [
+      'A real-time strategy game never waits for you. Your villagers keep working while you decide what to build, where to send them and which scout to leave the town for, and every order you give takes attention you do not have.',
+      'Four resources decide every game. Food keeps the population fed, wood and stone cover the settlement, and gold pays for the advanced units and the technologies that open the next age. The Town Center is both the centre of the economy and the place where you research those technologies, so the building you ignore first is the one that slows everything else down.',
+      'Every age widens the roster. Infantry holds the line, archers soften it from behind, cavalry trades hit points for speed, and siege engines break the walls that stop an early rush. Scouting early is worth more than an early army, because a player who knows where you are can raid the villagers you cannot afford to replace.',
+      'The catalog entry behind this page lists the 1999 DOS release, while the build that plays here is the upstream DOS build of that release. The entry is marked as a single-player title, so treat the network play of the retail game as something to confirm in the current player rather than something to plan around. The Definitive Edition, the modern release of the same game, is where to look for the current feature set: more than forty civilizations, three official expansions, a scenario editor and online multiplayer.',
+    ],
+    howToPlay: [
+      'Open the player and click inside the game so the mouse reaches the window. A real-time strategy game is driven by the cursor, and the world keeps moving while you read the unit buttons.',
+      'Start with the villagers you already have. Put them on food first, then on wood, and pull them onto the Town Center as soon as you can afford it, because every technology you research opens the next age.',
+      'Send one scout to the map edges before you build a second military building. Finding the enemy gold and stone early decides the game, and finding them late usually costs you the game.',
+      'Advance an age only when your economy can pay for what it unlocks. A fast age with an empty treasury loses to a slow age with a full one.',
+    ],
+    tips: [
+      'Keep the Town Center and the villagers working under it out of harm’s way early. A raid that kills three villagers costs more than the army that won the fight.',
+      'Do not build every house you can afford. Population support is a running cost, and the gold spent on houses is gold missing from the army.',
+      'Treat the age-up as a decision rather than a schedule. The units an age gives you are worth little if the resources to pay for them are already spent.',
+    ],
+    faq: [
+      { question: 'How do I play Age of Empires II in the browser?', answer: 'Open the player above and click inside the game so the mouse is captured. The build in this page is the upstream DOS build, so read the on-screen buttons for the exact controls instead of assuming they match the retail release.' },
+      { question: 'What are the resources in Age of Empires II?', answer: 'Four: food, wood, gold and stone. Food feeds the villagers, wood and stone build the settlement, and gold buys the advanced units and the technologies that advance your civilisation.' },
+      { question: 'How many ages are there in Age of Empires II?', answer: 'Four. The game runs from the Dark Age to the Imperial Age, and your Town Center researches the upgrades that carry you between them.' },
+      { question: 'Can I play against other people?', answer: 'This catalog entry is marked as a single-player title, so the browser build is not advertised with multiplayer. The retail game supported network play and the Definitive Edition supports online multiplayer, so check the current player menu before you plan a multiplayer session.' },
+      { question: 'Is this the Definitive Edition?', answer: 'No. The entry behind this page is the 1999 DOS release by Ensemble Studios. The Definitive Edition is the modern release of the same game, with more than forty civilizations, three official expansions, a scenario editor and online multiplayer.' },
+    ],
+    sources: [
+      { label: 'Steam: Age of Empires II: Definitive Edition', href: 'https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/' },
+      { label: 'Microsoft: Age of Empires II: Definitive Edition expansions', href: 'https://www.ageofempires.com/age-of-empires-ii-de-expansions/' },
+    ],
+  },
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {
