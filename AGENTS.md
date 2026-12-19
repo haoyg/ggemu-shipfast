@@ -16,6 +16,7 @@ Before substantial work:
 - Keep module boundaries clear and use design patterns only when they reduce real complexity.
 - Minimize changes and avoid touching unrelated modules.
 - When adding, removing, renaming, or changing metadata for a local game, update `docs/local-catalog-roadmap.md` in the same commit.
+- Follow the search quality guardrails below for every game page that is added or changed.
 
 ## Project context
 
@@ -30,6 +31,19 @@ Before substantial work:
 - Starter choice: React TanStack Start app customized for the POKOPIE retro-game site.
 - Integrations currently in use: Tailwind CSS, DaisyUI, Cloudflare Workers, PWA service worker, Google consent/analytics hooks, and the GGEMU upstream API.
 - Package manager: npm. Keep `package-lock.json` in sync.
+
+## Search quality guardrails
+
+The site grows by publishing one page per game of the upstream catalog, so how a page is written decides whether that growth reads as a catalog or as scaled content. Google has no rule against gambling content, and the rules that do bite are the ones about how many pages carry what. Keep these rules when a game page is added or changed.
+
+- Write the page, do not translate the upstream. The upstream description and how-to-play text are facts to check against, not copy to carry over. A page that only restates the upstream reads as scaled content.
+- Every page earns its own summary, description, how-to-play steps, tips and questions. No two pages share the same sentences with the title swapped.
+- The upstream pads many catalog records with the same filler paragraph about identifying what the game asks of the player. Leave it out.
+- Keep the page honest about what it is. A page for a betting or casino arcade title states that the outcome is decided by a random number, that the site takes no money, and that there is no skill to practise. Do not present such a game as a game of skill.
+- Do not buy links, exchange links, or point a page at an outside commercial page. The sources stay on the reference sites the catalog already cites.
+- Cross-link a page only to the games a reader would actually want next. Do not build a block of pages that all point at the same anchor text.
+- Watch the shape of the index. When one upstream category would take a large share of a language, settle what happens to it before publishing it, not after.
+- A page that cannot carry reviewed copy of its own stays out of the index. A `noindex` is a legitimate answer; a thin page is not.
 
 ## Architecture notes
 
