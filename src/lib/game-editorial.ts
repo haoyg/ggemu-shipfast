@@ -1279,7 +1279,7 @@ const editorials: Record<string, GameEditorial> = {
     ],
   },
   'initial-d-another-stage-cn-gba-2002': {
-    summary: 'Initial D: Another Stage is Sammy’s 2002 Game Boy Advance racing RPG. This catalog entry contains a Chinese translation of the Japan-only original.',
+    summary: 'Initial D: Another Stage is Sammy’s 2002 Game Boy Advance racing RPG, and this entry holds the Chinese translation of the Japan-only original.',
     description: [
       'Another Stage adapts Initial D into a handheld story game in which conversations, preparation and command choices frame the mountain-pass races. It is distinct from Sega’s arcade-focused Initial D: Arcade Stage series.',
       'Sega’s catalog confirms the original Japanese GBA release on April 26, 2002. The Chinese text belongs to the translated build loaded here; it should not be mistaken for a separate officially documented Chinese retail release.',
@@ -1386,7 +1386,7 @@ const editorials: Record<string, GameEditorial> = {
     ],
   },
   'satomi-hakkenden-cn-nes-1989': {
-    summary: 'Satomi Hakkenden is a 1989 Famicom RPG developed by Alpha Denshi and published by SNK. This catalog entry contains a Chinese translation of the Japan-only original.',
+    summary: 'Satomi Hakkenden is a 1989 Famicom RPG by Alpha Denshi, published by SNK, in the Chinese translation of the Japan-only original.',
     description: [
       'The game draws from the Japanese epic Nansō Satomi Hakkenden and uses a traditional console-RPG structure of towns, field exploration, conversations and command-based battles.',
       'Do not confuse it with Idol Hakkenden, another 1989 Famicom title with a similar word in its name. The Chinese translation is useful for play, but its author and patch date are not established by the current catalog metadata.',
@@ -2298,7 +2298,7 @@ const editorials: Record<string, GameEditorial> = {
       'Joey’s deck is the plain fighting deck of the group: warriors, small monsters that cost nothing to summon, and the luck effects that come with them. The card that only this version can play is The Winged Dragon of Ra, one of the three God Cards.',
       'The God Cards belong to the three versions one by one: Slifer the Sky Dragon to the Yugi Deck, Obelisk the Tormentor to the Kaiba Deck, and The Winged Dragon of Ra to the Jounouchi Deck. Ra has to be won in another version, by defeating Marik on the Yugi Deck cartridge, and then traded over to this one.',
       'The duels are turn-based and use the Duel Masters rules of the manga. A deck holds forty cards, the field holds five monsters, the life points start at eight thousand, a Magic Card resolves the moment you choose it, and no monster needs a tribute, so a deck of small monsters can take a duel against a deck of large ones.',
-      'The catalog record lists the game as a Game Boy title of 2000, which is the Japanese release of the Game Boy Color cartridge. The English translation of the three versions came with the Yu-Gi-Oh! Early Days Collection of 2025.',
+      'The catalog record lists the game as a Game Boy title of 2000, the Japanese release of the Game Boy Color cartridge, and Konami published the English translation of the three versions in the Yu-Gi-Oh! Early Days Collection of 2025.',
     ],
     howToPlay: [
       'Choose a duel on the world map, and check the field of the stage before the duel starts.',
