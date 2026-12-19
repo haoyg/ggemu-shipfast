@@ -20,6 +20,17 @@ const contra = {
   players: 2,
 }
 
+const browserGame = {
+  name: 'BFCM 2026 Skate',
+  description: 'A browser skateboarding game with a cel-shaded seaside course.',
+  how_to_play: 'Move with WASD and jump with Space.',
+  developer: 'Shopify',
+  released_year: '2026',
+  platform: 'HTML5',
+  categories: ['Sports', 'Casual'],
+  players: 1,
+}
+
 describe('game detail visible content', () => {
   it('keeps the database description and adds useful context', () => {
     const paragraphs = getGameDescriptionParagraphs(contra, 'en')
@@ -61,5 +72,30 @@ describe('game detail visible content', () => {
     expect(guide.title).toBeTruthy()
     expect(guide.paragraphs).toHaveLength(3)
     expect(guide.paragraphs.every((paragraph) => paragraph.length > 30)).toBe(true)
+  })
+})
+
+describe('browser titles', () => {
+  it('describes a browser title without a console experience', () => {
+    const content = getGameSidebarContent(browserGame, 'en')
+
+    expect(content.background).toContain('plays in the browser')
+    expect(content.background).not.toContain('console experience')
+    expect(content.tips.join(' ')).toContain('controls inside the game')
+    expect(content.tips.join(' ')).not.toContain('emulator')
+  })
+
+  it('keeps the console wording for a console title', () => {
+    const content = getGameSidebarContent(contra, 'en')
+
+    expect(content.background).toContain('original console experience')
+    expect(content.tips.join(' ')).toContain('emulator controls')
+  })
+
+  it('uses the browser wording in the Chinese tips', () => {
+    const content = getGameSidebarContent(browserGame, 'zh-CN')
+
+    expect(content.tips.join(' ')).not.toContain('模拟器')
+    expect(content.tips.join(' ')).toContain('游戏内的操作设置')
   })
 })

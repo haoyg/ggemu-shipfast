@@ -79,4 +79,17 @@ describe('game SEO internal links', () => {
       'ja',
     )).toEqual([])
   })
+
+  it('links the skate page to the other browser sports titles', () => {
+    const links = getGameSeoInternalLinks({ url_slug: 'bfcm-2026-skate-html5-2026' }, 'en')
+
+    expect(links.map((link) => link.slug)).toEqual([
+      'spike-gp-html5-2026',
+      'hill-climb-racing-html5-2012',
+      'flowline-an-endless-mountain-html5',
+      'winning-eleven-4-ps1-1999',
+    ])
+    expect(getGameSeoInternalLinks({ url_slug: 'spike-gp-html5-2026' }, 'en')
+      .some((link) => link.slug === 'bfcm-2026-skate-html5-2026')).toBe(true)
+  })
 })

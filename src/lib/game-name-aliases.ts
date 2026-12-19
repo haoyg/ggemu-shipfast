@@ -117,6 +117,17 @@ const englishGameAliases: Readonly<Record<string, string[]>> = {
   'grand-theft-auto-2-ps1-1999': ['GTA 2', 'GTA2'],
   'grand-theft-auto-london-1969-ps1-1999': ['GTA London 1969', 'Grand Theft Auto London 1969'],
   'grand-theft-auto-chinatown-wars-nds-2009': ['GTA Chinatown Wars', 'Grand Theft Auto Chinatown Wars'],
+  'bfcm-2026-skate-html5-2026': ['BFCM Skate', 'Black Friday Skate', 'Shopify BFCM Skate'],
+}
+
+// Chinese search terms for the games whose Chinese pages are still outside the
+// index. They help the on-site search find the page without publishing a page
+// that carries untranslated copy.
+const chineseSearchOnlyAliases: Readonly<Record<string, { en: string; aliases: string[] }>> = {
+  'bfcm-2026-skate-html5-2026': {
+    en: 'BFCM 2026 Skate',
+    aliases: ['BFCM 2026 滑板', 'BFCM滑板', '黑五滑板游戏', 'Shopify 滑板游戏'],
+  },
 }
 
 export function getReviewedChineseGameRouteIds() {
@@ -152,6 +163,10 @@ export function resolveChineseGameSearchQuery(query: string, locale: Locale) {
   for (const entry of Object.values(chineseGameNames)) {
     const aliases = [entry['zh-CN'], entry['zh-TW'], entry.en, ...(entry.searchAliases ?? [])]
     if (aliases.some((alias) => normalizeSearch(alias) === normalized)) return entry.en
+  }
+
+  for (const entry of Object.values(chineseSearchOnlyAliases)) {
+    if (entry.aliases.some((alias) => normalizeSearch(alias) === normalized)) return entry.en
   }
 
   return query

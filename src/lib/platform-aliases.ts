@@ -49,3 +49,11 @@ export function getCanonicalPlatformName(platform: string) {
 
   return canonicalPlatformNames[value.toLowerCase()] ?? value
 }
+
+// Browser titles were made for the browser, so they have no console release
+// to point at and no emulator that could be configured before a run.
+const browserNativePlatformNames = new Set(['HTML5', 'FLASH'])
+
+export function isBrowserNativePlatform(platform: string | undefined) {
+  return browserNativePlatformNames.has(getCanonicalPlatformName(platform?.trim() ?? ''))
+}

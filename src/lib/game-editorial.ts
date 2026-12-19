@@ -1817,6 +1817,38 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'RA2WEB public legal statement', href: 'https://www.ra2web.com/' },
     ],
   },
+  'bfcm-2026-skate-html5-2026': {
+    reviewedAt: '2026-12-18',
+    summary: 'BFCM 2026 Skate is the browser skateboarding game Shopify built for Black Friday Cyber Monday 2026. You steer a cel-shaded robot skater around a seaside skatepark, chain tricks for points and work through eight quests and eight challenges.',
+    description: [
+      'The official build is a three-dimensional cel-shaded skatepark on a seaside course, made with three.js, react-three-fiber, a WebGPU renderer and Rapier physics. It runs in the browser with a download under 20 MB, so the game starts without an install.',
+      'The controls stay simple on purpose: WASD moves the skater and Space jumps. While you are in the air the game draws the landing trajectory, lands the trick for you and keeps the score running, so the skill sits in the approach rather than in a button combo.',
+      'Black Friday live data surrounds the course. Billboards show the event globe with orders, items sold, unique shoppers and the distance covered by players, and players from more than 170 countries shared the same park over the event weekend.',
+      'Progression runs through eight quests and eight challenges, including collecting the B-F-C-M letters and delivering a package, with a private-room option that relays player positions over WebTransport. The catalog copy for this entry describes a simplified side-scrolling variant instead, so check the build that loads here before expecting the full feature set.',
+    ],
+    howToPlay: [
+      'Open the player, click inside the game so the keyboard goes to the canvas, then roll with WASD and jump with Space.',
+      'Watch the trajectory line that appears during a jump: it shows the landing spot, and the game completes the landing and the trick once you release the controls.',
+      'Ride the course to pick up the B-F-C-M letters and to find the package delivery quest, then open the objective list to see which challenges are still open.',
+      'If you want to skate with friends, use the private-room option in the menus of the build you loaded. Feature lists from other BFCM skate builds may not match this one.',
+    ],
+    tips: [
+      'Click inside the game once it loads, otherwise the keyboard input stays with the page and the skater does not move.',
+      'Line up ramps and rails before the jump. The game lands and performs the trick for you, so a clean approach is worth more than a late button press.',
+      'Reset the skater when it ends up against a wall. The physics runs continuously, and a stuck position is easier to clear than to push out of.',
+    ],
+    faq: [
+      { question: 'Is BFCM 2026 Skate free to play?', answer: 'Yes. The official build runs in the browser and needs no install or download, and you can start it from this page or from the official BFCM skate link.' },
+      { question: 'What are the controls in BFCM 2026 Skate?', answer: 'WASD moves the skater and Space jumps. The official build has no separate trick button: it draws the landing trajectory and plays the trick when you land.' },
+      { question: 'Does BFCM 2026 Skate have quests and challenges?', answer: 'The official build carries eight quests and eight challenges, among them collecting the B-F-C-M letters and delivering a package. Tricks earn the points that fill the objective list.' },
+      { question: 'Can I play BFCM 2026 Skate with other people?', answer: 'The official build offers a private room so you can skate with friends, with positions relayed over WebTransport. Availability depends on the build that loads here, so check the menus of the version you opened.' },
+      { question: 'Is this the same game as the one on bfcm.shop?', answer: 'It is the same event title, but the catalog copy for this entry describes a simplified side-scrolling variant with push and grab buttons. Treat the build that loads in the player as the source of truth for controls and modes.' },
+    ],
+    sources: [
+      { label: 'Shopify Engineering: Inside Shopify’s 2026 BFCM skate game', href: 'https://shopify.engineering/bfcm-skate-game' },
+      { label: 'Official BFCM 2026 skate game by Shopify', href: 'https://bfcm.shop/skate' },
+    ],
+  },
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {

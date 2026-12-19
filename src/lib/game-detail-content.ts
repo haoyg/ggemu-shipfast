@@ -1,5 +1,6 @@
 import { getI18n } from '#/lib/i18n'
 import type { GameEditorial } from './game-editorial'
+import { isBrowserNativePlatform } from './platform-aliases'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import {
   getGameDetailFaqs,
@@ -116,6 +117,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
   }
   const name = game.name?.trim() || getFallbackName(locale)
   const playerTip = getPlayerTip(name, game.players, locale)
+  // Browser titles have no emulator to configure, so the tip names the game
+  // controls instead of a console mapping menu.
+  const browserNative = isBrowserNativePlatform(game.platform)
 
   if (locale === 'ko') return { backgroundTitle: '게임 정보', background: `${name}의 플랫폼과 출시 정보는 게임 상세 정보를 확인하세요.`, tipsTitle: '플레이 팁', tips: ['게임 화면에 포커스를 둔 후 조작하세요.', '재시작 전에 진행 상황을 저장하세요. 지원 기능은 플레이어에 따라 다릅니다.'] }
   if (locale === 'zh-TW') {
@@ -124,7 +128,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       background: getGameBackgroundText(game, locale),
       tipsTitle: '遊玩技巧',
       tips: [
-        `開始 ${name} 前，先查看模擬器中的按鍵映射，並按自己的鍵盤或手柄習慣調整操作。`,
+        browserNative
+          ? `開始 ${name} 前，先查看遊戲內的操作設置，並按自己的鍵盤或手柄習慣調整按鍵。`
+          : `開始 ${name} 前，先查看模擬器中的按鍵映射，並按自己的鍵盤或手柄習慣調整操作。`,
         playerTip,
         '如果播放器提供存檔或導出功能，先嚐試保存並恢復一次；不要假定關閉標籤頁後進度仍會保留。',
       ],
@@ -137,7 +143,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       background: getGameBackgroundText(game, locale),
       tipsTitle: '游玩技巧',
       tips: [
-        `开始 ${name} 前，先查看模拟器中的按键映射，并按自己的键盘或手柄习惯调整操作。`,
+        browserNative
+          ? `开始 ${name} 前，先查看游戏内的操作设置，并按自己的键盘或手柄习惯调整按键。`
+          : `开始 ${name} 前，先查看模拟器中的按键映射，并按自己的键盘或手柄习惯调整操作。`,
         playerTip,
         '如果播放器提供存档或导出功能，先尝试保存并恢复一次；不要假定关闭标签页后进度仍会保留。',
       ],
@@ -150,7 +158,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       background: getGameBackgroundText(game, locale),
       tipsTitle: 'プレイのヒント',
       tips: [
-        `${name} を始める前に、エミュレーターのキー設定を確認し、キーボードやゲームパッドに合わせて調整してください。`,
+        browserNative
+          ? `${name} を始める前に、ゲームの操作設定を確認し、キーボードやゲームパッドに合わせて調整してください。`
+          : `${name} を始める前に、エミュレーターのキー設定を確認し、キーボードやゲームパッドに合わせて調整してください。`,
         playerTip,
         'プレーヤーにセーブやエクスポート機能がある場合は、保存と読み込みを一度試してください。タブを閉じても進行状況が残るとは限りません。',
       ],
@@ -162,7 +172,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
     background: getGameBackgroundText(game, locale),
     tipsTitle: 'Play Tips',
     tips: [
-      `Before starting ${name}, review the emulator controls and adjust the key mapping for your keyboard or controller.`,
+      browserNative
+        ? `Before starting ${name}, check the controls inside the game and adjust the key mapping for your keyboard or controller.`
+        : `Before starting ${name}, review the emulator controls and adjust the key mapping for your keyboard or controller.`,
       playerTip,
       'If the player offers save or export controls, test saving and restoring first. Do not assume progress survives closing the tab.',
     ],
@@ -206,7 +218,12 @@ function getGameBackgroundText(game: PublicGame, locale: Locale) {
   const platformText = platform ? ` for ${platform}` : ''
   const developerText = developer ? ` and developed by ${developer}` : ''
   const categoryText = categories.length > 0 ? ` It is part of the ${categories.join(', ')} genres.` : ''
-  return `${release}${platformText}${developerText}, ${name} is built around its original console experience.${categoryText}`
+  // A browser title never had a console release, so the page cannot point at
+  // a console experience that does not exist.
+  const experienceText = isBrowserNativePlatform(game.platform)
+    ? `${name} plays in the browser, so you can start it without a console or a separate download.`
+    : `${name} is built around its original console experience.`
+  return `${release}${platformText}${developerText}, ${experienceText}${categoryText}`
 }
 
 function getBrowserPlayText(game: PublicGame, locale: Locale) {

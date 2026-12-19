@@ -503,7 +503,13 @@ export function truncateText(value: string, maxLength: number) {
     return value
   }
 
-  return `${value.slice(0, maxLength - 3).trim()}...`
+  const clipped = value.slice(0, maxLength - 3)
+  // The snippet ends at a word break, so it never stops in the middle of a
+  // word. Text without spaces keeps the hard cut.
+  const wordBreak = clipped.lastIndexOf(' ')
+  const text = wordBreak > 0 ? clipped.slice(0, wordBreak) : clipped
+
+  return `${text.trim()}...`
 }
 
 function buildEnglishGameDescription(

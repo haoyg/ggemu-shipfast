@@ -37,6 +37,11 @@ export const seoPriorityGames: ReadonlyArray<SeoPriorityGame> = [
     slug: 'tekken-ps1-1995',
     collectionPath: '/en/ps1-games',
   },
+  {
+    name: 'BFCM 2026 Skate',
+    platform: 'HTML5',
+    slug: 'bfcm-2026-skate-html5-2026',
+  },
 ]
 
 const chinesePlatformPicks: ReadonlyArray<SeoPriorityGame> = [

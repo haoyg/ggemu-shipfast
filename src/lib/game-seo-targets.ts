@@ -580,6 +580,14 @@ const targetedGameSeoBySlug = {
     description: 'Open RA2WEB in your browser and check the setup requirements for this unofficial Red Alert 2-inspired project, including original game-file import.',
     keywords: 'RA2WEB online, Red Alert 2 browser project, unofficial RA2 web game, browser real time strategy',
   },
+  'bfcm-2026-skate-html5-2026': {
+    heading: 'Play BFCM 2026 Skate Online',
+    title: 'BFCM 2026 Skate Online Free | Shopify Black Friday Game | POKOPIE',
+    description:
+      'Play BFCM 2026 Skate online free in your browser with no download. Shopify built this Black Friday game: skate the seaside park and land the tricks.',
+    keywords:
+      'BFCM 2026 Skate, BFCM Skate online, Shopify BFCM 2026, Black Friday skate game, play BFCM 2026 Skate online, bfcm shop skate game',
+  },
   [shonenJumpOnePieceTargetSlug]: {
     heading: "Play Shonen Jump's One Piece Online",
     title: 'Play One Piece Online - Shonen Jump GBA Game | POKOPIE',

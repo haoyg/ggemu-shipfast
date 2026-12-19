@@ -470,7 +470,7 @@ export function DefaultHomeTemplate(props: HomeTemplateProps) {
                   </div>
                   <span className="text-xs font-semibold uppercase tracking-[0.14em] text-white/45">Play in your browser</span>
                 </div>
-                <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-5">
+                <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6">
                   {seoPriorityGames.map((game) => (
                     <Link
                       className="group flex min-h-16 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 transition hover:-translate-y-0.5 hover:border-cyan-300/45 hover:bg-white/[0.08]"

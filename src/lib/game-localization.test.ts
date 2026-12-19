@@ -25,6 +25,11 @@ describe('localizePublicGame', () => {
     expect(resolveChineseGameSearchQuery('Contra', 'en')).toBe('Contra')
     expect(resolveChineseGameSearchQuery('未知游戏', 'zh-CN')).toBe('未知游戏')
   })
+
+  it('maps the Chinese search terms of a browser title that is not in the Chinese index yet', () => {
+    expect(resolveChineseGameSearchQuery('BFCM 2026 滑板', 'zh-CN')).toBe('BFCM 2026 Skate')
+    expect(resolveChineseGameSearchQuery('黑五滑板游戏', 'zh-CN')).toBe('BFCM 2026 Skate')
+  })
   it('uses a reviewed English title override across the game object', () => {
     const game = localizePublicGame({
       url_slug: 'pokemon-emerald-gba-2004',

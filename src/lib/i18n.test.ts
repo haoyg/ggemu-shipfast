@@ -11,6 +11,7 @@ import {
   getLocalizedBlogPostExcerpt,
   getLocalizedCategoryLabels,
   isSupportedLocale,
+  truncateText,
 } from './i18n'
 
 const mojibakePattern = /涓|鏃|漏|銈|鍏|鐜|瑾|俙|锛焋/
@@ -267,4 +268,26 @@ it.each(['fr', 'de'] as const)('keeps complete message keys and interpolation to
   expect(translated.home.page).toContain('{pages}')
   expect(translated.home.totalGames).toContain('{total}')
   expect(buildGameDetailSeo({ name: 'Test', categories: ['Puzzle'] }, locale).description).not.toContain('undefined')
+})
+
+describe('truncateText', () => {
+  it('cuts a long text at a word break', () => {
+    const truncated = truncateText('Ride through a seaside skatepark, chain the tricks and finish every quest.', 60)
+
+    expect(truncated.endsWith('...')).toBe(true)
+    expect(truncated).not.toContain('a...')
+    expect(truncated.length).toBeLessThanOrEqual(60)
+    expect(truncated).toBe('Ride through a seaside skatepark, chain the tricks and...')
+  })
+
+  it('keeps a short text unchanged', () => {
+    expect(truncateText('Short description', 155)).toBe('Short description')
+  })
+
+  it('keeps text without spaces inside the limit', () => {
+    const truncated = truncateText('这是一段没有空格的中文简介文字内容', 10)
+
+    expect(truncated.length).toBeLessThanOrEqual(10)
+    expect(truncated.endsWith('...')).toBe(true)
+  })
 })

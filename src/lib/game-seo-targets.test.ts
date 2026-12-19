@@ -73,6 +73,29 @@ describe('localized game page copy', () => {
   })
 })
 
+describe('BFCM 2026 Skate page copy', () => {
+  const game = { url_slug: 'bfcm-2026-skate-html5-2026', name: 'BFCM 2026 Skate' }
+
+  it('targets the search terms of the title', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.heading).toBe('Play BFCM 2026 Skate Online')
+    expect(seo?.title).toContain('Black Friday')
+    expect(seo?.title).toContain('Free')
+    expect(seo?.keywords).toContain('BFCM 2026 Skate')
+  })
+
+  it('keeps the English description inside the length a search result shows', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.description).toContain('no download')
+    expect(seo?.description).toContain('Black Friday')
+    expect(seo?.description).toContain('Shopify')
+    expect(seo?.description.length).toBeLessThanOrEqual(155)
+    expect(seo?.description.endsWith('...')).toBe(false)
+  })
+})
+
 describe('Mother 2 Deluxe page copy', () => {
   const game = { url_slug: 'mother-2-deluxe-snes-1994' }
 

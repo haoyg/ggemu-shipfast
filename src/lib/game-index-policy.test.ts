@@ -207,4 +207,10 @@ describe('game index policy', () => {
       'it',
     ])
   })
+
+  it('indexes the BFCM 2026 Skate page in English only until it carries Chinese copy', () => {
+    const game = { url_slug: 'bfcm-2026-skate-html5-2026', name: 'BFCM 2026 Skate' }
+
+    expect(getIndexableGameLocales(game)).toEqual(['en'])
+  })
 })

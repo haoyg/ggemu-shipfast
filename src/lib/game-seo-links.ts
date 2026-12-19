@@ -67,6 +67,28 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
   ],
   [
     {
+      label: 'Play BFCM 2026 Skate online',
+      slug: 'bfcm-2026-skate-html5-2026',
+    },
+    {
+      label: 'Play Spike GP online',
+      slug: 'spike-gp-html5-2026',
+    },
+    {
+      label: 'Play Hill Climb Racing online',
+      slug: 'hill-climb-racing-html5-2012',
+    },
+    {
+      label: 'Play Flowline online',
+      slug: 'flowline-an-endless-mountain-html5',
+    },
+    {
+      label: 'Play Winning Eleven 4 online',
+      slug: 'winning-eleven-4-ps1-1999',
+    },
+  ],
+  [
+    {
       label: "Play Shonen Jump's One Piece online",
       slug: 'shonen-jump-s-one-piece-gba-2005',
     },
