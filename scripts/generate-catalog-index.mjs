@@ -7,7 +7,7 @@
 // cover it with reviewed copy. The list stays static so the sitemap never has
 // to call the upstream API.
 //
-// Usage: npm run generate-catalog-index [-- --limit 1000 --per-platform 60]
+// Usage: npm run generate-catalog-index [-- --limit 1400 --per-platform 120]
 
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
@@ -18,14 +18,18 @@ const SOURCE_DIRECTORY = 'src'
 // games, not the copy that puts a page into the index. A game that only has a
 // reviewed name there is still new to the index.
 const OVERRIDE_FILE = 'src/lib/game-localization.ts'
+// The tables hold a meta title on its own, and a title alone does not put a
+// page into the index, so a game that is named there and nowhere else stays
+// open for the batch.
+const META_TITLE_TABLES = ['reviewedEnglishMetaTitles', 'reviewedSimplifiedChineseMetaTitles', 'reviewedTraditionalChineseMetaTitles']
 // The list of this file is the result of the run, so a new run starts from the
 // upstream catalog again instead of keeping the games of the last run.
 const TARGET_FILE = 'src/lib/catalog-game-index.ts'
 const PAGE_SIZE = 100
 const MIN_DESCRIPTION_LENGTH = 120
 const MIN_HOW_TO_PLAY_LENGTH = 80
-const DEFAULT_TOTAL_LIMIT = 1000
-const DEFAULT_PLATFORM_LIMIT = 60
+const DEFAULT_TOTAL_LIMIT = 1400
+const DEFAULT_PLATFORM_LIMIT = 120
 // The upstream answers a page of the list with a retry when the request
 // fails, so a dropped page never shortens the list of the batch.
 const MAX_PAGE_ATTEMPTS = 4
@@ -110,7 +114,9 @@ async function collectSourceFiles(directory) {
   const files = []
 
   for (const entry of entries) {
-    const path = join(directory, entry.name)
+    // The paths keep the separator of the platform out of the list, so the
+    // files the run holds are the same on every machine.
+    const path = join(directory, entry.name).split('\\').join('/')
 
     if (entry.isDirectory()) {
       files.push(...(await collectSourceFiles(path)))
@@ -127,20 +133,74 @@ async function collectSourceFiles(directory) {
 
 // The games that the site already covers stay out of the batch, so the list
 // only holds games that are new to the index.
+//
+// A test names a game as an example and a meta title gives a game its name in
+// the search result, but neither of them writes the copy of the page, so a
+// game that is named in a test or in a meta title table alone is still new to
+// the index.
 async function collectReferencedRouteIds(routeIds) {
   const referenced = new Set()
 
   for (const file of await collectSourceFiles(SOURCE_DIRECTORY)) {
     if (file === OVERRIDE_FILE || file === TARGET_FILE) continue
+    if (file.endsWith('.test.ts') || file.endsWith('.test.tsx')) continue
 
     const source = await readFile(file, 'utf8')
+    const slugs = file.endsWith('game-seo-targets.ts')
+      ? collectRouteIdsOutsideMetaTitles(source)
+      : new Set([...source.matchAll(quotedSlugPattern)].map((match) => match[1]))
 
-    for (const match of source.matchAll(quotedSlugPattern)) {
-      if (routeIds.has(match[1])) referenced.add(match[1])
+    for (const slug of slugs) {
+      if (routeIds.has(slug)) referenced.add(slug)
     }
   }
 
   return referenced
+}
+
+// The body of one table of the file, so a slug can be counted inside the meta
+// title tables and outside them.
+function readTableBody(source, tableName) {
+  const start = source.indexOf(`const ${tableName}`)
+  if (start === -1) return ''
+
+  const open = source.indexOf('{', start)
+  let depth = 0
+
+  for (let index = open; index < source.length; index += 1) {
+    if (source[index] === '{') depth += 1
+    if (source[index] === '}') {
+      depth -= 1
+      if (depth === 0) return source.slice(open, index + 1)
+    }
+  }
+
+  return ''
+}
+
+// The slugs that the file names outside the meta title tables. A slug that the
+// file only names in a meta title table is a game without a page of its own.
+function collectRouteIdsOutsideMetaTitles(source) {
+  const counts = new Map()
+  const titleCounts = new Map()
+
+  for (const match of source.matchAll(quotedSlugPattern)) {
+    counts.set(match[1], (counts.get(match[1]) ?? 0) + 1)
+  }
+
+  for (const table of META_TITLE_TABLES) {
+    for (const match of readTableBody(source, table).matchAll(quotedSlugPattern)) {
+      titleCounts.set(match[1], (titleCounts.get(match[1]) ?? 0) + 1)
+    }
+  }
+
+  const slugs = new Set()
+
+  for (const [slug, count] of counts) {
+    if (count > (titleCounts.get(slug) ?? 0)) slugs.add(slug)
+  }
+
+  return slugs
 }
 
 // The reviewed English names of the catalog games live in the override file.
