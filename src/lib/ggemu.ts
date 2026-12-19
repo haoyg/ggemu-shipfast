@@ -29,6 +29,8 @@ const GGEMU_DETAIL_EDGE_STALE_TTL_MS = 1000 * 60 * 60 * 24 * 7
 const GGEMU_SEARCH_EDGE_FRESH_TTL_MS = 1000 * 60 * 15
 const GGEMU_SEARCH_EDGE_STALE_TTL_MS = 1000 * 60 * 60 * 24
 const GGEMU_RELATED_GAMES_TIMEOUT_MS = 2_000
+const GGEMU_RELATED_GAMES_CACHE_TTL_MS = 1000 * 60 * 30
+const GGEMU_RELATED_GAMES_CACHE_MAX_ENTRIES = 400
 const GGEMU_CACHE_MAX_ENTRIES = 500
 const BLOCKED_IMAGE_HOSTS = new Set([
   'cdn.emulatorgamer.com',
@@ -724,6 +726,45 @@ async function fetchRandomPlayableGame(platform: string | undefined) {
   return null
 }
 
+// The upstream is slow when many pages ask it the same question, and the
+// answer of a category is the same for every page of that category. The
+// answer of every question is therefore kept for a while, so one question
+// reaches the upstream once and the pages behind it read the kept answer.
+const relatedGamesCache = new Map<string, { expiresAt: number; games: Array<PublicGame> }>()
+
+async function fetchRelatedGameList(key: string, params: URLSearchParams) {
+  const cached = relatedGamesCache.get(key)
+
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.games
+  }
+
+  const result = await fetchGames(params, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
+  const games = result?.games ?? []
+
+  // A question the upstream did not answer is not kept, so one slow answer
+  // does not empty the list of the pages behind it for half an hour.
+  if (games.length > 0) {
+    relatedGamesCache.set(key, {
+      expiresAt: Date.now() + GGEMU_RELATED_GAMES_CACHE_TTL_MS,
+      games,
+    })
+    pruneRelatedGamesCache()
+  }
+
+  return games
+}
+
+// The cache holds a list for every question that was asked, so the entry that
+// expires first leaves when the cache grows past its size.
+function pruneRelatedGamesCache() {
+  if (relatedGamesCache.size <= GGEMU_RELATED_GAMES_CACHE_MAX_ENTRIES) return
+
+  const oldest = [...relatedGamesCache.entries()].sort((left, right) => left[1].expiresAt - right[1].expiresAt)[0]
+
+  if (oldest) relatedGamesCache.delete(oldest[0])
+}
+
 // The related list of a page is built from the titles that belong to the same
 // game or series. A category query alone would give every page of a category
 // the same most popular titles, so the title of the game leads the list and
@@ -760,28 +801,24 @@ async function fetchRelatedGames({
 
   addOptionalParam(categoryParams, 'category', category)
   addOptionalParam(developerParams, 'query', developer)
-  addOptionalParam(titleParams, 'query', getRelatedTitleQuery(name))
 
-  const [titleResult, developerResult, categoryResult] = await Promise.all([
-    name
-      ? fetchGames(titleParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
-      : null,
-    developer
-      ? fetchGames(developerParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
-      : null,
-    category
-      ? fetchGames(categoryParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
-      : null,
+  const title = getRelatedTitleQuery(name)
+  addOptionalParam(titleParams, 'query', title)
+
+  const [titleGames, developerGames, categoryGames] = await Promise.all([
+    title ? fetchRelatedGameList(`title:${title}`, titleParams) : [],
+    developer ? fetchRelatedGameList(`developer:${developer}`, developerParams) : [],
+    category ? fetchRelatedGameList(`category:${category}`, categoryParams) : [],
   ])
 
-  const relatedByTitle = dedupeGames(titleResult?.games ?? [])
+  const relatedByTitle = dedupeGames(titleGames)
     .filter((game) => !isSameGame(game, currentId))
     .slice(0, 6)
-  const relatedByDeveloper = dedupeGames(developerResult?.games ?? [])
+  const relatedByDeveloper = dedupeGames(developerGames)
     .filter((game) => !isSameGame(game, currentId))
     .filter((game) => game.developer?.trim() === developer?.trim())
     .slice(0, 6)
-  const relatedByCategory = dedupeGames(categoryResult?.games ?? [])
+  const relatedByCategory = dedupeGames(categoryGames)
     .filter((game) => !isSameGame(game, currentId))
     .slice(0, 6)
 

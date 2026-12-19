@@ -82,4 +82,79 @@ describe('related game loading', () => {
 
     expect(result.relatedByTitle.map((game) => game.url_slug)).toEqual(['metal-slug-3-arcade-2000'])
   })
+
+  it('keeps the answer of the upstream for the pages that ask the same question', async () => {
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({
+      success: true,
+      data: [
+        { _id: '1', url_slug: 'metal-slug-arcade-1996', name: 'Metal Slug', platform: 'Arcade', categories: ['Shooter'], developer: 'SNK' },
+      ],
+      pagination: { total: 1, page: 1, limit: 8, pages: 1 },
+    })))
+    const { getRelatedGamePageData } = await import('./ggemu')
+    const first = await getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-4-arcade-2002',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 4',
+      },
+    })
+
+    expect(fetchMock).toHaveBeenCalledTimes(3)
+
+    // The response of the upstream is kept for a few minutes, so the time
+    // passes before the kept answers of the site are the only ones left.
+    await vi.advanceTimersByTimeAsync(6 * 60 * 1000)
+
+    // The second page of the series asks the upstream the same three
+    // questions, so the kept answers answer them.
+    const second = await getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-3-arcade-2000',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 3',
+      },
+    })
+
+    expect(fetchMock).toHaveBeenCalledTimes(3)
+    expect(second.relatedByCategory.map((game) => game.url_slug)).toEqual(
+      first.relatedByCategory.map((game) => game.url_slug),
+    )
+  })
+
+  it('asks the upstream again when it did not answer', async () => {
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({
+      success: true,
+      data: [],
+      pagination: { total: 0, page: 1, limit: 8, pages: 0 },
+    })))
+    const { getRelatedGamePageData } = await import('./ggemu')
+    await getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-4-arcade-2002',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 4',
+      },
+    })
+
+    await vi.advanceTimersByTimeAsync(6 * 60 * 1000)
+
+    await getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-4-arcade-2002',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 4',
+      },
+    })
+
+    expect(fetchMock).toHaveBeenCalledTimes(6)
+  })
 })
