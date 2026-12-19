@@ -7,7 +7,7 @@
 // cover it with reviewed copy. The list stays static so the sitemap never has
 // to call the upstream API.
 //
-// Usage: npm run generate-catalog-index [-- --limit 500 --per-platform 36]
+// Usage: npm run generate-catalog-index [-- --limit 1000 --per-platform 60]
 
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
@@ -24,8 +24,11 @@ const TARGET_FILE = 'src/lib/catalog-game-index.ts'
 const PAGE_SIZE = 100
 const MIN_DESCRIPTION_LENGTH = 120
 const MIN_HOW_TO_PLAY_LENGTH = 80
-const DEFAULT_TOTAL_LIMIT = 500
-const DEFAULT_PLATFORM_LIMIT = 36
+const DEFAULT_TOTAL_LIMIT = 1000
+const DEFAULT_PLATFORM_LIMIT = 60
+// The upstream answers a page of the list with a retry when the request
+// fails, so a dropped page never shortens the list of the batch.
+const MAX_PAGE_ATTEMPTS = 4
 
 const objectIdPattern = /^[0-9a-f]{24}$/
 const routeIdPattern = /^[a-z0-9][a-z0-9-]*$/
@@ -63,16 +66,43 @@ async function fetchPlayableGames() {
 
   while (page <= pages) {
     const url = `${UPSTREAM_SEARCH_URL}?page=${page}&limit=${PAGE_SIZE}&play_online=1&sort=popular`
-    const response = await fetch(url)
-    const payload = await response.json()
-    const data = Array.isArray(payload?.data) ? payload.data : []
+    const { data, pagination } = await fetchPage(url)
 
-    pages = payload?.pagination?.pages ?? 1
+    pages = pagination?.pages ?? 1
     games.push(...data)
     page += 1
   }
 
   return games
+}
+
+// The upstream drops a request now and then, and a page that is missing
+// would take a game out of the batch, so the page is asked again. A page that
+// the upstream answers with an empty list is a real answer, so the retry only
+// covers a request that failed.
+async function fetchPage(url) {
+  let lastError = null
+
+  for (let attempt = 1; attempt <= MAX_PAGE_ATTEMPTS; attempt += 1) {
+    try {
+      const response = await fetch(url)
+
+      if (!response.ok) {
+        throw new Error(`The upstream answered ${response.status}`)
+      }
+
+      const payload = await response.json()
+      const data = Array.isArray(payload?.data) ? payload.data : []
+
+      return { data, pagination: payload?.pagination }
+    } catch (error) {
+      lastError = error
+    }
+
+    await new Promise((resolve) => setTimeout(resolve, 500 * attempt))
+  }
+
+  throw new Error(`The upstream page ${url} failed: ${lastError}`)
 }
 
 async function collectSourceFiles(directory) {
@@ -227,6 +257,17 @@ export function selectCatalogRouteIds(games, referencedRouteIds, reviewedEnglish
     selected.push(candidate.routeId)
 
     if (selected.length >= totalLimit) break
+  }
+
+  // A page that is already published keeps its place, even when the upstream
+  // record no longer passes the rules or another copy of the same title won
+  // the group, so a new run never drops a page that the search engines know.
+  for (const routeId of published) {
+    if (selected.includes(routeId)) continue
+    if (!byRouteId.has(routeId)) continue
+    if (unwantedTitlePattern.test(routeId)) continue
+
+    selected.push(routeId)
   }
 
   return selected.sort()
