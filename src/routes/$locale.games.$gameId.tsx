@@ -143,7 +143,13 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
       editorial,
       indexableLocales,
       kind: 'ready' as const,
-      metaDescription: gameSeo.getGameMetaDescription(detail.game, locale),
+      // A reviewed page describes itself better than the upstream record does,
+      // and the upstream text is sometimes shared by the pages of one series.
+      // The summary of the page is the line a search result shows.
+      metaDescription: pickGameMetaDescription(
+        gameSeo.getGameMetaDescription(detail.game, locale),
+        editorial?.summary,
+      ),
       metaTitle: gameSeo.getGameMetaTitle(detail.game, locale),
       relatedGames,
       searchSeo: gameSeo.getGameSearchSeo(detail.game, locale),
@@ -331,6 +337,18 @@ function formatEditorialReviewDate(reviewedAt: string) {
     timeZone: 'UTC',
     year: 'numeric',
   }).format(new Date(`${reviewedAt}T00:00:00Z`))
+}
+
+/**
+ * The search description of a page is the reviewed line of that page. The
+ * upstream text is the fallback, and the pages of one series share it, so a
+ * reviewed page never shows a description another page of its series shows.
+ */
+export function pickGameMetaDescription(
+  reviewedDescription: string | undefined,
+  editorialSummary: string | undefined,
+) {
+  return reviewedDescription ?? editorialSummary
 }
 
 /**

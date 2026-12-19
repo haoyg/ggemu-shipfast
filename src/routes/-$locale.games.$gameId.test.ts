@@ -1,9 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
+import { getGameEditorial } from '#/lib/game-editorial'
+import { getGameMetaDescription } from '#/lib/game-seo-targets'
+import type { PublicGame } from '#/lib/ggemu'
 import {
   buildGameDetailMetaSeo,
   buildGameStructuredData,
   getRelatedGuideForGame,
+  pickGameMetaDescription,
 } from './$locale.games.$gameId'
 
 describe('buildGameDetailMetaSeo', () => {
@@ -41,6 +45,35 @@ describe('buildGameDetailMetaSeo', () => {
     )
 
     expect(seo.description).toBe('Play it online.')
+  })
+})
+
+describe('pickGameMetaDescription', () => {
+  it('shows the reviewed line of a page instead of the text the pages of one series share', () => {
+    const routeIds = [
+      'phoenix-wright-ace-attorney-gba-2001',
+      'phoenix-wright-ace-attorney-justice-for-all-gba-2002',
+      'phoenix-wright-ace-attorney-trials-and-tribulations-gba-2004',
+      'phoenix-wright-ace-attorney-nds-2005',
+    ]
+    const descriptions = routeIds.map((routeId) => {
+      const game = { url_slug: routeId } as PublicGame
+      const editorial = getGameEditorial(game, 'en')
+
+      return pickGameMetaDescription(getGameMetaDescription(game, 'en'), editorial?.summary)
+    })
+
+    // The four pages used to show one description of the upstream record.
+    expect(new Set(descriptions).size).toBe(4)
+    for (const description of descriptions) {
+      expect(description).toBeTruthy()
+    }
+  })
+
+  it('keeps a reviewed description of the search table', () => {
+    expect(pickGameMetaDescription('Reviewed description.', 'The summary of the page.')).toBe(
+      'Reviewed description.',
+    )
   })
 })
 
