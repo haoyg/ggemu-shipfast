@@ -29,10 +29,11 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
 export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return editorial.howToPlay
   if (locale === 'fr' || locale === 'de' || locale === 'it') return [getGameDetailHowToPlay(game, locale)]
-  const guide = normalizeText(game.how_to_play) || getGameDetailHowToPlay(game, locale)
+  const guide = normalizeText(stripUpstreamFiller(game.how_to_play)) || getGameDetailHowToPlay(game, locale)
   const explicitParagraphs = game.how_to_play
     ?.split(/\r?\n\s*\r?\n/)
     .map(normalizeText)
+    .map(stripUpstreamFiller)
     .filter(Boolean)
 
   if (explicitParagraphs && explicitParagraphs.length > 1) {
@@ -42,6 +43,19 @@ export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, edi
   return groupSentences(guide)
 }
 
+// The upstream closes many guides with the same paragraph about identifying
+// what the game asks from the player. It says nothing about the game, so it
+// stays off the page instead of being published on dozens of titles.
+const upstreamFillerMarker = 'Start each session by identifying what the game'
+
+function stripUpstreamFiller(value: string | undefined) {
+  if (!value) return ''
+
+  const marker = value.indexOf(upstreamFillerMarker)
+
+  return marker < 0 ? value : value.slice(0, marker)
+}
+
 // The HowTo schema needs real steps. The generic "press play" line that
 // closes most pages is page copy, not a guide, so it stays out of the
 // structured data. The reviewed editorial steps and the upstream guide that
@@ -49,7 +63,7 @@ export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, edi
 export function getGameHowToSchemaSteps(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return editorial.howToPlay
   if (locale === 'fr' || locale === 'de' || locale === 'it') return []
-  if (!game.how_to_play?.trim()) return []
+  if (!stripUpstreamFiller(game.how_to_play).trim()) return []
 
   return getGameHowToPlayParagraphs(game, locale, editorial)
 }

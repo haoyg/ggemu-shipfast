@@ -128,6 +128,7 @@ export type GameDetailPageData = {
 export type RelatedGamesData = {
   relatedByCategory: Array<PublicGame>
   relatedByDeveloper: Array<PublicGame>
+  relatedByTitle?: Array<PublicGame>
 }
 
 export type BlogPost = {
@@ -183,6 +184,7 @@ type RelatedGamesPayload = {
   currentId: string
   developer?: string
   locale?: Locale
+  name?: string
 }
 
 type BlogPostSearchPayload = {
@@ -722,14 +724,20 @@ async function fetchRandomPlayableGame(platform: string | undefined) {
   return null
 }
 
+// The related list of a page is built from the titles that belong to the same
+// game or series. A category query alone would give every page of a category
+// the same most popular titles, so the title of the game leads the list and
+// the category only fills the remaining slots.
 async function fetchRelatedGames({
   category,
   currentId,
   developer,
+  name,
 }: {
   category?: string
   currentId: string
   developer?: string
+  name?: string
 }) {
   const categoryParams = new URLSearchParams({
     limit: '8',
@@ -743,28 +751,56 @@ async function fetchRelatedGames({
     play_online: '1',
     sort: 'popular',
   })
+  const titleParams = new URLSearchParams({
+    limit: '8',
+    page: '1',
+    play_online: '1',
+    sort: 'popular',
+  })
 
   addOptionalParam(categoryParams, 'category', category)
   addOptionalParam(developerParams, 'query', developer)
+  addOptionalParam(titleParams, 'query', getRelatedTitleQuery(name))
 
-  const [categoryResult, developerResult] = await Promise.all([
-    category
-      ? fetchGames(categoryParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
+  const [titleResult, developerResult, categoryResult] = await Promise.all([
+    name
+      ? fetchGames(titleParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
       : null,
     developer
       ? fetchGames(developerParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
       : null,
+    category
+      ? fetchGames(categoryParams, { timeoutMs: GGEMU_RELATED_GAMES_TIMEOUT_MS }).catch(() => null)
+      : null,
   ])
 
-  const relatedByCategory = dedupeGames(categoryResult?.games ?? [])
+  const relatedByTitle = dedupeGames(titleResult?.games ?? [])
     .filter((game) => !isSameGame(game, currentId))
     .slice(0, 6)
   const relatedByDeveloper = dedupeGames(developerResult?.games ?? [])
     .filter((game) => !isSameGame(game, currentId))
     .filter((game) => game.developer?.trim() === developer?.trim())
     .slice(0, 6)
+  const relatedByCategory = dedupeGames(categoryResult?.games ?? [])
+    .filter((game) => !isSameGame(game, currentId))
+    .slice(0, 6)
 
-  return { relatedByCategory, relatedByDeveloper }
+  return { relatedByCategory, relatedByDeveloper, relatedByTitle }
+}
+
+// The upstream search matches a whole word of the title, so the full name of
+// a game finds only that game. The series name without its number and its
+// edition finds the games that belong together.
+function getRelatedTitleQuery(name: string | undefined) {
+  if (!name) return undefined
+
+  const base = name.split(/[:：]/)[0].split(' - ')[0].trim()
+  const shortened = base
+    .replace(/\s+version$/i, '')
+    .replace(/\s+\d+$/, '')
+    .trim()
+
+  return shortened || base || name
 }
 
 async function fetchBlogPosts(params: URLSearchParams) {
@@ -972,6 +1008,7 @@ export const getRelatedGamePageData = createServerFn({ method: 'GET' })
     currentId: payload.currentId,
     developer: payload.developer,
     locale: normalizeLocale(payload.locale),
+    name: payload.name,
   }))
   .handler(async ({ data }) => {
     const { markIndexableGames } = await import('#/lib/game-index-policy')
@@ -980,6 +1017,7 @@ export const getRelatedGamePageData = createServerFn({ method: 'GET' })
     return {
       relatedByCategory: markIndexableGames(localizePublicGames(result.relatedByCategory, data.locale), data.locale),
       relatedByDeveloper: markIndexableGames(localizePublicGames(result.relatedByDeveloper, data.locale), data.locale),
+      relatedByTitle: markIndexableGames(localizePublicGames(result.relatedByTitle ?? [], data.locale), data.locale),
     } satisfies RelatedGamesData
   })
 

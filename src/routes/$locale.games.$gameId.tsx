@@ -123,10 +123,12 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
           currentId,
           developer: detail.game.developer,
           locale,
+          name: detail.game.name,
         },
       }).catch(() => ({
         relatedByCategory: [],
         relatedByDeveloper: [],
+        relatedByTitle: [],
       })),
       import('#/lib/game-editorial'),
       import('#/lib/game-seo-targets'),
@@ -261,13 +263,16 @@ function getNotFoundLocale(data: unknown) {
 }
 
 function getRelatedGames(
-  relatedByCategory: Array<PublicGame>,
+  relatedByTitle: Array<PublicGame>,
   relatedByDeveloper: Array<PublicGame>,
+  relatedByCategory: Array<PublicGame>,
   currentGame: PublicGame,
 ) {
   const seen = new Set<string>()
 
-  return [...relatedByCategory, ...relatedByDeveloper]
+  // The titles of the same series come first, then the games of the same
+  // studio, and only then the popular titles of the category.
+  return [...relatedByTitle, ...relatedByDeveloper, ...relatedByCategory]
     .filter((game) => {
       const id = getGameRouteId(game)
 
@@ -720,8 +725,9 @@ function LocalizedGameDetailPage() {
 
           <RelatedGameSection
             games={getRelatedGames(
-              relatedGames.relatedByCategory,
+              relatedGames.relatedByTitle ?? [],
               relatedGames.relatedByDeveloper,
+              relatedGames.relatedByCategory,
               game,
             )}
             lang={lang}

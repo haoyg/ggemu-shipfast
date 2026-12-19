@@ -40,6 +40,9 @@ const quotedSlugPattern = /'([a-z0-9][a-z0-9-]{2,60})'/g
 const articleWords = new Set(['a', 'an', 'the'])
 // The upstream keeps test builds and demos next to the real games.
 const unwantedTitlePattern = /\b(test|sdk|demo|beta|sample|trial)\b/
+// The upstream keeps one game twice under two names. The index holds the copy
+// that the catalog lists first, so the other copy never enters the batch.
+const excludedRouteIds = new Set(['goldeneye-007-n64-1997'])
 
 function readOption(name, fallback) {
   const index = process.argv.indexOf(`--${name}`)
@@ -246,6 +249,7 @@ export function selectCatalogRouteIds(games, referencedRouteIds, reviewedEnglish
 
   for (const [routeId, game] of byRouteId) {
     if (game.is_gcoin_game) continue
+    if (excludedRouteIds.has(routeId)) continue
 
     const description = (game.description ?? '').trim()
     const howToPlay = (game.how_to_play ?? '').trim()
@@ -326,6 +330,7 @@ export function selectCatalogRouteIds(games, referencedRouteIds, reviewedEnglish
     if (selected.includes(routeId)) continue
     if (!byRouteId.has(routeId)) continue
     if (unwantedTitlePattern.test(routeId)) continue
+    if (excludedRouteIds.has(routeId)) continue
 
     selected.push(routeId)
   }

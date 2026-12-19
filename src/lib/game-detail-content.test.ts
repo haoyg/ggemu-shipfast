@@ -57,6 +57,32 @@ describe('game detail visible content', () => {
     expect(getGameHowToSchemaSteps(contra, 'de')).toEqual([])
   })
 
+  it('drops the upstream filler paragraph from the guide', () => {
+    const padded = {
+      ...contra,
+      how_to_play:
+        'Move through each stage and clear a safe path.Start each session by identifying what the game is really asking from you: survive, clear stages or build score efficiently. That mindset helps you avoid random mistakes.',
+    }
+
+    const paragraphs = getGameHowToPlayParagraphs(padded, 'en')
+
+    expect(paragraphs.join(' ')).toContain('Move through each stage')
+    expect(paragraphs.join(' ')).not.toContain('identifying what the game')
+    expect(getGameHowToSchemaSteps(padded, 'en').join(' ')).not.toContain(
+      'identifying what the game',
+    )
+  })
+
+  it('keeps a guide that only carries the filler out of the steps', () => {
+    const padded = {
+      ...contra,
+      how_to_play:
+        'Start each session by identifying what the game is really asking from you: survive or build score efficiently.',
+    }
+
+    expect(getGameHowToSchemaSteps(padded, 'en')).toEqual([])
+  })
+
   it('builds background and practical sidebar tips from known game facts', () => {
     const content = getGameSidebarContent(contra, 'en')
 

@@ -325,7 +325,6 @@ const catalogGameRouteIds: ReadonlyArray<string> = [
   'golden-axe-arcade-1989',
   'golden-sun-gba-2001',
   'golden-sun-ii-the-lost-age-gba-2002',
-  'goldeneye-007-n64-1997',
   'golf-nes-1984',
   'good-night-mr-snoozleberg-ep1-flash-2000',
   'good-night-mr-snoozleberg-ep2-flash-2021',

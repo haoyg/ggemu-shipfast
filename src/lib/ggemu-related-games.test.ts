@@ -36,6 +36,7 @@ describe('related game loading', () => {
         currentId: 'upstream-game-nes-1990',
         developer: 'Konami',
         locale: 'en',
+        name: 'Contra',
       },
     })
 
@@ -44,7 +45,41 @@ describe('related game loading', () => {
     await expect(pending).resolves.toEqual({
       relatedByCategory: [],
       relatedByDeveloper: [],
+      relatedByTitle: [],
     })
-    expect(fetchMock).toHaveBeenCalledTimes(2)
+    expect(fetchMock).toHaveBeenCalledTimes(3)
+  })
+
+  it('asks the upstream for the titles of the same series', async () => {
+    fetchMock.mockImplementation(async (url: string) => {
+      const query = new URL(url).searchParams.get('query')
+
+      if (query === 'Metal Slug') {
+        return new Response(JSON.stringify({
+          success: true,
+          data: [
+            { _id: '1', url_slug: 'metal-slug-4-arcade-2002', name: 'Metal Slug 4', platform: 'Arcade', categories: ['Shooter'], developer: 'SNK' },
+            { _id: '2', url_slug: 'metal-slug-3-arcade-2000', name: 'Metal Slug 3', platform: 'Arcade', categories: ['Shooter'], developer: 'SNK' },
+          ],
+          pagination: { total: 2, page: 1, limit: 8, pages: 1 },
+        }))
+      }
+
+      return new Response(JSON.stringify({ success: true, data: [], pagination: { total: 0, page: 1, limit: 8, pages: 0 } }))
+    })
+    const { getRelatedGamePageData } = await import('./ggemu')
+    const pending = getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-4-arcade-2002',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 4',
+      },
+    })
+
+    const result = await pending
+
+    expect(result.relatedByTitle.map((game) => game.url_slug)).toEqual(['metal-slug-3-arcade-2000'])
   })
 })
