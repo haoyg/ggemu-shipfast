@@ -27,7 +27,7 @@ describe('game SEO internal links', () => {
 
   it('cross-links Chinese strategy pages without self-links or English labels', () => {
     const links = getGameSeoInternalLinks({ url_slug: 'san-guo-qun-ying-zhuan-2-html5-1998' }, 'zh-CN')
-    expect(links.map((link) => link.slug)).toEqual(['romance-of-the-three-kingdoms-iv-dos-1994', 'sanguosha-html5-2011', 'age-of-empires-ii-dos-1999', 'plants-vs-zombies-hybrid-html5-2024'])
+    expect(links.map((link) => link.slug)).toEqual(['romance-of-the-three-kingdoms-iv-dos-1994', 'sanguosha-html5-2011', 'age-of-empires-ii-dos-1999', 'plants-vs-zombies-hybrid-html5-2024', 'plants-vs-zombies-html5-2009'])
     expect(links.every((link) => link.label.includes('三国') || link.label.includes('帝国时代') || link.label.includes('植物大战僵尸'))).toBe(true)
     expect(getGameSeoInternalLinks({ url_slug: 'sanguosha-html5-2011' }, 'zh-CN').some((link) => link.slug === 'san-guo-qun-ying-zhuan-2-html5-1998')).toBe(true)
     expect(getGameSeoInternalLinks({ url_slug: 'unrelated-game' }, 'zh-CN')).toEqual([])
@@ -41,6 +41,7 @@ describe('game SEO internal links', () => {
       'romance-of-the-three-kingdoms-iv-dos-1994',
       'sanguosha-html5-2011',
       'plants-vs-zombies-hybrid-html5-2024',
+      'plants-vs-zombies-html5-2009',
     ])
     expect(getGameSeoInternalLinks({ url_slug: 'san-guo-qun-ying-zhuan-2-html5-1998' }, 'zh-CN')
       .some((link) => link.slug === 'age-of-empires-ii-dos-1999')).toBe(true)
@@ -55,6 +56,15 @@ describe('game SEO internal links', () => {
     ])
     expect(getGameSeoInternalLinks({ url_slug: 'plants-vs-zombies-html5-2009' }, 'en')
       .some((link) => link.slug === 'plants-vs-zombies-hybrid-html5-2024')).toBe(true)
+  })
+
+  it('cross-links the Plants vs. Zombies pages in Chinese', () => {
+    const links = getGameSeoInternalLinks({ url_slug: 'plants-vs-zombies-html5-2009' }, 'zh-CN')
+
+    expect(links.map((link) => link.slug)).toContain('plants-vs-zombies-hybrid-html5-2024')
+    expect(links.every((link) => link.label.includes('植物大战僵尸') || link.label.includes('帝国时代') || link.label.includes('三国'))).toBe(true)
+    expect(getGameSeoInternalLinks({ url_slug: 'plants-vs-zombies-hybrid-html5-2024' }, 'zh-CN')
+      .some((link) => link.slug === 'plants-vs-zombies-html5-2009')).toBe(true)
   })
 
   it('links Geometry Dash Advance to related timing and rhythm games', () => {

@@ -732,6 +732,7 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'tom-and-jerry-in-house-trap-ps1-2000': '在浏览器中游玩 PS1《猫和老鼠 捕鼠陷阱》。扮演小老鼠杰瑞在屋内奔跑，收集奶酪、爬上家具，并用陷阱拖住汤姆片刻。开始前可查看方向、跳跃与道具按键。',
   'age-of-empires-ii-dos-1999': '帝国时代2是 Ensemble Studios 于 1999 年推出的即时战略网页游戏。采集食物、木材、金币和石头，把文明从黑暗时代推进到帝王时代；早期侦察比早期军队更值钱，步兵、弓箭手、骑兵和攻城器械各有用武之地。页面提供浏览器免下载入口、玩法步骤、版本说明和常见问题。',
   'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版是 2024 年的浏览器改编塔防游戏。把两种以上原版植物合成杂交植物，收阳光、选卡片、点击草坪格子种下，抵挡新增的僵尸类型。页面提供免下载入口、玩法步骤、版本说明和常见问题。',
+  'plants-vs-zombies-html5-2009': '植物大战僵尸是 PopCap Games 于 2009 年推出的塔防游戏。收集阳光换取植物，在草坪上种下向日葵、豌豆射手和坚果墙，挡住一波又一波走向房子的僵尸。页面提供免下载入口、玩法步骤、版本说明和常见问题。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -767,6 +768,7 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'tom-and-jerry-in-house-trap-ps1-2000': '在瀏覽器玩 PS1《貓和老鼠 捕鼠陷阱》。扮演小老鼠傑瑞在屋內奔跑，收集乳酪、爬上傢俱，並用陷阱拖住湯姆片刻。開始前可查看方向、跳躍與道具按鍵。',
   'age-of-empires-ii-dos-1999': '帝國時代2是 Ensemble Studios 於 1999 年推出的即時戰略網頁遊戲。採集食物、木材、金幣和石頭，把文明從黑暗時代推進到帝王時代；早期偵察比早期軍隊更值錢，步兵、弓箭手、騎兵和攻城器械各有用武之地。頁面提供瀏覽器免下載入口、玩法步驟、版本說明和常見問題。',
   'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版是 2024 年的瀏覽器改編塔防遊戲。把兩種以上原版植物合成雜交植物，收陽光、選卡片、點擊草坪格子種下，抵擋新增的殭屍類型。頁面提供免下載入口、玩法步驟、版本說明和常見問題。',
+  'plants-vs-zombies-html5-2009': '植物大戰殭屍是 PopCap Games 於 2009 年推出的塔防遊戲。收集陽光換取植物，在草坪上種下向日葵、豌豆射手和堅果牆，擋住一波又一波走向房子的殭屍。頁面提供免下載入口、玩法步驟、版本說明和常見問題。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
@@ -872,12 +874,14 @@ const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000': 'Tenchu 2: Birth of the Stealth Assassins 在线玩 | PS1',
   'age-of-empires-ii-dos-1999': '帝国时代2在线玩（Age of Empires II）｜即时战略网页版｜POKOPIE',
   'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版在线玩（PvZ Hybrid）｜浏览器免下载塔防游戏｜POKOPIE',
+  'plants-vs-zombies-html5-2009': '植物大战僵尸在线玩（Plants vs. Zombies）｜浏览器免下载塔防游戏｜POKOPIE',
 }
 
 const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
   'contra-nes-1988': '魂斗羅在線玩（Contra）｜紅白機經典射擊遊戲｜POKOPIE',
   'age-of-empires-ii-dos-1999': '帝國時代2在線玩（Age of Empires II）｜即時戰略網頁版｜POKOPIE',
   'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版在線玩（PvZ Hybrid）｜瀏覽器免下載塔防遊戲｜POKOPIE',
+  'plants-vs-zombies-html5-2009': '植物大戰殭屍在線玩（Plants vs. Zombies）｜瀏覽器免下載塔防遊戲｜POKOPIE',
 }
 
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {

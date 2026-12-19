@@ -225,4 +225,10 @@ describe('game index policy', () => {
 
     expect(getIndexableGameLocales(game)).toEqual(['zh-CN', 'zh-TW', 'en'])
   })
+
+  it('indexes the original Plants vs. Zombies page in Chinese and English now that it carries reviewed copy', () => {
+    const game = { url_slug: 'plants-vs-zombies-html5-2009', name: 'Plants VS Zombies' }
+
+    expect(getIndexableGameLocales(game)).toEqual(['zh-CN', 'zh-TW', 'en'])
+  })
 })

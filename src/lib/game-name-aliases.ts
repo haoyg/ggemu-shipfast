@@ -127,6 +127,16 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     // for the English spelling of the mod.
     searchName: 'Plants vs Zombies Hybrid',
   },
+  'plants-vs-zombies-html5-2009': {
+    en: 'Plants vs. Zombies',
+    'zh-CN': '植物大战僵尸',
+    'zh-TW': '植物大戰殭屍',
+    searchAliases: ['植物大战僵尸1', '植物大戰殭屍1', 'PvZ'],
+    // The upstream catalog writes the title without the dots, and the spelling
+    // with the dots answers with a different game, so the search asks for the
+    // spelling the upstream knows.
+    searchName: 'Plants VS Zombies',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a
@@ -150,10 +160,6 @@ const chineseSearchOnlyAliases: Readonly<Record<string, { en: string; aliases: s
   'bfcm-2026-skate-html5-2026': {
     en: 'BFCM 2026 Skate',
     aliases: ['BFCM 2026 滑板', 'BFCM滑板', '黑五滑板游戏', 'Shopify 滑板游戏'],
-  },
-  'plants-vs-zombies-html5-2009': {
-    en: 'Plants VS Zombies',
-    aliases: ['植物大战僵尸', '植物大戰殭屍', '植物大战僵尸1', '植物大戰殭屍1'],
   },
 }
 

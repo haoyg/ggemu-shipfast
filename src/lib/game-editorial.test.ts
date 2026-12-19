@@ -261,6 +261,35 @@ describe('reviewed English game content', () => {
     expect(getGameEditorial(game, 'ko')).toBeUndefined()
   })
 
+  it.each([
+    ['zh-CN', '植物大战僵尸', '向日葵'],
+    ['zh-TW', '植物大戰殭屍', '向日葵'],
+  ] as const)('publishes the reviewed %s copy of the original Plants vs. Zombies page', (locale, expectedName, expectedText) => {
+    const game = { url_slug: 'plants-vs-zombies-html5-2009', description: 'Upstream copy', how_to_play: 'Upstream guide' }
+    const editorial = getGameEditorial(game, locale)!
+
+    expect(editorial.summary).toContain(expectedName)
+    expect([editorial.summary, ...editorial.description].join(' ')).toContain(expectedText)
+    expect(editorial.description.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.howToPlay.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.tips.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.faq.length).toBeGreaterThanOrEqual(3)
+    expect(editorial.sources.length).toBeGreaterThan(0)
+    expect(editorial.sources.every((source) => new URL(source.href).protocol === 'https:')).toBe(true)
+    expect(editorial.reviewedAt).toBe('2026-12-19')
+    expect(getGameDescriptionParagraphs(game, locale, editorial)).toEqual([editorial.summary, ...editorial.description])
+    expect(getGameHowToPlayParagraphs(game, locale, editorial)).toEqual(editorial.howToPlay)
+    expect(getGameFaqs(game, locale, editorial)).toEqual(editorial.faq)
+    expect(getGameEditorial(game, 'ja')).toBeUndefined()
+  })
+
+  it('publishes the reviewed English copy of the original Plants vs. Zombies page', () => {
+    const game = { url_slug: 'plants-vs-zombies-html5-2009' }
+
+    expect(getGameEditorial(game, 'en')).toBeUndefined()
+    expect(getGameSearchSeo(game, 'en')).toBeNull()
+  })
+
   it.each(slugs)('replaces inaccurate upstream copy consistently for %s', (url_slug) => {
     const game = { url_slug, description: 'Incorrect upstream description', how_to_play: 'Incorrect upstream guide' }
     const editorial = getGameEditorial(game, 'en')!

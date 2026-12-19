@@ -74,8 +74,13 @@ describe('localizePublicGame', () => {
 
   it('maps the Chinese search terms of the original Plants vs. Zombies page', () => {
     expect(resolveChineseGameSearchQuery('植物大战僵尸', 'zh-CN')).toBe('Plants VS Zombies')
+    expect(resolveChineseGameSearchQuery('PvZ', 'zh-CN')).toBe('Plants VS Zombies')
     expect(localizePublicGame({ url_slug: 'plants-vs-zombies-html5-2009', name: 'Plants VS Zombies' }, 'zh-CN').name)
-      .toBe('植物大战僵尸')
+      .toBe('植物大战僵尸（Plants vs. Zombies）')
+    expect(localizePublicGame({ url_slug: 'plants-vs-zombies-html5-2009', name: 'Plants VS Zombies' }, 'zh-TW').name)
+      .toBe('植物大戰殭屍（Plants vs. Zombies）')
+    expect(localizePublicGame({ url_slug: 'plants-vs-zombies-html5-2009', name: 'Plants VS Zombies' }, 'en').name)
+      .toBe('Plants vs. Zombies')
   })
   it('uses a reviewed English title override across the game object', () => {
     const game = localizePublicGame({

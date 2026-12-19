@@ -41,10 +41,8 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
     },
   },
   'plants-vs-zombies-html5-2009': {
-    name: {
-      'zh-CN': '植物大战僵尸',
-      'zh-TW': '植物大戰殭屍',
-    },
+    name: { en: 'Plants vs. Zombies' },
+    developer: 'PopCap Games',
   },
   'chobits-atashi-dake-no-hito-game-boy-advance-2002': {
     name: { en: 'Chobits: Atashi Dake no Hito', ja: 'チョビット', ko: '초비츠' },

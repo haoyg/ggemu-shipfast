@@ -2216,6 +2216,97 @@ const traditionalChinesePlantsVsZombiesHybridEditorial: GameEditorial = {
   ],
 }
 
+const chinesePlantsVsZombiesEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '《植物大战僵尸》（Plants vs. Zombies）是 PopCap Games 于 2009 年推出的塔防游戏。收集阳光换取植物，在草坪上种下向日葵、豌豆射手和坚果墙，挡住一波又一波走向你家的僵尸。',
+  description: [
+    '这一作是塔防玩法的代表作：僵尸沿着固定的路线从右边走来，你在草坪的方格上种植物，把它们挡在房屋之前。目录条目把它记为 2009 年的 HTML5 网页作品，分类为策略与休闲，标记为单人游戏，界面语言只有英语。',
+    '阳光是这一局唯一的资源。阳光会从天而降，也能由向日葵产出；你用阳光买下负责输出的豌豆射手，用坚果墙拖延僵尸，最后用樱桃炸弹一次性清掉整片区域。每一种植物都有价格和冷却时间，所以先种什么决定了后面能做什么。',
+    '僵尸分路推进，因此每一路都要单独布防：在它要走的那一路种下攻击植物拦住它，或者用防御植物换取时间。后面的波次越来越密，前期的阳光几乎全花在向日葵和便宜的输出植物上，等收入起来才铺得起完整的防线。',
+    '零售原版由 PopCap Games 开发、Electronic Arts 发行，如今以《Plants vs. Zombies GOTY Edition》出售，官方介绍里还包含冒险、益智和挑战等模式。上游目录只描述了草坪塔防这一部分，所以这一页讲的是浏览器里能看到的塔防玩法，其他模式以当前播放器的菜单为准。',
+  ],
+  howToPlay: [
+    '收集阳光。点击掉落的阳光，或者先种向日葵让它们持续产出。',
+    '在顶部选择植物卡片，再点击草坪方格把它种下去。卡片有冷却时间，刚用过的植物要等一会儿才能再种。',
+    '前期把阳光投在向日葵和豌豆射手上。向日葵决定后面的阳光收入，豌豆射手决定你能不能撑过第一波。',
+    '每一路都要有输出。僵尸沿着固定路线前进，只在它要走的那一路种豌豆射手才能拦住它，坚果墙用来给别的植物争取时间。',
+    '密集的波次靠樱桃炸弹清场。它一次性炸掉整片区域，用在敌人最多的那一波最划算。',
+  ],
+  tips: [
+    '前期不要急着把草坪铺满。先把阳光换成能产阳光的植物，收入起来之后才有钱布防。',
+    '坚果墙放在别的植物前面，而不是放在最后一格。它挡住的僵尸越多，后面的植物就有越多时间输出。',
+    '樱桃炸弹留到僵尸扎堆的时候用。零散扔出去只是炸掉一只僵尸，成片用才能改变这一波的节奏。',
+  ],
+  faq: [
+    { question: '植物大战僵尸可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩，不必下载模拟器。实际可玩的内容以加载后的版本为准。' },
+    { question: '植物大战僵尸怎么获得阳光？', answer: '阳光会从天而降，点击即可收集，向日葵则持续产出阳光。前期的阳光几乎都该花在向日葵上，因为后面所有的植物都要用阳光来买。' },
+    { question: '游戏里都有哪些植物？', answer: '上游玩法说明点名的有三种：负责输出的豌豆射手、负责拖延的坚果墙，以及一次性清场的樱桃炸弹，向日葵负责产出阳光。更多植物以当前播放器里的种子卡片为准。' },
+    { question: '这个游戏是什么语言的？', answer: '目录写明只有英语，所以即使在本站的中文页上，游戏界面仍然是英文。' },
+    { question: '可以和其他人一起玩吗？', answer: '这个目录条目标记为单人游戏、1 名玩家、不支持联网，所以浏览器版本没有对外说明联机功能。零售原版同样是单人游戏，打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
+  ],
+  sources: [
+    { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
+    { label: 'EA：Plants vs. Zombies 官方页面', href: 'https://www.ea.com/games/plants-vs-zombies' },
+    { label: '上游目录：Plants VS Zombies', href: 'https://ggemu.com/en/game/6b16a97147faa39557fd3690' },
+  ],
+}
+
+const traditionalChinesePlantsVsZombiesEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '《植物大戰殭屍》（Plants vs. Zombies）是 PopCap Games 於 2009 年推出的塔防遊戲。收集陽光換取植物，在草坪上種下向日葵、豌豆射手和堅果牆，擋住一波又一波走向你家的殭屍。',
+  description: [
+    '這一作是塔防玩法的代表：殭屍沿著固定的路線從右邊走來，你在草坪的方格上種植物，把牠們擋在房屋之前。目錄條目把它記為 2009 年的 HTML5 網頁作品，分類為策略與休閒，標記為單人遊戲，介面語言只有英語。',
+    '陽光是這一局唯一的資源。陽光會從天而降，也能由向日葵產出；你用陽光買下負責輸出的豌豆射手，用堅果牆拖延殭屍，最後用櫻桃炸彈一次性清掉整片區域。每一種植物都有價格和冷卻時間，所以先種什麼決定了後面能什麼。',
+    '殭屍分路推進，因此每一路都要單獨布防：在牠要走的那一路種下攻擊植物攔住牠，或者用防禦植物換取時間。後面的波次越來越密，前期陽光幾乎全花在向日葵和便宜的輸出植物上，等收入起來才鋪得起完整的防線。',
+    '零售原版由 PopCap Games 開發、Electronic Arts 發行，如今以《Plants vs. Zombies GOTY Edition》出售，官方介紹裡還包含冒險、益智和挑戰等模式。上游目錄只描述了草坪塔防這一部分，所以這一頁講的是瀏覽器裡能看到的塔防玩法，其他模式以目前播放器的選單為準。',
+  ],
+  howToPlay: [
+    '收集陽光。點擊掉落的陽光，或者先種向日葵讓牠們持續產出。',
+    '在頂部選擇植物卡片，再點擊草坪方格把牠種下去。卡片有冷卻時間，剛用過的植物要等一會兒才能再種。',
+    '前期把陽光投在向日葵和豌豆射手上。向日葵決定後面的陽光收入，豌豆射手決定你能不能撐過第一波。',
+    '每一路都要有輸出。殭屍沿著固定路線前進，只在牠要走的那一路種豌豆射手才能攔住牠，堅果牆用來給別的植物爭取時間。',
+    '密集的波次靠櫻桃炸彈清場。它一次性炸掉整片區域，用在敵人最多的那一波最划算。',
+  ],
+  tips: [
+    '前期不要急著把草坪鋪滿。先把陽光換成能產陽光的植物，收入起來之後才有钱布防。',
+    '堅果牆放在別的植物前面，而不是放在最後一格。它擋住的殭屍越多，後面的植物就有越多時間輸出。',
+    '櫻桃炸彈留到殭屍紮堆的時候用。零散扔出去只是炸掉一隻殭屍，成片用才能改變這一波的節奏。',
+  ],
+  faq: [
+    { question: '植物大戰殭屍可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩，不必下載模擬器。實際可玩的內容以載入後的版本為準。' },
+    { question: '植物大戰殭屍怎麼獲得陽光？', answer: '陽光會從天而降，點擊即可收集，向日葵則持續產出陽光。前期的陽光幾乎都該花在向日葵上，因為後面所有的植物都要用陽光來買。' },
+    { question: '遊戲裡都有哪些植物？', answer: '上游玩法說明點名的有三種：負責輸出的豌豆射手、負責拖延的堅果牆，以及一次性清場的櫻桃炸彈，向日葵負責產出陽光。更多植物以目前播放器裡的種子卡片為準。' },
+    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明只有英語，所以即使在本站的中文頁上，遊戲介面仍然是英文。' },
+    { question: '可以和其他人一起玩嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家、不支援連線，所以瀏覽器版本沒有對外說明連線功能。零售原版同樣是單人遊戲，打算和朋友一起玩之前，請先確認目前播放器的選單。' },
+  ],
+  sources: [
+    { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
+    { label: 'EA：Plants vs. Zombies 官方頁面', href: 'https://www.ea.com/games/plants-vs-zombies' },
+    { label: '上游目錄：Plants VS Zombies', href: 'https://ggemu.com/en/game/6b16a97147faa39557fd3690' },
+  ],
+}
+
+// The reviewed copy of the pages that are not written in English. A page is
+// only published in a language when it has its own copy in that language.
+const localizedEditorials: Readonly<Record<string, Partial<Record<Locale, GameEditorial>>>> = {
+  'age-of-empires-ii-dos-1999': {
+    'zh-CN': chineseAgeOfEmpiresIiEditorial,
+    'zh-TW': traditionalChineseAgeOfEmpiresIiEditorial,
+  },
+  'double-dragon-ii-revenge-nes-1989': { 'zh-CN': chineseDoubleDragonIiEditorial },
+  'murdoku-html5-2026': { 'zh-CN': chineseMurdokuEditorial },
+  'plants-vs-zombies-hybrid-html5-2024': {
+    'zh-CN': chinesePlantsVsZombiesHybridEditorial,
+    'zh-TW': traditionalChinesePlantsVsZombiesHybridEditorial,
+  },
+  'plants-vs-zombies-html5-2009': {
+    'zh-CN': chinesePlantsVsZombiesEditorial,
+    'zh-TW': traditionalChinesePlantsVsZombiesEditorial,
+  },
+  'san-guo-qun-ying-zhuan-2-html5-1998': { 'zh-CN': chineseThreeKingdomsEditorial },
+  'taiko-no-tatsujin-taiko-web-html5-2011': localizedTaikoEditorial,
+}
+
 export function getEditorialGameRouteIds() {
   return [
     ...Object.keys(editorials),
@@ -2228,37 +2319,18 @@ export function getEditorialGameRouteIds() {
 // The reviewed date is the last known change of the reviewed content, so it can
 // be published as the last modification of the game page.
 export function getGameEditorialLastModified(routeId: string) {
-  return editorials[routeId.trim().toLowerCase()]?.reviewedAt
+  const id = routeId.trim().toLowerCase()
+  const localized = Object.values(localizedEditorials[id] ?? {}).find(Boolean)
+
+  return editorials[id]?.reviewedAt ?? localized?.reviewedAt
 }
 
 export function getGameEditorial(game: PublicGame, locale: Locale) {
-  if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'double-dragon-ii-revenge-nes-1989') {
-    return chineseDoubleDragonIiEditorial
-  }
+  const routeId = game.url_slug?.trim().toLowerCase() ?? ''
+
   if (locale !== 'en') {
-    if (game.url_slug?.trim().toLowerCase() === 'age-of-empires-ii-dos-1999') {
-      return locale === 'zh-TW'
-        ? traditionalChineseAgeOfEmpiresIiEditorial
-        : locale === 'zh-CN'
-          ? chineseAgeOfEmpiresIiEditorial
-          : undefined
-    }
-    if (game.url_slug?.trim().toLowerCase() === 'plants-vs-zombies-hybrid-html5-2024') {
-      return locale === 'zh-TW'
-        ? traditionalChinesePlantsVsZombiesHybridEditorial
-        : locale === 'zh-CN'
-          ? chinesePlantsVsZombiesHybridEditorial
-          : undefined
-    }
-    if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'murdoku-html5-2026') {
-      return chineseMurdokuEditorial
-    }
-    if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'san-guo-qun-ying-zhuan-2-html5-1998') {
-      return chineseThreeKingdomsEditorial
-    }
-    return game.url_slug?.trim().toLowerCase() === 'taiko-no-tatsujin-taiko-web-html5-2011'
-      ? localizedTaikoEditorial[locale]
-      : undefined
+    return localizedEditorials[routeId]?.[locale]
   }
-  return editorials[game.url_slug?.trim().toLowerCase() ?? ''] ?? editorials[game._id ?? '']
+
+  return editorials[routeId] ?? editorials[game._id ?? '']
 }
