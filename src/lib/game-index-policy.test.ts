@@ -219,4 +219,10 @@ describe('game index policy', () => {
 
     expect(getIndexableGameLocales(game)).toEqual(['zh-CN', 'zh-TW', 'en'])
   })
+
+  it('indexes the Plants vs. Zombies Hybrid Edition page in Chinese and English now that it carries reviewed copy', () => {
+    const game = { url_slug: 'plants-vs-zombies-hybrid-html5-2024', name: '植物大战僵尸杂交版' }
+
+    expect(getIndexableGameLocales(game)).toEqual(['zh-CN', 'zh-TW', 'en'])
+  })
 })

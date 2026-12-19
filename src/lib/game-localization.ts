@@ -34,6 +34,18 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
     developer: 'Softstar Entertainment',
     releasedYear: '1995',
   },
+  'plants-vs-zombies-hybrid-html5-2024': {
+    name: {
+      en: 'Plants vs. Zombies Hybrid Edition',
+      ja: 'Plants vs. Zombies Hybrid Edition',
+    },
+  },
+  'plants-vs-zombies-html5-2009': {
+    name: {
+      'zh-CN': '植物大战僵尸',
+      'zh-TW': '植物大戰殭屍',
+    },
+  },
   'chobits-atashi-dake-no-hito-game-boy-advance-2002': {
     name: { en: 'Chobits: Atashi Dake no Hito', ja: 'チョビット', ko: '초비츠' },
   },

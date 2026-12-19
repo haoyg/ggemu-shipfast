@@ -27,4 +27,11 @@ describe('classic home recommendations', () => {
 
     expect(prioritizeClassicGames([arcade, gta, contra])).toEqual([contra, gta, arcade])
   })
+
+  it('leads the grid with the Plants vs. Zombies hybrid mod', () => {
+    const hybrid = { name: '植物大战僵尸杂交版', platform: 'HTML5', released_year: '2024', url_slug: 'plants-vs-zombies-hybrid-html5-2024' }
+    const web = { name: 'Web game', platform: 'HTML5', released_year: '2026' }
+
+    expect(prioritizeClassicGames([web, hybrid])).toEqual([hybrid, web])
+  })
 })

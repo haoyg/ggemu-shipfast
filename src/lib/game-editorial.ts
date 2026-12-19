@@ -1881,6 +1881,40 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'Microsoft: Age of Empires II: Definitive Edition expansions', href: 'https://www.ageofempires.com/age-of-empires-ii-de-expansions/' },
     ],
   },
+  'plants-vs-zombies-hybrid-html5-2024': {
+    reviewedAt: '2026-12-19',
+    summary: 'Plants vs. Zombies Hybrid Edition is a fan-made browser mod of PopCap’s tower defence classic. Every hybrid plant fuses the abilities of two or more original plants, and the mod adds new zombie types, rebalanced levels and an HTML5 build you open without an install.',
+    description: [
+      'The original is easy to place: PopCap’s Plants vs. Zombies arrived in 2009 and put peashooters, cherry bombs and a lawn between you and the zombies. You collect sun, plant your defenders on a grid of squares and stop each wave before it reaches your house. The official listing of that release, Plants vs. Zombies GOTY Edition, is a single-player strategy game from PopCap Games and Electronic Arts.',
+      'The mod keeps that loop and changes the roster. A hybrid plant combines two or more original plants into one card, so a single seed packet can attack and support at the same time. The catalog entry also lists new zombie types and levels whose balance was readjusted, which means the waves no longer follow the difficulty curve of the 2009 original.',
+      'The catalog lists this entry as a 2024 HTML5 title by 潜艇伟伟迷, in the strategy and casual categories, and marks it as a single-player game. The upstream description calls it a fan-made mod, and that is what it is: it is not a PopCap or Electronic Arts release, and the Steam and EA listings of the original do not cover it.',
+      'The catalog also lists the game language as 简体中文 only. The interface of the game stays in Simplified Chinese whatever language the page around it uses, and the browser player is what decides how it starts. Treat the plant names and the on-screen buttons in the player as the source of truth for this build.',
+    ],
+    howToPlay: [
+      'Collect sun. It falls from the sky and the sun plants produce it, and every hybrid card is paid for with it.',
+      'Pick a seed packet, then click the tile of the lawn grid where the plant goes. Some hybrids are used instantly, and the shovel clears a tile you want to reuse.',
+      'Spend the early sun on hybrid sunflowers and cheap defensive hybrids. The economy of the mod depends on the hybrids you plant first.',
+      'In the middle waves, mix the hybrids that hit a whole lane with the ones that slow the zombies down, and use the wall-like hybrids to hold the lanes that the rest of your plants cover.',
+      'Keep the instant-kill and area-control hybrids for the boss lanes, and use plant food when a wave turns into a race.',
+    ],
+    tips: [
+      'Sun decides the game. A hybrid that costs more than you can pay for is a card you cannot use.',
+      'Do not spend everything in the first minutes. The early hybrids are what pays for the middle ones.',
+      'Save the instant-kill hybrids for the boss lane. Using them early changes nothing except your options later.',
+    ],
+    faq: [
+      { question: 'Is this the original Plants vs. Zombies?', answer: 'No. The original is PopCap and EA’s Plants vs. Zombies from 2009, sold today as the Plants vs. Zombies GOTY Edition. This page is the fan-made hybrid mod that adds hybrid plants, new zombie types and rebalanced levels.' },
+      { question: 'What is a hybrid plant?', answer: 'A plant that combines the abilities of two or more original plants in a single card. That is the main change of the mod: one card can attack and support at the same time.' },
+      { question: 'Do I have to download anything?', answer: 'The catalog lists this entry as an HTML5 browser build, so the game is played from the player on this page. Open it and start the game there.' },
+      { question: 'Which language is the game in?', answer: 'The catalog lists 简体中文 only, so the game interface stays in Simplified Chinese even on the English or Traditional Chinese pages of this site.' },
+      { question: 'Can I play with other people?', answer: 'The catalog entry is marked as a single-player game with one player, so the browser build is not advertised with multiplayer. Check the current player menu before you plan a session with friends.' },
+    ],
+    sources: [
+      { label: 'Steam: Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
+      { label: 'EA: Plants vs. Zombies official page', href: 'https://www.ea.com/games/plants-vs-zombies' },
+      { label: 'Upstream catalog: 植物大战僵尸杂交版', href: 'https://ggemu.com/en/game/6b2146d5c7fb0ec5f6155c8f' },
+    ],
+  },
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {
@@ -2112,6 +2146,76 @@ const traditionalChineseAgeOfEmpiresIiEditorial: GameEditorial = {
   ],
 }
 
+const chinesePlantsVsZombiesHybridEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '《植物大战僵尸杂交版》是一款粉丝制作的《植物大战僵尸》浏览器改编游戏。每一株杂交植物都把两种以上原版植物的能力合在一起，改编版还加入了新的僵尸类型、重新调整过的关卡数值，以及无需安装就能打开的 HTML5 版本。',
+  description: [
+    '原作的框架很容易说清：PopCap 的《植物大战僵尸》2009 年发售，用豌豆射手、樱桃炸弹和一片草坪挡在僵尸和你家之间。收集阳光，把防御植物种在方格上，挡住每一波进攻。官方发行列表里的《Plants vs. Zombies GOTY Edition》正是这一作，由 PopCap Games 与 Electronic Arts 发行，是一款单人策略游戏。',
+    '这个改编版保留了同样的玩法框架，换掉了植物阵容。杂交植物把两种以上原版植物合成一张卡片，所以一张卡可以同时输出和支援。目录条目还列出了新的僵尸类型，以及重新调整过数值的关卡，也就是说每一波的难度不再沿用 2009 年原版的曲线。',
+    '目录把这个条目记为 2024 年的 HTML5 作品，制作方是潜艇伟伟迷，分类为策略与休闲，并标记为单人游戏。上游描述本身写明这是粉丝制作的改编版，它确实如此：它不是 PopCap 或 Electronic Arts 的作品，Steam 和 EA 上关于原作的条目也不涵盖它。',
+    '目录同时写明游戏语言只有简体中文。无论页面本身用什么语言，游戏界面都保持简体中文，具体怎么启动、按键怎么安排，要以浏览器播放器里加载的版本为准。',
+  ],
+  howToPlay: [
+    '收集阳光。阳光会从天而降，也能由向日葵产出，而每一张杂交植物卡都要用阳光来买。',
+    '先选中种子卡片，再点击草坪方格把植物种下去。有些杂交植物可以立即使用，铲子则用来清掉想重新利用的格子。',
+    '前期把阳光花在杂交向日葵和便宜的防御杂交植物上。这个改编版的经济节奏，取决于你最先种下哪几种杂交植物。',
+    '中期把能打整条路的杂交植物、能减速的杂交植物混着用，墙类杂交植物则用来守住其他植物覆盖的那几条路。',
+    '把秒杀和大范围清场的杂交植物留给 Boss 路线，波次变成抢时间的时候再用植物能量。',
+  ],
+  tips: [
+    '阳光决定这一局。买不起的杂交植物只是一张用不了的卡。',
+    '开局几分钟不要把阳光花光。前期的杂交植物正是中期那些卡的钱。',
+    '秒杀杂交植物留给 Boss 路线。提前用掉不会改变什么，只是让你后面少一张牌。',
+  ],
+  faq: [
+    { question: '这是原版《植物大战僵尸》吗？', answer: '不是。原版是 PopCap 与 EA 的《植物大战僵尸》（2009 年），如今以《Plants vs. Zombies GOTY Edition》发行。本页对应的是加入杂交植物、新僵尸类型和重做关卡数值的粉丝改编版。' },
+    { question: '什么是杂交植物？', answer: '把两种以上原版植物的能力合到一张卡上的植物。这正是这个改编版的核心变化：一张卡可以同时输出和支援。' },
+    { question: '需要下载吗？', answer: '目录把这个条目记为 HTML5 网页版本，直接在本页的播放器里就能玩。打开播放器，在游戏里开始即可。' },
+    { question: '游戏是什么语言的？', answer: '目录写明只有简体中文，所以即使在本站的英文页或繁体中文页上，游戏界面仍然是简体中文。' },
+    { question: '可以和其他人一起玩吗？', answer: '这个目录条目标记为单人游戏、1 名玩家，所以浏览器版本没有对外说明联机功能。打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
+  ],
+  sources: [
+    { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
+    { label: 'EA：Plants vs. Zombies 官方页面', href: 'https://www.ea.com/games/plants-vs-zombies' },
+    { label: '上游目录：植物大战僵尸杂交版', href: 'https://ggemu.com/en/game/6b2146d5c7fb0ec5f6155c8f' },
+  ],
+}
+
+const traditionalChinesePlantsVsZombiesHybridEditorial: GameEditorial = {
+  reviewedAt: '2026-12-19',
+  summary: '《植物大戰殭屍雜交版》是一款粉絲製作的《植物大戰殭屍》瀏覽器改編遊戲。每一株雜交植物都把兩種以上原版植物的能力合在一起，改編版還加入了新的殭屍類型、重新調整過的關卡數值，以及無需安裝就能打開的 HTML5 版本。',
+  description: [
+    '原作的框架很容易說清：PopCap 的《植物大戰殭屍》2009 年發售，用豌豆射手、櫻桃炸彈和一片草坪擋在殭屍和你家之間。收集陽光，把防禦植物種在方格上，擋住每一波進攻。官方發行列表裡的《Plants vs. Zombies GOTY Edition》正是這一作，由 PopCap Games 與 Electronic Arts 發行，是一款單人策略遊戲。',
+    '這個改編版保留了同樣的玩法框架，換掉了植物陣容。雜交植物把兩種以上原版植物合成一張卡片，所以一張卡可以同時輸出和支援。目錄條目還列出了新的殭屍類型，以及重新調整過數值的關卡，也就是說每一波的難度不再沿用 2009 年原版的曲線。',
+    '目錄把這個條目記為 2024 年的 HTML5 作品，製作方是潜艇伟伟迷，分類為策略與休閒，並標記為單人遊戲。上游描述本身寫明這是粉絲製作的改編版，它確實如此：它不是 PopCap 或 Electronic Arts 的作品，Steam 和 EA 上關於原作的條目也不涵蓋它。',
+    '目錄同時寫明遊戲語言只有簡體中文。無論頁面本身用什麼語言，遊戲介面都保持簡體中文，具體怎麼啟動、按鍵怎麼安排，要以瀏覽器播放器裡載入的版本為準。',
+  ],
+  howToPlay: [
+    '收集陽光。陽光會從天而降，也能由向日葵產出，而每一張雜交植物卡都要用陽光來買。',
+    '先選中種子卡片，再點擊草坪方格把植物種下去。有些雜交植物可以立即使用，鏟子則用來清掉想重新利用的格子。',
+    '前期把陽光花在雜交向日葵和便宜的防禦雜交植物上。這個改編版的經濟節奏，取決於你最先種下哪幾種雜交植物。',
+    '中期把能打整條路的雜交植物、能減速的雜交植物混著用，牆類雜交植物則用來守住其他植物覆蓋的那幾條路。',
+    '把秒殺和大範圍清場的雜交植物留給 Boss 路線，波次變成搶時間的時候再用植物能量。',
+  ],
+  tips: [
+    '陽光決定這一局。買不起的雜交植物只是一張用不了的卡。',
+    '開局幾分鐘不要把陽光花光。前期的雜交植物正是中期那些卡的錢。',
+    '秒殺雜交植物留給 Boss 路線。提前用掉不會改變什麼，只是讓你後面少一張牌。',
+  ],
+  faq: [
+    { question: '這是原版《植物大戰殭屍》嗎？', answer: '不是。原版是 PopCap 與 EA 的《植物大戰殭屍》（2009 年），如今以《Plants vs. Zombies GOTY Edition》發行。本頁對應的是加入雜交植物、新殭屍類型和重做關卡數值的粉絲改編版。' },
+    { question: '什麼是雜交植物？', answer: '把兩種以上原版植物的能力合到一張卡上的植物。這正是這個改編版的核心變化：一張卡可以同時輸出和支援。' },
+    { question: '需要下載嗎？', answer: '目錄把這個條目記為 HTML5 網頁版本，直接在本頁的播放器裡就能玩。打開播放器，在遊戲裡開始即可。' },
+    { question: '遊戲是什麼語言的？', answer: '目錄寫明只有簡體中文，所以即使在本站的英文頁或繁體中文頁上，遊戲介面仍然是簡體中文。' },
+    { question: '可以和其他人一起玩嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家，所以瀏覽器版本沒有對外說明連線功能。打算和朋友一起玩之前，請先確認目前播放器的選單。' },
+  ],
+  sources: [
+    { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
+    { label: 'EA：Plants vs. Zombies 官方頁面', href: 'https://www.ea.com/games/plants-vs-zombies' },
+    { label: '上游目錄：植物大战僵尸杂交版', href: 'https://ggemu.com/en/game/6b2146d5c7fb0ec5f6155c8f' },
+  ],
+}
+
 export function getEditorialGameRouteIds() {
   return [
     ...Object.keys(editorials),
@@ -2137,6 +2241,13 @@ export function getGameEditorial(game: PublicGame, locale: Locale) {
         ? traditionalChineseAgeOfEmpiresIiEditorial
         : locale === 'zh-CN'
           ? chineseAgeOfEmpiresIiEditorial
+          : undefined
+    }
+    if (game.url_slug?.trim().toLowerCase() === 'plants-vs-zombies-hybrid-html5-2024') {
+      return locale === 'zh-TW'
+        ? traditionalChinesePlantsVsZombiesHybridEditorial
+        : locale === 'zh-CN'
+          ? chinesePlantsVsZombiesHybridEditorial
           : undefined
     }
     if (locale === 'zh-CN' && game.url_slug?.trim().toLowerCase() === 'murdoku-html5-2026') {

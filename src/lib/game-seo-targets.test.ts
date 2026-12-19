@@ -135,6 +135,41 @@ describe('Age of Empires II page copy', () => {
   })
 })
 
+describe('Plants vs. Zombies Hybrid Edition page copy', () => {
+  const game = { url_slug: 'plants-vs-zombies-hybrid-html5-2024', name: '植物大战僵尸杂交版' }
+
+  it('targets the search terms of the mod in English', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.heading).toBe('Play Plants vs. Zombies Hybrid Edition Online')
+    expect(seo?.title).toContain('PvZ Hybrid')
+    expect(seo?.keywords).toContain('Plants vs. Zombies Hybrid')
+    expect(seo?.keywords).toContain('PvZ Hybrid')
+  })
+
+  it('keeps the English description inside the length a search result shows', () => {
+    const seo = getGameSearchSeo(game, 'en')
+
+    expect(seo?.description).toContain('no download')
+    expect(seo?.description.length).toBeLessThanOrEqual(155)
+    expect(seo?.description.endsWith('...')).toBe(false)
+  })
+
+  it('uses the Chinese name and copy on the Chinese pages', () => {
+    const simplified = getGameSearchSeo(game, 'zh-CN')
+    const traditional = getGameSearchSeo(game, 'zh-TW')
+
+    expect(simplified?.title).toContain('植物大战僵尸杂交版')
+    expect(simplified?.keywords).toContain('杂交版')
+    expect(simplified?.description.length).toBeLessThanOrEqual(155)
+    expect(traditional?.title).toContain('植物大戰殭屍雜交版')
+    expect(traditional?.description).toContain('塔防')
+    expect(traditional?.description.length).toBeLessThanOrEqual(155)
+    expect(getGameMetaTitle(game, 'zh-CN')).toContain('植物大战僵尸杂交版')
+    expect(getGameMetaTitle(game, 'zh-TW')).toContain('植物大戰殭屍雜交版')
+  })
+})
+
 describe('Mother 2 Deluxe page copy', () => {
   const game = { url_slug: 'mother-2-deluxe-snes-1994' }
 

@@ -23,6 +23,7 @@ export function isClassicRetroGame(game: PublicGame) {
 const priorityGameSlugs = [
   'contra-nes-1988',
   'vice-city-html5-2002',
+  'plants-vs-zombies-hybrid-html5-2024',
 ]
 
 // Preserve upstream popularity/date order within each group and retain every game.

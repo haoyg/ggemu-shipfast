@@ -56,6 +56,27 @@ describe('localizePublicGame', () => {
     expect(game.developer).toBe('Ensemble Studios')
     expect(game.released_year).toBe('1999')
   })
+
+  it('names the Plants vs. Zombies hybrid mod in every language', () => {
+    const game = { url_slug: 'plants-vs-zombies-hybrid-html5-2024', name: '植物大战僵尸杂交版' }
+
+    expect(localizePublicGame(game, 'zh-CN').name).toBe('植物大战僵尸杂交版（Plants vs. Zombies Hybrid Edition）')
+    expect(localizePublicGame(game, 'zh-TW').name).toBe('植物大戰殭屍雜交版（Plants vs. Zombies Hybrid Edition）')
+    expect(localizePublicGame(game, 'en').name).toBe('Plants vs. Zombies Hybrid Edition')
+    expect(localizePublicGame(game, 'ja').name).toBe('Plants vs. Zombies Hybrid Edition')
+  })
+
+  it('maps the Chinese search terms of the hybrid mod to the spelling the upstream catalog knows', () => {
+    expect(resolveChineseGameSearchQuery('杂交版', 'zh-CN')).toBe('Plants vs Zombies Hybrid')
+    expect(resolveChineseGameSearchQuery('PVZ杂交版', 'zh-CN')).toBe('Plants vs Zombies Hybrid')
+    expect(resolveChineseGameSearchQuery('瘋狂戴夫', 'zh-TW')).toBe('Plants vs Zombies Hybrid')
+  })
+
+  it('maps the Chinese search terms of the original Plants vs. Zombies page', () => {
+    expect(resolveChineseGameSearchQuery('植物大战僵尸', 'zh-CN')).toBe('Plants VS Zombies')
+    expect(localizePublicGame({ url_slug: 'plants-vs-zombies-html5-2009', name: 'Plants VS Zombies' }, 'zh-CN').name)
+      .toBe('植物大战僵尸')
+  })
   it('uses a reviewed English title override across the game object', () => {
     const game = localizePublicGame({
       url_slug: 'pokemon-emerald-gba-2004',

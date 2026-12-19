@@ -4,7 +4,7 @@ import { getChinesePlatformPlayNote, getCollectionPriorityGames, seoPriorityGame
 import { isIndexableGameDetail } from './game-index-policy'
 
 describe('SEO priority games', () => {
-  it('keeps the six current ranking opportunities on the English homepage', () => {
+  it('keeps the seven current ranking opportunities on the English homepage', () => {
     expect(seoPriorityGames.map((game) => game.slug)).toEqual([
       'super-mario-bros-the-lost-levels-enhanced-snes-1993',
       'paperboy-n64-1999',
@@ -12,6 +12,7 @@ describe('SEO priority games', () => {
       'donkey-kong-nes-1983',
       'tekken-ps1-1995',
       'bfcm-2026-skate-html5-2026',
+      'plants-vs-zombies-hybrid-html5-2024',
     ])
   })
 

@@ -33,6 +33,20 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: 'Try Onet Master tile matching', slug: 'onet-master-html5' },
   ],
   [
+    {
+      label: 'Play Plants vs. Zombies Hybrid Edition online',
+      slug: 'plants-vs-zombies-hybrid-html5-2024',
+    },
+    {
+      label: 'Play Plants vs. Zombies online',
+      slug: 'plants-vs-zombies-html5-2009',
+    },
+    {
+      label: 'Play Kingdom Rush tower defense online',
+      slug: 'kingdom-rush-flash-2011',
+    },
+  ],
+  [
     { label: 'Explore Three Wonders arcade games', slug: 'three-wonders-arcade-1991' },
     { label: 'Explore Pipi and Bibis arcade action', slug: 'pipi-and-bibis-other-1991' },
     { label: "Play The King of Fighters '97 online", slug: 'the-king-of-fighters-97-arcade-1997' },
@@ -135,6 +149,7 @@ const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: '三国志 IV 游戏详情', slug: 'romance-of-the-three-kingdoms-iv-dos-1994' },
     { label: '三国杀网页版游戏详情', slug: 'sanguosha-html5-2011' },
     { label: '帝国时代2 在线玩与玩法说明', slug: 'age-of-empires-ii-dos-1999' },
+    { label: '植物大战僵尸杂交版在线玩与玩法说明', slug: 'plants-vs-zombies-hybrid-html5-2024' },
   ],
   [
     { label: '魂斗罗 NES 游戏详情', slug: 'contra-nes-1988' },

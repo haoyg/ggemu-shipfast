@@ -118,6 +118,15 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     searchAliases: ['帝国时代', '帝國時代', '帝国时代II', '帝國時代II', 'AOE2', 'AOE 2'],
     searchName: 'Age of Empires 2',
   },
+  'plants-vs-zombies-hybrid-html5-2024': {
+    en: 'Plants vs. Zombies Hybrid Edition',
+    'zh-CN': '植物大战僵尸杂交版',
+    'zh-TW': '植物大戰殭屍雜交版',
+    searchAliases: ['杂交版', '雜交版', 'PVZ杂交版', 'PVZ雜交版', '疯狂戴夫', '瘋狂戴夫'],
+    // The upstream catalog matches Latin text only, so the Chinese pages ask
+    // for the English spelling of the mod.
+    searchName: 'Plants vs Zombies Hybrid',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a
@@ -130,6 +139,8 @@ const englishGameAliases: Readonly<Record<string, string[]>> = {
   'grand-theft-auto-chinatown-wars-nds-2009': ['GTA Chinatown Wars', 'Grand Theft Auto Chinatown Wars'],
   'bfcm-2026-skate-html5-2026': ['BFCM Skate', 'Black Friday Skate', 'Shopify BFCM Skate'],
   'age-of-empires-ii-dos-1999': ['Age of Empires 2', 'AoE 2', 'AOE2'],
+  'plants-vs-zombies-hybrid-html5-2024': ['Plants vs Zombies Hybrid', 'PvZ Hybrid', 'Plants vs. Zombies Hybrid Edition'],
+  'plants-vs-zombies-html5-2009': ['Plants vs. Zombies', 'PvZ'],
 }
 
 // Chinese search terms for the games whose Chinese pages are still outside the
@@ -139,6 +150,10 @@ const chineseSearchOnlyAliases: Readonly<Record<string, { en: string; aliases: s
   'bfcm-2026-skate-html5-2026': {
     en: 'BFCM 2026 Skate',
     aliases: ['BFCM 2026 滑板', 'BFCM滑板', '黑五滑板游戏', 'Shopify 滑板游戏'],
+  },
+  'plants-vs-zombies-html5-2009': {
+    en: 'Plants VS Zombies',
+    aliases: ['植物大战僵尸', '植物大戰殭屍', '植物大战僵尸1', '植物大戰殭屍1'],
   },
 }
 

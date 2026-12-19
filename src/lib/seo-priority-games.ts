@@ -42,6 +42,11 @@ export const seoPriorityGames: ReadonlyArray<SeoPriorityGame> = [
     platform: 'HTML5',
     slug: 'bfcm-2026-skate-html5-2026',
   },
+  {
+    name: 'Plants vs. Zombies Hybrid Edition',
+    platform: 'HTML5',
+    slug: 'plants-vs-zombies-hybrid-html5-2024',
+  },
 ]
 
 const chinesePlatformPicks: ReadonlyArray<SeoPriorityGame> = [

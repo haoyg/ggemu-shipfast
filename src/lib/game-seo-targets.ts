@@ -40,6 +40,14 @@ const targetedGameSeoBySlug = {
     keywords:
       'GTA Vice City, GTA: Vice City online, play GTA Vice City, Vice City online, Grand Theft Auto Vice City, GTA VC, GTA Vice City browser game',
   },
+  'plants-vs-zombies-hybrid-html5-2024': {
+    heading: 'Play Plants vs. Zombies Hybrid Edition Online',
+    title: 'Plants vs. Zombies Hybrid Edition Online | PvZ Hybrid | POKOPIE',
+    description:
+      'Play Plants vs. Zombies Hybrid Edition online in your browser with no download. Fuse two or more plants into hybrids, collect sun and hold the lawn.',
+    keywords:
+      'Plants vs. Zombies Hybrid, PvZ Hybrid, Plants vs Zombies Hybrid Edition, PvZ Hybrid Edition, play PvZ Hybrid, plant defence browser game',
+  },
   'neighbours-from-hell-flash-2003': {
     heading: 'Play Neighbours from Hell Online',
     title: 'Play Neighbours from Hell Online | Puzzle Game | POKOPIE',
@@ -723,6 +731,7 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'spider-man-2-nds-2004': '在浏览器中游玩 NDS《漫威蜘蛛侠2》。在开放的马哈顿荡蛛丝穿行，处理主线任务之间的街头案件，用蛛网招式与闪避迎战恶人。启动前可查看触控与方向键的操作说明。',
   'tom-and-jerry-in-house-trap-ps1-2000': '在浏览器中游玩 PS1《猫和老鼠 捕鼠陷阱》。扮演小老鼠杰瑞在屋内奔跑，收集奶酪、爬上家具，并用陷阱拖住汤姆片刻。开始前可查看方向、跳跃与道具按键。',
   'age-of-empires-ii-dos-1999': '帝国时代2是 Ensemble Studios 于 1999 年推出的即时战略网页游戏。采集食物、木材、金币和石头，把文明从黑暗时代推进到帝王时代；早期侦察比早期军队更值钱，步兵、弓箭手、骑兵和攻城器械各有用武之地。页面提供浏览器免下载入口、玩法步骤、版本说明和常见问题。',
+  'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版是 2024 年的浏览器改编塔防游戏。把两种以上原版植物合成杂交植物，收阳光、选卡片、点击草坪格子种下，抵挡新增的僵尸类型。页面提供免下载入口、玩法步骤、版本说明和常见问题。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -757,6 +766,7 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'spider-man-2-nds-2004': '在瀏覽器玩 NDS《漫威蜘蛛俠2》。在開放的馬哈頓盪蛛絲穿行，處理主線任務之間的街頭案件，用蛛網招式與閃避迎戰惡人。啟動前可查看觸控與方向鍵的操作說明。',
   'tom-and-jerry-in-house-trap-ps1-2000': '在瀏覽器玩 PS1《貓和老鼠 捕鼠陷阱》。扮演小老鼠傑瑞在屋內奔跑，收集乳酪、爬上傢俱，並用陷阱拖住湯姆片刻。開始前可查看方向、跳躍與道具按鍵。',
   'age-of-empires-ii-dos-1999': '帝國時代2是 Ensemble Studios 於 1999 年推出的即時戰略網頁遊戲。採集食物、木材、金幣和石頭，把文明從黑暗時代推進到帝王時代；早期偵察比早期軍隊更值錢，步兵、弓箭手、騎兵和攻城器械各有用武之地。頁面提供瀏覽器免下載入口、玩法步驟、版本說明和常見問題。',
+  'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版是 2024 年的瀏覽器改編塔防遊戲。把兩種以上原版植物合成雜交植物，收陽光、選卡片、點擊草坪格子種下，抵擋新增的殭屍類型。頁面提供免下載入口、玩法步驟、版本說明和常見問題。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
@@ -850,6 +860,7 @@ const reviewedEnglishMetaTitles: Partial<Record<string, string>> = {
   'international-superstar-soccer-pro-ps1-1997': 'International Superstar Soccer Pro (PS1) | POKOPIE',
   'spider-man-in-smash-remix-n64-2021': 'Spider-Man in Smash Remix (N64) | POKOPIE',
   'super-mario-bros-nes-1985': 'Play Super Mario Bros. Online | NES | 1985 | POKOPIE',
+  'plants-vs-zombies-hybrid-html5-2024': 'Plants vs. Zombies Hybrid Edition Online | PvZ Hybrid | POKOPIE',
 }
 
 const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
@@ -860,11 +871,13 @@ const reviewedSimplifiedChineseMetaTitles: Partial<Record<string, string>> = {
   'romance-of-the-three-kingdoms-iv-dos-1994': 'Romance of the Three Kingdoms IV 在线玩 | DOS | POKOPIE',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000': 'Tenchu 2: Birth of the Stealth Assassins 在线玩 | PS1',
   'age-of-empires-ii-dos-1999': '帝国时代2在线玩（Age of Empires II）｜即时战略网页版｜POKOPIE',
+  'plants-vs-zombies-hybrid-html5-2024': '植物大战僵尸杂交版在线玩（PvZ Hybrid）｜浏览器免下载塔防游戏｜POKOPIE',
 }
 
 const reviewedTraditionalChineseMetaTitles: Partial<Record<string, string>> = {
   'contra-nes-1988': '魂斗羅在線玩（Contra）｜紅白機經典射擊遊戲｜POKOPIE',
   'age-of-empires-ii-dos-1999': '帝國時代2在線玩（Age of Empires II）｜即時戰略網頁版｜POKOPIE',
+  'plants-vs-zombies-hybrid-html5-2024': '植物大戰殭屍雜交版在線玩（PvZ Hybrid）｜瀏覽器免下載塔防遊戲｜POKOPIE',
 }
 
 export function getGameMetaTitle(game: PublicGame, locale: Locale) {
