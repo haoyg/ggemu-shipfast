@@ -140,6 +140,16 @@ describe('browser platform collections', () => {
     expect(getLocalizedPlatformCollection('html5', 'en').routePath).toBe('/en/html5-games')
   })
 
+  it('never shouts the platform name in a title or a heading', () => {
+    for (const locale of sharedTextLocales) {
+      const collection = getLocalizedPlatformCollection('flash', locale)
+
+      expect(collection.title).not.toContain('FLASH')
+      expect(collection.breadcrumbName).not.toContain('FLASH')
+      expect(collection.page.heroTitle).not.toContain('FLASH')
+    }
+  })
+
   it('recognises only the browser platforms', () => {
     expect(isWebPlatformKey('html5')).toBe(true)
     expect(isWebPlatformKey('flash')).toBe(true)

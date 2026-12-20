@@ -19,6 +19,16 @@ export const webPlatformSlugs: Record<WebPlatformKey, string> = {
   nds: 'nds-games',
 }
 
+/**
+ * The name the platform carries on the page. The upstream writes FLASH in
+ * capital letters, which reads like a shout inside a title or a heading.
+ */
+export const webPlatformDisplayNames: Record<WebPlatformKey, string> = {
+  flash: 'Flash',
+  html5: 'HTML5',
+  nds: 'Nintendo DS',
+}
+
 export function isWebPlatformKey(key: string): key is WebPlatformKey {
   return key === 'html5' || key === 'flash' || key === 'nds'
 }

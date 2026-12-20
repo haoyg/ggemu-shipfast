@@ -19,6 +19,9 @@ const platformNavLinks = [
   { path: '/n64-games', label: 'N64' },
   { path: '/arcade-games', label: 'Arcade' },
   { path: '/sega-genesis-games', label: 'Sega Genesis' },
+  { path: '/html5-games', label: 'HTML5' },
+  { path: '/flash-games', label: 'Flash' },
+  { path: '/nds-games', label: 'DS' },
 ] as const
 
 export function SiteLayout({

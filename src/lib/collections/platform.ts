@@ -13,6 +13,7 @@ import {
   isWebPlatformKey,
   webPlatformCollections,
   webPlatformCopy,
+  webPlatformDisplayNames,
   webPlatformEditorial,
   webPlatformSlugs,
   type WebPlatformKey,
@@ -619,20 +620,27 @@ export const platformCollections = {
   ...webPlatformCollections,
 } satisfies Record<PlatformCollectionKey, CollectionRouteConfig>
 
+/**
+ * The platform name the shared collection text puts into the title and the
+ * heading. The browser platforms carry a name that reads well in a sentence.
+ */
+function sharedTextPlatformName(key: PlatformCollectionKey, platform: string) {
+  return isWebPlatformKey(key) ? webPlatformDisplayNames[key] : platform
+}
+
 export function getLocalizedPlatformCollection(
   key: PlatformCollectionKey,
   locale: Locale,
 ): CollectionRouteConfig {
   const collection = platformCollections[key]
-
   if (locale === 'en') {
     return collection
   }
 
   const copy = (locale === 'fr' || locale === 'de' || locale === 'it'
-    ? getEuropeanCollectionCopy(locale, collection.platform)
+    ? getEuropeanCollectionCopy(locale, sharedTextPlatformName(key, collection.platform))
     : locale === 'es' || locale === 'pt'
-      ? getRomanceCollectionCopy(locale, collection.platform)
+      ? getRomanceCollectionCopy(locale, sharedTextPlatformName(key, collection.platform))
       : localizedPlatformCopy[locale][key]) as PlatformCollectionCopy
   const editorial = locale === 'ko' ? koreanPlatformEditorial.get(key) : undefined
   // The languages that share the rest of the collection text give every
