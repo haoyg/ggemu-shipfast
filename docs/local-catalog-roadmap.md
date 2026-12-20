@@ -1,5 +1,15 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-20: Raised the per-platform quota of the catalog batch from 120 to 200
+  and wrote reviewed copy of their own for the seventeen Steppenwolf episodes the
+  batch now carries. The quota raise added 143 pages to the English index, and
+  the series had been the one place where the index broke the search quality
+  rules: every episode of it shared the same upstream sentence about a
+  wolf-like creature and a side-scrolling platformer, which describes none of
+  them. Each episode now carries its own summary, description, how-to-play
+  steps, tips and questions, and the whole index holds no duplicated meta
+  description any more. Local catalog entries and count are unchanged.
+
 - 2026-12-20: Published three platform collection pages for the platforms the
   browser runs on its own: HTML5, Flash, and Nintendo DS. Each collection lists
   every supported title of its platform and each game page links back to its
@@ -128,6 +138,27 @@ replacement must be recorded in the change log with a short reason.
 - Updated public discovery pages are submitted through IndexNow after deploy.
 
 ## Change log
+
+- 2026-12-20: Gave the catalog batch room to grow on every platform and gave
+  the Steppenwolf episodes their own copy. The per-platform quota of the
+  generator now reads 200 instead of 120, so 143 pages joined the English
+  index, which grows from 1108 to 1251 indexable game addresses. The quota
+  keeps the index from leaning on one platform, and the games that wait behind
+  it are the colder titles of the big platforms rather than the ones a reader
+  looks for.
+
+  The raise also brought the one breach of the search quality rules into the
+  index. The seventeen Steppenwolf episodes all carried the same upstream
+  sentence about a wolf-like creature in a side-scrolling platformer, and the
+  game is neither: it is the 2001 browser adventure Steppenwolf: The
+  X-Creatures Project by Sarbakan and Warner Bros, where Steppenwolf is the
+  nickname of the cryptozoologist Alan Kane. Five of those pages shared a meta
+  description as well. Every episode of the series in the index now has its
+  own summary, description, how-to-play steps, tips and questions, checked
+  against the series page on IGDB, the fan wiki and the published walkthroughs,
+  and each of them names the episode it describes. The index now holds no
+  duplicated meta description, no duplicated meta title and no pair of pages
+  that share their copy.
 
 - 2026-12-20: Added the HTML5, Flash, and Nintendo DS platform collections in
   all ten languages, with the game page to collection links that give the

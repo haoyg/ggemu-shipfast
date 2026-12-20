@@ -7,7 +7,7 @@
 // cover it with reviewed copy. The list stays static so the sitemap never has
 // to call the upstream API.
 //
-// Usage: npm run generate-catalog-index [-- --limit 1400 --per-platform 120]
+// Usage: npm run generate-catalog-index [-- --limit 1400 --per-platform 200]
 
 import { readdir, readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
@@ -29,7 +29,11 @@ const PAGE_SIZE = 100
 const MIN_DESCRIPTION_LENGTH = 120
 const MIN_HOW_TO_PLAY_LENGTH = 80
 const DEFAULT_TOTAL_LIMIT = 1400
-const DEFAULT_PLATFORM_LIMIT = 120
+// The quota per platform keeps the index from leaning on one platform. The
+// three biggest platforms of the upstream catalog hold more eligible games
+// than the quota, so the games that wait behind it are the colder titles of
+// those platforms and not the ones a reader looks for.
+const DEFAULT_PLATFORM_LIMIT = 200
 // The upstream answers a page of the list with a retry when the request
 // fails, so a dropped page never shortens the list of the batch.
 const MAX_PAGE_ATTEMPTS = 4
