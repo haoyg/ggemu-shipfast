@@ -179,6 +179,7 @@ replacement must be recorded in the change log with a short reason.
 | 2026-11-11 | `e31b3bb` | 30 | Completed Phase 2 with two browser games, one Flash game, one DOS strategy title, and one PlayStation title with original local cover art. | 575 tests, typecheck, build, deploy `2fc68fbf`, and five IndexNow URLs passed; direct live-page check timed out on the current network. |
 | 2026-11-11 | `cadb981` | 30 | Made the unfiltered first discovery grid return immediately from the reviewed local catalog instead of waiting for an unnecessary upstream search. | 575 tests, typecheck, build, and deploy `57981e61` passed; the regression test confirms zero upstream requests for the first 24-game grid. |
 | 2026-11-11 | `84162ee` | 30 | Replaced 12 generated catalog covers with the exact cover URLs returned by matching GGEMU detail records; four timed-out records remain unchanged pending verification. | 575 tests, typecheck, build, and deploy `ef3c6ff1` passed. |
+| 2026-12-20 | `eb5b402`, `3b9f19a` | 30 | Added the HTML5, Flash, and Nintendo DS platform collections in all ten languages with their own copy, and gave every game page a link to the collection of its platform, which covers the 130 English game pages that had no inbound internal link. | 1011 tests, typecheck, build, deploy `92c30d97`, six live collection pages, the live sitemap, the live navigation, and 30 IndexNow URLs verified. |
 
 
 - 2026-11-26: Added a reviewed French search description and indexing eligibility for Onet Master. The local catalog count is unchanged.
