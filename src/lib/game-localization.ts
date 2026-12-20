@@ -322,6 +322,11 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   'z-snes-1995': {
     name: { en: 'Dragon Ball Z: Super Goku Den - Totsugeki Hen' },
   },
+  // The board is Capcom's game, but the release in the catalog is the
+  // unlicensed Chinese modification of it, so the credit says so.
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': {
+    developer: 'Capcom (unofficial Chinese modification)',
+  },
 }
 
 const latinLetterPattern = /\p{Script=Latin}/gu

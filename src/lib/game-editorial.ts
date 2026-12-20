@@ -2980,6 +2980,76 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'X-Creatures Project story overview on NamuWiki', href: 'https://en.namu.wiki/w/Steppenwolf:%20The_X-Creatures_Project/Story' },
     ],
   },
+  'warriors-of-fate-ii-arcade-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'Warriors of Fate II is Capcom\'s 1992 arcade beat \'em up, where five Three Kingdoms generals fight through nine stages of soldiers, weapons and Wei commanders.',
+    description: [
+      'The board ran on Capcom\'s CPS-1 hardware and the game reached Japanese arcades on October 31, 1992 under the title Tenchi wo Kurau II: Sekiheki no Tatakai. In Chinese arcades it was sold as Sangokushi II, and the overseas release dropped the Three Kingdoms framing entirely: Cao Cao became the overlord Akkila Orkhan, and the five warriors were renamed Portor, Kassar, Subutai, Kadan and Abaka.',
+      'Five warriors are playable from the first credit. Guan Yu carries the Green Dragon crescent blade and is the balanced all-rounder, Zhang Fei fights with the Serpent Spear and has the strongest throw, Zhao Yun uses a sword and a long spear and is the quickest of the five but also the one with the least staying power, Huang Zhong shoots with a bow, and Wei Yan handles a polearm. Four of the five have their own wrestling throw, and every one of them has a private special move.',
+      'The stages cover the stand at Bowang, the long march after Changban and the battle at the Red Cliffs. The commanders along the way are Li Dian, Xiahou Dun, Xu Chu, Cao Ren, Zhang Liao and Xu Huang, and the run ends with Lü Bu as the last opponent and Cao Cao waiting after him. Two bonus stages sit in between and ask for fast button mashing rather than for a fight.',
+      'Barrels and jars hide food that refills the health bar, and the enemies drop swords, axes, maces, daggers and polearms that the attack button throws as soon as you carry them. A gong bell summons a warhorse that gives the character a longer reach and a mounted charge, while the desperation attack, made with both buttons together, only takes health when it actually connects with something.',
+      'This catalog lists the original board under the name it was sold with in China, so the 1992 release, its later console ports and the unlicensed Chinese modifications built on the same program can all arrive under similar titles. Check the title screen and the credits inside the game before you compare this entry with the Sanjiansheng version that the catalog also carries.',
+    ],
+    howToPlay: [
+      'Open the player, click the game screen and find the two inputs the arcade board offers, attack and jump. Everything else in the game, including the throws, the mounted moves and the desperation attack, is built from those two buttons and the eight-way stick.',
+      'Pick the warrior whose weapon suits the stage ahead. Zhao Yun moves fastest and is the safest of the five when a street fills up, Huang Zhong can shoot from the back of the crowd, and Zhang Fei clears the most ground on foot.',
+      'Collect the food from the jars early instead of fighting on half a health bar, and pick up a weapon whenever one drops. A thrown weapon clears a group faster than a punch, and the warhorse from a gong bell makes the rest of the stage noticeably shorter.',
+      'Save the desperation attack for the moment you are surrounded. It hits every enemy within reach, but it only costs health when it connects, so an early panic press can empty the bar in front of a boss.',
+      'Watch where the stage ends rather than where the enemies stand. The walk to the boss is where the health bar drains, and the two bonus stages reward a fast rhythm on the attack button instead of any particular weapon.',
+    ],
+    tips: [
+      'Learn one warrior well instead of half of all five. Each has a private special move and a private throw, and switching mid-stage gives up the position you already built.',
+      'Only hit an enemy again while it is still on the ground. Attacking after it gets up breaks the combination and lets the rest of the screen close in.',
+      'Ride the horse through the archers and dismount for the boss. The mounted attack has more reach, but the last fights are short enough that the horse rarely decides them.',
+    ],
+    faq: [
+      { question: 'Is Warriors of Fate II the same game as Warriors of Fate?', answer: 'Yes. Warriors of Fate is the overseas title of Capcom\'s 1992 arcade beat \'em up, whose Japanese name is Tenchi wo Kurau II: Sekiheki no Tatakai and whose Chinese arcade name is Sangokushi II. This catalog entry keeps the name the board was sold under in China.' },
+      { question: 'Who made Warriors of Fate II?', answer: 'Capcom. It was developed as the follow-up to Dynasty Wars and it ran on the Capcom Play System 1 board, which is also why the catalog lists Capcom as the developer.' },
+      { question: 'How many players can play at once?', answer: 'Up to three players share the screen at the same time. The board itself has two controls, attack and jump, and every other move is a combination of those two buttons with the joystick.' },
+      { question: 'Is the story about rescuing a princess?', answer: 'No. The plot follows the stand at Bowang, the march after Changban and the battle at the Red Cliffs, and it ends with Lü Bu and Cao Cao. A rescue story belongs to other games in the catalog, not to this one.' },
+      { question: 'How is this different from the Sanjiansheng entry?', answer: 'The other entry in this catalog is an unlicensed Chinese modification of this game, with different items and a much easier difficulty. This page describes the original 1992 release.' },
+    ],
+    sources: [
+      { label: 'Warriors of Fate on Wikipedia', href: 'https://en.wikipedia.org/wiki/Warriors_of_Fate' },
+      { label: 'Warriors of Fate II in the GGEMU catalog', href: 'https://ggemu.com/en/game/warriors-of-fate-ii-arcade-1992' },
+      { label: 'Warriors of Fate in the Arcade Museum database', href: 'https://adb.arcadeitalia.net/dettaglio_mame.php?back_games=wofr1;&game_name=wof' },
+    ],
+  },
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': {
+    reviewedAt: '2026-12-20',
+    summary: 'Warriors of Fate II - Sanjiansheng is an unlicensed Chinese modification of Capcom\'s 1992 arcade beat \'em up, sold in Chinese arcades with far easier rules.',
+    description: [
+      'The game is Capcom\'s own 1992 board game with the program changed, and it was sold in Chinese arcades under the name Sanjiansheng, which refers to the three swords it hands out. The catalog lists Capcom as the developer because the underlying program is theirs, but the release itself is an unofficial modification and not a game Capcom published.',
+      'The rules are easier and the rewards are bigger. The crates and jars that the original fills with food and the occasional plain weapon now hold upgraded blades such as the holy sword and the Kusanagi sword, and most of them are drawn with a red glow. A normal attack also comes with a sword aura, so an ordinary punch reaches further than the original did.',
+      'The stage layout did not change. The same five warriors are available, the same commanders stand in the way, the same boss chain ends with Lü Bu and Cao Cao, and the board still answers to two buttons. What changed is the pace: the warriors can be swapped at any time, the fire items can be used several times in a stage, and the fights that used to empty a health bar are now short.',
+      'That is why the modification became a favourite of Chinese arcades. The original board is famously hard, and clearing this version on a single credit was an achievement players used to talk about. Anyone comparing the two entries in this catalog should expect a much shorter and much safer run here.',
+      'The simplest way to tell the two apart is the end of the game: the modified board shows the Sanjiansheng subtitle where the original ends on the Capcom credits. Before that, the red glow on the items and the aura on a normal attack give the version away, and the on-screen text of the modification is simplified Chinese.',
+    ],
+    howToPlay: [
+      'Open the player, click the game screen and set the two buttons the board uses, attack and jump. The modification keeps the original controls, so a guide written for the arcade game works unchanged.',
+      'Open the crates as soon as you reach them. The upgraded blades in this version are the whole point of the board, and a warrior holding the holy sword ends most of a stage before the boss arrives.',
+      'Swap warriors instead of playing a whole stage with one. The modification lets you change character freely, so you can keep the quickest one for the streets and take the archer for the archers.',
+      'Use the fire items early. The modification allows several uses per stage where the original allows one, and an early fire clears a group that would otherwise cost half the health bar.',
+      'Do not expect the original difficulty. The fights that stop most players on the original board are short here, and the run can be finished on one credit if you keep collecting the items.',
+    ],
+    tips: [
+      'Check an item before you walk away from it. The glow on the blade tells you whether this is a holy sword or a plain weapon, and the difference decides how fast the stage goes.',
+      'Keep a second character ready. Switching is free here, so a specialist for the enemy type in front of you costs nothing.',
+      'Watch the red aura on a normal attack. It is the clearest sign that the board is the modified one, and it also explains why the early stages feel much shorter than on the original.',
+    ],
+    faq: [
+      { question: 'Is Sanjiansheng an official Capcom game?', answer: 'No. It is an unlicensed Chinese modification of Capcom\'s 1992 arcade game, built on the same program and sold in Chinese arcades. The catalog names Capcom as the developer because that is whose game was modified.' },
+      { question: 'What is the difference between this and the original Warriors of Fate II?', answer: 'The stages and the five warriors are the same, but the crates hold upgraded glowing swords, a normal attack carries a sword aura, characters can be swapped freely and the difficulty is much lower.' },
+      { question: 'Is this the same game as the IGS strategy title about the Three Kingdoms?', answer: 'No. The IGS game that is often listed next to this one in Chinese arcades is a turn-based strategy title, while this one is the side-scrolling action game of Capcom. The two are different products.' },
+      { question: 'Why is it easier than the original?', answer: 'Because the modification raises the drop rate of the best weapons, gives the normal attack a longer reach and keeps the health bar from emptying as fast. The original board is a well known hard arcade game, and this version was made to be finished on one credit.' },
+      { question: 'How can I tell which version is running?', answer: 'The modified board ends with a Sanjiansheng subtitle instead of the Capcom credits, the items it drops are drawn with a red glow, and a normal attack comes with a sword aura. The on-screen text is simplified Chinese as well.' },
+    ],
+    sources: [
+      { label: '三国志2 三圣剑 on Baidu Baike', href: 'https://baike.baidu.com/item/%E4%B8%89%E5%9B%BD%E5%8F%B972%E4%B8%89%E5%9C%A3%E5%89%91' },
+      { label: '吞食天地II 赤壁之战 on Chinese Wikipedia', href: 'https://zh.wikipedia.org/wiki/%E5%90%9E%E9%A3%9F%E5%A4%A9%E5%9C%B0II_%E8%B5%A4%E5%A3%81%E4%B9%8B%E6%88%B0' },
+      { label: 'Warriors of Fate II - Sanjiansheng in the GGEMU catalog', href: 'https://ggemu.com/en/game/warriors-of-fate-ii-sanjiansheng-arcade-1993' },
+    ],
+  },
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {
@@ -3441,7 +3511,7 @@ const chineseTarzanEditorial: GameEditorial = {
     '赢到的分数先落袋再继续，别把全部身家押在一次奖励游戏上。',
   ],
   faq: [
-    { question: '泰山闯天关2可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '泰山闯天关2可以在线玩吗？', answer: '可以。这是一款浏览器里的街机投注游戏，打开页面中的播放器就能开始，不必安装模拟器。目录把它记为单人、不支持联网的 HTML5 网页作品，中奖结果由随机数决定。' },
     { question: '泰山闯天关2是赌博游戏吗？', answer: '上游把它描述为街机式的博彩游戏，结果由随机数生成器决定，玩家只能选择下注的符号和赔付倍率，没有可以练习的技巧。' },
     { question: '这个游戏支持多人吗？', answer: '目录标记为单人游戏、1 名玩家、不支持联网，所以它没有联机对战玩法。' },
     { question: '玩这个游戏需要付费吗？', answer: '本站提供的是网页入口，游戏内的分数只是游戏内的虚拟计数，本页不提供任何投注、充值或提现功能。' },
@@ -3475,7 +3545,7 @@ const traditionalChineseTarzanEditorial: GameEditorial = {
     '贏到的分數先落袋再繼續，別把全部身家押在一次獎勵遊戲上。',
   ],
   faq: [
-    { question: '泰山闖天關2可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '泰山闖天關2可以在線玩嗎？', answer: '可以。這是瀏覽器裡的街機投注遊戲，開啟頁面中的播放器就能開始，不必安裝模擬器。目錄把它記為單人、不支援連線的 HTML5 網頁作品，中獎結果由隨機數決定。' },
     { question: '泰山闖天關2是賭博遊戲嗎？', answer: '上游把它描述為街機式的博彩遊戲，結果由隨機數生成器決定，玩家只能選擇下注的符號和賠付倍率，沒有可以練習的技巧。' },
     { question: '這個遊戲支援多人嗎？', answer: '目錄標記為單人遊戲、1 名玩家、不支援連線，所以它沒有連機對戰玩法。' },
     { question: '玩這個遊戲需要付費嗎？', answer: '本站提供的是網頁入口，遊戲內的分數只是遊戲內的虛擬計數，本頁不提供任何投注、充值或提現功能。' },
@@ -3509,7 +3579,7 @@ const chineseDenshiKibanEditorial: GameEditorial = {
     '别为了凑役去碰一两张的搭子，很多牌型看着诱人，实际会把听牌范围缩到一两张。',
   ],
   faq: [
-    { question: '电子基盘可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '电子基盘可以在线玩吗？', answer: '可以。页面中的播放器直接运行这款日式麻将网页版，不用另外下载模拟器。目录把它记为单人、不支持联网的 HTML5 网页作品，对局情况以加载后的牌桌为准。' },
     { question: '电子基盘怎么和牌？', answer: '手牌凑齐四组面子加一对雀牌就是和牌型，可以吃、碰、杠，听牌时可以宣言立直。' },
     { question: '电子基盘和普通麻将有什么不同？', answer: '它把四人麻将改成一人对机器的对局机台形式，玩的是完整的日本立直麻将规则，另外还带有换牌之类的特殊机制。' },
     { question: '目录里的年份是哪一个？', answer: '条目地址写的是 1981 年，上游记录的发行年份字段填的是 1993 年，两处对不上，进入游戏后可以先看标题画面确认。' },
@@ -3544,7 +3614,7 @@ const traditionalChineseDenshiKibanEditorial: GameEditorial = {
     '別為了湊役去碰一兩張的搭子，很多牌型看著誘人，實際會把聽牌範圍縮到一兩張。',
   ],
   faq: [
-    { question: '電子基盤可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '電子基盤可以在線玩嗎？', answer: '可以。頁面中的播放器直接執行這款日式麻將網頁版，不用另外下載模擬器。目錄把它記為單人、不支援連線的 HTML5 網頁作品，對局情況以載入後的牌桌為準。' },
     { question: '電子基盤怎麼和牌？', answer: '手牌湊齊四組面子加一對雀牌就是和牌型，可以吃、碰、槓，聽牌時可以宣言立直。' },
     { question: '電子基盤和普通麻將有什麼不同？', answer: '它把四人麻將改成一人對機器的對局機台形式，玩的是完整的日本立直麻將規則，另外還帶有換牌之類的特殊機制。' },
     { question: '目錄裡的年份是哪一個？', answer: '條目地址寫的是 1981 年，上游記錄的發行年份欄位填的是 1993 年，兩處對不上，進入遊戲後可以先看標題畫面確認。' },
@@ -3579,7 +3649,7 @@ const chineseXinJianXiaQingYuanEditorial: GameEditorial = {
     '技能不要一次交完，留一个控制或位移留给突发情况，敌人往往在你用完技能时才真正开始输出。',
   ],
   faq: [
-    { question: '新剑侠情缘可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '新剑侠情缘可以在线玩吗？', answer: '可以。新剑侠情缘以网页版形式运行，打开浏览器播放器就能开始，不用下载模拟器。目录把它记为单人、不支持联网的 HTML5 网页作品，能否存档要看当前的播放器是否提供。' },
     { question: '新剑侠情缘讲的是什么故事？', answer: '故事背景是宋代，主角是独孤剑，一路上闯荡江湖、卷入门派冲突和国事动荡。' },
     { question: '新剑侠情缘是回合制吗？', answer: '不是。战斗在地图上实时进行，挥剑和武学技能都要按时机放，走位节奏和招式一样重要。' },
     { question: '怎么练级比较快？', answer: '先把城镇和初始村子的任务做完，顺路收集装备并回城升级，前期把属性拉起来再往外走。' },
@@ -3613,7 +3683,7 @@ const traditionalChineseXinJianXiaQingYuanEditorial: GameEditorial = {
     '技能不要一次交完，留一個控制或位移留給突發狀況，敵人往往在你用完技能時才真正開始輸出。',
   ],
   faq: [
-    { question: '新劍俠情緣可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '新劍俠情緣可以在線玩嗎？', answer: '可以。新劍俠情緣以網頁版形式執行，開啟瀏覽器播放器就能開始，不必下載模擬器。目錄把它記為單人、不支援連線的 HTML5 網頁作品，能否存檔要看目前的播放器是否提供。' },
     { question: '新劍俠情緣講的是什麼故事？', answer: '故事背景是宋代，主角是獨孤劍，一路上闖蕩江湖、捲入門派衝突和國事動盪。' },
     { question: '新劍俠情緣是回合制嗎？', answer: '不是。戰鬥在地圖上實時進行，揮劍和武學技能都要按時機放，走位節奏和招式一樣重要。' },
     { question: '怎麼練級比較快？', answer: '先把城鎮和初始村莊的任務做完，順路收集裝備並回城升級，前期把屬性拉起來再往外走。' },
@@ -3647,7 +3717,7 @@ const chineseJianXiaQingYuan2Editorial: GameEditorial = {
     '别忽略采集，药材在关键时刻就是一条命，空着背包进图等于少了一条命。',
   ],
   faq: [
-    { question: '剑侠情缘 - 贰可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '剑侠情缘 - 贰可以在线玩吗？', answer: '可以。剑侠情缘 - 贰的网页版在页面的播放器里直接运行，不用另外下载客户端。目录把它记为单人、不支持联网的 HTML5 网页作品，江湖地图的进度能否保存取决于播放器提供的功能。' },
     { question: '剑侠情缘 - 贰和新剑侠情缘有什么区别？', answer: '《剑侠情缘 - 贰》更早一年，主角是南宫飞云；页面上的《新剑侠情缘》主角是独孤剑，故事背景同为宋代。' },
     { question: '游戏里的心法是什么？', answer: '心法就是内功招式，属于强力输出手段，不同属性的心法对不同敌人效果不同，配合血瓶一起用才稳。' },
     { question: '战斗是回合制吗？', answer: '不是。战斗直接在地图上实时进行，近战挥剑、心法和吃药都要按时机。' },
@@ -3681,7 +3751,7 @@ const traditionalChineseJianXiaQingYuan2Editorial: GameEditorial = {
     '別忽略採集，藥材在關鍵時刻就是一條命，空著背包進圖等於少了一條命。',
   ],
   faq: [
-    { question: '劍俠情緣 - 貳可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '劍俠情緣 - 貳可以在線玩嗎？', answer: '可以。劍俠情緣 - 貳的網頁版在頁面的播放器裡直接執行，不用另外下載客戶端。目錄把它記為單人、不支援連線的 HTML5 網頁作品，江湖地圖的進度能否保存取決於播放器提供的功能。' },
     { question: '劍俠情緣 - 貳和新劍俠情緣有什麼區別？', answer: '《劍俠情緣 - 貳》更早一年，主角是南宮飛雲；頁面上的《新劍俠情緣》主角是獨孤劍，故事背景同為宋代。' },
     { question: '遊戲裡的心法是什麼？', answer: '心法就是內功招式，屬於強力輸出手段，不同屬性的心法對不同敵人效果不同，配合血瓶一起用才穩。' },
     { question: '戰鬥是回合制嗎？', answer: '不是。戰鬥直接在地圖上實時進行，近戰揮劍、心法和吃藥都要按時機。' },
@@ -3715,7 +3785,7 @@ const chineseDouDiZhuEditorial: GameEditorial = {
     '炸弹不要开局就丢，它最值钱的时刻是对手快要走完的时候。',
   ],
   faq: [
-    { question: '超级斗地主可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '超级斗地主可以在线玩吗？', answer: '可以。超级斗地主就是浏览器里运行的网页游戏，打开播放器即可开始，不必安装模拟器。目录把它记为单人、不支持联网的 HTML5 网页作品，同桌对战要靠自己开多个窗口轮流操作。' },
     { question: '超级斗地主几个人玩？', answer: '三人成局，一名地主加两名农民。目录把这一条目标记为单人游戏，网页版可能由电脑充当另外两名玩家。' },
     { question: '炸弹怎么用？', answer: '炸弹压任何普通牌型，火箭压一切，但炸弹数量有限，最好留到对手快要出完牌的时候再用。' },
     { question: '有排位和金币吗？', answer: '上游提到游戏带有排位和虚拟货币机制，那是游戏内部的排行与点数，本站不提供任何充值或提现。' },
@@ -3749,7 +3819,7 @@ const traditionalChineseDouDiZhuEditorial: GameEditorial = {
     '炸彈不要開局就丟，它最值錢的時刻是對手快要走完的時候。',
   ],
   faq: [
-    { question: '超級斗地主可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '超級斗地主可以在線玩嗎？', answer: '可以。超級斗地主就是瀏覽器裡執行的網頁遊戲，開啟播放器即可開始，不必安裝模擬器。目錄把它記為單人、不支援連線的 HTML5 網頁作品，同桌對戰要靠自己開多個視窗輪流操作。' },
     { question: '超級斗地主幾個人玩？', answer: '三人成局，一名地主加兩名農民。目錄把這一條目標記為單人遊戲，網頁版可能由電腦充當另外兩名玩家。' },
     { question: '炸彈怎麼用？', answer: '炸彈壓任何普通牌型，火箭壓一切，但炸彈數量有限，最好留到對手快要出完牌的時候再用。' },
     { question: '有排位和金幣嗎？', answer: '上游提到遊戲帶有排位和虛擬貨幣機制，那是遊戲內部的排行與點數，本站不提供任何充值或提現。' },
@@ -3783,7 +3853,7 @@ const chineseLongHuBangEditorial: GameEditorial = {
     '加倍功能只在刚赢下、分数还厚的时候用，输光了这一轮就再也翻不回来。',
   ],
   faq: [
-    { question: '龙虎榜 2可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩。目录把它记为单人、不支持联网的 HTML5 网页作品。' },
+    { question: '龙虎榜 2可以在线玩吗？', answer: '可以。龙虎榜 2 在浏览器的播放器里运行，打开页面就能玩，不需要下载任何客户端。目录把它记为单人、不支持联网的 HTML5 网页作品，下注和开奖都按游戏本身的规则进行。' },
     { question: '龙虎榜 2怎么玩？', answer: '在网格上押龙、虎或其他图案，按下开始让灯号轮转，最后停在哪一格就按那个图案的赔率结算。' },
     { question: '龙虎榜 2能赢钱吗？', answer: '游戏里的分数只是游戏内的虚拟计数，本页不提供任何投注、充值或提现功能。结果由随机数决定，没有可以练习的技巧。' },
     { question: '可以多人一起玩吗？', answer: '目录标记为单人游戏、1 名玩家、不支持联网，没有联机对战玩法。' },
@@ -3817,7 +3887,7 @@ const traditionalChineseLongHuBangEditorial: GameEditorial = {
     '加倍功能只在剛贏下、分數還厚的時候用，輸光了這一輪就再也翻不回來。',
   ],
   faq: [
-    { question: '龍虎榜 2可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩。目錄把它記為單人、不支援連線的 HTML5 網頁作品。' },
+    { question: '龍虎榜 2可以在線玩嗎？', answer: '可以。龍虎榜 2 在瀏覽器的播放器裡執行，開啟頁面就能玩，不需要下載任何客戶端。目錄把它記為單人、不支援連線的 HTML5 網頁作品，下注和開獎都按遊戲本身的規則進行。' },
     { question: '龍虎榜 2怎麼玩？', answer: '在網格上押龍、虎或其他圖案，按下開始讓燈號輪轉，最後停在哪一格就按那個圖案的賠率結算。' },
     { question: '龍虎榜 2能贏錢嗎？', answer: '遊戲裡的分數只是遊戲內的虛擬計數，本頁不提供任何投注、充值或提現功能。結果由隨機數決定，沒有可以練習的技巧。' },
     { question: '可以多人一起玩嗎？', answer: '目錄標記為單人遊戲、1 名玩家、不支援連線，沒有連機對戰玩法。' },

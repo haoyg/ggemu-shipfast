@@ -172,9 +172,9 @@ export const zhTW: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1《Tom and Jerry in House Trap》可在瀏覽器中遊玩。這是一款 2000 年 PlayStation 上的平台動作遊戲，你扮演小老鼠 Jerry 在屋裡四處奔跑。收集乳酪、爬上傢俱，佈下能困住湯姆片刻的陷阱，再把房間要的東西湊齊。Nibbles 和 Tuffy 也會一起出場，各自有不同的過關方式。',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade《Warriors of Fate II》可在瀏覽器中遊玩。這是 IGS 的橫向卷軸清版格鬥作品，五名武將穿越中國封建時代，要救出被擄走的公主。目錄中有兩個名稱相近的項目，開始前請先核對標題畫面。',
+    '街機《Warriors of Fate II》可在瀏覽器中遊玩。這是 Capcom 1992 年的橫向卷軸清版格鬥，五名三國武將帶著各自的兵器打穿九個關卡，一路打到曹操。',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade《Warriors of Fate II - Sanjiansheng》可在瀏覽器中遊玩。這是 IGS 同系列 1993 年的 Sanjiansheng 版本，名稱和《Warriors of Fate II》十分接近。比較兩個版本之前，請先確認標題畫面與遊戲內的製作名單。',
+    '街機《Warriors of Fate II - Sanjiansheng》可在瀏覽器中遊玩。這是中國街機廳對 Capcom 1992 年原作的未經授權改版：寶箱掉的是帶紅光的聖劍與草薙劍，普通攻擊也帶劍氣，難度低很多。',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA《仙劍奇俠傳 GBA移植版》可在瀏覽器中遊玩。這是玩家為 DOS 版《仙劍奇俠傳》製作的非官方掌機移植，並非大宇 2001 年的正式 GBA 發行版，開始前可先核對版本。',
   'xiangqi-traveler-html5-2026':

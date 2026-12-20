@@ -128,6 +128,24 @@ const gameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
       slug: 'prince-of-persia-the-sands-of-time-java-2003',
     },
   ],
+  [
+    {
+      label: 'Play Warriors of Fate II online',
+      slug: 'warriors-of-fate-ii-arcade-1992',
+    },
+    {
+      label: 'Play the Sanjiansheng version of Warriors of Fate',
+      slug: 'warriors-of-fate-ii-sanjiansheng-arcade-1993',
+    },
+    {
+      label: 'Play Final Fight online',
+      slug: 'final-fight-arcade-1989',
+    },
+    {
+      label: 'Play Double Dragon online',
+      slug: 'double-dragon-arcade',
+    },
+  ],
 ]
 
 const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
@@ -176,6 +194,10 @@ const chineseGameSeoLinkClusters: Array<Array<GameSeoInternalLink>> = [
     { label: '电子基盘在线玩与玩法说明', slug: 'mahjong-denshi-kiban-html5-1981' },
     { label: '泰山闯天关2游戏详情', slug: 'tarzan-chuan-tian-guan-2-arcade-1998' },
     { label: '龙虎榜 2游戏详情', slug: 'long-hu-bang-2-arcade-1996' },
+  ],
+  [
+    { label: '三国志2 吞食天地II 在线玩与玩法说明', slug: 'warriors-of-fate-ii-arcade-1992' },
+    { label: '三国志2 三剑圣改版游戏详情', slug: 'warriors-of-fate-ii-sanjiansheng-arcade-1993' },
   ],
 ]
 

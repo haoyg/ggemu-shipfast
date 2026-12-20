@@ -198,9 +198,9 @@ export const pt: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" pode ser jogado no navegador. Este plataforma de 2000 para PlayStation coloca você dentro da casa como Jerry, o rato. Junte o queijo, escale os móveis e arme armadilhas que prendem o Tom por um instante enquanto você junta o que o cômodo pede. Nibbles e Tuffy vêm com o jogo, e cada um abre um jeito diferente de passar a fase.',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade "Warriors of Fate II" pode ser jogado no navegador. Este beat em up de rolagem lateral da IGS leva cinco guerreiros pela China feudal para resgatar uma princesa sequestrada. O catálogo traz duas entradas com nomes parecidos, então confira a tela de título antes de jogar.',
+    'Arcade "Warriors of Fate II" pode ser jogado no navegador. O beat em up da Capcom de 1992 leva cinco generais dos Três Reinos por nove estágios até Cao Cao.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade "Warriors of Fate II - Sanjiansheng" pode ser jogado no navegador. Esta é a entrada de 1993 da mesma série da IGS, com o nome próximo de Warriors of Fate II. Confirme a tela de título e os créditos dentro do jogo antes de comparar as duas versões.',
+    'Arcade "Warriors of Fate II - Sanjiansheng" pode ser jogado no navegador. É uma modificação chinesa não oficial do beat em up da Capcom de 1992, com regras mais fáceis.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" pode ser jogado no navegador. É um RPG de fantasia chinês da Softstar, neste caso um port não oficial para GBA feito por fãs e não publicado pela empresa; explore as vilas, fale com os personagens e gerencie a vida do grupo.',
   'xiangqi-traveler-html5-2026':

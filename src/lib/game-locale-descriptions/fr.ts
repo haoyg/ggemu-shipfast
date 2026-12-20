@@ -196,9 +196,9 @@ export const fr: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" se joue dans le navigateur. Ce jeu de plateforme de 2000 sur PlayStation vous place dans la maison en tant que Jerry la souris. Ramassez le fromage, grimpez sur les meubles et tendez des pièges qui retiennent Tom un instant pendant que vous récupérez ce que la pièce demande. Nibbles et Tuffy viennent avec le jeu, et chacun ouvre une autre façon de franchir le niveau.',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade "Warriors of Fate II" se joue dans le navigateur. Ce beat \'em up à défilement latéral d\'IGS envoie cinq guerriers à travers la Chine féodale pour délivrer une princesse enlevée. Le catalogue présente deux entrées au nom similaire, alors vérifiez l\'écran-titre avant de jouer.',
+    'Arcade "Warriors of Fate II" se joue dans le navigateur. Le beat \'em up de Capcom de 1992 envoie cinq généraux des Trois Royaumes à travers neuf stages face à Cao Cao.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade "Warriors of Fate II - Sanjiansheng" se joue dans le navigateur. Voici l\'entrée Sanjiansheng de 1993 de la même série IGS, dont le nom est proche de Warriors of Fate II. Confirmez l\'écran-titre et le générique du jeu avant de comparer les deux versions.',
+    'Arcade "Warriors of Fate II - Sanjiansheng" se joue dans le navigateur. Une modification chinoise non officielle du beat \'em up de Capcom de 1992, plus facile.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" se joue dans le navigateur. Ce portage amateur non officiel du RPG chinois de Softstar n\'est pas une sortie Softstar de 2001 ; suivez Li Xiaoyao dans la fantasy chinoise, avancez dans les donjons et comparez les cartes avec l\'original.',
   'xiangqi-traveler-html5-2026':

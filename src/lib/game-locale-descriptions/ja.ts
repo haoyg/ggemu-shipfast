@@ -196,9 +196,9 @@ export const ja: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1「Tom and Jerry in House Trap」はブラウザで遊べる。2000年のプレイステーション向けプラットフォームアクションで、ネズミのJerryとして家の中强国めぐる。チーズを集め、家具を登り、罠でTomを少し足止めしながら部屋で必要なものを集めていこう。NibblesとTuffyも操作でき、それぞれ別の仕掛けでステージを進められる。',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade「Warriors of Fate II」はブラウザで遊べる。IGSの横スクロール格闘アクションで、五人の武者が封建中国を貫いて、拉致された姫を救出する物語が進む。カタログには似た名前の項目が二つあるので、遊ぶ前に題名画面を確認しよう。',
+    'アーケード「Warriors of Fate II」はブラウザで遊べる。1992年のカプコン製ビートエムアップで、三国の武将5人が9ステージを進み、曹操まで戦う。',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade「Warriors of Fate II - Sanjiansheng」はブラウザで遊べる。同じIGSシリーズの1993年のSanjiansheng版の作品で、Warriors of Fate IIと名前が似ている。題名画面とゲーム内のクレジットを確認してから、二つの版の違いを比べよう。',
+    'アーケード「Warriors of Fate II - Sanjiansheng」はブラウザで遊べる。カプコンの1992年ビートエムアップを中国の街機店が出した無断改造版で、難易度は原作よりずっと低い。',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA「The Legend of Sword and Fairy」はブラウザで遊べる。中国武侠のファンタジーRPGをファンが移植した非公式のGBA版で、2001年の正式な移植版ではない。李逍遥を操作して旅を進め、仲間を増やしながら次のマップへ進むとよい。',
   'xiangqi-traveler-html5-2026':

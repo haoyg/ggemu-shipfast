@@ -193,6 +193,23 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     searchAliases: ['龙虎榜', '龍虎榜', '龙虎', '龍虎', '水果机', '水果機', 'Dragon Tiger Board 2'],
     searchName: 'Long Hu Bang',
   },
+  // The arcade board was sold in China under a Chinese title, and the second
+  // entry is the unlicensed Chinese modification of it that carries its own
+  // name in the arcade halls.
+  'warriors-of-fate-ii-arcade-1992': {
+    en: 'Warriors of Fate II',
+    'zh-CN': '吞食天地II 赤壁之战',
+    'zh-TW': '吞食天地II 赤壁之戰',
+    searchAliases: ['三国志2', '三國志2', '吞食天地2', 'Warriors of Fate', 'Tenchi wo Kurau 2', 'Sangokushi II'],
+    searchName: 'Warriors of Fate II',
+  },
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': {
+    en: 'Warriors of Fate II - Sanjiansheng',
+    'zh-CN': '吞食天地II 三剑圣',
+    'zh-TW': '吞食天地II 三劍聖',
+    searchAliases: ['三剑圣', '三劍聖', '三国志2 三剑圣', '吞食天地2 三剑圣'],
+    searchName: 'Warriors of Fate II - Sanjiansheng',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a
@@ -207,6 +224,8 @@ const englishGameAliases: Readonly<Record<string, string[]>> = {
   'age-of-empires-ii-dos-1999': ['Age of Empires 2', 'AoE 2', 'AOE2'],
   'plants-vs-zombies-hybrid-html5-2024': ['Plants vs Zombies Hybrid', 'PvZ Hybrid', 'Plants vs. Zombies Hybrid Edition'],
   'plants-vs-zombies-html5-2009': ['Plants vs. Zombies', 'PvZ'],
+  'warriors-of-fate-ii-arcade-1992': ['Warriors of Fate', 'Tenchi wo Kurau 2', 'Sangokushi II'],
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': ['Sanjiansheng', 'Sangokushi II Sanjiansheng'],
 }
 
 // Chinese search terms for the games whose Chinese pages are still outside the

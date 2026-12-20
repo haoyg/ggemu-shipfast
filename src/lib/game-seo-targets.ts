@@ -740,6 +740,8 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'jianxia-qingyuan-2-html5-2000': '剑侠情缘 - 贰是西山居 2000 年的武侠动作角色扮演游戏，主角南宫飞云。俯视角的江湖地图上实时挥剑，用内功心法压制对手，边打边采集药材维持血量和内力。',
   'chao-ji-dou-di-zhu-arcade-2007': '超级斗地主是 2007 年的三人斗地主网页游戏，一副 54 张牌，一名地主加两名农民。开局叫地主，地主拿三张底牌，用顺子、连对和炸弹抢先出完手牌。',
   'long-hu-bang-2-arcade-1996': '龙虎榜 2是鈊象 1996 年的中式街机投注游戏，走水果机加网格下注的路子。押龙、虎或各种图案，等灯号停下按赔率表结算。页面提供玩法步骤、版本说明和常见问题。',
+  'warriors-of-fate-ii-arcade-1992': '在浏览器中游玩 Capcom 1992 年的街机清版动作游戏《吞食天地II 赤壁之战》。五名三国武将带着各自的兵器打穿九个关卡，从李典、夏侯惇一路打到吕布与曹操。页面提供版本说明，以及投币、开始、移动、攻击与跳跃的按键提示；打开播放器后可先核对标题画面与当前设备的输入支持。',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': '在浏览器中游玩《吞食天地II 三剑圣》。这是中国街机厅对 Capcom 1992 年原作的未授权改版：宝箱掉落带红光的圣剑与草薙剑，普通攻击附带剑气，难度大幅降低。开始前请核对标题画面与游戏内表记，确认自己打开的是改版而不是原作。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -783,6 +785,8 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'jianxia-qingyuan-2-html5-2000': '劍俠情緣 - 貳是西山居 2000 年的武俠動作角色扮演遊戲，主角南宮飛雲。俯視角的江湖地圖上實時揮劍，用內功心法壓制對手，邊打邊採集藥材維持血量和內力。',
   'chao-ji-dou-di-zhu-arcade-2007': '超級斗地主是 2007 年的三人斗地主網頁遊戲，一副 54 張牌，一名地主加兩名農民。開局叫地主，地主拿三張底牌，用順子、連對和炸彈搶先出完手牌。',
   'long-hu-bang-2-arcade-1996': '龍虎榜 2是鈊象 1996 年的中式街機投注遊戲，走水果機加網格下注的路子。押龍、虎或各種圖案，等燈號停下按賠率表結算。頁面提供玩法步驟、版本說明和常見問題。',
+  'warriors-of-fate-ii-arcade-1992': '在瀏覽器玩 Capcom 1992 年的街機橫向卷軸清版格鬥《吞食天地II 赤壁之戰》。五名三國武將帶著各自的兵器打穿九個關卡，從李典、夏侯惇一路打到呂布與曹操。頁面提供版本說明，以及投幣、開始、移動、攻擊與跳躍的按鍵提示。',
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': '在瀏覽器玩《吞食天地II 三劍聖》。這是中國街機廳對 Capcom 1992 年原作的未經授權改版：寶箱掉落帶紅光的聖劍與草薙劍，普通攻擊也帶劍氣，難度大幅降低。開始前請核對標題畫面與遊戲內表記，確認自己打開的是改版而不是原作。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {
@@ -825,8 +829,8 @@ const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string
     'saiyuuki-world-nes-1991': '查看红白机 Saiyuuki World 的版本说明与浏览器操作。目录年份和译名可能因地区资料而不同，进入游戏后可先核对标题画面，再确认方向、攻击、跳跃、开始和选择键的映射，以及当前设备是否支持输入。',
     'the-legend-of-the-condor-heroes-ps1-2000': '了解 2000 年初代 PlayStation 上的武侠角色扮演游戏《射雕英雄传》。跟随郭靖闯荡江湖，在场景间探索、与人物交谈并推进剧情。打开浏览器播放器前，可先核对方向、菜单和确认按键。',
     'the-killing-blade-arcade-1998': '了解鈊象电子的 PGM 街机格斗游戏《傲剑狂刀》。选定角色后，先熟悉武器的攻击距离和招式收招时机，再尝试连招。打开播放器前可以核对浏览器里的投币、开始和攻击按键。',
-    'warriors-of-fate-ii-arcade-1992': '查看 Warriors of Fate II 街机目录页的版本与操作说明。本站同时收录名称相近的三剑圣版本，进入播放器后请先核对标题画面，再确认投币、开始、移动、攻击和跳跃按键，避免把两个目录条目混为同一版本。',
-    'warriors-of-fate-ii-sanjiansheng-arcade-1993': '查看 Warriors of Fate II Sanjiansheng 街机目录页。该条目与 Warriors of Fate II 名称相近，开始前请根据标题画面和游戏内表记确认实际版本，并核对投币、开始、方向、攻击与跳跃按键及设备支持。',
+    'warriors-of-fate-ii-arcade-1992': '在浏览器中游玩 Capcom 1992 年的街机清版动作游戏 Warriors of Fate II。五名三国武将带着各自的兵器打穿九个关卡，从李典、夏侯惇一路打到吕布与曹操。页面提供版本说明、浏览器操作提示与游玩入口，开始前请先核对投币、开始、移动、攻击与跳跃按键。',
+    'warriors-of-fate-ii-sanjiansheng-arcade-1993': '在浏览器中游玩 Warriors of Fate II 三剑圣版本。这是中国街机厅对 Capcom 1992 年原作的未授权改版：宝箱掉落带红光的圣剑与草薙剑，普通攻击附带剑气，难度大幅降低。开始前请核对标题画面与游戏内表记，确认自己打开的是改版。',
     'initial-d-ps1-1998': '了解初代 PlayStation《头文字 D》的山路竞速玩法与版本信息。在 POKOPIE 查看 PS1 版的赛道、车辆和漂移节奏介绍，并核对转向、加速、制动与视角按键。页面同时标明设备兼容性和浏览器游玩状态，帮助你在开始前区分本作与街机及其他平台版本，减少进入后才发现操作不适配的情况。开始后可先熟悉转向响应。',
     'geometry-dash-advance-gba-2025': '在浏览器中体验社区制作的 GBA 版 Geometry Dash Advance，也常被称为 Geometry Dash GBA。跟随节奏跳过尖刺和障碍，先确认动作、Start 与 Select 按键，再试用当前版本支持的关卡和练习模式。页面说明该项目并非 RobTop 官方作品，并提供浏览器操作、版本核对、设备兼容与输入故障排查提示。',
     'gals-panic-arcade': '在浏览器中游玩街机 Gals Panic，移动角色并沿场地画线，闭合路径后逐步占领区域，同时避开敌人对角色和未完成线路的干扰。页面介绍区域占领规则、常见失败原因与基本策略，并列出方向、动作、投币和开始按键。确认当前设备与输入方式支持后，再打开浏览器播放器开始挑战；第一次游玩时可先从边缘画出较小区域，熟悉敌人的移动节奏。',

@@ -198,9 +198,9 @@ export const de: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" lässt sich im Browser spielen. Dieser Platformer von 2000 für die PlayStation versetzt dich als Maus Jerry in das Haus. Sammle den Käse, klettere auf die Möbel und stelle Fallen, die Tom einen Moment festhalten, während du holst, was der Raum verlangt. Nibbles und Tuffy sind auch dabei, und jeder öffnet einen anderen Weg durch das Level.',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade "Warriors of Fate II" lässt sich im Browser spielen. Dieses seitlich scrollende Brutal-Action-Spiel von IGS schickt fünf Krieger durch das feudale China, um eine entführte Prinzessin zu retten. Der Katalog führt zwei Einträge mit ähnlichem Namen, prüfe also den Titelbildschirm, bevor du spielst.',
+    'Arcade "Warriors of Fate II" lässt sich im Browser spielen. Capcoms Beat-’em-up von 1992 schickt fünf Generäle der Drei Königreiche durch neun Stufen bis zu Cao Cao.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade "Warriors of Fate II - Sanjiansheng" lässt sich im Browser spielen. Dieser Eintrag von 1993 aus derselben IGS-Reihe trägt einen Namen, der Warriors of Fate II sehr ähnlich ist. Bestätige den Titelbildschirm und die Ingame-Credits, bevor du die beiden Versionen vergleichst.',
+    'Arcade "Warriors of Fate II - Sanjiansheng" lässt sich im Browser spielen. Eine nicht offizielle chinesische Umbaurate von Capcoms Beat-’em-up von 1992.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" lässt sich im Browser spielen. Ein inoffizieller Fan-Port des DOS-Rollenspiels von Softstar und keine lizenzierte Veröffentlichung von 2001: Führe Li Xiaoyao durch die chinesische Fantasywelt und vergleiche die Karten mit dem Original.',
   'xiangqi-traveler-html5-2026':

@@ -198,9 +198,9 @@ export const it: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" si gioca nel browser. Questo platformer del 2000 per PlayStation mette dentro casa Jerry il topo. Raccogli il formaggio, arrampicati sui mobili e tendi trappole che bloccano Tom per un momento mentre raccogli ciò che la stanza richiede. Nibbles e Tuffy arrivano con il gioco, e ognuno apre un modo diverso di superare il livello.',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade "Warriors of Fate II" si gioca nel browser. Questo beat \'em up a scorrimento laterale di IGS manda cinque guerrieri nella Cina feudale per liberare una principessa rapita. Il catalogo contiene due voci con un nome simile, quindi controlla la schermata del titolo prima di giocare.',
+    'Arcade "Warriors of Fate II" si gioca nel browser. Il beat \'em up di Capcom del 1992 porta cinque generali dei Tre Regni attraverso nove stadi fino a Cao Cao.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade "Warriors of Fate II - Sanjiansheng" si gioca nel browser. Questo è l\'ingresso Sanjiansheng del 1993 della stessa serie IGS, e il nome è vicino a Warriors of Fate II. Verifica la schermata del titolo e i titoli di testa nel gioco prima di confrontare le due versioni.',
+    'Arcade "Warriors of Fate II - Sanjiansheng" si gioca nel browser. Una modifica cinese non ufficiale del beat \'em up di Capcom del 1992, con regole più facili.',
   'xian-jian-qi-xia-zhuan-gba-2001':
     'GBA "The Legend of Sword and Fairy" si gioca nel browser. Porting amatoriale non ufficiale dell\'RPG cinese della Softstar: guida Li Xiaoyao nel mondo fantasy cinese e confronta i dialoghi con l\'originale.',
   'xiangqi-traveler-html5-2026':

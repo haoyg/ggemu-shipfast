@@ -1,5 +1,20 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-20: Set the two Warriors of Fate II pages right and gave each of
+  them its own copy. The 1992 entry is the arcade beat 'em up Capcom released
+  on 31 October 1992, known in Japan as Tenchi wo Kurau II: Sekiheki no Tatakai
+  and in China as Sangokushi II, and the 1993 Sanjiansheng entry is an
+  unlicensed Chinese modification of that same board, which the pages used to
+  credit to the Taiwanese studio IGS and to describe with a story about a
+  kidnapped princess that belongs to neither game. Both pages now carry a
+  reviewed summary, description, how-to-play steps, tips and questions of
+  their own, the search description of every language names Capcom and says
+  what the second entry really is, the Chinese pages show the titles 吞食天地II
+  赤壁之战 and 吞食天地II 三剑圣, and the site search answers the Chinese names
+  of both titles. The six Chinese pages of the browser games of the catalog
+  also stop sharing one answer to the question whether they can be played
+  online. Local catalog entries and count are unchanged.
+
 - 2026-12-20: Raised the per-platform quota of the catalog batch from 120 to 200
   and wrote reviewed copy of their own for the seventeen Steppenwolf episodes the
   batch now carries. The quota raise added 143 pages to the English index, and
@@ -138,6 +153,39 @@ replacement must be recorded in the change log with a short reason.
 - Updated public discovery pages are submitted through IndexNow after deploy.
 
 ## Change log
+
+- 2026-12-20: Set the two Warriors of Fate II pages right. The 1992 entry of
+  the catalog is Capcom's Warriors of Fate, the arcade beat 'em up of 31
+  October 1992 that Japan knows as Tenchi wo Kurau II: Sekiheki no Tatakai and
+  China as Sangokushi II, with Guan Yu, Zhang Fei, Zhao Yun, Huang Zhong and
+  Wei Yan, nine stages, the commanders of Wei along the way, Lü Bu and Cao Cao
+  at the end, horses that a gong bell summons, food in the jars and weapons
+  that can be thrown. The 1993 Sanjiansheng entry is not a game of IGS and not
+  a second series: it is the unlicensed Chinese modification of the same
+  board, sold in Chinese arcades under the name 三剑圣, where the crates hold
+  glowing holy swords and the Kusanagi sword, a normal attack comes with a
+  sword aura, the characters can be swapped freely and the difficulty is far
+  lower, which is why clearing it on one credit became the achievement players
+  remember. The upstream record of the two entries carried the same description
+  and the same guide, so the two pages of the index showed the same text, and
+  the copy of the site credited the wrong studio and told a story that belongs
+  to neither game.
+
+  The two pages now carry a reviewed summary, five paragraphs of description,
+  five steps of how to play, three tips, five questions and their own sources,
+  and each of them says which version it is and how to tell the two apart in
+  the game itself. The search description of all ten languages names Capcom and
+  says that the second entry is an unlicensed Chinese modification, and the
+  Chinese pages show the Chinese titles 吞食天地II 赤壁之战 and 吞食天地II 三剑圣 next
+  to the name of the catalog. The site search keeps asking the upstream catalog
+  for the spelling the upstream knows, so a search for 三国志2 or 三剑圣 now
+  reaches the game instead of an empty result page. The two pages joined a link
+  cluster of their own, with Final Fight and Double Dragon in English and with
+  each other in Chinese, so neither of them stands without a link from another
+  page. The answer to the question whether the six browser games of the Chinese
+  catalog can be played online was one sentence on six pages, and each of them
+  now answers it in its own words. The English sitemap, the sitemap count and
+  the catalog count are unchanged.
 
 - 2026-12-20: Gave the catalog batch room to grow on every platform and gave
   the Steppenwolf episodes their own copy. The per-platform quota of the

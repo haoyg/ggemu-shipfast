@@ -198,9 +198,9 @@ export const ko: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     "PS1 'Tom and Jerry in House Trap'는 브라우저에서 놀 수 있습니다. 2000년 플레이스테이션용 플랫폼 액션으로, 생쥐 제리를 조종해 집 안을 누비게 됩니다. 치즈를 모으고 가구를 오르며, Tom을 한동안 붙잡아 두는 덫을 놓고 방에 필요한 물건을 모으세요. Nibbles와 Tuffy도 함께 등장해 각자 다른 방식으로 스테이지를 넘깁니다.",
   'warriors-of-fate-ii-arcade-1992':
-    "Arcade 'Warriors of Fate II'를 브라우저에서 즐겨보세요. 국제게임시스템의 횡스크롤 격투 액션으로 다섯 전사가 유구의 중국을 가로질러 납치된 공주를 구하러 나섭니다. 비슷한 이름의 항목이 둘이니 타이틀 화면을 확인하세요.",
+    "Arcade 'Warriors of Fate II'를 브라우저에서 즐겨보세요. 캡콤의 1992년 비트vem 업으로, 삼국지 장군 다섯 명이 아홉 단계를 지나 조조까지 만납니다.",
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    "Arcade 'Warriors of Fate II - Sanjiansheng'를 브라우저에서 즐겨보세요. 같은 국제게임시스템 시리즈의 1993년 삼계생 판으로 이름이 Warriors of Fate II와 비슷합니다. 두 판을 비교하기 전에 타이틀 화면과 게임 안의 크레딧을 확인하세요.",
+    "Arcade 'Warriors of Fate II - Sanjiansheng'를 브라우저에서 즐겨보세요. 캡콤의 1992년 작품을 중국에서 무단 개조한 판으로, 성검 드랍이 흔하고 난이도가 훨씬 낮습니다.",
   'xian-jian-qi-xia-zhuan-gba-2001':
     "GBA 'The Legend of Sword and Fairy'를 브라우저에서 즐겨보세요. 소프트스타 DOS RPG를 팬이 옮긴 비공식 GBA 판으로 2001년 공식 발매작이 아닙니다. 리샤오야오를 움직이며 동료를 늘리고 다음 지도로 넘어가세요.",
   'xiangqi-traveler-html5-2026':

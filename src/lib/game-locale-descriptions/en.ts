@@ -48,7 +48,7 @@ export const en: Record<string, string> = {
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" can be played in the browser. This 2000 PlayStation platformer puts you inside the house as Jerry the mouse. Collect the cheese, climb the furniture and set traps that hold Tom up for a moment while you gather what the room needs. Nibbles and Tuffy come with the game, and each of them opens a different way through a stage.',
   'warriors-of-fate-ii-arcade-1992':
-    'Arcade "Warriors of Fate II" can be played in the browser. This side-scrolling beat \'em up from IGS sends five warriors through feudal China to rescue a kidnapped princess. The catalog carries two entries with a similar name, so check the title screen before you play.',
+    'Arcade "Warriors of Fate II" can be played in the browser. Capcom\'s 1992 CPS-1 beat \'em up sends five Three Kingdoms generals through nine stages, from Li Dian and Xiahou Dun to Lü Bu and Cao Cao.',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993':
-    'Arcade "Warriors of Fate II - Sanjiansheng" can be played in the browser. This is the 1993 Sanjiansheng entry of the same IGS series, and its name is close to Warriors of Fate II. Confirm the title screen and the in-game credits before you compare the two versions.',
+    'Arcade "Warriors of Fate II - Sanjiansheng" can be played in the browser. It is an unlicensed Chinese modification of Capcom\'s 1992 beat \'em up, with glowing holy swords, a sword aura on every hit and a much easier run.',
 }
