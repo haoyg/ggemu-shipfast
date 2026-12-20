@@ -1,11 +1,35 @@
 import type { GameCollectionPageConfig } from '#/components/game-collection-page'
 
 export type PlatformCollectionKey =
+  | 'flash'
   | 'gba'
+  | 'html5'
   | 'n64'
+  | 'nds'
   | 'nes'
   | 'segaGenesis'
   | 'snes'
+
+/**
+ * The copy of one collection in one language. The fields that a language does
+ * not translate keep the English text of the collection.
+ */
+export type PlatformCollectionCopy = {
+  articleParagraphs?: ReadonlyArray<string>
+  articleTitle?: string
+  breadcrumbName: string
+  coverAlt: string
+  ctaLabel: string
+  description: string
+  featuredLabel: string
+  heroDescription: string
+  heroTitle: string
+  libraryDescription: string
+  libraryTitle: string
+  schemaName: string
+  title: string
+  unavailableMessage: string
+}
 
 /**
  * The copy and the routing information of one game collection. The server

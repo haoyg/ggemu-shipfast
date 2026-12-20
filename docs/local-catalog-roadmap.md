@@ -1,5 +1,14 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-20: Published three platform collection pages for the platforms the
+  browser runs on its own: HTML5, Flash, and Nintendo DS. Each collection lists
+  every supported title of its platform and each game page links back to its
+  collection, which gives the 130 English, and the matching localized, game
+  pages that had no inbound internal link a place in the site structure. Every
+  collection has its own title, description, article, genres, and questions in
+  all ten languages, so no two pages of a language read the same. Local catalog
+  entries and count are unchanged.
+
 - 2026-11-26: Audited the 50 URLs exported from Bing against earlier SEO fixes.
   Expanded the remaining short Chinese search descriptions for Initial D,
   Gals Panic, Paperboy, and Hikaru no Go. Local catalog entries and count are
@@ -119,6 +128,11 @@ replacement must be recorded in the change log with a short reason.
 - Updated public discovery pages are submitted through IndexNow after deploy.
 
 ## Change log
+
+- 2026-12-20: Added the HTML5, Flash, and Nintendo DS platform collections in
+  all ten languages, with the game page to collection links that give the
+  previously unlinked game pages an inbound internal link. Catalog count
+  remains 30.
 
 - 2026-11-20: Added Simplified Chinese SNES and N64 picks and pre-play notes
   for The Lost Levels, Paperboy, and Super Mario 64.

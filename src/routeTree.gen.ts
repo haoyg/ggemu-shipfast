@@ -54,10 +54,13 @@ import { Route as EnPlaystationGamesRouteImport } from './routes/en.playstation-
 import { Route as EnPickwickPapersCardGameRouteImport } from './routes/en.pickwick-papers-card-game'
 import { Route as EnNesGamesRouteImport } from './routes/en.nes-games'
 import { Route as EnNesRouteImport } from './routes/en.nes'
+import { Route as EnNdsGamesRouteImport } from './routes/en.nds-games'
 import { Route as EnN64GamesRouteImport } from './routes/en.n64-games'
+import { Route as EnHtml5GamesRouteImport } from './routes/en.html5-games'
 import { Route as EnGenesisGamesRouteImport } from './routes/en.genesis-games'
 import { Route as EnGbaGamesRouteImport } from './routes/en.gba-games'
 import { Route as EnGbaRouteImport } from './routes/en.gba'
+import { Route as EnFlashGamesRouteImport } from './routes/en.flash-games'
 import { Route as EnCardGamesThatStartWithMRouteImport } from './routes/en.card-games-that-start-with-m'
 import { Route as EnArcadeGamesRouteImport } from './routes/en.arcade-games'
 import { Route as EnArcadeRouteImport } from './routes/en.arcade'
@@ -323,9 +326,19 @@ const EnNesRoute = EnNesRouteImport.update({
   path: '/en/nes',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnNdsGamesRoute = EnNdsGamesRouteImport.update({
+  id: '/en/nds-games',
+  path: '/en/nds-games',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnN64GamesRoute = EnN64GamesRouteImport.update({
   id: '/en/n64-games',
   path: '/en/n64-games',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnHtml5GamesRoute = EnHtml5GamesRouteImport.update({
+  id: '/en/html5-games',
+  path: '/en/html5-games',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnGenesisGamesRoute = EnGenesisGamesRouteImport.update({
@@ -341,6 +354,11 @@ const EnGbaGamesRoute = EnGbaGamesRouteImport.update({
 const EnGbaRoute = EnGbaRouteImport.update({
   id: '/en/gba',
   path: '/en/gba',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnFlashGamesRoute = EnFlashGamesRouteImport.update({
+  id: '/en/flash-games',
+  path: '/en/flash-games',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnCardGamesThatStartWithMRoute =
@@ -592,10 +610,13 @@ export interface FileRoutesByFullPath {
   '/en/arcade': typeof EnArcadeRoute
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
+  '/en/flash-games': typeof EnFlashGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
+  '/en/html5-games': typeof EnHtml5GamesRoute
   '/en/n64-games': typeof EnN64GamesRoute
+  '/en/nds-games': typeof EnNdsGamesRoute
   '/en/nes': typeof EnNesRoute
   '/en/nes-games': typeof EnNesGamesRoute
   '/en/pickwick-papers-card-game': typeof EnPickwickPapersCardGameRoute
@@ -681,10 +702,13 @@ export interface FileRoutesByTo {
   '/en/arcade': typeof EnArcadeRoute
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
+  '/en/flash-games': typeof EnFlashGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
+  '/en/html5-games': typeof EnHtml5GamesRoute
   '/en/n64-games': typeof EnN64GamesRoute
+  '/en/nds-games': typeof EnNdsGamesRoute
   '/en/nes': typeof EnNesRoute
   '/en/nes-games': typeof EnNesGamesRoute
   '/en/pickwick-papers-card-game': typeof EnPickwickPapersCardGameRoute
@@ -771,10 +795,13 @@ export interface FileRoutesById {
   '/en/arcade': typeof EnArcadeRoute
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
+  '/en/flash-games': typeof EnFlashGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
+  '/en/html5-games': typeof EnHtml5GamesRoute
   '/en/n64-games': typeof EnN64GamesRoute
+  '/en/nds-games': typeof EnNdsGamesRoute
   '/en/nes': typeof EnNesRoute
   '/en/nes-games': typeof EnNesGamesRoute
   '/en/pickwick-papers-card-game': typeof EnPickwickPapersCardGameRoute
@@ -862,10 +889,13 @@ export interface FileRouteTypes {
     | '/en/arcade'
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
+    | '/en/flash-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
+    | '/en/html5-games'
     | '/en/n64-games'
+    | '/en/nds-games'
     | '/en/nes'
     | '/en/nes-games'
     | '/en/pickwick-papers-card-game'
@@ -951,10 +981,13 @@ export interface FileRouteTypes {
     | '/en/arcade'
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
+    | '/en/flash-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
+    | '/en/html5-games'
     | '/en/n64-games'
+    | '/en/nds-games'
     | '/en/nes'
     | '/en/nes-games'
     | '/en/pickwick-papers-card-game'
@@ -1040,10 +1073,13 @@ export interface FileRouteTypes {
     | '/en/arcade'
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
+    | '/en/flash-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
+    | '/en/html5-games'
     | '/en/n64-games'
+    | '/en/nds-games'
     | '/en/nes'
     | '/en/nes-games'
     | '/en/pickwick-papers-card-game'
@@ -1116,10 +1152,13 @@ export interface RootRouteChildren {
   EnArcadeRoute: typeof EnArcadeRoute
   EnArcadeGamesRoute: typeof EnArcadeGamesRoute
   EnCardGamesThatStartWithMRoute: typeof EnCardGamesThatStartWithMRoute
+  EnFlashGamesRoute: typeof EnFlashGamesRoute
   EnGbaRoute: typeof EnGbaRoute
   EnGbaGamesRoute: typeof EnGbaGamesRoute
   EnGenesisGamesRoute: typeof EnGenesisGamesRoute
+  EnHtml5GamesRoute: typeof EnHtml5GamesRoute
   EnN64GamesRoute: typeof EnN64GamesRoute
+  EnNdsGamesRoute: typeof EnNdsGamesRoute
   EnNesRoute: typeof EnNesRoute
   EnNesGamesRoute: typeof EnNesGamesRoute
   EnPickwickPapersCardGameRoute: typeof EnPickwickPapersCardGameRoute
@@ -1463,11 +1502,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnNesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/nds-games': {
+      id: '/en/nds-games'
+      path: '/en/nds-games'
+      fullPath: '/en/nds-games'
+      preLoaderRoute: typeof EnNdsGamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/n64-games': {
       id: '/en/n64-games'
       path: '/en/n64-games'
       fullPath: '/en/n64-games'
       preLoaderRoute: typeof EnN64GamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/html5-games': {
+      id: '/en/html5-games'
+      path: '/en/html5-games'
+      fullPath: '/en/html5-games'
+      preLoaderRoute: typeof EnHtml5GamesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/genesis-games': {
@@ -1489,6 +1542,13 @@ declare module '@tanstack/react-router' {
       path: '/en/gba'
       fullPath: '/en/gba'
       preLoaderRoute: typeof EnGbaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/flash-games': {
+      id: '/en/flash-games'
+      path: '/en/flash-games'
+      fullPath: '/en/flash-games'
+      preLoaderRoute: typeof EnFlashGamesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/card-games-that-start-with-m': {
@@ -1889,10 +1949,13 @@ const rootRouteChildren: RootRouteChildren = {
   EnArcadeRoute: EnArcadeRoute,
   EnArcadeGamesRoute: EnArcadeGamesRoute,
   EnCardGamesThatStartWithMRoute: EnCardGamesThatStartWithMRoute,
+  EnFlashGamesRoute: EnFlashGamesRoute,
   EnGbaRoute: EnGbaRoute,
   EnGbaGamesRoute: EnGbaGamesRoute,
   EnGenesisGamesRoute: EnGenesisGamesRoute,
+  EnHtml5GamesRoute: EnHtml5GamesRoute,
   EnN64GamesRoute: EnN64GamesRoute,
+  EnNdsGamesRoute: EnNdsGamesRoute,
   EnNesRoute: EnNesRoute,
   EnNesGamesRoute: EnNesGamesRoute,
   EnPickwickPapersCardGameRoute: EnPickwickPapersCardGameRoute,

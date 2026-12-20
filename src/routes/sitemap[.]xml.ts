@@ -23,9 +23,12 @@ const englishCollectionPaths = [
   '/pickwick-papers-card-game',
   '/ps5-games-on-xbox-series-x',
   '/arcade-games',
+  '/flash-games',
   '/gba-games',
   '/gta-games',
+  '/html5-games',
   '/n64-games',
+  '/nds-games',
   '/nes-games',
   '/ps1-games',
   '/ps1-compatibility',
@@ -42,6 +45,9 @@ const localizedCollectionPaths = new Set([
   '/arcade-games',
   '/ps1-games',
   '/ps1-compatibility',
+  '/html5-games',
+  '/flash-games',
+  '/nds-games',
 ])
 const guideSlugs = [
   'browser-retro-gaming-guide',

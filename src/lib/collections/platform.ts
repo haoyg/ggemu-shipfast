@@ -3,7 +3,20 @@ import { getRomanceCollectionCopy } from '#/lib/i18n/collection-copy'
 import { chineseCollectionEditorials } from '#/lib/i18n/zh-CN-collection-editorial'
 import type { GameCollectionPageConfig } from '#/components/game-collection-page'
 import type { Locale } from '#/lib/ggemu'
-import type { CollectionRouteConfig, PlatformCollectionKey } from '#/lib/collections/types'
+import type {
+  CollectionRouteConfig,
+  PlatformCollectionCopy,
+  PlatformCollectionKey,
+} from '#/lib/collections/types'
+import {
+  getWebPlatformDescription,
+  isWebPlatformKey,
+  webPlatformCollections,
+  webPlatformCopy,
+  webPlatformEditorial,
+  webPlatformSlugs,
+  type WebPlatformKey,
+} from '#/lib/collections/web-platforms'
 
 const localizedPlatformSlugs: Record<PlatformCollectionKey, string> = {
   gba: 'gba-games',
@@ -11,6 +24,7 @@ const localizedPlatformSlugs: Record<PlatformCollectionKey, string> = {
   nes: 'nes-games',
   segaGenesis: 'sega-genesis-games',
   snes: 'snes-games',
+  ...webPlatformSlugs,
 }
 
 const chineseGbaEditorial = {
@@ -63,10 +77,13 @@ const koreanPlatformEditorial = new Map([
 ])
 
 const localizedPlatformCopy = {
-  ko: Object.fromEntries(Object.entries({ gba: 'Game Boy Advance', n64: 'Nintendo 64', nes: 'Famicom', segaGenesis: 'Sega Genesis', snes: 'Super Famicom' }).map(([key, value]) => [key, {
-    title: `${value} 온라인 게임 | POKOPIE`, description: `POKOPIE에서 ${value} 게임 목록을 살펴보고 다음에 즐길 클래식 작품을 골라보세요. 게임 표지를 열면 작품 소개, 조작법과 기기 호환성을 확인할 수 있습니다. 관련 게임도 비교하고, 키보드나 게임패드 지원을 확인한 뒤 지원되는 작품을 브라우저 플레이어에서 시작하세요.`, schemaName: `${value} 게임`, breadcrumbName: `${value} 게임`,
-    heroTitle: `${value} 온라인 게임`, heroDescription: '설치 없이 브라우저에서 클래식 게임을 찾아보세요.', ctaLabel: '게임 보기', libraryTitle: '게임 목록', libraryDescription: '게임 {total}개', unavailableMessage: '게임을 불러오지 못했습니다. 잠시 후 다시 시도하세요.', featuredLabel: '추천 게임', coverAlt: '게임 표지',
-  }])) as Record<PlatformCollectionKey, { title: string; description: string; schemaName: string; breadcrumbName: string; heroTitle: string; heroDescription: string; ctaLabel: string; libraryTitle: string; libraryDescription: string; unavailableMessage: string; featuredLabel: string; coverAlt: string }>,
+  ko: {
+    ...Object.fromEntries(Object.entries({ gba: 'Game Boy Advance', n64: 'Nintendo 64', nes: 'Famicom', segaGenesis: 'Sega Genesis', snes: 'Super Famicom' }).map(([key, value]) => [key, {
+      title: `${value} 온라인 게임 | POKOPIE`, description: `POKOPIE에서 ${value} 게임 목록을 살펴보고 다음에 즐길 클래식 작품을 골라보세요. 게임 표지를 열면 작품 소개, 조작법과 기기 호환성을 확인할 수 있습니다. 관련 게임도 비교하고, 키보드나 게임패드 지원을 확인한 뒤 지원되는 작품을 브라우저 플레이어에서 시작하세요.`, schemaName: `${value} 게임`, breadcrumbName: `${value} 게임`,
+      heroTitle: `${value} 온라인 게임`, heroDescription: '설치 없이 브라우저에서 클래식 게임을 찾아보세요.', ctaLabel: '게임 보기', libraryTitle: '게임 목록', libraryDescription: '게임 {total}개', unavailableMessage: '게임을 불러오지 못했습니다. 잠시 후 다시 시도하세요.', featuredLabel: '추천 게임', coverAlt: '게임 표지',
+    }])) as Record<Exclude<PlatformCollectionKey, WebPlatformKey>, { title: string; description: string; schemaName: string; breadcrumbName: string; heroTitle: string; heroDescription: string; ctaLabel: string; libraryTitle: string; libraryDescription: string; unavailableMessage: string; featuredLabel: string; coverAlt: string }>,
+    ...webPlatformCopy.ko,
+  },
   'zh-TW': {
     gba: {
       title: '在線玩 GBA 遊戲 | 免下載 | POKOPIE',
@@ -142,6 +159,7 @@ const localizedPlatformCopy = {
       featuredLabel: '精選 SNES 遊戲',
       coverAlt: 'SNES 遊戲封面',
     },
+    ...webPlatformCopy['zh-TW'],
   },
   'zh-CN': {
     gba: {
@@ -217,6 +235,7 @@ const localizedPlatformCopy = {
       featuredLabel: '精选 SNES 游戏',
       coverAlt: 'SNES 游戏封面',
     },
+    ...webPlatformCopy['zh-CN'],
   },
   ja: {
     gba: {
@@ -293,10 +312,11 @@ const localizedPlatformCopy = {
       featuredLabel: 'おすすめ SNES ゲーム',
       coverAlt: 'SNES ゲームのカバー',
     },
+    ...webPlatformCopy.ja,
   },
 } as const
 
-export const platformCollections = {
+const consolePlatformCollections = {
   gba: {
     routePath: '/en/gba-games',
     platform: 'Game Boy Advance',
@@ -592,6 +612,11 @@ export const platformCollections = {
       ],
     },
   },
+} satisfies Record<Exclude<PlatformCollectionKey, WebPlatformKey>, CollectionRouteConfig>
+
+export const platformCollections = {
+  ...consolePlatformCollections,
+  ...webPlatformCollections,
 } satisfies Record<PlatformCollectionKey, CollectionRouteConfig>
 
 export function getLocalizedPlatformCollection(
@@ -604,13 +629,25 @@ export function getLocalizedPlatformCollection(
     return collection
   }
 
-  const copy = locale === 'fr' || locale === 'de' || locale === 'it'
+  const copy = (locale === 'fr' || locale === 'de' || locale === 'it'
     ? getEuropeanCollectionCopy(locale, collection.platform)
     : locale === 'es' || locale === 'pt'
       ? getRomanceCollectionCopy(locale, collection.platform)
-      : localizedPlatformCopy[locale][key]
+      : localizedPlatformCopy[locale][key]) as PlatformCollectionCopy
   const editorial = locale === 'ko' ? koreanPlatformEditorial.get(key) : undefined
-  const description = (locale === 'es' ? spanishPlatformDescriptions.get(collection.platform) : editorial?.description) ?? copy.description
+  // The languages that share the rest of the collection text give every
+  // platform its own description, so no two pages read the same.
+  const webDescription = isWebPlatformKey(key)
+    ? getWebPlatformDescription(locale, key)
+    : undefined
+  // The article is the body the reader sees, so the three browser collections
+  // carry their own text in those languages too.
+  const webEditorial = isWebPlatformKey(key)
+    ? webPlatformEditorial[locale as keyof typeof webPlatformEditorial]?.[key]
+    : undefined
+  const description = (locale === 'es' ? spanishPlatformDescriptions.get(collection.platform) : editorial?.description)
+    ?? webDescription
+    ?? copy.description
   const routePath = `/${locale}/${localizedPlatformSlugs[key]}`
 
   return {
@@ -624,6 +661,7 @@ export function getLocalizedPlatformCollection(
       ...collection.page,
       ...copy,
       ...editorial,
+      ...webEditorial,
       routePath,
     },
   }
