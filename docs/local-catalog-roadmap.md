@@ -184,8 +184,8 @@ replacement must be recorded in the change log with a short reason.
   each other in Chinese, so neither of them stands without a link from another
   page. The answer to the question whether the six browser games of the Chinese
   catalog can be played online was one sentence on six pages, and each of them
-  now answers it in its own words. The English sitemap, the sitemap count and
-  the catalog count are unchanged.
+  now answers it in its own words. The set of URLs in the sitemap and the
+  count of the local catalog are unchanged.
 
 - 2026-12-20: Gave the catalog batch room to grow on every platform and gave
   the Steppenwolf episodes their own copy. The per-platform quota of the
@@ -260,6 +260,7 @@ replacement must be recorded in the change log with a short reason.
 | 2026-11-11 | `84162ee` | 30 | Replaced 12 generated catalog covers with the exact cover URLs returned by matching GGEMU detail records; four timed-out records remain unchanged pending verification. | 575 tests, typecheck, build, and deploy `ef3c6ff1` passed. |
 | 2026-12-20 | `eb5b402`, `3b9f19a` | 30 | Added the HTML5, Flash, and Nintendo DS platform collections in all ten languages with their own copy, and gave every game page a link to the collection of its platform, which covers the 130 English game pages that had no inbound internal link. | 1011 tests, typecheck, build, deploy `92c30d97`, six live collection pages, the live sitemap, the live navigation, and 30 IndexNow URLs verified. |
 | 2026-12-20 | `86f3532` | 30 | Raised the per-platform quota of the catalog batch from 120 to 200, which added 143 pages to the English index, and wrote reviewed copy of their own for the seventeen Steppenwolf episodes so that the last duplicated copy in the index is gone. | 764 tests, typecheck, build, and an index-wide duplicate audit passed. |
+| 2026-12-20 | `0f2d97c` | 30 | Corrected the two Warriors of Fate II pages, which credited the wrong studio and told a story that belongs to neither game, gave each of them reviewed copy of its own, and stopped the six Chinese browser pages from sharing one answer to the question whether they can be played online. | 1011 tests, typecheck, build, deploy `6a1774ef`, five live pages, 32 IndexNow URLs, and an index-wide duplicate audit over 1407 English pages passed. |
 
 
 - 2026-11-26: Added a reviewed French search description and indexing eligibility for Onet Master. The local catalog count is unchanged.
