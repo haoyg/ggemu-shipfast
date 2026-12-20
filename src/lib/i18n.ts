@@ -177,36 +177,52 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
   },
 }
 
+// The upstream catalogue uses a fixed set of genre names. Every locale spells
+// all of them, otherwise a page falls back to the English label and the reader
+// sees a half-translated sentence.
 const localizedCategoryLabels: Record<Locale, Record<string, string>> = {
-  it: { Action: 'Azione', Adventure: 'Avventura', Cards: 'Carte', Educational: 'Educativo', Fighting: 'Combattimento', Platform: 'Piattaforme', Puzzle: 'Rompicapo', Racing: 'Corse', Role: 'Gioco di ruolo', RPG: 'GDR', Shooter: 'Sparatutto', Simulation: 'Simulazione', Sports: 'Sport', Strategy: 'Strategia' },
-  es: { Action: 'Acción', Adventure: 'Aventura', Cards: 'Cartas', Educational: 'Educativos', Fighting: 'Lucha', Platform: 'Plataformas', Puzzle: 'Puzles', Racing: 'Carreras', Role: 'Rol', RPG: 'Rol', Shooter: 'Disparos', Simulation: 'Simulación', Sports: 'Deportes', Strategy: 'Estrategia' },
-  pt: { Action: 'Ação', Adventure: 'Aventura', Cards: 'Cartas', Educational: 'Educativos', Fighting: 'Luta', Platform: 'Plataforma', Puzzle: 'Quebra-cabeças', Racing: 'Corrida', Role: 'RPG', RPG: 'RPG', Shooter: 'Tiro', Simulation: 'Simulação', Sports: 'Esportes', Strategy: 'Estratégia' },
-  fr: { Action: 'Action', Adventure: 'Aventure', Puzzle: 'Réflexion', Racing: 'Course', Simulation: 'Simulation', Sports: 'Sport', Strategy: 'Stratégie', Shooter: 'Tir', Fighting: 'Combat', Educational: 'Éducatif', Kids: 'Enfants', RPG: 'Jeu de rôle', Role: 'Jeu de rôle', Cards: 'Cartes', Platform: 'Plateforme' },
-  de: { Action: 'Action', Adventure: 'Abenteuer', Puzzle: 'Rätsel', Racing: 'Rennen', Simulation: 'Simulation', Sports: 'Sport', Strategy: 'Strategie', Shooter: 'Shooter', Fighting: 'Kampf', Educational: 'Lernspiele', Kids: 'Kinder', RPG: 'Rollenspiel', Role: 'Rollenspiel', Cards: 'Karten', Platform: 'Jump-and-Run' },
+  it: { Action: 'Azione', Adventure: 'Avventura', 'Beat ’em up': 'Picchiaduro', Board: 'Da tavolo', Card: 'Carte', Cards: 'Carte', Casino: 'Casino', Casual: 'Casual', Educational: 'Educativo', Fighting: 'Combattimento', Hypercasual: 'Ipercasual', Kids: 'Bambini', Music: 'Musica', Platform: 'Piattaforme', Platformer: 'Piattaforme', Puzzle: 'Rompicapo', Racing: 'Corse', Role: 'Gioco di ruolo', Roleplaying: 'Gioco di ruolo', RPG: 'GDR', Shooter: 'Sparatutto', Simulation: 'Simulazione', Sports: 'Sport', Strategy: 'Strategia', Trivia: 'Quiz', Word: 'Parole' },
+  es: { Action: 'Acción', Adventure: 'Aventura', 'Beat ’em up': 'Golpes y peleas', Board: 'Tablero', Card: 'Cartas', Cards: 'Cartas', Casino: 'Casino', Casual: 'Casual', Educational: 'Educativos', Fighting: 'Lucha', Hypercasual: 'Hipercasual', Kids: 'Niños', Music: 'Música', Platform: 'Plataformas', Platformer: 'Plataformas', Puzzle: 'Puzles', Racing: 'Carreras', Role: 'Rol', Roleplaying: 'Rol', RPG: 'Rol', Shooter: 'Disparos', Simulation: 'Simulación', Sports: 'Deportes', Strategy: 'Estrategia', Trivia: 'Trivia', Word: 'Palabras' },
+  pt: { Action: 'Ação', Adventure: 'Aventura', 'Beat ’em up': 'Briga', Board: 'Tabuleiro', Card: 'Cartas', Cards: 'Cartas', Casino: 'Cassino', Casual: 'Casual', Educational: 'Educativos', Fighting: 'Luta', Hypercasual: 'Hipercasual', Kids: 'Infantil', Music: 'Música', Platform: 'Plataforma', Platformer: 'Plataforma', Puzzle: 'Quebra-cabeças', Racing: 'Corrida', Role: 'RPG', Roleplaying: 'RPG', RPG: 'RPG', Shooter: 'Tiro', Simulation: 'Simulação', Sports: 'Esportes', Strategy: 'Estratégia', Trivia: 'Trivia', Word: 'Palavras' },
+  fr: { Action: 'Action', Adventure: 'Aventure', 'Beat ’em up': 'Beurk', Board: 'Plateau de jeu', Card: 'Cartes', Cards: 'Cartes', Casino: 'Casino', Casual: 'Décontracté', Educational: 'Éducatif', Fighting: 'Combat', Hypercasual: 'Hypercasual', Kids: 'Enfants', Music: 'Musique', Platform: 'Plateforme', Platformer: 'Plateforme', Puzzle: 'Réflexion', Racing: 'Course', Role: 'Jeu de rôle', Roleplaying: 'Jeu de rôle', RPG: 'Jeu de rôle', Shooter: 'Tir', Simulation: 'Simulation', Sports: 'Sport', Strategy: 'Stratégie', Trivia: 'Quiz', Word: 'Mots' },
+  de: { Action: 'Action', Adventure: 'Abenteuer', 'Beat ’em up': 'Beat ’em up', Board: 'Brettspiel', Card: 'Karten', Cards: 'Karten', Casino: 'Casino', Casual: 'Casual', Educational: 'Lernspiele', Fighting: 'Kampf', Hypercasual: 'Hypercasual', Kids: 'Kinder', Music: 'Musik', Platform: 'Jump-and-Run', Platformer: 'Jump-and-Run', Puzzle: 'Rätsel', Racing: 'Rennen', Role: 'Rollenspiel', Roleplaying: 'Rollenspiel', RPG: 'Rollenspiel', Shooter: 'Shooter', Simulation: 'Simulation', Sports: 'Sport', Strategy: 'Strategie', Trivia: 'Quiz', Word: 'Wörter' },
   en: {},
   'zh-TW': {
     Action: '動作',
     Adventure: '冒險',
     Arcade: '街機',
+    'Beat ’em up': '清版動作',
+    Board: '棋盤',
+    Card: '卡牌',
     Cards: '卡牌',
+    Casino: '博彩',
+    Casual: '休閒',
     Educational: '教育',
-    Kids: '兒童',
     Fighting: '格鬥',
+    Hypercasual: '極簡休閒',
+    Kids: '兒童',
+    Music: '音樂',
     Platform: '平臺跳躍',
+    Platformer: '平臺跳躍',
     Puzzle: '益智',
     Racing: '競速',
     Role: '角色扮演',
+    Roleplaying: '角色扮演',
     RPG: '角色扮演',
     Shooter: '射擊',
     Simulation: '模擬',
     Sports: '體育',
     Strategy: '策略',
+    Trivia: '問答',
+    Word: '文字',
   },
-  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', Platform: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES' },
+  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', 'Beat ’em up': '벨트 액션', Board: '보드', Card: '카드', Cards: '카드', Casino: '카지노', Casual: '캐주얼', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', Hypercasual: '하이퍼캐주얼', Kids: '키즈', Music: '음악', 'Nintendo 64': 'N64', Platform: '플랫포머', Platformer: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', Roleplaying: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES', Trivia: '퀴즈', Word: '워드' },
   'zh-CN': {
     Action: '动作',
     Adventure: '冒险',
     Arcade: '街机',
+    'Beat ’em up': '清版动作',
+    Board: '棋盘',
     Cards: '卡牌',
     Card: '卡牌',
     Casino: '棋牌',
@@ -214,9 +230,12 @@ const localizedCategoryLabels: Record<Locale, Record<string, string>> = {
     Roleplaying: '角色扮演',
     Trivia: '问答',
     Educational: '教育',
+    Hypercasual: '极简休闲',
     Kids: '儿童',
     Fighting: '格斗',
+    Music: '音乐',
     Platform: '平台跳跃',
+    Platformer: '平台跳跃',
     Puzzle: '益智',
     Racing: '竞速',
     Role: '角色扮演',
@@ -225,24 +244,36 @@ const localizedCategoryLabels: Record<Locale, Record<string, string>> = {
     Simulation: '模拟',
     Sports: '体育',
     Strategy: '策略',
+    Word: '文字',
   },
   ja: {
     Action: 'アクション',
     Adventure: 'アドベンチャー',
     Arcade: 'アーケード',
+    'Beat ’em up': 'ベルトスクロールアクション',
+    Board: 'ボードゲーム',
+    Card: 'カード',
     Cards: 'カード',
+    Casino: 'カジノ',
+    Casual: 'カジュアル',
     Educational: '教育',
-    Kids: 'キッズ',
     Fighting: '格闘',
+    Hypercasual: 'ハイパーカジュアル',
+    Kids: 'キッズ',
+    Music: '音楽',
     Platform: 'プラットフォーム',
+    Platformer: '横スクロールアクション',
     Puzzle: 'パズル',
     Racing: 'レース',
     Role: 'ロールプレイング',
+    Roleplaying: 'ロールプレイング',
     RPG: 'ロールプレイング',
     Shooter: 'シューティング',
     Simulation: 'シミュレーション',
     Sports: 'スポーツ',
     Strategy: 'ストラテジー',
+    Trivia: 'クイズ',
+    Word: 'ワードゲーム',
   },
 }
 
@@ -288,56 +319,58 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
   const developer = game.developer?.trim()
   const category = getLocalizedCategoryLabels(game.categories, locale)[0]
 
+  // The answers carry the title of the page, so a reader who lands on one
+  // question from the search results still sees which game it is about.
   if (locale === 'fr') return [
-    { question: `Peut-on jouer à ${name} en ligne ?`, answer: `Oui. Ouvrez la page de ${name}, puis sélectionnez Jouer pour lancer la version prise en charge dans votre navigateur.` },
-    { question: `Faut-il télécharger ${name} ?`, answer: `Non. Aucun émulateur séparé n'est nécessaire : le lecteur charge le jeu directement dans le navigateur.` },
-    { question: `Sur quelle plateforme et dans quel genre se classe ${name} ?`, answer: `${name}${platform ? ` est un jeu ${platform}` : ' est un jeu jouable dans le navigateur'}${category ? ` classé dans la catégorie ${category}` : ''}. Les informations disponibles figurent aussi dans la section Détails.` },
+    { question: `Peut-on jouer à ${name} en ligne ?`, answer: `Oui : ouvrez la page de ${name}, puis sélectionnez Jouer pour lancer la version prise en charge dans votre navigateur.` },
+    { question: `Faut-il télécharger ${name} ?`, answer: `Non : ${name} se lance sans émulateur séparé, le lecteur charge le jeu directement dans le navigateur.` },
+    { question: `Sur quelle plateforme et dans quel genre se classe ${name} ?`, answer: `${name}${platform ? ` est un jeu ${platform}` : ' est un jeu jouable dans le navigateur'}${category ? ` classé dans la catégorie ${category}` : ''}. La section Détails de la page ${name} reprend les autres informations disponibles.` },
     { question: `Peut-on jouer à ${name} sur mobile ?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
   if (locale === 'de') return [
-    { question: `Kann ich ${name} online spielen?`, answer: `Ja. Öffne die Seite von ${name} und wähle Spielen, um die unterstützte Version im Browser zu starten.` },
-    { question: `Muss ich ${name} herunterladen?`, answer: `Nein. Du brauchst keinen separaten Emulator; der Player lädt das Spiel direkt im Browser.` },
-    { question: `Für welche Plattform und welches Genre ist ${name}?`, answer: `${name}${platform ? ` ist ein ${platform}-Spiel` : ' ist ein Browser-Spiel'}${category ? ` aus der Kategorie ${category}` : ''}. Weitere bekannte Angaben stehen im Bereich Details.` },
+    { question: `Kann ich ${name} online spielen?`, answer: `Ja: öffne die Seite von ${name} und wähle Spielen, um die unterstützte Version im Browser zu starten.` },
+    { question: `Muss ich ${name} herunterladen?`, answer: `Nein: ${name} braucht keinen separaten Emulator, der Player lädt das Spiel direkt im Browser.` },
+    { question: `Für welche Plattform und welches Genre ist ${name}?`, answer: `${name}${platform ? ` ist ein ${platform}-Spiel` : ' ist ein Browser-Spiel'}${category ? ` aus der Kategorie ${category}` : ''}. Weitere Angaben zu ${name} stehen im Bereich Details.` },
     { question: `Kann ich ${name} auf einem Mobilgerät spielen?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
   if (locale === 'it') return [
-    { question: `Posso giocare a ${name} online?`, answer: `Sì. Apri la pagina di ${name} e seleziona Gioca per avviare nel browser la versione supportata.` },
-    { question: `Devo scaricare ${name}?`, answer: `No. Non serve installare un emulatore separato: il player carica il gioco direttamente nel browser.` },
-    { question: `Qual è la piattaforma o il genere di ${name}?`, answer: `${name}${platform ? ` è un gioco per ${platform}` : ' è un gioco eseguibile nel browser'}${category ? ` della categoria ${category}` : ''}. Gli altri dati disponibili sono indicati nella sezione Dettagli.` },
+    { question: `Posso giocare a ${name} online?`, answer: `Sì: apri la pagina di ${name} e seleziona Gioca per avviare nel browser la versione supportata.` },
+    { question: `Devo scaricare ${name}?`, answer: `No: per ${name} non serve installare un emulatore separato, il player carica il gioco direttamente nel browser.` },
+    { question: `Qual è la piattaforma o il genere di ${name}?`, answer: `${name}${platform ? ` è un gioco per ${platform}` : ' è un gioco eseguibile nel browser'}${category ? ` della categoria ${category}` : ''}. Gli altri dati disponibili su ${name} sono indicati nella sezione Dettagli.` },
     { question: `Posso giocare a ${name} su un dispositivo mobile?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
   if (locale === 'es') return [
-    { question: `¿Puedo jugar a ${name} online?`, answer: `Sí. Abre la página de ${name} y pulsa Jugar para iniciar en el navegador la versión compatible.` },
-    { question: `¿Tengo que descargar ${name}?`, answer: `No. No necesitas instalar un emulador aparte; el reproductor carga el juego directamente en el navegador.` },
-    { question: `¿De qué plataforma o género es ${name}?`, answer: `${name}${platform ? ` es un juego de ${platform}` : ' es un juego para navegador'}${category ? ` de la categoría ${category}` : ''}. La sección de detalles muestra los demás datos disponibles.` },
+    { question: `¿Puedo jugar a ${name} online?`, answer: `Sí: abre la página de ${name} y pulsa Jugar para iniciar en el navegador la versión compatible.` },
+    { question: `¿Tengo que descargar ${name}?`, answer: `No: para ${name} no necesitas instalar un emulador aparte, el reproductor carga el juego directamente en el navegador.` },
+    { question: `¿De qué plataforma o género es ${name}?`, answer: `${name}${platform ? ` es un juego de ${platform}` : ' es un juego para navegador'}${category ? ` de la categoría ${category}` : ''}. La sección de detalles de ${name} muestra los demás datos disponibles.` },
     { question: `¿Puedo jugar a ${name} en un móvil?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
   if (locale === 'pt') return [
-    { question: `Posso jogar ${name} online?`, answer: `Sim. Abra a página de ${name} e pressione Jogar para iniciar no navegador a versão compatível.` },
-    { question: `Preciso baixar ${name}?`, answer: `Não. Você não precisa instalar um emulador separado; o player carrega o jogo diretamente no navegador.` },
-    { question: `Qual é a plataforma ou o gênero de ${name}?`, answer: `${name}${platform ? ` é um jogo de ${platform}` : ' é um jogo para navegador'}${category ? ` da categoria ${category}` : ''}. A seção de detalhes mostra as outras informações disponíveis.` },
+    { question: `Posso jogar ${name} online?`, answer: `Sim: abra a página de ${name} e pressione Jogar para iniciar no navegador a versão compatível.` },
+    { question: `Preciso baixar ${name}?`, answer: `Não: para ${name} você não precisa instalar um emulador separado, o player carrega o jogo diretamente no navegador.` },
+    { question: `Qual é a plataforma ou o gênero de ${name}?`, answer: `${name}${platform ? ` é um jogo de ${platform}` : ' é um jogo para navegador'}${category ? ` da categoria ${category}` : ''}. A seção de detalhes de ${name} mostra as outras informações disponíveis.` },
     { question: `Posso jogar ${name} no celular?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
   if (locale === 'ko') return [
-    { question: `${name}을 온라인으로 플레이할 수 있나요?`, answer: '게임 페이지의 플레이 버튼을 누르면 브라우저에서 시작할 수 있습니다. 게임 내 언어는 웹사이트 언어와 다를 수 있습니다.' },
-    { question: '별도 설치가 필요한가요?', answer: '별도 에뮬레이터 설치 없이 브라우저가 게임 데이터를 불러옵니다.' },
-    { question: '어떤 플랫폼의 게임인가요?', answer: `${platform || '클래식 게임'}${category ? ` · ${category}` : ''}. 관련 게임에서 비슷한 작품을 찾아보세요.` },
-    { question: '모바일에서도 플레이할 수 있나요?', answer: getGameDeviceFaqAnswer(game, locale, name) },
+    { question: `${name}을 온라인으로 플레이할 수 있나요?`, answer: `${name}은 게임 페이지의 플레이 버튼을 누르면 브라우저에서 바로 시작할 수 있고, 게임 내 언어는 웹사이트 언어와 다를 수 있습니다.` },
+    { question: `${name}을 위한 별도 설치가 필요한가요?`, answer: `${name}은 별도 에뮬레이터 설치 없이 브라우저가 게임 데이터를 불러옵니다.` },
+    { question: `${name}은 어떤 플랫폼의 게임인가요?`, answer: `${name}은 ${platform ? `${platform} 플랫폼` : '클래식'} 게임입니다${category ? ` · ${category}` : ''}. ${name}과 비슷한 작품은 관련 게임 목록에서 찾아보세요.` },
+    { question: `${name}은 모바일에서도 플레이할 수 있나요?`, answer: getGameDeviceFaqAnswer(game, locale, name) },
   ]
 
   if (locale === 'zh-TW') {
     return [
       {
         question: `${name} 可以在線玩嗎？`,
-        answer: `可以。${name} 可以直接在瀏覽器中在線遊玩，打開頁面後點擊開始遊戲即可，不需要先安裝模擬器。`,
+        answer: `可以，${name} 可以直接在瀏覽器中在線遊玩，打開頁面後點擊開始遊戲即可，不需要先安裝模擬器。`,
       },
       {
         question: `玩 ${name} 需要下載文件嗎？`,
-        answer: `不需要。${name} 支持免下載遊玩，遊戲會在瀏覽器中啟動，適合快速體驗經典復古遊戲。`,
+        answer: `不需要下載任何檔案，${name} 支援免下載遊玩，遊戲會在瀏覽器中啟動，適合快速體驗經典復古遊戲。`,
       },
       {
         question: `${name} 屬於什麼平臺或類型？`,
-        answer: `${name}${platform ? ` 是 ${platform} 平臺遊戲` : ' 是一款復古遊戲'}${category ? `，類型包含 ${category}` : ''}。你也可以通過平臺、類型和相關遊戲繼續查找類似作品。`,
+        answer: `${name}${platform ? ` 是 ${platform} 平臺遊戲` : ' 是一款復古遊戲'}${category ? `，類型包含 ${category}` : ''}。你也可以從 ${name} 的頁面通過平臺、類型和相關遊戲繼續查找類似作品。`,
       },
       {
         question: `${name} 適合在哪些設備上游玩？`,
@@ -347,7 +380,7 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
         ? [
             {
               question: `${name} 的開發商是誰？`,
-              answer: `${name} 的開發商信息為 ${developer}。如果你喜歡這款遊戲，可以繼續瀏覽同開發商或同類型的相關遊戲。`,
+              answer: `${name} 的開發商信息為 ${developer}。如果你喜歡 ${name}，可以繼續瀏覽同開發商或同類型的相關遊戲。`,
             },
           ]
         : []),
@@ -358,15 +391,15 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
     return [
       {
         question: `${name} 可以在线玩吗？`,
-        answer: `可以。${name} 可以直接在浏览器中在线游玩，打开页面后点击开始游戏即可，不需要先安装模拟器。`,
+        answer: `可以，${name} 可以直接在浏览器中在线游玩，打开页面后点击开始游戏即可，不需要先安装模拟器。`,
       },
       {
         question: `玩 ${name} 需要下载文件吗？`,
-        answer: `不需要。${name} 支持免下载游玩，游戏会在浏览器中启动，适合快速体验经典复古游戏。`,
+        answer: `不需要下载任何文件，${name} 支持免下载游玩，游戏会在浏览器中启动，适合快速体验经典复古游戏。`,
       },
       {
         question: `${name} 属于什么平台或类型？`,
-        answer: `${name}${platform ? ` 是 ${platform} 平台游戏` : ' 是一款复古游戏'}${category ? `，类型包含 ${category}` : ''}。你也可以通过平台、类型和相关游戏继续查找类似作品。`,
+        answer: `${name}${platform ? ` 是 ${platform} 平台游戏` : ' 是一款复古游戏'}${category ? `，类型包含 ${category}` : ''}。你也可以从 ${name} 的页面通过平台、类型和相关游戏继续查找类似作品。`,
       },
       {
         question: `${name} 适合在哪些设备上游玩？`,
@@ -376,7 +409,7 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
         ? [
             {
               question: `${name} 的开发商是谁？`,
-              answer: `${name} 的开发商信息为 ${developer}。如果你喜欢这款游戏，可以继续浏览同开发商或同类型的相关游戏。`,
+              answer: `${name} 的开发商信息为 ${developer}。如果你喜欢 ${name}，可以继续浏览同开发商或同类型的相关游戏。`,
             },
           ]
         : []),
@@ -387,15 +420,15 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
     return [
       {
         question: `${name} はオンラインで遊べますか？`,
-        answer: `はい。${name} はブラウザーで直接プレイできます。ゲームページを開いてプレイボタンを押すだけで始められます。`,
+        answer: `はい、${name} はブラウザーで直接プレイでき、ゲームページを開いてプレイボタンを押すだけで始められます。`,
       },
       {
         question: `${name} を遊ぶためにダウンロードは必要ですか？`,
-        answer: `必要ありません。${name} はダウンロード不要で、ブラウザー内で起動できます。`,
+        answer: `${name} のダウンロードは不要で、ブラウザー内でそのまま起動できます。`,
       },
       {
         question: `${name} はどのプラットフォームまたはジャンルのゲームですか？`,
-        answer: `${name}${platform ? ` は ${platform} のゲームです` : ' はレトロゲームです'}${category ? `。ジャンルには ${category} が含まれます` : ''}。関連ゲームから似た作品も探せます。`,
+        answer: `${name}${platform ? ` は ${platform} のゲームで` : ' はレトロゲームで'}${category ? `、ジャンルには ${category} が含まれます` : ''}。${name} と似た作品は、関連ゲーム一覧から探せます。`,
       },
       {
         question: `${name} はどの端末で遊べますか？`,
@@ -405,7 +438,7 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
         ? [
             {
               question: `${name} の開発元はどこですか？`,
-              answer: `${name} の開発元情報は ${developer} です。同じ開発元や同じジャンルの関連ゲームも確認できます。`,
+              answer: `${name} の開発元情報は ${developer} です。${name} と同じ開発元や同じジャンルの関連ゲームも確認できます。`,
             },
           ]
         : []),
@@ -415,15 +448,15 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
   return [
     {
       question: `Can I play ${name} online?`,
-      answer: `Yes. You can play ${name} directly in your browser. Open the game page and click play to start without setting up an emulator first.`,
+      answer: `Yes: you can play ${name} directly in your browser by opening the game page and clicking play, without setting up an emulator first.`,
     },
     {
       question: `Do I need to download anything to play ${name}?`,
-      answer: `No. ${name} is available as a no-download browser game, so you can start playing without installing extra software or downloading files.`,
+      answer: `No: ${name} is available as a no-download browser game, so you can start playing without installing extra software or downloading files.`,
     },
     {
       question: `What platform or genre is ${name}?`,
-      answer: `${name}${platform ? ` is a ${platform} game` : ' is a retro game'}${category ? ` in the ${category} category` : ''}. You can use the platform, genre, and related games sections to find similar titles.`,
+      answer: `${name}${platform ? ` is a ${platform} game` : ' is a retro game'}${category ? ` in the ${category} category` : ''}. The platform, genre, and related games sections of the ${name} page lead you to similar titles.`,
     },
     {
       question: `What devices can run ${name}?`,
@@ -433,7 +466,7 @@ export function getGameDetailFaqs(game: PublicGame, locale: Locale) {
       ? [
           {
             question: `Who developed ${name}?`,
-            answer: `${name} is listed with developer information for ${developer}. You can also browse related games from the same developer or genre.`,
+            answer: `${name} is listed with developer information for ${developer}. The ${name} page also links to related games from the same developer or genre.`,
           },
         ]
       : []),
@@ -444,20 +477,20 @@ function getGameDeviceFaqAnswer(game: PublicGame, locale: Locale, name: string) 
   const desktopOnly = game.play_device === 1
 
   if (locale === 'fr') return desktopOnly
-    ? `La version intégrée de ${name} est indiquée comme compatible avec les ordinateurs. La prise en charge des commandes tactiles n'est pas annoncée.`
-    : `La compatibilité mobile et les commandes tactiles dépendent du jeu et du lecteur. Vérifiez les commandes affichées après le lancement de ${name}.`
+    ? `La version intégrée de ${name} est indiquée comme compatible avec les ordinateurs. Le lecteur de ${name} n'annonce donc pas de prise en charge des commandes tactiles.`
+    : `Pour ${name}, la compatibilité mobile et les commandes tactiles dépendent du jeu et du lecteur ; vérifiez les commandes affichées après le lancement de ${name}.`
   if (locale === 'de') return desktopOnly
-    ? `Die eingebettete Version von ${name} ist für Desktop-Computer ausgewiesen. Eine Touch-Steuerung wird nicht zugesichert.`
-    : `Mobile Kompatibilität und Touch-Steuerung hängen vom Spiel und Player ab. Prüfe nach dem Start von ${name} die angezeigten Bedienelemente.`
+    ? `Die eingebettete Version von ${name} ist für Desktop-Computer ausgewiesen. Der Player von ${name} sichert deshalb keine Touch-Steuerung zu.`
+    : `Bei ${name} hängen mobile Kompatibilität und Touch-Steuerung vom Spiel und Player ab ; prüfe nach dem Start von ${name} die angezeigten Bedienelemente.`
   if (locale === 'it') return desktopOnly
-    ? `La versione integrata di ${name} è indicata per computer desktop. I controlli touch non sono garantiti.`
-    : `La compatibilità mobile e i controlli touch dipendono dal gioco e dal player. Controlla i comandi mostrati dopo aver avviato ${name}.`
+    ? `La versione integrata di ${name} è indicata per computer desktop. Per ${name} i controlli touch non sono garantiti.`
+    : `Per ${name} la compatibilità mobile e i controlli touch dipendono dal gioco e dal player ; controlla i comandi mostrati dopo aver avviato ${name}.`
   if (locale === 'es') return desktopOnly
-    ? `La versión integrada de ${name} está indicada para ordenadores. No se garantiza la disponibilidad de controles táctiles.`
-    : `La compatibilidad móvil y los controles táctiles dependen del juego y del reproductor. Comprueba los controles visibles después de iniciar ${name}.`
+    ? `La versión integrada de ${name} está indicada para ordenadores. En ${name} no se garantiza la disponibilidad de controles táctiles.`
+    : `En ${name} la compatibilidad móvil y los controles táctiles dependen del juego y del reproductor ; comprueba los controles visibles después de iniciar ${name}.`
   if (locale === 'pt') return desktopOnly
-    ? `A versão integrada de ${name} é indicada para computadores. A disponibilidade de controles por toque não é garantida.`
-    : `A compatibilidade com celular e os controles por toque dependem do jogo e do player. Confira os controles exibidos depois de iniciar ${name}.`
+    ? `A versão integrada de ${name} é indicada para computadores. Em ${name} a disponibilidade de controles por toque não é garantida.`
+    : `Em ${name} a compatibilidade com celular e os controles por toque dependem do jogo e do player ; confira os controles exibidos depois de iniciar ${name}.`
   if (locale === 'zh-TW') return desktopOnly
     ? `${name} 的站內嵌入版本標記為僅支持電腦，請勿假設手機上提供觸控按鍵。`
     : `${name} 是否支持手機和觸控操作取決於遊戲與播放器，請在啟動後查看實際顯示的控制按鍵。`
@@ -465,15 +498,15 @@ function getGameDeviceFaqAnswer(game: PublicGame, locale: Locale, name: string) 
     ? `${name} 的站内嵌入版本标记为仅支持电脑，请不要假设手机上提供触控按键。`
     : `${name} 是否支持手机和触控操作取决于游戏与播放器，请在启动后查看实际显示的控制按键。`
   if (locale === 'ja') return desktopOnly
-    ? `${name} の埋め込み版はデスクトップ向けと表示されています。タッチ操作には対応しているとは限りません。`
-    : `${name} のモバイル対応とタッチ操作はゲームとプレイヤーによって異なります。起動後に表示される操作ボタンを確認してください。`
+    ? `${name} の埋め込み版はデスクトップ向けと表示されており、タッチ操作には対応しているとは限りません。`
+    : `${name} のモバイル対応とタッチ操作はゲームとプレイヤーによって異なります。${name} を起動した後に表示される操作ボタンも確認してください。`
   if (locale === 'ko') return desktopOnly
-    ? `${name}의 임베드 버전은 데스크톱용으로 표시됩니다. 터치 조작은 지원된다고 보장할 수 없습니다.`
-    : `${name}의 모바일 호환성과 터치 조작은 게임과 플레이어에 따라 다릅니다. 실행 후 표시되는 조작 버튼을 확인하세요.`
+    ? `${name}의 임베드 버전은 데스크톱용으로 표시되며, 터치 조작은 지원된다고 보장할 수 없습니다.`
+    : `${name}의 모바일 호환성과 터치 조작은 게임과 플레이어에 따라 다릅니다. ${name}을 실행한 뒤 표시되는 조작 버튼을 확인하세요.`
 
   return desktopOnly
-    ? `The embedded version of ${name} is marked for desktop computers. Touch controls are not guaranteed.`
-    : `Mobile compatibility and touch controls depend on the game and player. Check the controls shown after ${name} starts.`
+    ? `The embedded version of ${name} is marked for desktop computers, and touch controls are not guaranteed.`
+    : `For ${name}, mobile compatibility and touch controls depend on the game and the player, so check the controls shown after it starts.`
 }
 
 function getFallbackGameName(locale: Locale) {
@@ -626,34 +659,37 @@ export function getGameDetailSummary(game: PublicGame, locale: Locale) {
   const categories = getLocalizedCategoryLabels(game.categories, locale).slice(0, 2)
   const year = game.released_year?.trim()
 
-  if (locale === 'fr') return `Jouez à ${name}${platform ? ` (${platform})` : ''} dans votre navigateur. ${categories.length ? `Genres : ${categories.join(', ')}. ` : ''}Consultez la présentation, les commandes et les jeux similaires. La compatibilité dépend du lecteur et de votre appareil.`
-  if (locale === 'de') return `Spiele ${name}${platform ? ` (${platform})` : ''} im Browser. ${categories.length ? `Genres: ${categories.join(', ')}. ` : ''}Lies die Spielbeschreibung und Steuerung und entdecke ähnliche Titel. Die Kompatibilität hängt vom Spieler und deinem Gerät ab.`
-  if (locale === 'it') return `Gioca a ${name}${platform ? ` (${platform})` : ''} nel browser. ${categories.length ? `Generi: ${categories.join(', ')}. ` : ''}Consulta la descrizione, i comandi e i giochi simili. La compatibilità dipende dal giocatore e dal dispositivo.`
-  if (locale === 'es') return `Juega a ${name}${platform ? ` (${platform})` : ''} en tu navegador sin instalar un emulador. Consulta la descripción, los controles, la compatibilidad del dispositivo y otros juegos relacionados antes de empezar.`
-  if (locale === 'pt') return `Jogue ${name}${platform ? ` (${platform})` : ''} no navegador sem instalar um emulador. Confira a descrição, os controles, a compatibilidade do dispositivo e jogos relacionados antes de começar.`
-  if (locale === 'ko') return `${name}${platform ? ` (${platform})` : ''}을 브라우저에서 즐기세요. 별도 에뮬레이터 설치 없이 시작하고, 실행 전에 게임 설명과 조작법, 기기 호환성 및 관련 게임을 확인할 수 있습니다.`
+  // Every sentence of the summary names the game. The summary is the first
+  // thing a reader sees, and a sentence without the title would be the same
+  // line on every page of the catalogue.
+  if (locale === 'fr') return `Jouez à ${name}${platform ? ` (${platform})` : ''} dans votre navigateur. La page de ${name} présente ${categories.length ? `son genre (${categories.join(', ')})` : 'la présentation du jeu'}, les commandes et des titres similaires, et la compatibilité dépend du lecteur et de votre appareil.`
+  if (locale === 'de') return `Spiele ${name}${platform ? ` (${platform})` : ''} im Browser. Auf der Seite zu ${name} stehen ${categories.length ? `das Genre (${categories.join(', ')})` : 'die Beschreibung des Spiels'}, die Steuerung und ähnliche Titel, und die Kompatibilität hängt vom Spieler und deinem Gerät ab.`
+  if (locale === 'it') return `Gioca a ${name}${platform ? ` (${platform})` : ''} nel browser. Nella pagina di ${name} trovi ${categories.length ? `il genere (${categories.join(', ')})` : 'la descrizione del gioco'}, i comandi e titoli simili, mentre la compatibilità dipende dal giocatore e dal dispositivo.`
+  if (locale === 'es') return `Juega a ${name}${platform ? ` (${platform})` : ''} en tu navegador sin instalar un emulador. En la página de ${name} encontrarás ${categories.length ? `su género (${categories.join(', ')})` : 'la descripción del juego'}, los controles y otros juegos relacionados, además de la compatibilidad con tu dispositivo.`
+  if (locale === 'pt') return `Jogue ${name}${platform ? ` (${platform})` : ''} no navegador sem instalar um emulador. Na página de ${name} você confere ${categories.length ? `o gênero (${categories.join(', ')})` : 'a descrição do jogo'}, os controles e outros jogos relacionados, além da compatibilidade do dispositivo.`
+  if (locale === 'ko') return `${name}${platform ? ` (${platform})` : ''}을 브라우저에서 즐기세요. ${name} 페이지에서 ${categories.length ? `장르(${categories.join(', ')})` : '게임 설명'}와 조작법, 기기 호환성 및 관련 게임을 확인할 수 있습니다.`
 
   if (locale === 'zh-TW') {
     return compactText(
-      `在線遊玩 ${name}${platform ? `（${platform}）` : ''}。${categories.length ? `遊戲分類：${categories.join('、')}。` : ''}查看遊戲介紹、操作說明與相關作品，從頁面的遊玩入口在瀏覽器啟動支援的遊戲。裝置與功能支援以實際播放器為準。`,
+      `在線遊玩 ${name}${platform ? `（${platform}）` : ''}。${name} 的頁面提供${categories.length ? `${categories.join('、')} 類型介紹` : '遊戲介紹'}、操作說明與相關作品，裝置與功能支援以實際播放器為準。`,
     )
   }
 
   if (locale === 'zh-CN') {
     return compactText(
-      `在线游玩 ${name}${platform ? `（${platform}）` : ''}。${year && /^\d{4}$/.test(year) ? `发行年份：${year}。` : ''}${categories.length ? `游戏分类：${categories.join('、')}。` : ''}查看游戏介绍、操作说明与相关作品，从页面的游玩入口在浏览器启动支持的游戏。设备与功能支持以实际播放器为准。`,
+      `在线游玩 ${name}${platform ? `（${platform}）` : ''}${year && /^\d{4}$/.test(year) ? `（${year} 年发行）` : ''}。${name} 的页面提供${categories.length ? `${categories.join('、')} 类型介绍` : '游戏介绍'}、操作说明与相关作品，设备与功能支持以实际播放器为准。`,
     )
   }
 
   if (locale === 'ja') {
     return compactText(
-      `${name}${platform ? `（${platform}）` : ''}のゲーム紹介と操作方法を確認できます。${categories.length ? `ジャンル：${categories.join('・')}。` : ''}対応ゲームはページのプレイ入口からブラウザーで起動できます。関連タイトルも探せます。端末や機能への対応は実際のプレイヤーで確認してください。`,
+      `${name}${platform ? `（${platform}）` : ''}のゲーム紹介と操作方法を確認できます。${name} のページでは${categories.length ? `ジャンル（${categories.join('・')}）` : 'ゲームの概要'}や関連タイトルも確認でき、端末や機能への対応は実際のプレイヤーで確認してください。`,
     )
   }
 
   return (
     baseDescription ||
-    `Play ${name}${platform ? ` for ${platform}` : ''} online in your browser. No download required.`
+    `Play ${name}${platform ? ` for ${platform}` : ''} online in your browser, with no download required.`
   )
 }
 
@@ -703,37 +739,40 @@ export function getGameDetailKeywordText(game: PublicGame, locale: Locale) {
 }
 
 export function getGameDetailHowToPlay(game: PublicGame, locale: Locale) {
-  if (locale === 'fr') return 'Cliquez sur Jouer, puis sur la zone du jeu. Consultez les commandes dans le menu du lecteur. Les fonctions disponibles dépendent du jeu.'
-  if (locale === 'de') return 'Klicke auf Jetzt spielen und dann in das Spielfenster. Prüfe die Steuerung im Spielermenü. Verfügbare Funktionen hängen vom Spiel ab.'
-  if (locale === 'it') return 'Premi Gioca, poi fai clic nell’area del gioco. Controlla i comandi nel menu del giocatore. Le funzioni disponibili dipendono dal gioco.'
-  if (locale === 'es') return 'Pulsa Jugar ahora, selecciona Iniciar en el reproductor y haz clic en la pantalla del juego para activar los controles. Consulta los botones, el mando y las opciones de guardado en el menú del reproductor.'
-  if (locale === 'pt') return 'Pressione Jogar agora, selecione Iniciar no player e clique na tela do jogo para ativar os controles. Confira os botões, o controle e as opções de salvamento no menu do player.'
   const name = game.name?.trim() || getFallbackGameName(locale)
   const platform = getLocalizedPlatformLabel(game.platform, locale)
   const baseHowToPlay = game.how_to_play ? compactText(game.how_to_play) : ''
 
-  if (locale === 'ko') return `${name}의 플레이 버튼을 누르고 플레이어에 Start가 표시되면 선택하세요. 키보드나 지원되는 터치 버튼으로 조작하며, 실제 키 설정과 저장 옵션은 플레이어 메뉴에서 확인하세요.`
+  // The guide names the game in every sentence, because the same guide shape
+  // would otherwise appear unchanged on every page of the catalogue.
+  if (locale === 'fr') return `Pour jouer à ${name}, cliquez sur Jouer puis sur la zone de jeu ; les commandes se règlent dans le menu du lecteur, et les fonctions disponibles dépendent du jeu.`
+  if (locale === 'de') return `Klicke bei ${name} auf Jetzt spielen und dann in das Spielfenster ; die Steuerung prüfst du im Spielermenü, und die verfügbaren Funktionen hängen vom Spiel ab.`
+  if (locale === 'it') return `Per giocare a ${name} premi Gioca e poi fai clic nell’area del gioco ; i comandi si controllano nel menu del giocatore, e le funzioni disponibili dipendono dal gioco.`
+  if (locale === 'es') return `Para jugar a ${name}, pulsa Jugar ahora, selecciona Iniciar en el reproductor y haz clic en la pantalla del juego ; consulta los botones, el mando y las opciones de guardado en el menú del reproductor.`
+  if (locale === 'pt') return `Para jogar ${name}, pressione Jogar agora, selecione Iniciar no player e clique na tela do jogo ; confira os botões, o controle e as opções de salvamento no menu do player.`
+
+  if (locale === 'ko') return `${name}의 플레이 버튼을 누르고 플레이어에 Start가 표시되면 선택하세요. ${name}은 키보드나 지원되는 터치 버튼으로 조작하며, 실제 키 설정과 저장 옵션은 플레이어 메뉴에서 확인하세요.`
 
   if (locale === 'zh-TW') {
     return compactText(
-      `點擊“開始遊戲”即可在瀏覽器中啟動 ${name}${platform ? `（${platform}）` : ''}。使用鍵盤或手柄按頁面內模擬器提示操作；如需調整按鍵、保存進度或切換全屏，請進入遊戲後使用模擬器菜單。`,
+      `點擊“開始遊戲”即可在瀏覽器中啟動 ${name}${platform ? `（${platform}）` : ''}。${name} 可用鍵盤或手柄依照頁面內模擬器的提示操作；如需調整按鍵、保存進度或切換全屏，請在進入 ${name} 後使用模擬器菜單。`,
     )
   }
 
   if (locale === 'zh-CN') {
     return compactText(
-      `点击“开始游戏”即可在浏览器中启动 ${name}${platform ? `（${platform}）` : ''}。使用键盘或手柄按页面内模拟器提示操作；如需调整按键、保存进度或切换全屏，请进入游戏后使用模拟器菜单。`,
+      `点击“开始游戏”即可在浏览器中启动 ${name}${platform ? `（${platform}）` : ''}。${name} 可用键盘或手柄按照页面内模拟器的提示操作；如需调整按键、保存进度或切换全屏，请在进入 ${name} 后使用模拟器菜单。`,
     )
   }
 
   if (locale === 'ja') {
     return compactText(
-      `「プレイ」を押すと、${name}${platform ? `（${platform}）` : ''} がブラウザーで起動します。キーボードまたはゲームパッドで操作し、キー設定、セーブ、全画面表示はゲーム画面内のエミュレーターメニューから調整できます。`,
+      `「プレイ」を押すと、${name}${platform ? `（${platform}）` : ''} がブラウザーで起動します。キーボードまたはゲームパッドで ${name} を操作し、キー設定、セーブ、全画面表示はゲーム画面内のエミュレーターメニューから調整できます。`,
     )
   }
 
   return (
     baseHowToPlay ||
-    `Select Play to launch ${name}${platform ? ` for ${platform}` : ''} in your browser. Use the emulator menu to adjust controls, save progress, or enter fullscreen mode.`
+    `Select Play to launch ${name}${platform ? ` for ${platform}` : ''} in your browser, then use the emulator menu to adjust the controls, save progress, or enter fullscreen mode.`
   )
 }

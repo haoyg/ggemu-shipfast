@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   getBrowserPlayGuide,
   getGameDescriptionParagraphs,
+  getGameFaqs,
   getGameHowToPlayParagraphs,
   getGameHowToSchemaSteps,
   getGameSidebarContent,
@@ -90,7 +91,7 @@ describe('game detail visible content', () => {
     expect(content.tips).toHaveLength(3)
     expect(content.tips.join(' ')).toContain('multiplayer')
     expect(content.tips.join(' ')).toContain('original game data')
-    expect(content.tips.join(' ')).toContain('If the player offers')
+    expect(content.tips.join(' ')).toContain('save or export controls for Contra')
   })
 
   it.each(['en', 'zh-CN', 'ja'] as const)('provides localized browser guidance for %s', (locale) => {
@@ -98,6 +99,49 @@ describe('game detail visible content', () => {
     expect(guide.title).toBeTruthy()
     expect(guide.paragraphs).toHaveLength(3)
     expect(guide.paragraphs.every((paragraph) => paragraph.length > 30)).toBe(true)
+  })
+})
+
+describe('generated copy', () => {
+  // The site publishes one page per game, so a sentence the site writes
+  // itself has to name the game. Otherwise the same line appears on every
+  // page of the catalogue and the whole index reads as scaled content.
+  const locales = ['en', 'zh-CN', 'zh-TW', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const
+
+  const blank = {
+    name: 'Test Quest',
+    description: '',
+    how_to_play: '',
+    developer: 'Test Studio',
+    released_year: '1994',
+    platform: 'NES',
+    categories: ['Action', 'Puzzle'],
+    players: 2,
+  }
+
+  function splitSentences(value: string) {
+    return value
+      .split(/(?<=[.!?])\s+|(?<=[。！？])/)
+      .map((sentence) => sentence.trim())
+      .filter(Boolean)
+  }
+
+  it.each(locales)('names the game in every generated sentence for %s', (locale) => {
+    const sidebar = getGameSidebarContent(blank, locale)
+    const texts = [
+      ...getGameDescriptionParagraphs(blank, locale),
+      ...getGameHowToPlayParagraphs(blank, locale),
+      sidebar.background,
+      ...sidebar.tips,
+      ...getGameFaqs(blank, locale).flatMap((faq) => [faq.question, faq.answer]),
+      ...getBrowserPlayGuide(locale, blank).paragraphs,
+    ]
+
+    for (const text of texts) {
+      for (const sentence of splitSentences(text)) {
+        expect(sentence, `${locale}: ${sentence}`).toContain('Test Quest')
+      }
+    }
   })
 })
 

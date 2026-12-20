@@ -743,8 +743,8 @@ const editorials: Record<string, GameEditorial> = {
     ],
     faq: [
       { question: 'What is the objective in Pipi & Bibi’s?', answer: 'Plant the required bombs and escape safely. Plan the route before placing the final bomb, because enemy contact and blasts can cost a life.' },
-      { question: 'What is the Shredder Beam for?', answer: 'Use the Shredder Beam against enemies. Continued hits can knock an enemy down a floor and create room to move.' },
-      { question: 'Is Pipi & Bibi’s suitable for children?', answer: 'The original stage-clear bonus imagery includes adult themes. Consider that content before choosing the game for children.' },
+      { question: 'What is the Shredder Beam for?', answer: 'It is the only weapon in Pipi & Bibi’s, a wide beam that clears the enemies in front of you. Continued hits can knock an enemy down a floor and create room to move.' },
+      { question: 'Is Pipi & Bibi’s suitable for children?', answer: 'The original stage-clear bonus imagery includes adult themes. Look at the bonus stage of Pipi & Bibi’s before choosing it for a child.' },
     ],
     sources: [{ label: 'Toaplan / TATSUJIN: Pipi & Bibi’s controls', href: 'https://www.toaplangames.co.jp/en/license/license-21.html' }],
   },
@@ -1607,7 +1607,7 @@ const editorials: Record<string, GameEditorial> = {
     tips: ['Search by the full Japanese subtitle when checking GBA-specific information.', 'Treat V3 as the translation revision, not as the third Naruto RPG game.'],
     faq: [
       { question: 'Was Naruto RPG released in 2003?', answer: 'No. Release records place Naruto RPG: Uketsugareshi Hi no Ishi for Game Boy Advance in Japan on July 22, 2004.' },
-      { question: 'Who developed the original game?', answer: 'TOSE developed the GBA game and Tomy published it.' },
+      { question: 'Who developed the original Naruto RPG?', answer: 'TOSE developed the GBA game and Tomy published it.' },
       { question: 'What does Chinese Translation V3 mean?', answer: 'V3 identifies the revision of the Chinese translation used by this catalog entry. It does not mean this is Naruto RPG 3.' },
     ],
     sources: [
@@ -2072,7 +2072,7 @@ const editorials: Record<string, GameEditorial> = {
       { question: 'Is Mario in the Multiverse an official Nintendo game?', answer: 'No. It is a community ROM hack of Super Mario 64, released in December 2024, and it is a patch that has to be applied to the original Nintendo 64 cartridge.' },
       { question: 'How many worlds does the hack have?', answer: 'Fifteen, each built on another game, next to the Metaxy Isles hub, with 123 Power Stars, 16 abilities and 16 paintings.' },
       { question: 'Can I play it with other people?', answer: 'The hack was made as a single-player game. A separate community port adapts it for SM64CoopDX with online play, and that port is not the build this page runs.' },
-      { question: 'Do I have to download anything?', answer: 'The hack itself is distributed as a patch that needs the original Super Mario 64 cartridge. The player on this page runs the hack in the browser, so no console and no cartridge are needed here.' },
+      { question: 'Does the Mario in the Multiverse hack need the original cartridge?', answer: 'The hack itself is distributed as a patch that needs the original Super Mario 64 cartridge. The player on this page runs the hack in the browser, so no console and no cartridge are needed here.' },
       { question: 'Is it the same as Super Mario 64?', answer: 'No. It is built on the engine of Super Mario 64 and keeps its movement and its camera, but it changes the worlds, the story, the abilities and the rules about coins and lives.' },
     ],
     sources: [
@@ -2176,7 +2176,7 @@ const editorials: Record<string, GameEditorial> = {
       { question: 'Is this a real-time action game?', answer: 'No. The upstream record of this catalog describes a real-time format, but the documented 2000 game is turn-based, and its duels follow the rules of the Duel Masters of the manga.' },
       { question: 'What is Yu-Gi-Oh! Dark Duel Stories?', answer: 'It is the English release of this game. It was the first Yu-Gi-Oh! game released outside Japan, in March 2002 in North America.' },
       { question: 'What does the Monster Card Part system do?', answer: 'It lets you combine two card parts into a monster card of your own, which is where the large number of monsters in this game comes from.' },
-      { question: 'Can I trade cards with another player?', answer: 'Yes, with a second Game Boy and a link cable. The trade moves the cards between the two consoles.' },
+      { question: 'Can I trade cards with another player?', answer: 'Yes, the trade needs a second Game Boy and a link cable. The trade moves the cards between the two consoles.' },
       { question: 'Does the game follow the rules of the trading card game?', answer: 'No. It uses the rules of the Duel Masters, with Magic Cards resolved on the spot, no back row and no tributes.' },
     ],
     sources: [
@@ -2597,7 +2597,7 @@ const editorials: Record<string, GameEditorial> = {
       { question: 'How do you catch the white beast?', answer: 'Spill a pack of human blood in the small room, let the creature drink it, then switch on the overhead lights so it screeches and covers itself, and fire the tranquilizer gun.' },
       { question: 'Does Meg Crimson get captured here?', answer: 'Yes. Reggie Donovan arrives with his men and holds Meg as hostage, and he is the one who explains what happened to Shelley Thompson and the blood samples.' },
       { question: 'Why does the catalog text talk about a wolf?', answer: 'That text is a generic label that the catalog repeats for these entries. Steppenwolf is Alan Kane\'s nickname and there is no wolf character and no side-scrolling platformer anywhere in the series.' },
-      { question: 'Is there a save point in this episode?', answer: 'No. Saving arrives with Chapter 4, so dying here sends the player back to the beginning of the episode.' },
+      { question: 'Is there a save point in Chapter 3 Episode 3?', answer: 'No. Saving arrives with Chapter 4, so dying here sends the player back to the beginning of the episode.' },
     ],
     sources: [
       { label: 'Steppenwolf: Chapter 3 Episode 3 in the GGEMU catalog', href: 'https://ggemu.com/en/game/69da4d67eba13a33b9962db2' },
@@ -3050,6 +3050,1776 @@ const editorials: Record<string, GameEditorial> = {
       { label: 'Warriors of Fate II - Sanjiansheng in the GGEMU catalog', href: 'https://ggemu.com/en/game/warriors-of-fate-ii-sanjiansheng-arcade-1993' },
     ],
   },
+  'arabian-fight-arcade-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'Arabian Fight is a 1992 SEGA arcade beat ’em up that sends up to four players through seven Arabian-night stages of thieves, genies and monsters, with each of the four fighters carrying its own punches, kicks and a special attack.',
+    description: [
+      'SEGA built Arabian Fight around a single-screen side-scrolling brawl rather than a wide stage, and the screen fills quickly as thieves, knife fighters and summoned monsters close in from both edges. Four characters are selectable, each with its own reach, its own kicks and a special move that spends health to clear everything weaker nearby. The arcade board seats up to four players, so a team can hold one side of the screen while another pair works the other.',
+      'Between the seven stages sit short daylight interludes that preview the boss waiting ahead, and the scenery changes with every chapter as the party moves through rooftops, courtyards and lamplit interiors. Weapons drop from certain enemies, and the health burned by a special attack can be replaced with food scattered along the floor. Nothing about the fighting is decided by chance; a hit lands because you pressed the right button at the right moment.',
+      'The browser build plays the original arcade board through an emulator, so the number of players, the input mapping and the options for continuing a session come from that player rather than from the 1992 cabinet. The arcade original stays the reference for what the game is, and this page describes that cabinet version in all its details.',
+    ],
+    howToPlay: [
+      'Pick a fighter whose reach suits your style, then walk into the crowd and learn how that character’s punches, kicks and jump behave before the stage fills up with enemies from both sides of the screen.',
+      'Clear the wave in front of you first, then close the gap to the boss so that you are not surrounded when its attack pattern starts repeating and the daylight scene has already shown you what to expect.',
+      'Spend health on the special attack only when a screen of minor enemies is bunched together, and pick up the food that drops so that the health you burned can be replaced before the next chapter.',
+    ],
+    tips: [
+      'Jumping into a crowd keeps enemies from swinging at your back, but it also puts you where their blades land.',
+      'Weapons lying on the floor beat the health cost of a special attack when you only face two or three foes.',
+      'The daylight scenes before a boss show its silhouette, so note the shape before the stage starts.',
+    ],
+    faq: [
+      { question: 'How many players can Arabian Fight take at once?', answer: 'The arcade board supports four players simultaneously, with each fighter sharing one side of the screen and attacking the same crowd of enemies. Whether your browser build offers the same number of simultaneous players depends on the player you are using.' },
+      { question: 'What does the special move cost?', answer: 'Each fighter has one special attack that burns a slice of health to clear every weaker enemy nearby. It is a panic button for a packed screen rather than a move to spam, since the health you spend does not return on its own.' },
+      { question: 'Is Arabian Fight a game of skill?', answer: 'Yes. Nothing in Arabian Fight is decided by a random number; damage, reach and enemy behaviour are all fixed, so learning the patterns of the seven stages is what carries you through.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Arabian Fight', href: 'https://ggemu.com/en/game/69f7c7d08639a964960f40e9' },
+      { label: 'Wikipedia: Arabian Fight', href: 'https://en.wikipedia.org/wiki/Arabian_Fight' },
+    ],
+  },
+  'bomberman-64-n64-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'Bomberman 64 is Hudson Soft’s 1997 Nintendo 64 entry, the first fully three-dimensional Bomberman, where bombs blast outward in every direction, four players can share a battle mode, and a small white robot defends five themed worlds from Altair.',
+    description: [
+      'Instead of the flat grid mazes of earlier Bomberman games, Bomberman 64 puts you in three-dimensional arenas of ramps, bridges and slopes spread over five themed worlds, from a green garden to a black fortress. Bombs detonate as a sphere rather than the old cross shape, so a single placement clears everything within a radius no matter which way the robot faces. Bomberman cannot jump at all, and reaches higher ledges by bouncing off a bomb he has just thrown.',
+      'Enemies are scattered through each area rather than marching in a line, and defeating all of them opens the way to the next section. Bombs can be picked up, carried and thrown, while power-ups widen the blast, add remote-controlled bombs and grant extra armour. Twenty-four stages run across six chapters, and the last area, the Rainbow Palace, opens only for a player who has gathered a hundred gold cards.',
+      'The N64 cartridge is what this build runs, so the game appears inside a browser player that supplies the controls and the saving options rather than inheriting them from the 1997 box. Four-player battles, costume parts and the controller pak all belong to the original hardware, and how many of those the browser build keeps is a setting of the player.',
+    ],
+    howToPlay: [
+      'Walk the arenas and pick up everything on the floor before you set off a blast, because a wider radius changes how you can reach the far platforms of each section without needing a second bomb.',
+      'Throw a bomb at the wall you want to land on and use it as a springboard, since Bomberman has no jump of his own and the bounce is the only way up to a higher ledge.',
+      'Sweep each section until every enemy is gone, then walk through the door that opens for the next chapter and note how the new area introduces a different hazard or a different group of attackers.',
+    ],
+    tips: [
+      'A remote-control bomb lets you detonate a charge from a safe distance, which matters when enemies throw things.',
+      'Gold cards scattered through the worlds unlock the Rainbow Palace, the hardest area in the game.',
+      'Carry a bomb instead of lighting it when you need to cross a gap that a single blast cannot reach.',
+    ],
+    faq: [
+      { question: 'Can Bomberman jump?', answer: 'No, and that is the twist of the three-dimensional Bomberman. The white Bomberman has no jump button, and climbs to ledges by bouncing off bombs he throws, with the remote-control bomb making that timing much easier to manage.' },
+      { question: 'How does the blast differ from the older games?', answer: 'It is a sphere instead of the four-arm cross used in the grid mazes. Everything within the radius goes up regardless of the direction Bomberman faces, which changes how corridors and open ground have to be cleared.' },
+      { question: 'Does the browser version keep four-player battles?', answer: 'The original cartridge had a battle mode for four players along with arenas and team modes, and the browser build draws on the same code. How many people can join at once is a setting of the player, not of the 1997 cartridge.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Bomberman 64', href: 'https://ggemu.com/en/game/69d19280eb21396d61959745' },
+      { label: 'Wikipedia: Bomberman 64', href: 'https://en.wikipedia.org/wiki/Bomberman_64' },
+    ],
+  },
+  'castlevania-dracula-x-snes-1995': {
+    reviewedAt: '2026-12-20',
+    summary: 'Castlevania: Dracula X is Konami’s 1995 Super Famicom action platformer in which Richter Belmont hunts Countess Annette through six gothic stages, swinging a whip that drops sub-weapons like the holy water and the axe and collecting hearts from every candle he breaks.',
+    description: [
+      'Konami’s Castlevania: Dracula X stars Richter Belmont, sent to rescue Annette from Dracula’s castle, and the route runs through six stages of stone corridors, ruined villages and a bone-filled keep. He jumps with one button and swings the Vampire Killer whip with another, and the whip can be aimed straight ahead, slightly up or slightly down. Sub-weapons such as the cross boomerang, the throwing axe and the holy water are chosen by holding the attack button together with a direction.',
+      'Hearts are the currency of the game. They drop from candles and from defeated enemies, and every sub-weapon costs a share of them, which makes breaking the candles in each room a habit worth keeping. Three difficulty levels change how much damage Richter takes and how long the stages run, so the hunt can be played as a careful grind or as a fast dash to the ending.',
+      'The Japanese release is titled Akumajō Dracula X and arrived on the Super Famicom, while the western release renamed it Castlevania: Dracula X for the Super Nintendo. The browser build therefore runs the console original, and the number of continues, the input mapping and the save behaviour belong to the player rather than to the cartridge.',
+    ],
+    howToPlay: [
+      'Break the candles in a room as you cross it, since the hearts they leave are what pay for the sub-weapon you will want in the next chamber and you cannot buy hearts anywhere else.',
+      'Aim the whip by holding a direction while you attack, and switch to the holy water when a ground enemy crowds you at close range and the ordinary swing cannot reach it.',
+      'Learn the jump arc on each stage before running for the exit, since the platforms in the later rooms are narrow, the drops are long and a mistimed landing costs a life.',
+    ],
+    tips: [
+      'The holy water leaves a puddle that keeps damaging whatever stands in it, which makes it the safest answer to a shielded foe.',
+      'The axe arcs over your head and hits enemies you would otherwise miss from below.',
+      'Save your hearts for the boss at the end of a stage rather than spending them on the first group of zombies.',
+    ],
+    faq: [
+      { question: 'Which sub-weapon is best against groups?', answer: 'The holy water, because it creates a burning patch on the ground rather than hitting a single target. It costs a steady stream of hearts, so it suits a room where several enemies arrive one after another.' },
+      { question: 'How do hearts work?', answer: 'Richter collects hearts from candles and from the enemies he defeats, and hearts pay for every sub-weapon. Holding back on them in the early stages leaves you short of the magic you want later, which is why the candles are worth the detour.' },
+      { question: 'Is this the same as Symphony of the Night?', answer: 'No. Castlevania: Dracula X stars Richter Belmont hunting for Annette, and it is a linear action platformer of stages rather than the free-roaming castle of the later Symphony of the Night, though Richter appears there too.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Castlevania Dracula X', href: 'https://ggemu.com/en/game/69ce963c82fc0d493a9f6c8a' },
+      { label: 'Wikipedia: Castlevania: Dracula X', href: 'https://en.wikipedia.org/wiki/Castlevania:_Dracula_X' },
+    ],
+  },
+  'contra-iii-the-alien-wars-snes-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'Contra III: The Alien Wars is Konami’s 1992 run-and-gun for the Super Famicom, where Bill Rizer and Lance Bean push through six stages of alien invaders, switch between two weapons at once and aim their rifles in eight directions.',
+    description: [
+      'The Red Falcon has left the sky and alien armies have taken over the planet, so Contra III opens with a squad on foot and never lets the player settle. Bill Rizer and Lance Bean both run, crouch, jump and fire in eight directions, and the stages mix side-scrolling corridors with top-down sections where you can aim freely behind you. The stage list includes a flight in the Red Falcon aircraft and a stretch where you ride a vehicle.',
+      'Weapons arrive in capsules and in the hands of specific enemies, and the famous Spread Shot fires a fan of pellets that covers a whole screen of enemies at once. A second slot in the weapon bar holds a different weapon, so you can carry two guns together and swap with a single press when a situation calls for it. Bombs sit on the shoulder button and clear a crowded area outright.',
+      'The game shipped in Japan on the Super Famicom and in the west on the Super Nintendo under the same Contra III name. This build streams the console original through a browser player, so continues, control mappings and the two-player option are provided by that player rather than by the 1992 cartridge.',
+    ],
+    howToPlay: [
+      'Fire in the direction you are holding, because aiming eight ways is the whole trick when a soldier appears behind you or a turret slides into the corridor behind your back.',
+      'Take the Spread Shot from the early capsules and keep a second weapon in the other slot, so that you never fight bare-handed when the corridor fills with the small enemies that a wide fan clears.',
+      'Watch the top-down stages for the spawn points along the edges and clear them before they fill the screen, since a crowd arriving from two sides at once is much harder than a single file.',
+    ],
+    tips: [
+      'Keep the Spread Shot when you can, because its wide fan covers more of the screen than any other weapon in the game.',
+      'Swap to the Homing Missiles against a flying boss that a straight shot cannot reach.',
+      'Bombs are the answer to a crowd that has surrounded you, but they cost you the rifle for a moment.',
+    ],
+    faq: [
+      { question: 'Can two players play Contra III together?', answer: 'The original cartridge supported two players on the same screen, with Bill Rizer and Lance Bean as the two characters. Whether your browser build lets both players join at once depends on the player, which supplies the input handling the cartridge did not have.' },
+      { question: 'What does the Spread Shot do?', answer: 'It fires a fan of pellets instead of a single bullet, which covers a wide arc and clears the groups of small enemies that crowd the corridors. It is the reason most players spend the whole game chasing that one capsule.' },
+      { question: 'How many stages are there?', answer: 'Six, counting the Red Falcon flight and the vehicle stage, with a boss closing each of them. The last stages take place inside the alien base, where the soldiers grapple up to higher platforms rather than walking.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Contra III - The Alien Wars', href: 'https://ggemu.com/en/game/69ce91eb82fc0d493a9f6b15' },
+      { label: 'Wikipedia: Contra III: The Alien Wars', href: 'https://en.wikipedia.org/wiki/Contra_III:_The_Alien_Wars' },
+    ],
+  },
+  'double-dragon-iii-the-sacred-stones-nes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Double Dragon III: The Sacred Stones is Technōs Japan’s 1991 Famicom beat ’em up, a two-player globe-trotting quest across six stages in which the Lee brothers collect three sacred stones and face a champion waiting at the end of each route.',
+    description: [
+      'Double Dragon III on the Famicom sends Jimmy and Billy Lee away from their home town and around the world, and the journey is laid out on a map screen between stages. Six routes lead to six opponents, and each of them guards one of three sacred stones that the pair must gather before the final confrontation. Unlike the arcade originals, the action stays on one screen, so positioning matters more than chasing a target across a scrolling floor.',
+      'Fighting is built around punches, kicks and a special attack for each character, with the two players able to work the same crowd from different sides. Enemies arrive in numbers and occasionally carry a weapon that can be taken from them, and the belt throws one enemy into another to set up a two-on-one. The hits and the damage never depend on a dice roll, so a stage is lost through positioning and not through luck.',
+      'The game was made for the Japanese Famicom and reached western players on the NES under the Double Dragon name on the box. Here it runs inside a browser player, so the controls, the continues and the second player’s input come from that player software rather than from the original hardware.',
+    ],
+    howToPlay: [
+      'Walk the map between stages and pick the route that ends at the holder of a sacred stone you still need, because the three stones decide which confrontation comes at the end of the journey.',
+      'Fight with your back to a wall, since enemies in Double Dragon III approach from both sides of the single screen and a fighter caught in the middle of the crowd cannot reach either flank.',
+      'Throw an enemy into another with the belt before you commit to a one-on-one, and take any weapon that drops, since a stolen blade turns a losing exchange into a quick win.',
+    ],
+    tips: [
+      'Two players working opposite sides of the screen clear a wave far faster than one player in the centre.',
+      'Saved weapons are worth more than bare fists once the later stages start throwing knives.',
+      'A downed fighter can be revived by the other player standing over them, so keep a partner close rather than splitting up.',
+    ],
+    faq: [
+      { question: 'What are the sacred stones?', answer: 'Three objects the two fighters must collect across the six stages, each held by one of the bosses. The map between stages shows where the remaining ones are, so the route of the game is chosen rather than stumbled into.' },
+      { question: 'Is Double Dragon III a two-player game?', answer: 'Yes. The original cartridge let two players share the screen and fight the same waves, and this build inherits that code. How the second controller is handled comes from the browser player rather than from the 1991 Famicom.' },
+      { question: 'What makes it different from the arcade Double Dragon?', answer: 'The Famicom entry replaces the long scrolling stages with single-screen arenas and adds a map, a treasure hunt and a roster of named opponents. It plays more like a journey than the running battles of the arcade cabinets.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Double Dragon III - The Sacred Stones', href: 'https://ggemu.com/en/game/69e03f9ab3f31da225de31de' },
+      { label: 'Wikipedia: Double Dragon III: The Sacred Stones', href: 'https://en.wikipedia.org/wiki/Double_Dragon_III:_The_Sacred_Stones' },
+    ],
+  },
+  'dr-stanley-s-home-2-flash-2011': {
+    reviewedAt: '2026-12-20',
+    summary: 'Stanley 博士の家 2 is the 2011 browser sequel from James Li, set in a hospital and a laboratory where the detective has to gather six coloured stones, untangle a time loop and find out which version of the doctor he can trust.',
+    description: [
+      'Stanley 博士の家 2 moves the action out of the house and into a hospital and its laboratories, and the puzzle goals change shape: instead of one door at a time, the player collects coloured stones that open the next stage. The detective from the first game returns, and the doctor he is chasing turns out to exist in two versions, one young and one who travelled forward in time, which makes the order of the puzzles matter more.',
+      'The sequel also introduces the green door that stands between rooms, and it is not always a door: it is a device for moving through time, and using it at the wrong moment leaves the player in a loop they have to undo. The solutions mix physical, medical and optical reasoning, and each solved section opens a branch of the story with more than one ending depending on the order in which the rooms were finished.',
+      'The upstream listing again records the platform as FLASH, which is accurate for a title distributed as a browser game in 2011 and later ported to phones. The browser build plays that original, so input and saving follow the player’s own settings rather than any cartridge or disc.',
+    ],
+    howToPlay: [
+      'Collect the coloured stones first, because the next area of the hospital stays shut until you have them in hand, and the order of the stones decides which branch of the story opens.',
+      'Try the green door in more than one order, since it moves you between points in time rather than between rooms, and a door used at the wrong moment traps you in a loop you must undo.',
+      'Note which version of the doctor explains each puzzle before you commit to an order of rooms, since the young doctor and the traveller from the future disagree about what should happen.',
+    ],
+    tips: [
+      'The stones themselves are clues; where one is found often tells you where it belongs.',
+      'Finishing a room in a different order can produce a different branch of the ending.',
+      'Save the wrong turns in mind, because the time door punishes a jump taken too early.',
+    ],
+    faq: [
+      { question: 'What is the point of the coloured stones?', answer: 'They are the collection that gates progress in the sequel, one for each stage of the hospital sequence, and they are also evidence in the story about what the doctor was working on. They replace the single locked door of the first game.' },
+      { question: 'Is the story connected to the first game?', answer: 'Yes, it continues the same investigation, with the same detective and the same missing doctor, and it also answers a question the first game left open about the green door. The sequel is where the research and the time travel meet.' },
+      { question: 'Does it have multiple endings?', answer: 'The sequel is built around branching order, and finishing the sections in different sequences leads to different outcomes. A player who replays after one ending will find that a different sequence of rooms opens new scenes.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Stanley 博士の家 2', href: 'https://ggemu.com/en/game/69cab1ddbf343f26bf93c196' },
+      { label: 'Wikipedia: 密室逃脱', href: 'https://zh.wikipedia.org/wiki/%E5%AF%86%E5%AE%A4%E9%80%83%E8%84%B1' },
+    ],
+  },
+  'dr-stanley-s-home-flash-2009': {
+    reviewedAt: '2026-12-20',
+    summary: 'Stanley 博士の家 is a browser Flash escape-room puzzle by James Li in which a small robot and a detective search a scientist’s empty house room by room, opening locks and combining items to find the missing doctor.',
+    description: [
+      'Stanley 博士の家 belongs to a doctor who has vanished, and the player guides a small robot through its rooms, clicking on objects to open locks, take what is useful and try one thing on another. Nothing moves in real time and there is no combat; the whole game is a chain of small locks solved by noticing what a room contains. The puzzles lean on items that look ordinary until a different pairing makes them obvious.',
+      'The rooms are the puzzle, so clicking a surface early is how the later solutions get found: a key that opens a drawer, a drawer that holds a bottle, a bottle that goes somewhere specific. Notes and clues sit in plain sight and reward a second look, and a puzzle solved in one room often supplies the item the next one needs. The Chinese original came first, with an English interface added in a later edition of the game.',
+      'The upstream listing gives the platform as FLASH, and that is what it was: a browser game rather than a console release, distributed as a Flash file opened inside a page. The browser build plays that original through a player, so the saving options and the input handling come from the player and not from any retail version.',
+    ],
+    howToPlay: [
+      'Click every visible object in a room before you leave it, since a key you ignored on the way in is often the very item that the next door asks for and the next room hides.',
+      'Read the notes and pictures in the house, because the order of two actions is usually written down somewhere and the clue is often a small detail rather than an obvious instruction.',
+      'Carry the useful item to the place it was clearly meant for, and try the obvious pairings before searching for a hidden one, since the room rewards the simple answer most of the time.',
+    ],
+    tips: [
+      'Solving one puzzle often opens the door the next room needs, so finish a room before running ahead.',
+      'Items that look like decoration are usually the tools of the puzzle rather than filler.',
+      'A locked door tells you what is missing more often than the objects lying around it do.',
+    ],
+    faq: [
+      { question: 'Who is Stanley?', answer: 'The doctor whose house you are searching, and the reason the story starts: an investigator arrives at the invitation of a scientist who cannot be found. His disappearance and the research he left behind are the thread the puzzles hang on.' },
+      { question: 'Do I control the robot or the detective?', answer: 'The robot is the figure you click around with, moving from object to object to try items and open routes. Story beats are carried by the detective, and the scenes between rooms fill in what the robot cannot see.' },
+      { question: 'Was Stanley 博士の家 released on a console?', answer: 'No. It is a Flash browser puzzle, and the upstream listing marks it as FLASH for that reason. Later entries in the series were also browser titles before the author moved to mobile releases.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Stanley 博士の家', href: 'https://ggemu.com/en/game/69c15f20ae50a5875bfc25be' },
+      { label: 'Wikipedia: Point-and-click adventure', href: 'https://en.wikipedia.org/wiki/Point-and-click_adventure' },
+    ],
+  },
+  'dragon-fighter-nes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Dragon Fighter is a 1991 Famicom platformer from Culture Brain in which a lone hero crosses six fantasy stages of monsters and traps to rescue a kidnapped princess, collecting power-ups that add projectiles and a stretch of invincibility.',
+    description: [
+      'A dragon warrior is the player character in this Culture Brain title, and Dragon Fighter gives that warrior the familiar quest: six stages, a kidnapped princess at the end of them, and a sword between the hero and whoever took her. Movement is simple, a D-pad, a jump button and an attack button, but the stages are stacked with the usual hazards, spikes, pits and enemies that move in fixed patterns rather than chasing the player freely.',
+      'The power-ups spread the hero’s options out over the run. One adds a projectile that flies across the screen, another grants temporary invincibility that is worth spending on a hard stretch of platforming, and a health item restores what the previous stage took. Each stage ends with a boss, and the later ones demand more precision on the jumps than the opening screens ask for.',
+      'The game was made for the Japanese Famicom and is listed upstream under that label, so it is a home console title rather than a western console release. Here it runs inside a browser player, where the input mapping, the continues and the saving options come from the player and not from the original cartridge.',
+    ],
+    howToPlay: [
+      'Collect the health and the invincibility items before you reach a difficult stretch, since the stages rarely offer a second chance and a missed jump usually costs a life outright.',
+      'Learn where the fixed enemy patterns start, because the hazards in the later stages leave little room to improvise and a soldier who walks in a set rhythm can be avoided easily.',
+      'Use the projectile power-up on the groups of enemies that sit above the gaps you have to cross, since a flying attack clears a ledge without exposing the hero to the edge itself.',
+    ],
+    tips: [
+      'Invincibility earned in an easy stage is worth saving for the boss that follows.',
+      'The jumping is predictable, so watch one enemy’s jump and copy its timing.',
+      'A sword swing covers the space in front of the hero, so turn before you swing at a ledge.',
+    ],
+    faq: [
+      { question: 'How many stages does Dragon Fighter have?', answer: 'Six, each ending in a boss, with the princess waiting behind the last one. The early stages are wide and forgiving, while the later ones narrow down and fill the floor with hazards.' },
+      { question: 'What do the power-ups do?', answer: 'One adds a projectile that travels across the screen, another grants temporary invincibility, and a third restores health. Taken together they let you cross the harder stage layouts without losing a life at every gap.' },
+      { question: 'Is it an arcade game?', answer: 'No, it is a Famicom cartridge title from Culture Brain, released for the Japanese home console in 1991 and listed upstream under that platform. The arcade-style labelling of its scrolling combat comes from the era, not from its format.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Dragon Fighter', href: 'https://ggemu.com/en/game/6a12c41ed101760466e09ef1' },
+      { label: 'Wikipedia: Dragon Fighter', href: 'https://en.wikipedia.org/wiki/Dragon_Fighter' },
+    ],
+  },
+  'fifa-2000-major-league-soccer-ps1-1999': {
+    reviewedAt: '2026-12-20',
+    summary: 'FIFA 2000: Major League Soccer is EA Canada’s 1999 PlayStation football simulation, sold under the Major League Soccer licence with the North American clubs instead of the usual European rosters and built around passing play and one controlled player at a time.',
+    description: [
+      'This edition of FIFA 2000 carries the Major League Soccer name, and the difference from the European release is the licence: American and Canadian clubs replace the usual teams, and the mode built around them sits alongside the international and European competitions. The playing model is the EA one of that period, with a single player under your control at any moment and the direction pad used to run, turn and close down.',
+      'Attacking is a matter of working the ball around rather than driving forward alone: passing opens the space that a shot needs, and the timing of the shot decides whether it goes in. On defence you switch between players to apply pressure, tackle to win the ball and put the keeper in front of the net when the move breaks down. Match length, difficulty and the rules are all set in the menus before kick-off.',
+      'The upstream listing names PlayStation 1 as the platform, which matches the 1999 console release rather than any later edition, and the game also appeared on PC in the same period. Here the console version runs through a browser player, so the controller mapping and the saving options come from that player rather than from the disc.',
+    ],
+    howToPlay: [
+      'Pass the ball to a teammate who is free, because the shot you can take alone is rarely the shot you can score from, and one pass sideways opens the lane that a run does not.',
+      'Hold the sprint button in bursts rather than for the whole match, so your player still has legs left in the closing minutes when the other side starts to press the whole team.',
+      'Switch to the nearest defender when the other team gets through, and clear the ball toward safety rather than trying to win it back at once, because a bad challenge costs two players.',
+    ],
+    tips: [
+      'Timing the shot with the direction pad gives more power and placement than pressing it at full stretch.',
+      'The Major League Soccer squads are smaller and less familiar, so learn the positions of the teams you actually pick.',
+      'Crossing from wide areas pays off against defences that sit deep and clear the middle.',
+    ],
+    faq: [
+      { question: 'What is different about the Major League Soccer edition?', answer: 'It is FIFA 2000 sold with the North American league licence, so the club teams are the American ones rather than the European sides of the standard release, and the mode around them is built for those clubs.' },
+      { question: 'Is the match a game of skill?', answer: 'Yes, and the outcome is decided by what you do with the ball. Passing, positioning and the timing of a shot all change the result, and no dice or random number is involved in scoring a goal.' },
+      { question: 'How many players are on the pitch?', answer: 'The full eleven per side, with EA controlling everyone except the footballer under your command. You switch between them, which is why the player you are holding decides what the rest of the team can do around the ball.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: FIFA 2000: Major League Soccer', href: 'https://ggemu.com/en/game/69d19028eb21396d61959419' },
+      { label: 'Wikipedia: FIFA 2000', href: 'https://en.wikipedia.org/wiki/FIFA_2000' },
+    ],
+  },
+  'final-fantasy-adventure-gb-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Final Fantasy Adventure is Square’s 1991 Game Boy action role-playing game, the first of the Mana series, in which a young hero escapes from a dungeon, pushes back the darkness around the Mana Tree and grows stronger with every weapon he finds.',
+    description: [
+      'Square opened the Mana line with Final Fantasy Adventure, an action role-playing game on the Game Boy, and the difference from the usual menu-driven RPG is that combat happens in real time: walk into an enemy and the hero swings whatever is in his hand. Four characters are available, each with a different attack and a different secondary item, so the choice at the start shapes the run. The hero begins as a prisoner, breaking out before the quest starts.',
+      'The goal is the Mana Tree, which carries the power of the world and is under threat from the darkness that has crept into the land. Dungeons hold the tricks the series is known for, blocks that have to be pushed into place, switches that open secret rooms, and chests that hide the better swords. Experience comes from fighting, and levels raise health and damage, but the equipment a hero picks up often matters more than the level number.',
+      'The upstream listing gives the platform as Game Boy, and the game was a Game Boy title in 1991, built for a screen of 160 by 144 pixels in four shades of green. This build plays that cartridge in a browser player, so the button mapping, the saving options and any extra conveniences belong to the player and not to Square.',
+    ],
+    howToPlay: [
+      'Push blocks and check the walls of a dungeon as you go, since the switch that opens the next area is often hidden behind one and the room you cannot enter is the room with the better sword.',
+      'Swing your weapon while walking into an enemy, because the combat here is real time and a mistimed step leaves the hero open while the blow you were going to make never lands.',
+      'Swap to a different weapon once you find a better one, since the sword you start with is outgrown quickly and the enemies later in the game shrug off the old blade entirely.',
+    ],
+    tips: [
+      'A secret room usually holds the best weapon in the dungeon, so open every wall you can.',
+      'The attack button works on its own while you walk, which keeps the fights flowing.',
+      'Healing items are scarce, so finishing a fight quickly saves more than the fight itself.',
+    ],
+    faq: [
+      { question: 'Is this the first Mana game?', answer: 'Yes. Final Fantasy Adventure for the Game Boy in 1991 opened the Mana series, and the later entries such as Secret of Mana and Trials of Mana grew out of it. The Game Boy original mixes real-time fighting with the exploration of a traditional RPG.' },
+      { question: 'Can you choose a character?', answer: 'There are four characters to pick from, each with its own starting weapon and its own secondary item, and the choice is made at the beginning of the game. It changes how the early fights feel, since the character you take sets the pace.' },
+      { question: 'What do the levels do?', answer: 'Experience from battles raises a hero’s level, which increases health and attack power. Because equipment also improves through the run, the levels matter less than the sword and the armour you have found by the time you reach a boss.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Final Fantasy Adventure', href: 'https://ggemu.com/en/game/69d1995eeb21396d61959c7e' },
+      { label: 'Wikipedia: Final Fantasy Adventure', href: 'https://en.wikipedia.org/wiki/Final_Fantasy_Adventure' },
+    ],
+  },
+  'final-fantasy-ii-wsc-2001': {
+    reviewedAt: '2026-12-20',
+    summary: 'Final Fantasy II on WonderSwan Color is Square’s 2001 remake of the 1988 Famicom sequel, a turn-based role-playing game in which the party of four heroes fights the Palamecian Empire while the proficiency system raises the skills the player actually uses.',
+    description: [
+      'Final Fantasy II on WonderSwan Color keeps the story of the original: a small party of rebels taking on the Palamecian Empire after a peace treaty turns sour. What Square changed is the setting and the pace. The battles stay menu-based on the handheld, with Attack, Magic and Item commands chosen for each hero in turn, while the world map, the towns and the equipment all remain from the Famicom design.',
+      'The notable system is proficiency. Every character tracks the weapons and spells they use, and the more often a particular skill is chosen, the better that hero becomes at it, so a party built around a small set of reliable actions grows strong in those actions and weak everywhere else. Experience points still arrive after battles, but the shape of the party matters more than any single level.',
+      'This is a handheld release rather than a console one, and the upstream listing marks it as WonderSwan Color accordingly. The browser build runs that handheld original through a player, so the controls, the number of quick saves and any multiplayer options come from the player software rather than from the cartridge.',
+    ],
+    howToPlay: [
+      'Choose the same two or three actions for a hero on every battle, so the proficiency system raises the skills your party actually relies on instead of spreading thin over everything.',
+      'Walk the world map between towns and dungeons, since new equipment and new spells are found in the smaller towns and a dungeon run without them ends badly for the party.',
+      'Use a spell that exploits an enemy’s weakness when a boss fight starts, rather than repeating the attacks that already work and letting the enemy heal itself back to full.',
+    ],
+    tips: [
+      'A hero kept on one weapon becomes good at it fast, but stays weak everywhere else.',
+      'Town shops restock with better stock as the story moves on, so re-buy before the late dungeons.',
+      'Healing magic early keeps a party that has been walking all day.',
+    ],
+    faq: [
+      { question: 'What does proficiency do?', answer: 'Each character remembers which weapons and spells you use most and grows better at them, so the party can be steered into specialists. The cost is that anything you rarely touch stays weak, which makes early choices hard to undo.' },
+      { question: 'Is the WonderSwan Color version different in content?', answer: 'The remake keeps the same plot and characters as the Famicom original and updates the presentation for the colour screen, with faster menus and the battle flow reworked around the smaller display. It is the same adventure, not a new chapter.' },
+      { question: 'How does combat work?', answer: 'Turn by turn, with a command menu for each hero: Attack, Magic or Item, and the enemy acting afterwards. Nothing is timed, so a fight is won by preparation and by the spells you have learned, not by reflexes.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Final Fantasy II', href: 'https://ggemu.com/en/game/69d18ce2eb21396d6195939d' },
+      { label: 'Wikipedia: Final Fantasy II', href: 'https://en.wikipedia.org/wiki/Final_Fantasy_II' },
+    ],
+  },
+  'final-fantasy-legend-iii-gb-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Final Fantasy Legend III is Square’s 1991 Game Boy role-playing game, a prequel that sends a party of heroes back through time to stop the Pureland catastrophe and lets them eat monster meat to change their own stats permanently.',
+    description: [
+      'The heroes of Final Fantasy Legend III come from the far future and travel backwards through time to a world that has not yet suffered the Pureland, and the game follows them across eras as they try to change what is coming. Towns, dungeons and a world map make up the route, and ordinary encounters stand between the party and the next key item the plot needs.',
+      'The Mutant system is the odd one out. Any character can eat the flesh of a defeated monster and take on some of its traits permanently, which changes the hero’s statistics and abilities for good, and the meat carried by a party is limited by what the enemies drop. A hero who has been fed the right meat becomes a different fighter, and there is no undo once the meal is taken.',
+      'The Game Boy cartridge is what this build runs, and the upstream listing names Game Boy for that reason. The browser player supplies the controls and the save options, and the handheld had no battery backup of its own, so where a save lands is a property of the player and not of the cartridge.',
+    ],
+    howToPlay: [
+      'Explore a town and its dungeon completely before moving on, because the key item for the story is often left in a side room that a quick pass through the centre of the map skips.',
+      'Feed the meat of a defeated monster to a character whose weakness is holding it back, and accept that the change is permanent, since a hero who eats the wrong flesh keeps it for the rest of the run.',
+      'Travel between the eras deliberately, since each one holds a puzzle that the others cannot solve and the era you visit first decides which of them can be opened at all.',
+    ],
+    tips: [
+      'Meat from an ordinary monster is worth little, so save the strange drops for the character that needs them.',
+      'Airship travel opens once you have it, and whole eras of the story sit behind that single unlock.',
+      'Magic points refill slowly, so a boss that casts is better met with a weapon than with spells.',
+    ],
+    faq: [
+      { question: 'What is the Mutant system?', answer: 'It lets a character eat the meat of a monster they defeated and keep some of its traits, altering their statistics and abilities for good. It makes the party something you build across the whole adventure rather than something that levels up evenly.' },
+      { question: 'How does time travel work?', answer: 'The party arrives in the past and moves between eras by airship as the story advances, and events in one era change what is possible in another. A puzzle that blocks the way in one period is often solved by visiting a different one first.' },
+      { question: 'Is it turn-based?', answer: 'Yes. Battles are menu-driven, with Attack, Magic and Item chosen for each character in turn, and the focus is on preparation and resource management rather than quick reactions. The Game Boy original had no timer to beat.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Final Fantasy Legend III', href: 'https://ggemu.com/en/game/69d1995deb21396d61959c78' },
+      { label: 'Wikipedia: Final Fantasy Legend III', href: 'https://en.wikipedia.org/wiki/Final_Fantasy_Legend_III' },
+    ],
+  },
+  'final-fantasy-wsc-2000': {
+    reviewedAt: '2026-12-20',
+    summary: 'Final Fantasy on WonderSwan Color is Square’s 2000 remake of the 1987 Famicom classic, an action-leaning role-playing game in which the Warrior of Light crosses side-scrolling stages, collects the four elemental crystals and fights with a sword and mapped-out magic.',
+    description: [
+      'The remake takes the first Final Fantasy and turns its battles into something faster and more physical, with the Warrior of Light moving through side-scrolling stages, jumping between platforms and meeting enemies in real-time sword attacks rather than a menu of commands. Magic is the second half of the fight, with spells assigned to quick-select buttons so they can be called up mid-battle instead of through a slow menu.',
+      'The quest is the one from 1987: gather the four elemental crystals and defeat Chaos, and the stages carry the same enemies as the Famicom original while adding the movement and the damage that the colour screen makes possible. A password system saves the adventure, which fits a handheld where a battery-backed memory card was never part of the deal.',
+      'The upstream listing marks the platform as WonderSwan Color, and that is where the remake appeared, released in Japan at the end of 2000 and bundled with the colour console. The browser build runs that handheld original, so the controls, the saves and the options come from the player rather than from the cartridge.',
+    ],
+    howToPlay: [
+      'Move through the side-scrolling stages and cut down the enemies that come at you, since the fight here is real time rather than a menu, and hesitation in a corridor is what gets the Warrior of Light hit.',
+      'Bind the spells you use most to the quick-select buttons, so casting costs a second of attention instead of a menu trip, and keep one healing spell on a button you can reach while you run.',
+      'Collect the elemental crystals as you go, since the boss at the end of the quest wants all four of them and the later caves hide the last of them behind a long detour.',
+    ],
+    tips: [
+      'A warrior who never fires magic can still finish, but the late stages punish slow reactions badly.',
+      'The password is worth writing down, because the handheld version cannot hold a save between sessions.',
+      'Losing health in the caves is cheaper than losing it in the final dungeon.',
+    ],
+    faq: [
+      { question: 'How is this different from the original Famicom game?', answer: 'The remake keeps the crystals, the enemies and the story of the 1987 Famicom version, and rebuilds the battles around faster action and side-scrolling stages. It is the same adventure with the fight reworked for a colour handheld.' },
+      { question: 'Does it have magic?', answer: 'Yes, and the magic is bound to quick buttons on the WonderSwan Color so a spell can be cast without leaving the action. Healing and elemental attacks are worth keeping on those buttons, and one of them will save your life in a pinch.' },
+      { question: 'Can you save?', answer: 'The handheld original used a password written down and typed back in, rather than a battery-backed save. What the browser build offers for saving is set by the player and may go beyond what the cartridge ever did.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Final Fantasy', href: 'https://ggemu.com/en/game/69d18cdfeb21396d6195938b' },
+      { label: 'Wikipedia: Final Fantasy', href: 'https://en.wikipedia.org/wiki/Final_Fantasy' },
+    ],
+  },
+  'hot-wheels-turbo-racing-n64-1999': {
+    reviewedAt: '2026-12-20',
+    summary: 'Hot Wheels: Turbo Racing is Stormfront’s 1999 Nintendo 64 racer, built around forty die-cast style cars and courses stacked with loops, jumps and hidden shortcuts. Winning races opens secret tracks, and finding a mystery car bonus in each course adds another vehicle to the garage.',
+    description: [
+      'Hot Wheels: Turbo Racing puts forty vehicles drawn from the toy range on the track, including the Twin Mill and the Cat-A-Pult, and six of them line up in any single race. Every course is themed after a stretch of fantasy landscape, and the loops and mid-air jumps form part of the racing line rather than serving as decoration.',
+      'Two rewards sit behind the races. Secret tracks appear once you have won enough of the visible ones, and each course hides a mystery car bonus that unlocks another vehicle. A stunts move, performed by holding a direction while your car is in the air, fills the turbo meter that gives the extra speed.',
+      'This page runs the Nintendo 64 version through a browser player, so the steering, the turbo button and the boost pads all come from the player’s own mapping rather than from the retail box. Electronic Arts published the same title for PlayStation in the same year, and the two releases carry their own course lists.',
+    ],
+    howToPlay: [
+      'Read the browser control mapping and confirm the accelerator, the brake, the turbo button and the camera behaviour before you start a cup, since the arcade-style handling punishes an unfamiliar layout.',
+      'Hold a direction on the analog stick while the car is airborne to load the turbo meter, then spend that charge on the long straights between the jumps and loops.',
+      'Collect every mystery car bonus you can find on a course, because the garage fills slowly and the faster vehicles make the later cups much easier to hold a clean line on.',
+    ],
+    tips: [
+      'Land jumps with the car pointing where you want to go; a sloppy landing costs more speed than the jump gains.',
+      'Spend turbo on straights, not on corners, where the extra grip and the extra speed fight each other.',
+      'Racing wide and clean early beats rubbing walls, because contact with barriers slows you down far more than a tight line.',
+    ],
+    faq: [
+      { question: 'How many cars are in Hot Wheels: Turbo Racing?', answer: 'Forty, taken from the Hot Wheels toy line and including the Twin Mill, the Cat-A-Pult and Kyle Petty’s 1999 NASCAR car. Six cars take part in a single race.' },
+      { question: 'Do the tracks change as you progress?', answer: 'Winning races unlocks secret tracks that are not part of the starting course list, and each course hides a mystery car bonus. Progress therefore comes from both the calendar and the exploration.' },
+      { question: 'Is this the PlayStation or the Nintendo 64 release?', answer: 'This catalogue entry labels the build as Nintendo 64, and the browser player runs that version. The same game was also published for PlayStation in 1999, and the two versions differ in some details.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Hot Wheels: Turbo Racing', href: 'https://ggemu.com/en/game/69d1928ceb21396d61959781' },
+      { label: 'Wikipedia: Hot Wheels Turbo Racing', href: 'https://en.wikipedia.org/wiki/Hot_Wheels_Turbo_Racing' },
+    ],
+  },
+  'initial-d-another-stage-gba-2003': {
+    reviewedAt: '2026-12-20',
+    summary: 'Initial D: Another Stage is MTO’s Japan-only Game Boy Advance entry in the Initial D series, a story-driven mountain-pass racer where you pick techniques corner by corner instead of steering directly. The catalogue lists it as 2003, though the original Japanese release is documented as April 2002.',
+    description: [
+      'The driving in Initial D: Another Stage is decided with timed commands rather than a stick. At each corner you choose how to brake and how to slide, and the game resolves the choice for you, so a mistimed command ends in a crash or a run that quietly costs seconds.',
+      'Between races you work part time at a petrol station to fund one of eight cars, and the story follows a newcomer from Gunma who joins the Akina SpeedStars and aims at Project D. Characters such as Takumi, Ryosuke and Keisuke appear, and the ending depends on how far you get into the group.',
+      'The listing describes a direct downhill drifter where you tap the brake while turning. That is a loose summary: the handheld original resolves corners through your choices of braking, drift and gutter-running technique, so expect menus and dialogue between the battles rather than continuous steering.',
+    ],
+    howToPlay: [
+      'Open the player control panel and learn the command menu, then read the situation text shown before each corner so you know which technique is being asked for at that point.',
+      'Choose braking, drift or gutter-running commands for every corner of a pass, and remember that a mistimed choice crashes the car and costs you valuable time rather than a life.',
+      'Spend the money you earn at the petrol station on one car at a time, and keep practising the hairpins until the corner commands land in the order you expect.',
+    ],
+    tips: [
+      'Pick a car and learn its cornering behaviour before you change anything; the eight cars handle differently.',
+      'Read the corner description first, because the game tells you what kind of bend is coming and the command differs.',
+      'Save before story scenes, because dialogue choices can shift which battles you are allowed to attempt.',
+    ],
+    faq: [
+      { question: 'Is Initial D: Another Stage the same as Sega’s Initial D Arcade Stage?', answer: 'No. Another Stage is a Japan-only Game Boy Advance release by MTO with story scenes and command-based corner choices. Sega’s Initial D games are the separate arcade and console racing series built around direct steering.' },
+      { question: 'When was Another Stage released?', answer: 'The catalogue entry dates this build to 2003, but the Japanese original was released on April 26, 2002, so the year in the listing appears to be off by a little.' },
+      { question: 'Do you steer the car yourself during a race?', answer: 'Not directly. You choose timed commands for each corner, and the game performs the braking and the drift for you. The continuous steering belongs to Sega’s Initial D titles.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Initial D - Another Stage', href: 'https://ggemu.com/en/game/69ee5263112713db8b333b6b' },
+      { label: 'Wikipedia: List of video games based on anime or manga', href: 'https://en.wikipedia.org/wiki/List_of_video_games_based_on_anime_or_manga' },
+    ],
+  },
+  'international-superstar-soccer-64-n64-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'International Superstar Soccer 64 is Konami’s 1997 Nintendo 64 football game, released first in Japan as Jikkyō J.League Perfect Striker. It brought the Super Nintendo series forward with animated players, near-authentic national kits and a World League mode covering every other side in the game.',
+    description: [
+      'The action in International Superstar Soccer 64 is the familiar ten-a-side loop of dribbling, passing and shooting, with the difference lying in presentation: the players run on the pitch with lifelike animation rather than sliding sprites, and the kits of each national team are close to the ones worn in 1997.',
+      'Six modes are on offer, including a single match, a league battle, a penalty shoot-out, an International Cup round robin and a World League of seventy matches against every other team. You can also assign one of your players to man-mark a specific opponent, which shapes how a tight match is handled.',
+      'Reviewers of the period singled out the control of the analog stick and the multiplayer as the strongest parts, and the game took the console sports game of the year award at the time. The Japanese release carried a different selection of national sides, adding Bolivia, Yugoslavia, Iran, Australia, Canada and Saudi Arabia to the western list.',
+    ],
+    howToPlay: [
+      'Set the player controls to the analog stick and check the pass, shoot and sprint buttons before kickoff, because the game rewards short passes and quick release over long balls.',
+      'Build possession with short passes in your own half, then look for the through pass that releases a striker behind the defence once the opponent starts to drop back deep.',
+      'Assign one of your outfield players to man-mark the opponent’s danger man when a match is level, and set your goalkeeper to face the shot when a corner or a free kick arrives.',
+    ],
+    tips: [
+      'Short passes beat long balls early on, because the artificial intelligence closes the space in front of your forwards.',
+      'Keep one forward making runs while the rest of your side hold the width, so the through ball has somewhere to go.',
+      'Shoot with the weaker foot when a defender is closing you down; placement beats power in this engine.',
+    ],
+    faq: [
+      { question: 'What is the difference between ISS 64 and the PlayStation version?', answer: 'The Nintendo 64 game shares the player data and the feel of the PlayStation release, but it upgraded the presentation with three-dimensional animation and gave the teams near-authentic kits. It also introduced South Africa in place of Morocco.' },
+      { question: 'Which national teams can you pick in the Japanese version?', answer: 'Besides the western selection, the Japanese release adds Bolivia, Yugoslavia, Iran, Australia, Canada and Saudi Arabia, and it also counts Turkey as an Asian side, which the later Japanese version corrected.' },
+      { question: 'Does International Superstar Soccer 64 support multiplayer?', answer: 'Yes. Local multiplayer was one of the aspects reviewers praised most, and the game is remembered as one of the strongest multiplayer experiences on the Nintendo 64.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: International Superstar Soccer 64', href: 'https://ggemu.com/en/game/69d1928beb21396d6195977b' },
+      { label: 'Wikipedia: International Superstar Soccer 64', href: 'https://en.wikipedia.org/wiki/International_Superstar_Soccer_64' },
+    ],
+  },
+  'international-superstar-soccer-pro-ps1-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'International Superstar Soccer Pro is Konami’s 1997 PlayStation football game, sold in Japan as World Soccer: Winning Eleven ’97 and in North America as Goal Storm ’97. It carried thirty-two international sides, real kits and four stadiums into the series’ most crowded release window.',
+    description: [
+      'The squads in International Superstar Soccer Pro are fictional, with sixteen invented players in each of the thirty-two national teams, but the kits are the real thing, complete with manufacturer logos and national emblems. Thirteen formations and eight tactical strategies sit behind the team sheet, so the shape of the side is your call before kickoff.',
+      'Four stadiums are included and the modes range from an exhibition to an international cup, a league competition and a penalty shoot-out. The game supports one or two players, and the PlayStation build was the first in the series to arrive in North America under a Western name.',
+      'Reviewers noticed that the presentation and the animation carried over from the Japanese entries that preceded it, and the European release drew a full five out of five from Computer and Video Games. The same engine later surfaced as the Winning Eleven series in Japan.',
+    ],
+    howToPlay: [
+      'Configure the player controls and check the directional pad against the shoot, pass and sprint buttons, then set a formation before you start a match in the first squad selection.',
+      'Use the sprint button to carry the ball into space, and release it into a short pass rather than a hopeful through ball, so the move survives the first defender.',
+      'Change the formation and the tactical strategy between matches when your opponent is winning the middle of the pitch, and set the goalkeeper to cover the angle you keep conceding from.',
+    ],
+    tips: [
+      'A drawn midfielder often beats a full attacker, because the run draws two defenders away from your striker.',
+      'Learn the shortcut to the through ball from the manual before you need it in a cup match.',
+      'The penalty shoot-out mode is a good place to practise your placement before a match that ends in one.',
+    ],
+    faq: [
+      { question: 'Is International Superstar Soccer Pro the same game as Goal Storm ’97?', answer: 'Yes. Goal Storm ’97 is the North American name for this game, and Winning Eleven ’97 is its Japanese name. It is the PlayStation entry in Konami’s International Superstar Soccer line of 1997.' },
+      { question: 'How many teams are in the game?', answer: 'Thirty-two international sides based on the 1996-97 season, each with sixteen fictional players and accurate home, away and goalkeeper kits carrying manufacturer logos and national emblems.' },
+      { question: 'Which platforms does this entry cover?', answer: 'This catalogue entry labels the build as PlayStation, and the browser player runs that version. The series was also released on Nintendo 64 and other systems, with different squads and modes.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: International Superstar Soccer Pro', href: 'https://ggemu.com/en/game/69d19067eb21396d61959558' },
+      { label: 'Wikipedia: International Superstar Soccer Pro', href: 'https://en.wikipedia.org/wiki/International_Superstar_Soccer_Pro' },
+    ],
+  },
+  'mario-kart-64-n64-1996': {
+    reviewedAt: '2026-12-20',
+    summary: 'Mario Kart 64 is Nintendo’s 1996 Nintendo 64 kart racer, the second entry in the series and the one that introduced the blue shell. Eight characters split into three weight classes race over sixteen tracks arranged into four cups, with items drawn from question-mark boxes on the course.',
+    description: [
+      'A Grand Prix in Mario Kart 64 runs four tracks with seven computer rivals, and points of nine, six, three and one are awarded for the first four places. Finishing fourth or better in every race is needed to keep racing for the trophy, and the engine classes of 50cc, 100cc and 150cc set the top speed and the handling difficulty.',
+      'The characters carry different weights: Peach, Toad and Yoshi are light, Mario and Luigi sit in the middle, and Bowser, Donkey Kong and Wario are heavy. Heavier karts hold a line better and slide wider, while the light ones turn sharply and lose speed on the straights.',
+      'Items come from the boxes on the track, and the blue shell that hunts the racer in first place appears in this game for the first time. There are three multiplayer modes as well, with Versus for two to four racers and Battle, an arena where each player starts with three balloons and tries to pop everyone else’s.',
+    ],
+    howToPlay: [
+      'Check the steering, the accelerate button and the drift button in the player panel, then run a single Time Trial lap to feel how the kart handles before entering a cup.',
+      'Drift through a corner by holding the drift button while turning, then release it at the right moment to earn the mini-turbo that carries the speed out of the bend.',
+      'Collect items on the straight sections and hold them for the final lap, because a shell spent on the first lap is worth far less than one held back for the finish.',
+    ],
+    tips: [
+      'Take the corner from the outside, because a wide entry keeps the drift long and the boost bigger.',
+      'Learn which item box gives which item, since the box contents change from lap to lap.',
+      'In 150cc mode the field is quick and rubber-banded, so a clean lap matters more than a lucky box.',
+    ],
+    faq: [
+      { question: 'Which characters can you race in Mario Kart 64?', answer: 'Eight of them, divided into three weight classes. Peach, Toad and Yoshi are light, Mario and Luigi are middleweights, and Bowser, Donkey Kong and Wario are heavy, each with its own speed and handling.' },
+      { question: 'How does the Grand Prix mode work?', answer: 'You race four tracks in a cup against seven computer opponents and collect points for your finishing position. You need at least fourth place in each race to continue, and the cup trophy goes to the best total.' },
+      { question: 'What is new in this Mario Kart?', answer: 'The three-dimensional courses, the item boxes and the local multiplayer were the changes from Super Mario Kart. The blue shell, which targets whoever is in front, also arrives here for the first time.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Mario Kart 64', href: 'https://ggemu.com/en/game/69d19266eb21396d619596c7' },
+      { label: 'Wikipedia: Mario Kart 64', href: 'https://en.wikipedia.org/wiki/Mario_Kart_64' },
+    ],
+  },
+  'mega-bomberman-genesis-1994': {
+    reviewedAt: '2026-12-20',
+    summary: 'Mega Bomberman is the Sega Genesis version of Bomberman ’94, Hudson Soft’s maze game rebuilt by Westone for the Mega Drive and released in Europe in 1994. Six themed stages of blocks, enemies and hidden power-ups wait behind each round of bombs.',
+    description: [
+      'The single-player game in Mega Bomberman is a set of mazes that you clear with bombs, and Bomberman ’94 adds stages built around creatures that are harder to kill than the walking ones, with a different set of bosses depending on the area you are in, and a stage built around Bagular’s artificial comet that closes the run.',
+      'The Genesis conversion is not a straight copy of the PC Engine original, and the differences are the point. There is different music, including the Jammin’ Jungle theme that was reused later, and the Mega Drive has a fifth controller port where PC Engine had none, so multiplayer here tops out at four players instead of five.',
+      'It was meant to be Sega’s own Bomberman on their own console, and Factor 5 first demonstrated a version that supported eight players at once through two Sega adapters, which impressed Hudson but did not become the shipping game. What shipped was Westone’s conversion of the PC Engine release.',
+    ],
+    howToPlay: [
+      'Set the player controls and confirm the bomb button, the remote bomb and the movement keys, since the Genesis port changes some of the multi-player arrangement and the number of players on screen.',
+      'Place a bomb beside a block of bricks and retreat along a clear lane before it detonates, because the blast takes the brick and anything standing next to it, yourself included.',
+      'Collect the power-ups that appear inside the broken bricks, and use the extra blast range and the extra bombs to clear the larger chambers in the later stages of the game.',
+    ],
+    tips: [
+      'Always leave yourself a way out of your own blast, even when the wall in front looks tempting.',
+      'Remote bombs help in tight rooms, where a timed blast would catch you before it clears the bricks.',
+      'Check the stage list before you start, because the six areas each bring their own enemies and their own puzzle.',
+    ],
+    faq: [
+      { question: 'Is Mega Bomberman the same as Bomberman ’94?', answer: 'It is the Genesis release of that game. Bomberman ’94 came out first on PC Engine in Japan in 1993, and Sega had Westone rebuild it for the Mega Drive as Mega Bomberman, with its own music and other differences.' },
+      { question: 'How many players can share one Mega Bomberman screen?', answer: 'Four on the Genesis, one fewer than the PC Engine version could manage, because the Mega Drive had only four controller ports while the PC Engine had five.' },
+      { question: 'What is the goal of the single-player game?', answer: 'You clear each maze with bombs, destroy the enemies that hide among the blocks, collect the power-ups hidden in them and take on the boss that guards the area.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Mega BomberMan', href: 'https://ggemu.com/en/game/69cf7b9582fc0d493a9f8d25' },
+      { label: 'Wikipedia: Bomberman ’94', href: 'https://en.wikipedia.org/wiki/Bomberman_%2794' },
+    ],
+  },
+  'mega-man-v-gb-1994': {
+    reviewedAt: '2026-12-20',
+    summary: 'Mega Man V is Capcom’s 1994 Game Boy platformer, developed by Minakuchi Engineering. It is the one Mega Man game with entirely new Robot Masters, the Stardroids, whose names follow the planets, and it pairs that new cast with the series habit of lending you a boss’s weapon.',
+    description: [
+      'Mega Man’s arm cannon now detaches when you charge it and flies out to strike a target before returning, and the stages are chosen in a non-linear order so you can take on the boss you already hold a weapon for. Defeating one of the Stardroids hands you that Robot Master’s weapon for the rest of the run.',
+      'The eight bosses are named Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto, with Terra standing over them as the leader who is immune to the buster, and Pluto still counted as a planet in 1994. Two robot pets help in the stages, Rush in his Coil and Jet forms, and Tango, the cat that turns into a buzzsaw.',
+      'Dr. Light’s laboratory sits between stages and spends the Power Chips you find scattered around the game. Reviewers of the period found the handheld game competent but brief, with Nintendo Power calling it too short once played on a Super Game Boy, so a short session suits it better than a long one.',
+    ],
+    howToPlay: [
+      'Check the jump and shoot buttons and get used to the arm cannon charging on the Game Boy, because the detachable Mega Arm replaces the charge shot of the earlier Mega Man games.',
+      'Pick the stages in an order that matches the weapons you already hold, since each Stardroid boss is weak to a specific weapon taken from another one of them in the set.',
+      'Return to Dr. Light between stages and spend the Power Chips on the upgrades there, and use Rush and Tango to cut through the parts of a stage that slow you down.',
+    ],
+    tips: [
+      'Charge the Mega Arm only when a target sits still, since the shot leaves your arm behind for a moment.',
+      'Rush in Coil mode climbs the walls that stop your jumps, and Jet mode covers the gaps.',
+      'Pick up the Power Chips as you go, because they are spent in one shop and cannot be bought back later.',
+    ],
+    faq: [
+      { question: 'Why is this Mega Man V different from the others?', answer: 'It is the only one whose bosses are all new. Earlier handheld games recycled Robot Masters from the NES titles, while this one introduces the Stardroids and their planets as a fresh set of enemies.' },
+      { question: 'Who made the Game Boy Mega Man V?', answer: 'Minakuchi Engineering developed it and Capcom published it in 1994. The catalogue credits Capcom as the developer, which is the publisher rather than the studio that built the game.' },
+      { question: 'Do you get weapons in this game?', answer: 'Yes. Each Robot Master grants a special weapon once defeated, and those weapons are the weakness of other bosses, so the order you take the stages in changes how hard they are.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Mega Man V', href: 'https://ggemu.com/en/game/69d1995feb21396d61959c81' },
+      { label: 'Wikipedia: Mega Man V (1994 video game)', href: 'https://en.wikipedia.org/wiki/Mega_Man_V_%281994_video_game%29' },
+    ],
+  },
+  'mega-men-2-nes-1988': {
+    reviewedAt: '2026-12-20',
+    summary: 'Mega Man 2, listed in this catalogue under the variant spelling Mega Men 2, is Capcom’s 1988 action-platformer for the Famicom and later the NES. Eight Robot Masters guard Dr. Wily’s castle, and each of them hands you the weapon that beats another.',
+    description: [
+      'The eight bosses of Mega Man 2 are chosen from a set of themed stages, and the fights that follow are the heart of the game, since the weapon you take from one Robot Master is usually the answer to another. Choosing an order, starting with Metal Man or Flash Man, makes the early game far easier than fighting the list in sequence.',
+      'Movement is a run, a jump and a buster shot that can be charged, and the stages mix pits, spikes and crumbling floors with the enemies that hold them. The Japanese release arrived on the Famicom in December 1988, and the Nintendo Entertainment System version followed in North America in 1989.',
+      'The catalogue lists this game under the name Mega Men 2, and the platform as Famicom, which matches the Japanese release but not the western one. The browser player runs an emulated cartridge, so the controls and the save options come from the player rather than from the boxed original.',
+    ],
+    howToPlay: [
+      'Map the run, jump and shoot controls in the player panel, and check whether the emulated cartridge offers save states before you invest time in a long run of the eight stages.',
+      'Start with Metal Man or Flash Man, because their weapons answer the barriers that block several of the other stages, and the order you beat them in decides how the castle feels.',
+      'Learn the attack patterns of each Robot Master before you fight, since most of them punish a jump made on instinct rather than on the timing you saw in the stage before the fight.',
+    ],
+    tips: [
+      'Charge the buster only when a target sits still, because a full shot holds you in place.',
+      'Stand at the edge of a pit before you jump; Mega Man’s jump arc is short and unforgiving.',
+      'The weapon you collect can also be fired in every later stage, so swap to it when a barrier blocks you.',
+    ],
+    faq: [
+      { question: 'Is this game called Mega Men 2 or Mega Man 2?', answer: 'The catalogue entry uses the spelling Mega Men 2, but the game is Capcom’s Mega Man 2, the second Mega Man title and the one with eight Robot Masters to defeat.' },
+      { question: 'Which platform did the original release on?', answer: 'The catalogue labels it Famicom, which matches the Japanese release in December 1988. North America received the Nintendo Entertainment System version in 1989, so the same game is known by both names.' },
+      { question: 'Why does the order of the stages matter?', answer: 'Because each Robot Master is weak to a weapon taken from another. Beating Metal Man or Flash Man first gives you tools that open barriers and defeat bosses later, which is why the castle is far less punishing in a good order.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Mega Men 2', href: 'https://ggemu.com/en/game/69cb931c9330942a192cf993' },
+      { label: 'Wikipedia: Mega Man 2', href: 'https://en.wikipedia.org/wiki/Mega_Man_2' },
+    ],
+  },
+  'metal-slug-5-arcade-2003': {
+    reviewedAt: '2026-12-20',
+    summary: 'Metal Slug 5 is SNK Playmore’s 2003 Neo Geo arcade run-and-gun, developed with Noise Factory and the last of the series to run on that hardware. Four soldiers, five missions and a transforming robot tank define it, along with dual-wielding weapons and a slide that shoots.',
+    description: [
+      'Marco and Tarma of the Peregrine Falcon Strike Force are joined by Eri and Fio of SPARROWS as they chase a disc of secrets stolen by the Ptolemaic Army, a group of archaeologists turned spies, and the chase in Metal Slug 5 ends with a giant demon pulled out of the ground as the final boss.',
+      'The vehicles are the new feature here: the Slug Mariner submarine, the Slug Flyer aircraft and the Slug Gunner, a robot that walks on two legs and folds into a tank. The soldiers also gained a second weapon they can fire alongside the first, and a sliding move that keeps them firing while they move.',
+      'Two players can share the game, and each one takes a soldier, so a stage cleared together moves faster than one cleared alone. Missions can be replayed once finished, which is how the harder versions of a stage get unlocked without having to start the game again.',
+    ],
+    howToPlay: [
+      'Set the controls and check the grenade button and the jump button before you start, since throwing a grenade clears a crowd faster than the pistol ever will at close range.',
+      'Pick up the heavy machine gun and the rocket launcher when you find them and save them for armoured vehicles and bosses instead of spending them carelessly on foot soldiers.',
+      'Keep moving during a boss fight, use the slide to reposition while still firing, and rescue the prisoners of war you meet for the bonus items they leave behind on the stage.',
+    ],
+    tips: [
+      'The pistol is for close range; everything tougher wants the machine gun or the rocket launcher.',
+      'Slide when you need to move and shoot at the same time, since the slide keeps the gun firing.',
+      'Rescuing prisoners takes a second and pays out weapons, so do it even when the fight is going badly.',
+    ],
+    faq: [
+      { question: 'Is Metal Slug 5 the last Metal Slug on Neo Geo?', answer: 'Yes. It came out in 2003 as the fifth game and the last one built for Neo Geo hardware, with the later sequels moving to the Atomiswave board and then to home consoles.' },
+      { question: 'What is new in Metal Slug 5?', answer: 'Dual-wielding weapons, a slide that shoots while it moves, and the Slug Gunner, a robot that walks like a machine and folds into a tank. The four playable soldiers are Marco, Tarma, Eri and Fio.' },
+      { question: 'Can two people play it together?', answer: 'Yes, two-player cooperative play is supported. Each player takes one of the four soldiers, and a stage moves faster with a second player clearing the enemies ahead of you.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Metal Slug 5', href: 'https://ggemu.com/en/game/69c8a2d05060110bbb3d836a' },
+      { label: 'Wikipedia: Metal Slug 5', href: 'https://en.wikipedia.org/wiki/Metal_Slug_5' },
+    ],
+  },
+  'metal-slug-arcade-1996': {
+    reviewedAt: '2026-12-20',
+    summary: 'Metal Slug is Nazca’s 1996 arcade run-and-gun on Neo Geo hardware, the game that started the series and made its two soldiers famous. Marco and Tarma of the Peregrine Falcon Strike Force fight a rebel army across six missions, rescuing prisoners and destroying vehicles.',
+    description: [
+      'The action in Metal Slug runs sideways through a chain of stages where infantry, machine-gunners, armoured cars and a rebel tank all need dealing with, and each mission ends with a boss that takes a whole screen to fight. Players can grab a machine gun, shotgun, rocket launcher or flame gun from the supply crates along the way.',
+      'The soldiers have a metal slug tank of their own, a heavy vehicle that fires shells and survives longer than a man on foot, and it is worth using it against armour rather than saving it for the boss. POWs are scattered through the stages, and carrying one to the end of a mission pays out bonus items.',
+      'The whole game was built for the arcade board, and it runs in a browser through an emulator, so the number of players, the control mapping and any save option come from the player rather than from the cabinet. One or two soldiers can play, which is how the series established its cooperative habit from the start.',
+    ],
+    howToPlay: [
+      'Check the run, jump, crouch and grenade controls in the player panel, because crouching lets you fire low underneath a hail of bullets and flying grenade fragments thrown from the ridge above.',
+      'Take the metal slug tank when a stage offers it, and use its heavy shells on the armour and the big vehicles before you dismount and go back on foot again.',
+      'Rescue the prisoners of war that you find along the way, because they pay out bonus items and extra lives at the end of the mission you are currently playing.',
+    ],
+    tips: [
+      'Grenades are for crowds; save the rocket launcher for tanks and bosses.',
+      'Crouching keeps your head below the fire of enemies on a ledge above you.',
+      'Carry the POW to the end of the stage rather than abandoning them mid-mission.',
+    ],
+    faq: [
+      { question: 'Who is in Metal Slug and who do they fight?', answer: 'Marco Rossi and Tarma Roving of the Peregrine Falcon Strike Force, against a rebel army led by Donald Morden. The story of the original game is set in the year 2028.' },
+      { question: 'What does the metal slug tank do?', answer: 'It is the vehicle of the same name, a heavy tank that fires shells, survives more punishment than a soldier and is best used against armoured vehicles and bosses.' },
+      { question: 'Does the arcade version support two players?', answer: 'Yes, one or two players can play. The second soldier joins you on the stage, which is where the series’ cooperative style began.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Metal Slug', href: 'https://ggemu.com/en/game/69c88e665060110bbb3d7ed1' },
+      { label: 'Wikipedia: Metal Slug (1996 video game)', href: 'https://en.wikipedia.org/wiki/Metal_Slug_%281996_video_game%29' },
+    ],
+  },
+  'metal-slug-x-arcade-1999': {
+    reviewedAt: '2026-12-20',
+    summary: 'Metal Slug X is SNK’s 1999 arcade remake of Metal Slug 2, released on the Neo Geo MVS board and credited with the series’ best-looking stage art. The stages are rebuilt rather than copied, with new weapons, new music and a new first mission.',
+    description: [
+      'Everything about the presentation was remixed: the background music was re-recorded, the voice lines were re-done, and the stage colour schemes were altered, with the first mission now set at night with small flying discs visible in the sky. The enemy placements were rebuilt too, and the bosses moved around the order.',
+      'The weapon boxes brought upgrades of the second game’s set, with flashing letters on the crates to mark the improved versions, and the game added the C-Enemy Chaser missile that homes in on a target, the Iron Lizard that rolls along the ground, and the Drop Shot, a bouncing bomb.',
+      'The board itself was upgraded, because Metal Slug X ran on the GIGA POWER MVS hardware and the screen slowdown that came when a crowd of enemies filled the screen in Metal Slug 2 was largely gone. It is also the first game in the series to put two vehicles on screen at once during normal play.',
+    ],
+    howToPlay: [
+      'Set the controls and check the grenade and the weapon-switch buttons, because the improved weapon crates only hand you the stronger gun if you swap to it in time before the shot.',
+      'Use the C-Enemy Chaser against a single tough target and the Iron Lizard or the Drop Shot against a group, since the three of them behave very differently on screen.',
+      'Watch for the vehicles that appear in the middle of a stage, because the game now shows two of them at once and both of them have to be dealt with.',
+    ],
+    tips: [
+      'Take the new weapons early in a stage, since the later missions leave fewer crates behind.',
+      'Fat versions of the weapons carry more shots but move slower, so pick a side before a boss.',
+      'The remake changed the music and the voice lines, so do not expect Metal Slug 2 audio.',
+    ],
+    faq: [
+      { question: 'Is Metal Slug X just Metal Slug 2?', answer: 'It is an enhanced remake of Metal Slug 2 from 1999, released on the Neo Geo MVS board. The stage design, enemies, music and voice work were rebuilt, so it plays differently despite sharing the plot.' },
+      { question: 'What weapons are new in this version?', answer: 'Upgraded versions of the earlier weapons, marked by flashing letters on the crates, plus the C-Enemy Chaser missile, the Iron Lizard that travels on the ground, and the bouncing Drop Shot.' },
+      { question: 'What did the hardware change buy the players?', answer: 'Metal Slug X ran on the GIGA POWER MVS board, which cut the slowdown that happened when many enemies filled the screen. It also allowed two vehicles to appear together during ordinary play.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Metal Slug X', href: 'https://ggemu.com/en/game/69954084b38fb17d15b2ea8e' },
+      { label: 'Wikipedia: 合金弹头X', href: 'https://zh.wikipedia.org/wiki/%E5%90%88%E9%87%91%E5%BC%B9%E5%A4%B4X' },
+    ],
+  },
+  'mickey-s-speedway-usa-n64-2000': {
+    reviewedAt: '2026-12-20',
+    summary: 'Mickey’s Speedway USA is Rare’s Disney kart racer, with Mickey, Donald, Goofy and the rest racing over twenty tracks built around American landmarks such as the Grand Canyon and Indianapolis. Turbo starts, drift charges and thrown junk decide each Grand Prix cup, and the browser build plays the Nintendo 64 cartridge through an emulator.',
+    description: [
+      'The race in Mickey’s Speedway USA rests on a simple arrangement: land on item boxes, take whatever they hold, and use it on the racers ahead. Baseballs and paint cans are the practical weapons, while boost items shave time off a lap. A good start means accelerating hard as the lights go out, and a good corner means letting the kart slide so the turbo meter fills.',
+      'Character choice sets the ceiling on how you drive. Mickey and Donald sit in the middle of the roster with balanced handling, Minnie and Daisy lean toward acceleration, and Goofy and Pete carry more speed at the cost of weight. Goofy is the one to reach for when you want a kart that holds its momentum through the fast straights of the Grand Canyon circuit.',
+      'Rare built the mode set on top of Diddy Kong Racing, adding an arena battle mode that turns racing into a scrap, and a Game Boy Color release that traded the arenas for driving school lessons. The Nintendo 64 version also hides a bonus track behind a cheat code, which is the sort of secret a browser player will never stumble on by accident.',
+    ],
+    howToPlay: [
+      'Select a driver from the roster and check the three stat bars, because a heavy kart such as Pete or Goofy slides wide on tight corners while Minnie and Daisy accelerate out of them faster than the rest of the field.',
+      'Hold the drift button through every corner so the turbo meter builds, and release it on the exit line rather than at the apex, since a boost fired too early carries you into the scenery instead of past the leader.',
+      'Grab an item box early in each race and hold the item rather than firing it instantly, because a thrown baseball only helps if somebody is close enough to catch it, and a paint can is wasted on an empty stretch of road.',
+    ],
+    tips: [
+      'Brake for corners in Mickey’s Speedway USA, because drifting without a brake point just slides you into the wall.',
+      'Unlock the bonus track with the cheat code before you complain that the cup repeats itself.',
+      'Keep the item button untouched during the opening lap, when every rival is bunched together and one throw takes out a queue.',
+    ],
+    faq: [
+      { question: 'Does Mickey’s Speedway USA support more than one player in the browser build?', answer: 'The original Nintendo 64 game has an arena battle mode and a multiplayer Grand Prix, but the browser player is an emulator, so the number of controllers and any online play depend on the emulator and your input devices rather than on the cartridge.' },
+      { question: 'How do I unlock the hidden track?', answer: 'The Nintendo 64 release hides an extra circuit behind a cheat code entered on the title screen. Without that code you cycle through the five Grand Prix cups and the twenty standard tracks, and the bonus course simply never appears.' },
+      { question: 'Which character suits a first-time player best?', answer: 'Minnie and Daisy give a new driver the quickest recovery from a mistake, because their acceleration carries the kart back up to speed after a collision, while Goofy and Pete punish every slip with a wide turn.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Mickey’s Speedway USA', href: 'https://ggemu.com/en/game/69d19294eb21396d619597ab' },
+      { label: 'Mickey’s Speedway USA on Wikipedia', href: 'https://en.wikipedia.org/wiki/Mickey%27s_Speedway_USA' },
+    ],
+  },
+  'minnesota-fats-pool-legend-genesis-1995': {
+    reviewedAt: '2026-12-20',
+    summary: 'Minnesota Fats Pool Legend puts a cue in your hands in a Data East billiards simulation for the Genesis, with eight-ball, nine-ball, one-pocket and rotation modes and a spin control that lets you draw, follow and jump the cue ball. The browser build plays the cartridge through an emulator, and the table rewards practice rather than luck.',
+    description: [
+      'This is the sequel to Data East’s Side Pocket, and the table is viewed from above at an angle so you can read the whole layout while lining up a shot. Aim with the guide line, set the amount of English with the spin control, then hold the power button and release at the strength you want. Eight-ball and nine-ball are the standard modes, with one-pocket, rotation and straight pool also on offer.',
+      'What separates the good players from the bad ones is position. Rolling the cue ball into a cluster of your own solids may look like a tidy shot, but it leaves nothing for the next turn, and a deliberate safety often wins frames that a straight attempt would lose. The trick gauges and trick-shot challenges give you somewhere to practise both.',
+      'The Genesis story mode in Minnesota Fats Pool Legend sends an unnamed rookie after Minnesota Fats himself, while the Saturn retelling of the same game casts you as the hustler travelling the United States against Big G and adds filmed cutscenes. The Genesis cartridge in this page keeps the pixel-art story scenes instead, and carries no video clips at all.',
+    ],
+    howToPlay: [
+      'Aim with the guide line and pick your contact point on the cue ball, because where the tip strikes decides whether the ball draws back, runs forward or comes off at an angle, and the Genesis spin control is what lets you choose.',
+      'Charge the power meter and release it rather than holding for the maximum, since a soft roll is often the right weight for a long position shot and a hard swing just breaks your cue ball off the object ball.',
+      'Plan two shots ahead from the start of a frame, and when you are ahead on points look for a deliberate safety to leave your opponent a blocked table instead of another easy pot.',
+    ],
+    tips: [
+      'In Minnesota Fats Pool Legend, break with just enough pace to open the table without scattering it.',
+      'The trick-shot modes in this pool game are the cheapest way to learn spin control.',
+      'Counting balls before a break settles arguments the Genesis rule set never bothers to settle.',
+    ],
+    faq: [
+      { question: 'Is Minnesota Fats Pool Legend a game of skill or luck?', answer: 'It is a game of skill, with the caveat that a pool table rewards practice and punishes guesswork. The only randomness is where the balls end up after a break, and everything after that is aim, pace and position.' },
+      { question: 'Which game modes does the Genesis version include?', answer: 'The Genesis release carries eight-ball, nine-ball, one-pocket, rotation and straight pool, along with story, tournament, versus and trick-shot modes, and it supports a two-player table in the original release.' },
+      { question: 'Is this the same game as Side Pocket?', answer: 'It is the follow-up rather than the same release. Japanese shops knew it as Side Pocket 2: Densetsu no Hustler, and Data East later turned the concept into the Saturn version with filmed story scenes.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Minnesota Fats Pool Legend', href: 'https://ggemu.com/en/game/69cf7cdb82fc0d493a9f8d82' },
+      { label: 'Minnesota Fats: Pool Legend on Wikipedia', href: 'https://en.wikipedia.org/wiki/Minnesota_Fats:_Pool_Legend' },
+    ],
+  },
+  'monopoly-ds-nds-2010': {
+    reviewedAt: '2026-12-20',
+    summary: 'Monopoly DS is a handheld board game adaptation built around the touch screen, with computer opponents, property trading on the stylus and several rule variations to keep a round short. You still chase the same goal as the cardboard original, which is to be the last player left solvent. The browser build plays the Nintendo DS cartridge through an emulator.',
+    description: [
+      'The board in Monopoly DS is the same thirty-two spaces as the physical game, but the fiddly parts are gone. Cash is tallied on screen, property deeds are bought from a menu rather than handed across a table, and a tap of the stylus sends a rent demand to your opponent. Rounds can be cut short with a rule set that ends the game after a set number of turns.',
+      'The strategic core has not changed. A single orange property is nearly worthless until the set is complete, at which point houses and hotels turn every landing into a serious threat, and the colour groups closest to the start are the ones you fight over hardest. Mortgaging a property is how you buy time when the cash flow dries up, though it freezes the buildings on it.',
+      'Trading is where the touch screen earns its keep. You can propose a swap of properties to a computer opponent and either accept or refuse the deal, which turns a Monopoly round into a negotiation rather than a dice roll. Whether the DS opponent takes a sensible offer depends on how its AI was tuned, and that tuning differs between the rule variations included here.',
+    ],
+    howToPlay: [
+      'Roll the dice and move, then open the touch menu whenever you land on an unowned street to decide whether to buy it, because buying every space you touch drains cash into properties nobody will land on.',
+      'Group properties by colour and work out which sets you can realistically complete, then bank the houses on those sets instead of scattering buildings across groups that will never pay rent.',
+      'Open the trade screen and offer a swap when an opponent is blocking your colour set, and remember that a completed set is worth more than the cash you would get for selling it.',
+    ],
+    tips: [
+      'Do not sink money into hotels until the set behind them is finished.',
+      'On Nintendo DS, mortgaging a property is cheaper than letting bankruptcy take it.',
+      'Watch which colour sets your rivals own before you decide where the houses go.',
+    ],
+    faq: [
+      { question: 'Can you trade properties in Monopoly DS?', answer: 'Yes, the trade function is built around the touch screen, so you can propose an exchange of deeds to a computer opponent and take or reject the offer before play continues, which is the fastest way to unblock a colour group.' },
+      { question: 'Does Monopoly DS keep the full thirty-two space board?', answer: 'Yes, the standard board is intact, with the railroads, the utilities and the Jail and Free Parking corners in their familiar places. What changes between rule sets is how long a round runs and which extra rules apply, not the layout.' },
+      { question: 'Is the Nintendo DS version the same as the 2008 console release?', answer: 'Not exactly. The console editions from that period were developed by EA Bright Light for PlayStation and Xbox, while the handheld build here was developed separately and leans on the stylus for deeds, rent and trades, so the two feel different.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Monopoly DS', href: 'https://ggemu.com/en/game/69d19a70eb21396d6195a105' },
+      { label: 'Monopoly video games on Wikipedia', href: 'https://en.wikipedia.org/wiki/Monopoly_video_games' },
+    ],
+  },
+  'monopoly-genesis-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'Monopoly on the Genesis is an early digital take on the classic property game, with computer opponents, dice-driven movement and the familiar business of buying streets, building houses and trading. It compresses a long board game into a session that fits an afternoon, and the browser build plays the Sega cartridge through an emulator.',
+    description: [
+      'The Genesis release of Monopoly is part of a wave of conversions from the late eighties and early nineties, several of which were built for several machines at once. This one handles the standard rules: you circle the board after a throw, you buy or decline the property you land on, and you pay rent to whoever owns it, scaled by the number of houses standing on it.',
+      'Against computer players the tension comes from the trade screen rather than the dice. Offers can be proposed and accepted, so a strong board can be broken up before it reaches three houses, and the AI opponents are quick to accept a deal that leaves them better off. Bankrupt players drop out, and the last one still solvent takes the pot.',
+      'One thing the conversion cannot do is recreate the table. There are no plastic houses to pass around, no arguments about a reversed mortgage, and no hour spent setting the game up before the first throw. What it does offer is a quick way to finish a Monopoly round with opponents who never get bored, which is exactly why the game kept returning on each new console.',
+    ],
+    howToPlay: [
+      'Throw the dice and move your token around the board, then choose to buy or decline the property you land on, keeping enough cash in reserve to cover the rent on streets you have not yet developed.',
+      'Build up complete colour groups before adding houses, since a house on an unfinished set only raises what your rivals pay on the rare occasions they reach it, while a finished set taxes every lane.',
+      'Open the trading option whenever an opponent is close to a complete set, and consider a straight swap of two mid-value streets for one of their weak links before the houses start going up.',
+    ],
+    tips: [
+      'Keep a cash buffer, because the rent on a developed set arrives without warning.',
+      'Trading early in this Genesis Monopoly is usually worth more than buying another street.',
+      'Watch what the computer opponents hold, because their AI will happily swap for a favour.',
+    ],
+    faq: [
+      { question: 'How many players can play Monopoly on the Genesis?', answer: 'The Genesis release is primarily a solo game against computer-controlled opponents, with a choice of AI rivals rather than local multiplayer for several people. Online play is not something the original cartridge supports, so any network feature would come from the emulator.' },
+      { question: 'Does this Genesis Monopoly match the 1991 Sculptured Software version?', answer: 'The 1991 version was built by Sculptured Software for the NES, SNES, Game Boy and Genesis together, and this catalogue entry is the Sega Genesis release of that family of conversions. The other versions share the rules but not the hardware limits.' },
+      { question: 'What happens when you run out of money?', answer: 'You are bankrupted and leave the round, and the remaining players continue until one of them wins. Because the computer opponents keep playing without emotion, a bust early on simply shortens the game rather than ending it.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Monopoly', href: 'https://ggemu.com/en/game/69cf7d7182fc0d493a9f8db5' },
+      { label: 'Monopoly (1991 video game) on Wikipedia', href: 'https://en.wikipedia.org/wiki/Monopoly_(1991_video_game)' },
+    ],
+  },
+  'ninja-gaiden-3-nes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'NINJA GAIDEN 3 is the Famicom and NES version of the third Ninja Gaiden game, in which Ryu Hayabusa climbs aboard an ancient warship to fight the Black Spider clan. It is a hard, fast side-scroller with shops between stages, sub-weapons bought with spiritual energy and a difficulty that shows no mercy in the opening rooms.',
+    description: [
+      'The stage design is the reason NINJA GAIDEN 3 is remembered: rooms packed with enemy soldiers, moving platforms over pits, and traps that need a jump timed to the pixel. Ryu swings the Dragon Sword in an arc that hits everything in front of him, and enemies die in a few strikes, so the real difficulty is the space around them rather than their health.',
+      'Between stages you visit a shop and spend the spiritual energy collected from defeated enemies on sub-weapons such as shurikens and fire wheels, and on items that restore health. Spending everything on one screen leaves you empty when a boss appears, so the sensible player keeps a reserve and buys power-ups rather than another projectile.',
+      'Where the third Ninja Gaiden differs from its predecessors is in how much of the story it tells through screens and dialogue, and in the size of the stages, which run longer than the earlier games. The Famicom cartridge in this page plays the same levels as the NES release, so the differences you notice come from the hardware and the emulator rather than from the design.',
+    ],
+    howToPlay: [
+      'Enter each room slowly and read the screen before committing, because the safe-looking floor in Ninja Gaiden III is often the one that drops you into a pit the moment you step on it.',
+      'Buy sub-weapons and health items at the stage shop, and keep spiritual energy in reserve so a boss encounter does not leave you with an empty meter and a steel blade.',
+      'Practise the jump arc on the moving platforms early on, since a mistimed landing in Ninja Gaiden costs you a life as often as a plain mistake costs you a heart.',
+    ],
+    tips: [
+      'Always keep one sub-weapon purchase in reserve for the boss rooms of a stage.',
+      'Ryu’s sword swing reaches further than you expect at the edge of the screen.',
+      'Rooms with a low ceiling are usually ambush rooms, so check upward before entering.',
+    ],
+    faq: [
+      { question: 'Is NINJA GAIDEN 3 the arcade Ninja Gaiden 3?', answer: 'No. The arcade Ninja Gaiden 3 from 1989 is a different and much harder game, while this cartridge is the NES and Famicom entry in the home series, following Ninja Gaiden II with a story set aboard an ancient warship.' },
+      { question: 'Why does this game seem harder than its predecessors?', answer: 'The third NES Ninja Gaiden is famous for its punishing opening stages and its habit of killing Ryu with a single mistake, a difficulty that made it the series’ reputation on the console before the arcade and the later Game Boy Advance remakes softened it.' },
+      { question: 'Can the browser build save my progress?', answer: 'The original cartridge has no save system, so progress is not stored in the game itself. Whether the emulator supports save states is a feature of the player you are using rather than something the Famicom release provides.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: NINJA GAIDEN 3', href: 'https://ggemu.com/en/game/69c7db4bab69e4d8296ca432' },
+      { label: 'Ninja Gaiden III: The Ancient Ship of Doom on Wikipedia', href: 'https://en.wikipedia.org/wiki/Ninja_Gaiden_III:_The_Ancient_Ship_of_Doom' },
+    ],
+  },
+  'ninja-gaiden-gg-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Ninja Gaiden on the Game Gear is Sega’s compressed version of the 1988 NES action game, following Ryu Hayabusa through stages of sword work, wall climbing and shadow magic on a handheld with a screen a fraction of the television’s size. The browser build plays the Game Gear cartridge through an emulator.',
+    description: [
+      'Everything about this port is shaped by the screen. The Game Gear’s display holds a small window of the action, so the camera scrolls tightly and enemies appear from the edges with little warning, and the graphics are simplified versions of what the NES original showed. The Dragon Sword still swings in a wide arc, and Ryu’s jump still has that heavy, deliberate arc that clears gaps.',
+      'Magic scrolls appear along the way and grant temporary powers such as invincibility, and the enemies range from ninja foot soldiers to larger figures that need a different tactic. The stages are shorter than the NES version, with the challenge concentrated into a handful of rooms, so the difficulty feels sharper rather than longer.',
+      'Sega handled the Game Gear port themselves, and the Game Gear version of Ninja Gaiden is often remembered as a harder, tighter reading of the NES original rather than a straight copy. The cartridge here is the handheld release, so what you get is its cut-down stages and its own handling, not the full console game running in a smaller window.',
+    ],
+    howToPlay: [
+      'Watch the edges of the Game Gear screen as you move, because enemies step in from the sides of a narrow view and a swing of the Dragon Sword will not always reach what is off to the left.',
+      'Collect the ninja magic scrolls when they appear along the way, since the invincibility they grant is often the only way to cross a room packed with shooters without taking damage at all.',
+      'Climb the walls to reach the upper routes and hidden items, then use the ceiling hang to wait out a patrol instead of charging into it in a narrow corridor.',
+    ],
+    tips: [
+      'The tight Game Gear screen punishes any blind charge through a room.',
+      'Hang from the ceiling and let an enemy patrol pass underneath you.',
+      'Ryu’s jump arc is generous, so hold the button a little longer than feels right.',
+    ],
+    faq: [
+      { question: 'Is the Game Gear Ninja Gaiden the same as the NES game?', answer: 'It is a port with its own stage arrangements. Sega rebuilt the game for the handheld, shortening the levels and reworking the screens, so it plays faster and punishes harder than the 1988 NES original.' },
+      { question: 'Can the Game Gear version be played with two players?', answer: 'The original Game Gear cartridge is a single-player release with no two-player mode in the game itself. Any second controller or link play would have to come from the emulator you use rather than from Sega’s release.' },
+      { question: 'What do the magic scrolls do?', answer: 'They are pickups that grant a short-lived power such as invincibility or a burst of special energy, and they appear in the later rooms where the enemies are dense enough that a short window of safety makes the difference.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Ninja Gaiden', href: 'https://ggemu.com/en/game/69cf416382fc0d493a9f8a01' },
+      { label: 'Ninja Gaiden (Game Gear) on Wikipedia', href: 'https://en.wikipedia.org/wiki/Ninja_Gaiden_(Game_Gear)' },
+    ],
+  },
+  'operation-c-gb-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Operation C is Konami’s Game Boy entry in the Contra line, a run-and-gun scramble through five stages of an island base staffed by soldiers and alien creatures. The rifle upgrades into a spread gun, a laser or a homing missile, and the action is fast and unforgiving, since the Game Boy screen shows very little of what is coming.',
+    description: [
+      'In Operation C the structure follows the overhead sections of the earlier console games rather than the side-scrolling rooms of the arcade titles, so odd numbered stages scroll sideways and even numbered stages look down from above. Bill Rizer, called Lance in the North American release, fights his way through an island installation and finishes by taking on a set of lieutenants in a fortress.',
+      'Weapons are picked up from supply crates and from enemies that drop them, and the spread gun is the one worth finding early, since it fires in several directions and covers the screen’s blind spots. The laser and the homing gun follow, and each one changes how the stage plays rather than simply raising the damage number.',
+      'The Game Boy build differs from the arcade and NES Contra games in ways players noticed immediately. The rifle fires continuously while you hold the button rather than needing a separate machine gun upgrade, the music reuses the melodies of the original arcade game arranged for the smaller sound chip, and there is no two-player option in this cartridge.',
+    ],
+    howToPlay: [
+      'Collect the weapon crates as you advance, because the spread gun is the difference between clearing a corridor of soldiers and taking hits from several directions at once in Operation C.',
+      'Move in short bursts between shots, since the Game Boy screen hides what waits above and below, and a short hop out of the firing line is often cheaper than standing your ground.',
+      'Save the homing missile for the fortress stages, where the named lieutenants patrol narrow corridors and a straight shot will not reach them at all in Operation C anyway, sadly.',
+    ],
+    tips: [
+      'In Operation C the spread gun turns a crowd of soldiers into one solvable problem.',
+      'Jump before you shoot, because standing still invites fire from off screen.',
+      'The overhead stages of Operation C need different tactics from the side-scrolling ones.',
+    ],
+    faq: [
+      { question: 'Does Operation C support a two-player mode?', answer: 'No, and reviewers singled this out as one of its weaknesses. The Game Boy release is a strictly single-player cartridge with no link cable option, so any second player would have to come from the emulator you run it in.' },
+      { question: 'What is the difference between the Game Boy Operation C and the arcade Contra?', answer: 'The Game Boy game reuses the stage ideas of the arcade and NES Contra games but rebuilds them for the handheld, with overhead sections, a different weapon set and much tighter scrolling. The North American release also renamed the hero Lance instead of Bill Rizer.' },
+      { question: 'Is the rifle automatic?', answer: 'Yes, unlike the arcade and NES games where a separate machine gun power-up had to be found, the rifle in Operation C fires on its own while you hold the button. That removes a weapon hunt but makes the aiming and positioning carry more weight.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Operation C', href: 'https://ggemu.com/en/game/69d19963eb21396d61959c96' },
+      { label: 'Operation C (video game) on Wikipedia', href: 'https://en.wikipedia.org/wiki/Operation_C_(video_game)' },
+    ],
+  },
+  'pok-mon-blue-version-gb-1996': {
+    reviewedAt: '2026-12-20',
+    summary: 'Pokémon Blue Version is the Kanto adventure that started the handheld monster-collecting genre, in which a young trainer walks routes and caves catching wild Pokémon, levels them through turn-based battles and tries to win the eight badges that lead to the Pokémon League. The browser build plays the Game Boy cartridge through an emulator.',
+    description: [
+      'The structure of Pokémon Blue Version is a series of small towns and short routes, and the freedom is real but narrow. Route 1 already lets you find Pokémon before you have a badge, and each town has a trainer with one Pokémon who will battle you once, which is how a beginner earns enough experience to take on a Gym Leader. The map grows outward from the town you start in rather than opening all at once.',
+      'Catching is the part that decides how the game plays. A wild Pokémon has a level and a set of stats, and the numbers it shows are not the numbers it has, so a low level wild capture is often a useful one to keep. A Pokémon that faints cannot be caught, which makes the first throw of the ball on a weakened target the one worth caring about.',
+      'Blue Version is one of two editions released together, and the difference between them is a small number of wild encounters and a single late-game rival. The Game Boy cartridge held the Kanto region in a compact form, and the browser player runs that cartridge, so the pacing is the handheld’s own: short encounters, frequent stops, and a save that needs no memory card.',
+    ],
+    howToPlay: [
+      'Catch a couple of wild Pokémon in each new route and train them against the trainers you meet, because the levels in the first towns are low enough that one good type advantage wins the fight.',
+      'Check the type of every wild Pokémon before you throw a ball, and remember that the number under its health bar is a guess rather than a fact about its stats.',
+      'Buy Potions and Repels from the shops in town, and use a Repel on the long routes so the wild encounters do not eat the whole afternoon of your play time.',
+    ],
+    tips: [
+      'Weak wild Pokémon are worth keeping, since their numbers understate their real stats.',
+      'One type advantage shortens most of the early-route battles in Pokémon Blue.',
+      'Repels save more time in Pokémon Blue than any other item in the bag.',
+    ],
+    faq: [
+      { question: 'Which Pokémon should you pick as your starter?', answer: 'Bulbasaur, Charmander and Squirtle each cover a different early weakness, and Bulbasaur tends to be the easiest in the first routes because its Grass typing resists the early Gym Leaders. None of the three makes the later game easy.' },
+      { question: 'Is Pokémon Blue the same game as Pokémon Red?', answer: 'Yes and no. The two cartridges were sold together and share every route, town and character, with the differences confined to a handful of wild encounters and the identity of the rival you face at the end, so buying both is mostly for collecting.' },
+      { question: 'Can you trade Pokémon between cartridges?', answer: 'Not from the browser build. The Game Boy cartridge has a link port for trading with another copy of Blue or Red, but whether that link works depends on the emulator and its support for the hardware, rather than on the game itself.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Pokémon Blue Version', href: 'https://ggemu.com/en/game/69d19938eb21396d61959bbb' },
+      { label: 'Pokémon Red and Blue on Wikipedia', href: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue' },
+    ],
+  },
+  'pok-mon-gold-version-gb-1999': {
+    reviewedAt: '2026-12-20',
+    summary: 'Pokémon Gold Version opens a second region, Johto, with a hundred and thirty-six new Pokémon, a day-and-night clock that changes which creatures roam and a larger set of moves than the Kanto games had. It is the second generation entry in the series, and the browser build plays the Game Boy cartridge through an emulator.',
+    description: [
+      'Johto is built as a ring around the older region rather than a replacement for it, so a player who has already worked through Kanto finds new towns, new ruins and a different set of wild encounters to grind through. The starter choice, Chikorita, Cyndaquil or Totodile, is made in Johto, and the new types that come with the region give the type chart a fresh edge.',
+      'The clock is the feature people remember, because it turns the roads into a schedule. Creatures come out at different hours, so the route you can fish or battle safely changes between morning, day and night, and the puzzle towns are built around that rotation. Held items like the berries and the metal coat make a smaller but real difference to how a fight turns out.',
+      'Gold and Silver were released as a pair for the Game Boy, and both versions lead back into Kanto with the badges you earned there, so the second region ends where the first began. The cartridge also carried a radio feature with a trainer who called in to battle, though that depended on a second console and a link cable in the original hardware.',
+    ],
+    howToPlay: [
+      'Use the clock and plan your route around it, since the wild Pokémon available in Johto change with the hour, and knowing which appear at night saves walking the same grass all evening.',
+      'Pick the starter whose typing you understand, because the new types in Johto punish a team built only on the Kanto chart, and a single specialist can carry you further than a mixed team with no plan.',
+      'Catch the same species in both regions, since the version differences in Gold and Silver are small but the encounter tables are not identical, and the Pokédex ticks as you go.',
+    ],
+    tips: [
+      'A held item can turn a close loss in Johto into a comfortable win.',
+      'Night routes hold different, and often rarer, creatures than the day routes.',
+      'Gold’s Pokédex counts Johto first and Kanto second, so keep updating it.',
+    ],
+    faq: [
+      { question: 'Can you start Pokémon Gold without playing the Kanto games?', answer: 'Yes. Johto comes first in the story and the game never requires you to have played Red or Blue. If you have the older cartridges, you can later travel back into Kanto, but the two regions can also be completed on their own.' },
+      { question: 'What is different between Gold and Silver?', answer: 'The two versions differ in a small number of wild encounters and in the identity of the rival in each gym, exactly the way Red and Blue differed before them. Everything else, from the Johto map to the radio battles, is shared between the pair.' },
+      { question: 'Why is the clock worth knowing in Gold?', answer: 'Because it gates content. Wild encounters change with the hour, some routes only host certain creatures at night, and the town puzzles are solved by timing your visit rather than by finding a hidden item.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Pokémon Gold Version', href: 'https://ggemu.com/en/game/69d1993beb21396d61959bca' },
+      { label: 'Pokémon Gold and Silver on Wikipedia', href: 'https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver' },
+    ],
+  },
+  'real-bout-fata-fury-special-arcade-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'Real Bout - Fata Fury Special is SNK’s Neo Geo update of the 1996 fighter, adding new characters, new moves and a ring-out system that lets you win by throwing your opponent out of the arena instead of emptying their health bar. It is a competitive two-player game where spacing and whiff punishes matter more than mashing.',
+    description: [
+      'The fight in Real Bout - Fata Fury Special is two-dimensional and the arena is finite, which is the whole point. Damage still exists and the round still has a timer, but a life bar is not the only way to win: knock your opponent past the edge of the stage and the round ends there, so a fighter with a strong throw gains as much from a grab as a fighter with a fast combo.',
+      'The roster mixes returning characters with additions, and the new moves tend to be faster and less obvious than the ones the series already had. Learning them is part of the learning curve, because a special move that whiffs leaves you wide open in front of a trained opponent, and the neutral game on this hardware is quick enough that recovery does not come for free.',
+      'The two-plane system is what separates this release from the original. Fighters can step from the foreground to the background and back, which changes how corner pressure works and how you escape a cross-up, and it makes the space around the opponent worth more than in a single-plane fighter. The arcade board here plays the original release, so the frame rate and the input lag belong to the emulator.',
+    ],
+    howToPlay: [
+      'Learn three specials and one throw before you worry about combos, because in Real Bout the win condition is often a ring-out and a throw is worth more than a long string of hits.',
+      'Control the space between you and your opponent rather than attacking constantly, and use the step between the two planes to slip past a cross-up when you are being cornered.',
+      'Watch for the whiff, since in this series a special move that misses often leaves the fighter open long enough for the opponent to throw them out of the ring.',
+    ],
+    tips: [
+      'A ring-out counts as a win even when very little damage was dealt.',
+      'Blocking in Real Bout is safer than guessing which special the opponent will use.',
+      'Push your opponent towards the edge of the stage rather than towards a corner.',
+    ],
+    faq: [
+      { question: 'How do you win a round in Real Bout Fatal Fury Special?', answer: 'By reducing the opponent’s health to zero, by timing out with more health than they have, or by knocking them out of the ring entirely. The third option is the one the special edition is built around and the fastest win in the game.' },
+      { question: 'Is this the same game as Real Bout Fatal Fury?', answer: 'It is the revised version of that 1996 Neo Geo release. The new edition expanded the roster, added moves, adjusted the balance and introduced the ring-out finish that the original did not have.' },
+      { question: 'Does the arcade version support two players in the browser build?', answer: 'The Neo Geo arcade board is a two-player cabinet, and this release supports a two-player match against another person. In a browser build that second player depends on the emulator and on the inputs you connect to it.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Real Bout - Fata Fury Special', href: 'https://ggemu.com/en/game/69dc4ae5ea0771ac98f16a10' },
+      { label: 'Real Bout Fatal Fury Special on Wikipedia', href: 'https://en.wikipedia.org/wiki/Real_Bout_Fatal_Fury_Special' },
+    ],
+  },
+  'side-pocket-snes-1993': {
+    reviewedAt: '2026-12-20',
+    summary: 'Side Pocket turns billiards into a set of skill tests, mixing straight pool, nine-ball and trick shot challenges on tables that grow harder as you move between pool halls. The browser build plays the Super Famicom conversion Data East released in Japan in 1994, with English and massé shots to shape the cue ball.',
+    description: [
+      'Side Pocket arrived as a Data East arcade billiards game and was rebuilt for the Super Famicom, which is the version this browser build runs. The Super Famicom release landed in Japan in March 1994 and in Europe the same year, so the catalogue year of 1994 lines up with the port rather than the original cabinet title.',
+      'Three modes carry the game: a straight-pool style Pocket Game, a nine-ball contest and trick shot challenges that pay out in points and extra lives. The cue stick is aimed with the D-pad, power is dialled in on a meter, and the shot is struck with a button press.',
+      'What separates a good run from a bad one is position. English, massé and jump shots all change where the cue ball ends up, and a table that has been left with no clear line will punish you long before the rules ever get involved. Reading the table and planning two shots ahead is what turns a casual player into a regular.',
+    ],
+    howToPlay: [
+      'Aim with the D-pad, set the power with the meter, then fire, and remember that the cue ball travels further than the object ball, so leave yourself a path to the next shot rather than a convenient one.',
+      'Work on your position after every pot by adding spin, because a ball that drops but leaves the cue ball in a corner costs you as much as a missed pot.',
+      'Take the trick shot challenges whenever they appear, since clearing them in one visit adds the bonus points and extra lives that let you push deeper into the career tables.',
+    ],
+    tips: [
+      'Play the power meter low for shots near the cushion; a firm stroke into a tight gap usually sends the cue ball out of play.',
+      'Nine-ball rewards the player who plans two shots ahead, since the win depends on the table order you leave behind.',
+      'A scratched cue ball costs a life in both main modes, so treat a thin cut as a miss rather than a gamble.',
+    ],
+    faq: [
+      { question: 'Which version of Side Pocket am I playing?', answer: 'You are playing the Super Famicom conversion of Data East’s arcade original, which added career play across pool halls alongside the pocket and nine-ball modes. The cabinet game from 1986 had none of that structure.' },
+      { question: 'Is Side Pocket a game of skill or luck?', answer: 'It is a skill game throughout. Every shot is a deliberate aiming and power decision you make yourself, and the outcome follows from how well you read the table.' },
+      { question: 'Can Side Pocket be played against another person?', answer: 'Two-player Pocket and nine-ball modes exist in the console version, though what the browser build supports for a second player depends on the emulator front end rather than on the cartridge.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Side Pocket', href: 'https://ggemu.com/en/game/69cecb2882fc0d493a9f7754' },
+      { label: 'Wikipedia: Side Pocket', href: 'https://en.wikipedia.org/wiki/Side_Pocket' },
+    ],
+  },
+  'sim-city-snes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Sim City on Super Famicom gives you a mayor’s chair and a blank map, asking you to zone land, wire up power and keep a growing town solvent while disasters arrive unannounced. The catalogue credits Nintendo, and that is right, because the console conversion was built in-house under licence from Maxis.',
+    description: [
+      'The catalogue calls this Sim City and credits Nintendo with the Super Famicom version, which appeared in Japan in 1991 with its own scenarios, its own adviser and its own art. The Maxis originals ran on home computers, so what the browser build runs is the console reworking rather than the first release.',
+      'You start with empty ground and fill it with zones: residential strips that house the citizens, commercial frontage that supplies shops and industry that keeps jobs and goods moving. Roads carry the traffic, power lines carry the electricity, and a grid that does not reach a neighbourhood is a neighbourhood that will not grow.',
+      'Money is the other half of the job. Tax rates have to be set high enough to pay for police, fire cover and parks, but every point above the comfortable level starts pushing residents out. Floods, fires and the occasional rampaging monster can undo an afternoon of careful zoning in seconds.',
+    ],
+    howToPlay: [
+      'Lay a road grid first and connect a small residential area to it, because zoned land that no road touches stays empty no matter how many services you decide to fund there.',
+      'Raise taxes only as far as your budget demands and watch the population response, since every extra point you add pushes a slice of your citizens toward the outer suburbs.',
+      'Keep a power plant and its lines ahead of your housing, because unpowered blocks stall, and that stall is what turns a healthy town into an unhappy and bankrupt one.',
+    ],
+    tips: [
+      'Do not zone industry next to housing; pollution and traffic will cost you more in tax revenue than the factories ever earn.',
+      'Fire cover is cheap insurance. One fire that spreads through wooden blocks can erase a district you spent an hour building.',
+      'The green-haired adviser on this version is worth consulting, since she flags problems your own eyes miss on a crowded map.',
+    ],
+    faq: [
+      { question: 'Is Sim City a simulation or a strategy game?', answer: 'It is a simulation in form and a strategy game in practice. Nothing is rolled against you, so every fire and every tax revolt follows from the layout and the rates you chose.' },
+      { question: 'How is this different from the original computer Sim City?', answer: 'The console version adds its own scenario set, an adviser character who comments on your plans, seasonal graphics and different building art, and it replaces the generic monster disaster with a very recognisable one.' },
+      { question: 'What happens when the budget runs out?', answer: 'Emergency spending takes over and your services degrade until money returns, and residents start leaving in numbers. Recovering usually means raising taxes temporarily and cutting back on projects you cannot afford.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Sim City', href: 'https://ggemu.com/en/game/69ce944082fc0d493a9f6bcf' },
+      { label: 'Wikipedia: SimCity (1989 video game)', href: 'https://en.wikipedia.org/wiki/SimCity_(1989_video_game)' },
+    ],
+  },
+  'simcity-2000-dos-1993': {
+    reviewedAt: '2026-12-20',
+    summary: '模拟城市 2000 rewrites the city builder with an isometric view, buried service layers and a query tool, and the pressure still comes from taxes, transport and unpaid bills. The build here runs the 1993 Maxis release for DOS, so the interface matches what desktop players first saw.',
+    description: [
+      '模拟城市 2000 arrived from Maxis in 1993 and moved the series into a dimetric view that shows your city in three dimensions instead of the flat overhead map used before. The DOS release is the one running in the browser here, and the buried water, power and sewage layers make it the first entry where the map itself tells you where problems are.',
+      'Zoning still decides the shape of the city. Residential land needs a road and a route to power, commercial land needs shoppers, and industry needs both workers and somewhere to send its output. The query tool lets you click a tile and read back every demand and every service covering it.',
+      'Between the buildings and the balance sheet sit the newspapers and the disasters. Residents complain when services fail, fires start in industrial zones, floods arrive where drainage is thin, and the rampaging monsters of the first game return as one of several hazards that can wreck a district faster than you can rebuild it.',
+    ],
+    howToPlay: [
+      'Zone in small blocks rather than one long strip, and connect every block to a road, because scattered housing costs more in services than it earns back in tax revenue.',
+      'Watch the query panel before you build, because it lists the unmet demands of any tile you click and points straight at the missing piece of infrastructure on that patch of map.',
+      'Keep the operating budget flat before you expand, since a city that cannot pay its power bills in month one will never reach the size that would have fixed them anyway.',
+    ],
+    tips: [
+      'Read the query tool before zoning more land; it names the exact service a block is missing.',
+      'Order the landfill and the water tower early, because retrofitting them later means bulldozing a district that is already paying tax.',
+      'Raise rates only in steps; a sudden jump empties the residential zones faster than you can adjust the budget.',
+    ],
+    faq: [
+      { question: 'Can I play 模拟城市 2000 outside DOS?', answer: 'The catalogued build is the 1993 DOS release, and that is what plays in the browser. Later ports to Windows, the consoles and handhelds were separate conversions with their own balance changes.' },
+      { question: 'What is different from the first Sim City?', answer: 'The dimetric camera, the underground service layers, the query tool and the newspaper headlines reporting your city’s condition, plus a much larger set of buildings unlocked as your population grows.' },
+      { question: 'Is the outcome random?', answer: 'The outcome is never random. Every fire, flood and monster attack follows from what you built and where, and the game will happily tell you through the query tool which tile caused a problem you could have prevented.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: 模拟城市 2000', href: 'https://ggemu.com/en/game/69bc11b9f8bfc155e8aec2eb' },
+      { label: 'Wikipedia: SimCity 2000', href: 'https://en.wikipedia.org/wiki/SimCity_2000' },
+    ],
+  },
+  'spawn-gb-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'Spawn on Game Boy is a compact side-scrolling action game from Ukiyotei, the same studio behind the 1995 Super Nintendo Spawn. You swing the hero’s chain through six stages, spend a limited number of hellfire blasts on the toughest enemies, and chase different endings by how well you score.',
+    description: [
+      'The catalogue lists Spawn with Ukiyotei as developer and 1995 as the year, while the Game Boy release is usually dated 1997 and published by Acclaim. The studio is right, since Ukiyotei built both the Super Nintendo Spawn and this handheld entry, and the browser build runs the Game Boy original.',
+      'Levels scroll sideways through six stages of comic-book nastiness, with the chain as the hero’s main weapon and hellfire blasts held in reserve as a limited-use panic button. Enemies come in waves, some of them lifted straight from the Spawn panels, and the stage structure leaves little room to hesitate.',
+      'Performance is tracked rather than merely survived. A password save keeps your place between sessions, and the number of endings you unlock depends on how you handled each stage, which turns a short Game Boy game into a reason to replay the fights that went badly.',
+    ],
+    howToPlay: [
+      'Learn the chain swing first and use it constantly, because on this Game Boy screen enemies reach you fast and a single hit costs more than you can spare easily.',
+      'Save hellfire blasts for groups rather than single foes, as the attack is limited and a wasted blast leaves you defenceless for the rest of that whole stage of the level.',
+      'Take the password from the ending screen and write it down, since the Game Boy version stores progress that way and a lost password means replaying the opening stages again.',
+    ],
+    tips: [
+      'Do not stand still to aim. Moving while you attack keeps most of the small-screen enemies from reaching you.',
+      'Hellfire blasts clear crowds, so save them for the packed rooms rather than the odd lone guard.',
+      'The European release of this Game Boy game was censored, so expect milder sprite violence than the comic art.',
+    ],
+    faq: [
+      { question: 'Which Spawn game is this?', answer: 'It is the handheld Spawn built by Ukiyotei, not the 1999 Game Boy Color game Konami made or the PlayStation title Spawn: The Eternal. Wikipedia documents those separately, and the Ukiyotei article covers the studio behind this one.' },
+      { question: 'How long does the game take to finish?', answer: 'Six stages make it a short title, and the multiple endings push you back through stages you have already cleared once you know what the game rewards.' },
+      { question: 'Is Spawn decided by luck?', answer: 'Luck plays no part in it. Damage comes from where you swing the chain and when, and the only randomness is where the enemy patterns put themselves relative to you.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Spawn', href: 'https://ggemu.com/en/game/69d19969eb21396d61959cb0' },
+      { label: 'Wikipedia: Ukiyotei', href: 'https://en.wikipedia.org/wiki/Ukiyotei' },
+    ],
+  },
+  'street-fighter-alpha-2-arcade-1996': {
+    reviewedAt: '2026-12-20',
+    summary: 'Street Fighter Alpha 2 is Capcom’s 1996 arcade fighter, and the second entry tightens the template with the Custom Combo system, a second Alpha Counter for every fighter and a roster that reaches eighteen characters. The browser build plays the arcade release, so matches behave as they did in the cabinet.',
+    description: [
+      'Street Fighter Alpha 2 arrived in Japanese arcades in March 1996 under the name Street Fighter Zero 2, and Capcom’s arcade hardware, the CP System II, gave the game the sprite detail its fans still compare against later titles. It is the second entry in the Alpha series rather than a numbered Street Fighter chapter.',
+      'The headline change is the Custom Combo, which replaced the chain combo of the first game with a meter you fill by landing successive hits and then cash out with a finishing move. Alpha Counters remain, and every fighter now has one for a punch and one for a kick, rewarding patient defence with immediate retaliation.',
+      'The roster is the other big change, expanding to eighteen fighters including Dhalsim, Zangief, Gen and Rolento, with Sakura debuting and a Shin Akuma hidden challenger for players who know where to look. Region and release differences matter here, since some home versions carry different balance and unlock rules.',
+    ],
+    howToPlay: [
+      'Block low and high as the openings appear, then punish with an Alpha Counter, since catching a whiffed special in that window is the cheapest damage available in Street Fighter Alpha 2.',
+      'Build the Custom Combo meter with short confirm hits instead of throwing everything into one heavy special, so a mistake costs you a single hit rather than the entire gauge.',
+      'Spend the Super Combo gauge when your opponent is cornered and airborne, because those are the only openings that let a full cinematic land without being blocked or fouled cleanly.',
+    ],
+    tips: [
+      'Throw a blocked heavy punch on purpose; the resulting pushback is a cheap way to create the space a combo needs.',
+      'Alpha Counter is a wireframe parry, and it costs nothing but timing, so make it your first habit in this game.',
+      'The arcade build here has the full eighteen fighter roster, so practise the characters you like rather than the ones you expect to face.',
+    ],
+    faq: [
+      { question: 'How is Street Fighter Alpha 2 different from Street Fighter Alpha?', answer: 'The Custom Combo system is the headline change, joining the retained Alpha Counters, air blocking and fall breaking. The roster grew to eighteen and the artwork was rebuilt for the CP System II arcade board.' },
+      { question: 'Is there a difference between the arcade and home versions?', answer: 'There is. Some regional arcade and console releases alter the roster, the balance and the unlock rules, and one regional set includes an evil variation of Ryu, so the arcade release on this page is not the only cut of the game.' },
+      { question: 'Do I need a light controller to play?', answer: 'You need a fight stick or a gamepad with face buttons, because the game reads simultaneous punch, kick and direction inputs for nearly every special move. A keyboard is workable but slower to learn.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Street Fighter Alpha 2', href: 'https://ggemu.com/en/game/69ce48c482fc0d493a9f655d' },
+      { label: 'Wikipedia: Street Fighter Alpha 2', href: 'https://en.wikipedia.org/wiki/Street_Fighter_Alpha_2' },
+    ],
+  },
+  'streets-of-rage-3-genesis-1994': {
+    reviewedAt: '2026-12-20',
+    summary: 'Streets of Rage 3 closes Sega’s original trilogy on the Genesis, and it is the most open of the three, with branching routes, unlockable fighters, a dodge roll and a special attack that stops costing health once the power meter is charged, plus endings that change with the clock.',
+    description: [
+      'Streets of Rage 3 is the third and final entry of Sega’s original Genesis trilogy, released in Japan in March 1994 and in Europe that July. It was the first of the three to let two players work together on the same stage, and the last time the city of Wood Oak stood in for a whole corrupt municipality.',
+      'Four fighters start the game: Axel, Blaze, Skate and the robot Dr. Zan, and two more unlock as you play, with a Japanese-only extra joining them in that version. Everyone can now sprint and dodge roll, and Blitz attacks level up through use, which gives the brawling a progression the earlier games never had.',
+      'Level design is the real change. Stages split into alternative routes with their own hazards, weapons have a limited number of uses before they break, and the ending you receive changes with the difficulty and the clock. Enemies also think, blocking, using their own weapons and swiping food off the counter beside you.',
+    ],
+    howToPlay: [
+      'Move and strike as one rhythm, since Streets of Rage 3 punishes standing still with a crowd behind you, and the dodge roll is the cleanest way out of a surrounded position on screen.',
+      'Grab an enemy and throw him into the others, because the special attack costs health on this entry unless the power meter is charged, and a crowd is best handled by the crowd.',
+      'Pick up the pipes and knives the enemies drop, because weapons clear a group quickly and then break, so you need a fresh plan for the room after they do.',
+    ],
+    tips: [
+      'Learn the dodge roll early. It is the cheapest escape in the game and it carries a usable attack animation.',
+      'Blitz attacks improve as you land them, so attacking with the same move repeatedly beats switching constantly.',
+      'Take the unlockable fighters rather than replaying with Axel; Dr. Zan turns every weapon into an energy shot.',
+    ],
+    faq: [
+      { question: 'Can two players play Streets of Rage 3 together?', answer: 'Yes, and co-op support is one of the highlights of this entry. Two players can share a stage, though the second player cannot carry weapons and some of the unlockable characters stay single-player.' },
+      { question: 'How do the endings differ?', answer: 'Four endings are in the game, and which one you get depends on the difficulty you chose and how much time you used on the stage. The best ending reveals a twist that sets up the later revival of the series.' },
+      { question: 'Does Streets of Rage 3 have health-costing specials?', answer: 'It does, but only until the power meter is filled by landing hits. Once charged, your special moves come out for free, which is the main reason to keep attacking instead of turtling.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Streets of Rage 3', href: 'https://ggemu.com/en/game/6a585841150992256cd03af4' },
+      { label: 'Wikipedia: Streets of Rage 3', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage_3' },
+    ],
+  },
+  'super-bomberman-2-snes-1994': {
+    reviewedAt: '2026-12-20',
+    summary: 'Super Bomberman 2 returns Bomberman to the Super Famicom with a maze of destructible soft blocks and the Five Dastardly Bombers to hunt down. It is the first entry without a two-player story, so the emphasis sits on battle arenas where up to four players settle a match.',
+    description: [
+      'Super Bomberman 2 arrived on the Super Famicom in April 1994, developed by Produce! and published by Hudson Soft, and it is the second of the five console Bomberman games. The story runs through five outlaws called the Five Dastardly Bombers, but this entry is remembered for dropping the two-player story altogether.',
+      'The single-player run is a set of mazes filled with soft blocks and a set of hazards, and clearing a stage means leaving nothing alive standing in it. Bombs are the only real verb: they cut a cross through soft blocks and damage whatever is caught in the blast, and a short fuse makes every placement a timing decision.',
+      'What sits under the blocks matters more than the blocks themselves. Bombs, punch-through items, remote detonation and wider blast radii change how a room can be solved, and in the battle mode those same items turn the arena into a game of trapping one another with walls of fire.',
+    ],
+    howToPlay: [
+      'Clear soft blocks in a path that leaves yourself an exit, because a Super Bomberman 2 blast kills you as surely as it kills the enemies around you, and a cornered bomber has no answers.',
+      'Dig into the blocks early and collect the power-ups before you need them, since the bomb count and blast radius you start with set the ceiling on what you can safely clear.',
+      'Place bombs in battle mode to cut off routes rather than to chase damage, because the last Bomberman standing wins the round and a trapped opponent has nowhere left to run.',
+    ],
+    tips: [
+      'Bomb at your feet only when you know the way out; a corner blast has no escape route in Super Bomberman 2.',
+      'Remote detonation turns every wall into a trap you can set and trigger later, once the room is clear.',
+      'Four-player matches work best when each player claims a quadrant of the arena instead of wandering through it.',
+    ],
+    faq: [
+      { question: 'Is Super Bomberman 2 good for two players?', answer: 'It is better than the entry before it, because battle mode supports two players and four with a multitap. The two-player story that the first game had, however, is gone from this entry.' },
+      { question: 'Does Super Bomberman 2 have anything to do with luck?', answer: 'Very little. Bomb timing, blast radius and route planning decide the outcome, and the only variation comes from where the power-ups sit, which is fixed in each stage.' },
+      { question: 'What is the fastest way to clear a stage?', answer: 'Work outward from a corner in a pattern that keeps your escape route open while the fuse burns, and do not place a second bomb until the first has already exploded.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Super Bomberman 2', href: 'https://ggemu.com/en/game/69ce86f882fc0d493a9f6963' },
+      { label: 'Wikipedia: Super Bomberman 2', href: 'https://en.wikipedia.org/wiki/Super_Bomberman_2' },
+    ],
+  },
+  'super-bomberman-5-snes-1997': {
+    reviewedAt: '2026-12-20',
+    summary: 'Super Bomberman 5 is the last Super Famicom Bomberman, and it runs on a non-linear single-player map with branching routes, two endings and a harder mode for players who want one. Multiplayer battle stages take four at once, and a gold cartridge added extra maps.',
+    description: [
+      'Super Bomberman 5 came out in Japan in February 1997 and was the final Bomberman released on the Super Famicom, closing a run that began four years earlier. It was developed by Hudson Soft with help from ADS, and it arrived in two versions, a standard cartridge and a gold one sold with a CoroCoro Comic that added extra battle maps.',
+      'Where Super Bomberman 2 ran as a run of separate stages, this entry links its rooms into a single map that branches, and progress follows the route you take. Completing the map gives one ending, a harder mode gives another, and the difference between them shows up in what you meet on the way.',
+      'Bombs still work as they always did, cutting a cross through soft blocks after a short fuse, but the power-ups matter more in a branching map, since a wider blast radius or an extra bomb in the pack changes which corridor you can safely open. Battles take four players, and the last one standing takes the arena.',
+    ],
+    howToPlay: [
+      'Read the map before you bomb, because the routes in Super Bomberman 5 loop back on themselves and an early blast can seal the branch you needed later for the rest of the stage.',
+      'Take the harder mode only after a clean first run, since the enemies there hit harder and the corridors are tighter, and the second ending is worth the trouble in the end.',
+      'Save the wider blast and the extra bombs for the crowded sections, since in the tight corridors of this map a big blast will catch you as easily as the enemy.',
+    ],
+    tips: [
+      'Super Bomberman 5 rewards walking before you bomb; the map is small enough to read in one look if you take the time.',
+      'Branch routes hide power-ups that a straight run misses, and those pickups are what make the later rooms survivable.',
+      'The gold cartridge version carries extra battle maps, so the four-player arenas in it are not the same set as the standard release.',
+    ],
+    faq: [
+      { question: 'Why is Super Bomberman 5 a notable entry?', answer: 'It is the last Bomberman on the Super Famicom and the only one whose single-player map is a connected, branching network rather than a row of separate stages. That structure is what gives it a different feel from the entries before it.' },
+      { question: 'Does the ending change between difficulties?', answer: 'Yes, completing the map on the harder route gives a different ending from the standard run, and the gold cartridge adds material of its own rather than altering the story.' },
+      { question: 'How many players can battle at once?', answer: 'Up to four players share a battle stage, and the extra maps on the gold cartridge give that mode more room to work with. Multiplayer support in the browser build depends on the player rather than on the cartridge.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Super Bomberman 5', href: 'https://ggemu.com/en/game/69ce877482fc0d493a9f69a7' },
+      { label: 'Wikipedia: Super Bomberman 5', href: 'https://en.wikipedia.org/wiki/Super_Bomberman_5' },
+    ],
+  },
+  'super-side-kick-3-the-next-glory-arcade-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'Super Side Kick 3: The Next Glory is an arcade football game with exaggerated scoring and power shots, and the catalogue here credits Sega in 1994. The documented game of that name is SNK’s 1995 Neo Geo title, known in Japan as 得点王3, so the browser build follows the MVS release.',
+    description: [
+      'The catalogue lists Super Side Kick 3: The Next Glory under Sega with a 1994 arcade date, while the game carrying that title is an SNK release for the Neo Geo MVS board from 1995, the third of the Super Sidekicks line and the Japanese 得点王3 栄光への道. The differences matter for a reader, because a Neo Geo title and a Sega cabinet are not the same machine.',
+      'The match is a fast arcade football contest where you move a team up the pitch, pass between players and try to score more than the opposition inside the clock. Sixty-four national teams are split across eight regions, and every stage of the tournament is played to the same rules.',
+      'Power shots are the headline, charged by keeping possession and released when you are close enough to goal for the keeper to have no answer. Penalty shootouts, changing weather and the close-up camera angles that cut to a player during key moments give the arcade version a broadcast feel the earlier entries lacked.',
+    ],
+    howToPlay: [
+      'Keep the ball with short passes while the shot meter fills, because Super Side Kick 3 charges its strongest kicks from possession rather than from a fixed button press on the way.',
+      'Release the power shot from close range, since the goalkeeper in Super Side Kick 3 saves nearly anything struck from distance and a long-range blast simply gives the ball back.',
+      'Spread your players across the pitch before a counter, because the AI defenders close passing lanes quickly and a team bunched in one area loses the ball on the first turnover every time.',
+    ],
+    tips: [
+      'Never shoot from range; the keeper is unbeaten from distance and the turnover costs you possession you were counting on.',
+      'Rotate your players on defense. Holding one selected defender leaves a lane open behind you.',
+      'Take the shootout mode if you draw level late; the sudden death rules reward nerve rather than possession.',
+    ],
+    faq: [
+      { question: 'Who made Super Side Kick 3?', answer: 'SNK did, for its Neo Geo MVS arcade board in 1995, and the series is the Super Sidekicks line whose first game was known in Japan as 得点王. The catalogue listing gives Sega and 1994, which does not match the documented release.' },
+      { question: 'Is this played with a motion control?', answer: 'Nothing here needs a motion sensor. The Neo Geo board uses a joystick and three buttons, and the browser build reproduces that layout, so you need a directional pad and a handful of action buttons rather than anything motion based.' },
+      { question: 'How long is a match?', answer: 'Tournament matches run on a short arcade clock, and the mode structure is what gives the game its length rather than any single fixture. Extra time and shootouts decide the ones that finish level.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Super Side Kick 3: The Next Glory', href: 'https://ggemu.com/en/game/69c8c4635060110bbb3d8aa1' },
+      { label: 'Wikipedia: Super Sidekicks', href: 'https://en.wikipedia.org/wiki/Super_Sidekicks' },
+    ],
+  },
+  'super-soccer-snes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'Super Soccer is Human Entertainment’s 1991 Super Famicom football game, sold in Japan as Super Formation Soccer. Sixteen national teams face off in exhibition and tournament fixtures on a Mode 7 pitch, with bent shots, sliding tackles and the deliberately unhurried rhythm that defined the series.',
+    description: [
+      'Super Soccer reached Japanese shelves in December 1991 and Europe in April 1992, and it is the Super Famicom member of Human Entertainment’s Formation Soccer series. It is remembered less for pace than for its restraint, since the match tempo is slow enough that the ball spends much of its time travelling toward a stationary defender.',
+      'Sixteen national squads are joined by an all-star team for the final, and the fixtures come in exhibition and tournament forms, the latter keeping a password so a cup run can be resumed later. The pitch scrolls in Mode 7, and the camera tracks the ball rather than any one player.',
+      'The controls are famously plain: pass, shoot and a sliding tackle that dispossesses but can concede a foul. Shots can be bent, crosses can be curled and the goalkeeper’s reach is limited, so a strike placed in the corner is worth more than a screamer from distance.',
+    ],
+    howToPlay: [
+      'Learn the passing rhythm first, because Super Soccer rewards short exchanges that pull a defender out of position rather than the long ball you might expect from a football game.',
+      'Bend your shots toward the corners, since the keeper in Super Soccer cannot reach a placed ball across the goal and a straight drive from distance is easy to save.',
+      'Switch the selected player often when defending, because the AI looks for the passing lane you have just left open whenever you leave one single defender planted in one place.',
+    ],
+    tips: [
+      'Charge the shot only when you are inside the box; a charged strike from range sails over the crossbar in Super Soccer.',
+      'Slide tackles are your only way to win the ball back, so use them sparingly and accept the occasional foul.',
+      'Use the through pass. Defenders in Super Soccer mark the man in front of them rather than the space behind.',
+    ],
+    faq: [
+      { question: 'How does Super Soccer differ from Sensible Soccer?', answer: 'Sensible Soccer is the far more famous British game from the same period, and the two are unrelated in design. Super Soccer is Human’s title, built around a slow Mode 7 match with bent shots and a plain three-button control set.' },
+      { question: 'Is Super Soccer decided by skill?', answer: 'Yes, with no dice or random results anywhere in the match. The goalkeeper is predictable, the defenders mark consistently, and every goal comes from a decision you made.' },
+      { question: 'Can I resume a tournament?', answer: 'The tournament mode issues a password at the end of each fixture, and entering it at the start of the next session restores your run. This browser build handles the password inside the player, so check the on-screen prompts.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Super Soccer', href: 'https://ggemu.com/en/game/69ec4c49e508be268f9da4eb' },
+      { label: 'Wikipedia: Super Soccer', href: 'https://en.wikipedia.org/wiki/Super_Soccer' },
+    ],
+  },
+  'teenage-mutant-ninja-turles-2-nes-1991': {
+    reviewedAt: '2026-12-20',
+    summary: 'TEENAGE MUTANT NINJA TURLES 2 is Konami’s 1991 Famicom belt-scroll brawler, the Japanese release known overseas as The Manhattan Project. One turtle at a time, eight stages, a special attack that costs health, and a Super Shredder waiting at the end.',
+    description: [
+      'The catalogue spells this Konami release TEENAGE MUTANT NINJA TURLES 2, and the Famicom cartridge went on sale in Japan in December 1991 before the same game reached North America as Teenage Mutant Ninja Turtles III: The Manhattan Project. It is a pure belt-scrolling brawler: the camera never scrolls back, the screen never scrolls up, and every fight happens on one horizontal plane.',
+      'You choose Leonardo, Donatello, Michelangelo or Raphael, and each turtle carries a different weapon with its own reach and speed, so the four styles feel more than cosmetic. Throwing a grabbed enemy costs nothing, but the character special triggered by A and B together drains a slice of health, which makes it a last resort rather than a signature move. Health comes back from pizza pickups dropped along the route.',
+      'The run takes you from Florida beaches to a floating Manhattan, then into Krang’s spaceship and the Technodrome, ending with a Super Shredder that needs more than an ordinary combo. Gravity pulls harder than in Konami’s earlier arcade brawler, so jumps arc slowly and the momentum of a rush has to be planned ahead. The browser build here plays that original Konami cartridge, and the Famicom label in the catalogue is accurate for this release.',
+    ],
+    howToPlay: [
+      'Pick a turtle before the first stage and learn the reach of its weapon, because the same Foot Clan grunt has to be closed down differently by a katana than by a bo staff. Remember that Down and B throws a grabbed enemy, which clears the space behind you without exposing your back.',
+      'Watch the ground for incoming bodies rather than the enemy you are hitting, since Foot Soldiers and their stronger cousins arrive from off-screen edges. Use the A and B special only when a crowd closes in, and treat the pizza slices on the floor as the resource that decides whether you reach the second half of the stage.',
+      'Take the boss fights one opening at a time, backing away after every landed hit so that Super Shredder swings into empty air. If the run ends, the Famicom build carries a continue password, so note the stage and the remaining lives before you restart and type them back in at the title screen.',
+    ],
+    tips: [
+      'Raphael’s sai reach is short, so keep him close to the enemy and punish with rapid strikes rather than trying to trade hits.',
+      'Hoarding pizza for the Technodrome leaves you defenceless through the Florida beach stage, where bodies pile up quickly.',
+      'A thrown enemy keeps travelling, so aim the throw along the floor instead of straight up.',
+    ],
+    faq: [
+      {
+        question: 'Which turtle is the easiest to start with in TEENAGE MUTANT NINJA TURLES 2?',
+        answer: 'Donatello, because the bo staff reaches further than the other weapons and lets you hit Foot Clan soldiers before they close the gap. Long reach means fewer hits taken while the health bar is still full.',
+      },
+      {
+        question: 'How do I reach the extra stages in the Famicom version?',
+        answer: 'The Japanese cartridge hides a stage select behind the Konami Code on the title screen, so entering up, up, down, down, left, right, left, right, B, A lets you jump straight to any of the eight levels.',
+      },
+      {
+        question: 'Is this the same game as the NES release called The Manhattan Project?',
+        answer: 'Yes, the same Konami game carries a different title in each region. The Famicom cartridge shipped in Japan in 1991, and North America received it as Teenage Mutant Ninja Turtles III a few months later.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: TEENAGE MUTANT NINJA TURLES 2', href: 'https://ggemu.com/en/game/69c7d9c2ab69e4d8296ca380' },
+      { label: 'Wikipedia: Teenage Mutant Ninja Turtles III: The Manhattan Project', href: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_III%3A_The_Manhattan_Project' },
+    ],
+  },
+  'teenage-mutant-ninja-turles-3-nes-1992': {
+    reviewedAt: '2026-12-20',
+    summary: 'TEENAGE MUTANT NINJA TURLES 3 is the Konami entry the catalogue files under Famicom for 1993, a stage-based belt-scroll brawler built around the four turtles and the Foot Clan. The browser build runs the original cartridge, so the action stays as Konami drew it in the early nineties.',
+    description: [
+      'Konami kept putting turtles on Nintendo hardware through 1993, and the catalogue records this entry as TEENAGE MUTANT NINJA TURLES 3, released for Famicom in 1993 under a title that misspells Turtles. The upstream material describes a side-scrolling run through Foot Clan territory with bosses at the end of each stretch, health that empties rather than ending the run instantly, and pizza that puts it back.',
+      'The four brothers remain interchangeable at the start of a stage, each one reaching a little further than the last with his own weapon, and the bosses guard the routes rather than a single arena. Pizza is the only reliable way to recover, so a careless run in the first half of a level can leave nothing for the boss encounter waiting at the end of it.',
+      'One thing is worth knowing before you start. The Konami release carrying the number three in 1993 is a Game Boy adventure with per-turtle abilities rather than the stage-based brawler this catalogue entry describes, so the Famicom label on this page follows the upstream record instead of a retail box, and the page sticks to what the catalogue documents rather than tying the build to any particular release.',
+    ],
+    howToPlay: [
+      'Choose the turtle whose reach suits your comfort and learn its attack range before you meet the Foot Clan, since enemies arriving in pairs punish a narrow weapon much faster than a long one. Attack with B and jump with A, exactly as the Famicom layout sets them.',
+      'Collect pizza as you walk forward rather than doubling back for it, because a stage that ends with a boss often takes more than one health bar to survive. Treat a low bar as a reason to wait for the crowd to thin instead of charging in.',
+      'Learn one reliable special move and save the rest for the boss, then use the Famicom continue password to carry progress into a fresh run. The password takes the stage number and the remaining lives, so write both down before the reset screen appears.',
+    ],
+    tips: [
+      'Standing still lets Foot Clan soldiers surround you, so keep moving along the line even when no enemy is in reach.',
+      'A turtle with a short weapon still wins if you jump over an attack instead of trading with it.',
+      'Boss patterns repeat, so the second attempt is usually cleaner than the first.',
+    ],
+    faq: [
+      {
+        question: 'Is this the same game as TMNT III: Radical Rescue?',
+        answer: 'Not exactly. Radical Rescue is the 1993 Game Boy entry, an adventure in which each turtle gains a distinct ability, while this catalogue entry describes a stage-based Famicom brawler with pizza pickups and a boss at the end of every stretch.',
+      },
+      {
+        question: 'How does the password continue work?',
+        answer: 'After a game over the Famicom build shows a password made of a stage number and the lives you had left. Entering it at the title screen returns you to that point, so note both numbers down before you reset.',
+      },
+      {
+        question: 'Can I play this with a second player?',
+        answer: 'The catalogue lists two players for this entry and the build supports a second controller, but drop-in play depends on the browser player mapping a second gamepad. A single controller always works.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: TEENAGE MUTANT NINJA TURLES 3', href: 'https://ggemu.com/en/game/69c7da3cab69e4d8296ca3b1' },
+      { label: 'Wikipedia: list of Teenage Mutant Ninja Turtles video games', href: 'https://en.wikipedia.org/wiki/List_of_Teenage_Mutant_Ninja_Turtles_video_games' },
+    ],
+  },
+  'teenage-mutant-ninja-turtles-fall-of-the-foot-clan-gb-1990': {
+    reviewedAt: '2026-12-20',
+    summary: 'Teenage Mutant Ninja Turtles: Fall of the Foot Clan is Konami’s 1990 Game Boy brawler, five stages of Foot Clan soldiers ending with Bebop, Rocksteady and Shredder. You play one turtle at a time, and running out of health gets that turtle captured.',
+    description: [
+      'Konami brought the turtles to the Game Boy in 1990 with Teenage Mutant Ninja Turtles: Fall of the Foot Clan, and the small screen forced a rhythm of its own away from the console games. Five stages run left to right, each one closing with a boss drawn from the cartoon’s own roster, and the whole adventure fits in a cartridge a few dozen kilobytes wide.',
+      'Raphael is missing from this Game Boy adventure, so the choice runs between Leonardo, Donatello and Michelangelo, and each turtle’s reach changes how comfortably you clear a wave of Foot Clan soldiers. When a turtle runs out of health it is captured rather than killed, and recovering it becomes part of the stage instead of something the game waves away.',
+      'Pizza slices appear where defeated enemies drop them, and they are the only way to push back toward full health before a boss. The catalogue notes a password system for carrying a run further, and the Game Boy original is what the browser build emulates, so the tension and the small sprite work are exactly as Konami shipped them.',
+    ],
+    howToPlay: [
+      'Pick Leonardo, Donatello or Michelangelo at the start and learn how far each one reaches, since Foot Clan grunts crowd the screen faster on a handheld display than on a television. Use a turtle with long reach when the corridor ahead is narrow.',
+      'Collect pizza drops and bank them for the boss rather than for the small soldiers, because a captured turtle costs more time than a low health bar does. Press on only while the screen ahead stays clear.',
+      'Read the boss patterns before you attack, since the Game Boy build leaves very little room to recover from a hit. Note the password the game offers after a loss so the next attempt starts closer to the end.',
+    ],
+    tips: [
+      'Long weapons make the Game Boy screen feel wider, so choose Donatello if the corridors frustrate you.',
+      'A captured turtle can be freed inside the stage, so do not abandon a run after the first capture.',
+      'Save the pizza for the boss, because the small soldiers rarely finish a turtle on their own.',
+    ],
+    faq: [
+      {
+        question: 'Why is Raphael missing from the Game Boy version?',
+        answer: 'Konami left him out of this particular adventure and used Leonardo, Donatello and Michelangelo instead, giving each of them a different weapon reach. Later handheld entries in the series brought all four brothers back into the line-up.',
+      },
+      {
+        question: 'How do I get a captured turtle back?',
+        answer: 'Each stage hides a way to free the turtle that was taken, usually through a short bonus room or a hidden item. Find it during the stage and you carry that brother back into the fight with his health restored.',
+      },
+      {
+        question: 'Does the password really work in the browser build?',
+        answer: 'The password system belongs to the original Game Boy cartridge, and the browser player runs that original, so a password entered at the title screen should resume the run. Save states in the player are a separate, extra convenience.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Teenage Mutant Ninja Turtles: Fall of the Foot Clan', href: 'https://ggemu.com/en/game/69d1994beb21396d61959c1b' },
+      { label: 'Wikipedia: Teenage Mutant Ninja Turtles: Fall of the Foot Clan', href: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Fall_of_the_Foot_Clan' },
+    ],
+  },
+  'teenage-mutant-ninja-turtles-nes-1990': {
+    reviewedAt: '2026-12-20',
+    summary: 'TEENAGE MUTANT NINJA TURTLES is the 1989 Famicom original, released in Japan as Gekikame Ninja Den and sold worldwide as one of the biggest third-party NES titles. It mixes overhead exploration with side-scrolling fights and lets you swap between the four turtles.',
+    description: [
+      'Konami’s first turtle game for Nintendo hardware arrived on the Famicom in May 1989 under the Japanese name Gekikame Ninja Den, and this catalogue entry lists it simply as TEENAGE MUTANT NINJA TURTLES with the Famicom platform tag. It became one of the biggest third-party NES cartridges of its era, and much of what the franchise turned into grew out of its mixture of overhead and side-on play.',
+      'The four brothers can be changed at will from a status screen rather than played one after another, and their weapons trade speed against reach and power, so the same corridors ask different questions of different characters. Shredder’s Life Transformer Gun is the reason for the journey, and the stages move from the streets of New York to the Technodrome in the South Bronx.',
+      'A turtle that loses all its health is captured by the Foot Clan instead of being dropped, and the game ends only when all four brothers are in captivity, which turns a bad stage into a reason to try one more hit rather than a reason to stop. The browser build here plays that 1989 Konami cartridge, so the two-part screen and the short, sharp sound effects are the original ones.',
+    ],
+    howToPlay: [
+      'Start with the turtle whose weapon suits your speed, then open the info screen between stages to switch brothers whenever a corridor turns out to need more reach than the current one offers. Each swap resets that character’s position, so plan the change.',
+      'Clear the overhead maps before committing to the side-scrolling sections, because Foot Clan patrols and thrown objects punish a careless entry. Search the bushes and burn the marked trees, since hidden items and hearts are rarely where the path points.',
+      'Work through the New York stages in order, since the jetsam and sewer sections unlock the airport and the Technodrome, and keep at least one turtle free of capture at all times. The last stage against Shredder cannot be reached with an empty roster.',
+    ],
+    tips: [
+      'Attack with A and jump with B on this cartridge, the opposite of Konami’s later turtle games.',
+      'Capture is recoverable early on, so a lost health bar is rarely the end of a run.',
+      'Hidden hearts in the bushes keep a captured turtle from returning on a sliver of health.',
+    ],
+    faq: [
+      {
+        question: 'Why do the turtles change so often in this 1989 game?',
+        answer: 'The brothers are separately powered and can be swapped from the info screen at any time, so you can send the fast, weak weapon forward into crowds and the slow, long one down corridors. The game keeps playing as long as one brother is free.',
+      },
+      {
+        question: 'What happens when all four turtles are captured?',
+        answer: 'The run ends there, because capture is treated as the loss of that character rather than a life. Losing every brother to the Foot Clan in one pass is a genuine game over rather than a temporary setback.',
+      },
+      {
+        question: 'Is the Famicom release the same as the arcade game?',
+        answer: 'No. This cartridge is Konami’s own original design with overhead exploration and a captured-turtle mechanic, while the arcade beat-’em-up from the same year is a separate game that was later ported to the Famicom under a different title.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: TEENAGE MUTANT NINJA TURTLES', href: 'https://ggemu.com/en/game/69c7d920ab69e4d8296ca359' },
+      { label: 'Wikipedia: Teenage Mutant Ninja Turtles (NES video game)', href: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)' },
+    ],
+  },
+  'the-king-of-fighters-2000-arcade-2000': {
+    reviewedAt: '2026-12-20',
+    summary: 'The King of Fighters 2000 is SNK’s seventh team-based arcade fighter, and its headline feature is the Striker: a fourth teammate who dashes in for a single quick attack. Three characters per side, one at a time, with a power gauge that feeds Desperation Moves.',
+    description: [
+      'SNK built The King of Fighters 2000 for the Neo Geo Multi Video System as the seventh main entry of its tournament series, and the structure is the familiar one: three fighters on a team, meeting the other team’s fighters one at a time until one side is out. The roster mixes returning grapplers with newcomers, and the balance leans harder on the ground than on long-range fire.',
+      'The Striker system is what separates this edition from its predecessors. Each fighter carries one Striker who can be summoned with a button to land a single fast hit, which is enough to interrupt a combo or to extend one, and choosing the right partner for the situation is often worth more than a perfect combo.',
+      'The power gauge fills as you attack and as you take damage, and a full gauge unlocks both the super moves and the Max Mode that temporarily boosts your abilities. The browser build here runs the Neo Geo arcade original, so the cabinet’s timing and the character roster are exactly as SNK released them.',
+    ],
+    howToPlay: [
+      'Learn one reliable special move for each of the three fighters on your team, because a Striker needs a set-up to be worth the button press. Practise the quarter-circle motions on a character you will actually open with.',
+      'Fill the power gauge by trading hits rather than by turtling, because a full gauge gives you both a Desperation Move and Max Mode, and Max Mode is the safer of the two when a round is already lost.',
+      'Use the Striker to break a cornered opponent out of a blockstring instead of to extend a combo, since the extra damage usually matters less than the space it buys. Save one Striker for the last character on your team.',
+    ],
+    tips: [
+      'Striking with the wrong partner can hand the opponent a free combo, so pick the caller to suit the situation.',
+      'Desperation Moves only activate at low health, so do not spend your last life learning them.',
+      'Max Mode at the start of a round is wasted, so wait until the opponent commits.',
+    ],
+    faq: [
+      {
+        question: 'What is the Striker system in The King of Fighters 2000?',
+        answer: 'Each character can summon a fourth teammate for one fast attack. Call that teammate in during an opponent’s offence to interrupt them, or land it during a combo to lengthen it, and a good choice of partner can decide a round.',
+      },
+      {
+        question: 'How do I unlock the power gauge?',
+        answer: 'You do not unlock it. It fills as you land attacks and as you absorb damage, and once full it gives access to super moves, Desperation Moves when you are low, and Max Mode, which temporarily raises your abilities.',
+      },
+      {
+        question: 'Do I fight the whole team myself?',
+        answer: 'Yes, each team runs three fighters in turn, and you take over as the next one when the current fighter is beaten. Losing one character does not end the match unless the other side also has a fighter standing.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: The King of Fighters 2000', href: 'https://ggemu.com/en/game/69ce1fe682fc0d493a9f6094' },
+      { label: 'Wikipedia: The King of Fighters 2000', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_2000' },
+    ],
+  },
+  'the-king-of-fighters-2003-arcade-2003': {
+    reviewedAt: '2026-12-20',
+    summary: 'The King of Fighters 2003 is the tenth main fighter in SNK’s tournament series and the last one built for the Neo Geo. Three-on-three team battles run with mid-fight character swaps, and the tale behind it is a hunt for the Yamata no Orochi.',
+    description: [
+      'SNK released The King of Fighters 2003 in December 2003 for the Neo Geo Multi Video System, and it is the tenth numbered entry and, as a rule of thumb, the last of them to arrive on SNK’s own arcade board. The tournament structure survives with three fighters a side, but the rules around switching characters are rewritten.',
+      'Shifting, the quick tag performed by pressing two attack buttons together, lets you bring in a teammate while the opponent is still swinging. That single change turns the match into a chain of short engagements, where the best teams are the ones that swap at the moment an opponent starts a sequence rather than the moment it ends.',
+      'The story follows Ash Crimson and the organisation known as Those from the Past, who want the power of the Yamata no Orochi, and the roster runs to thirty-six fighters grouped into themed teams. The catalogue credits SNK Playmore, the company SNK became after its financial troubles, and the browser build here runs the arcade original.',
+    ],
+    howToPlay: [
+      'Pick a team rather than three individuals, because the new features reward a spread of characters who cover each other’s weaknesses. Test the Shift button early so you know how much of a combo you can keep after a swap.',
+      'Use the Shift to escape an opponent’s pressure instead of blocking through it, then rebuild from the character you bring in rather than the one you left. The gauge you have already built stays with the team.',
+      'Save the Super Special Move for the character who can actually land it, and use the leader of the team for the finishing blow when the gauge is full enough. A wasted Multi-Shift costs the whole team its momentum.',
+    ],
+    tips: [
+      'Swapping into a character with no meter costs you the super moves you had earned.',
+      'The story fights have to be played to reach the rest of the roster.',
+      'Ash Crimson is not a beginner character, even though the story introduces him first.',
+    ],
+    faq: [
+      {
+        question: 'What is a Shift in The King of Fighters 2003?',
+        answer: 'It is a quick character swap performed by pressing two punch or two kick buttons together. You can trigger it during the opponent’s attack, which lets a team escape pressure and continue a combo with a different fighter instead of losing the exchange.',
+      },
+      {
+        question: 'Is this the last King of Fighters on the Neo Geo?',
+        answer: 'Effectively, yes. The 2003 entry was the last numbered installment to arrive on SNK’s arcade hardware, and the series moved to the Xbox and the PlayStation 2 for the release that followed.',
+      },
+      {
+        question: 'Who is Ash Crimson?',
+        answer: 'He is the character whose story drives this installment, a young man drawn to the power of the Yamata no Orochi. Whether he is a hero or a threat is deliberately left open, and he heads one of the selectable teams.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: The King of Fighters 2003', href: 'https://ggemu.com/en/game/69ce1d4882fc0d493a9f6005' },
+      { label: 'Wikipedia: The King of Fighters 2003', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_2003' },
+    ],
+  },
+  'the-king-of-fighters-96-arcade-1996': {
+    reviewedAt: '2026-12-20',
+    summary: 'The King of Fighters ’96 is SNK’s third Neo Geo tournament fighter, and its headline change is the Emergency Evasion roll that replaces a plain dodge. Heavier hits, faster rushes and adjustable jump heights make it a quicker game than the two before it.',
+    description: [
+      'The King of Fighters ’96 arrived on the Neo Geo in 1996 as the third entry of SNK’s tournament line, and the story hands the whole series to Chizuru Kagura, who wants the Kusanagi and Yagami heirs sealed together against the Orochi demon. Goenitz waits at the end as the final boss.',
+      'Where earlier entries let a character slip backwards, the Emergency Evasion rolls a full somersault when you tap forward or back twice, and the difference is felt in every exchange. Because the roll carries distance, a mistimed one can leave a fighter away from the pressure, so the move rewards players who already know when the opponent is committed.',
+      'Combat itself is tighter than the previous games, with less emphasis on projectiles, a rush that is quicker to cancel, and a counter technique that turns a block into an instant hit. The browser build here runs the arcade original, so the timer, the extra characters and the Neo Geo balance are the ones SNK shipped in the cabinet.',
+    ],
+    howToPlay: [
+      'Tap forward or back twice to roll instead of walking away from pressure, then punish the opponent’s recovery frames with a quick jab. Practise the double tap on every character, because the roll answers almost every mix-up in this game.',
+      'Use the counter technique the moment a block connects, since it converts defence into damage and keeps the advantage on your side of the screen. Save the Desperation Move for the round where your health is genuinely low.',
+      'Work the jump height to your advantage by choosing between the short hop and the full leap deliberately, since an adjustable arc lets you land behind a defending opponent instead of in front of them.',
+    ],
+    tips: [
+      'A well-timed Emergency Evasion roll is often safer than blocking, because it changes position as well as tempo.',
+      'Desperation Moves become available at low health, so the fight you were winning can still be lost.',
+      'KOF ’96 favours close-range pressure over long-range chip damage, so learn your fastest normals.',
+    ],
+    faq: [
+      {
+        question: 'What does Emergency Evasion do in The King of Fighters ’96?',
+        answer: 'It replaces the ordinary dodge with a forward or backward roll, performed by tapping the direction twice. The roll travels far enough to matter, which makes it a tool for escaping and for repositioning, but also easy to mistime.',
+      },
+      {
+        question: 'Is The King of Fighters ’96 the hardest entry in the series?',
+        answer: 'It was praised for its graphics and its new characters and criticised for its balance at the same time. Later entries in the series kept its systems and refined them, so it reads as a turning point rather than a final word.',
+      },
+      {
+        question: 'Who are the new characters?',
+        answer: 'Kasumi Todoh, Leona, Mature and Vice arrive in this entry, and a boss team of Geese Howard, Wolfgang Krauser and Mr. Big is available too. Chizuru Kagura and Goenitz can be unlocked in the arcade version.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: The King of Fighters ’96', href: 'https://ggemu.com/en/game/69ce21e682fc0d493a9f60be' },
+      { label: 'Wikipedia: The King of Fighters ’96', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_%2796' },
+    ],
+  },
+  'the-legend-of-zelda-nes-1986': {
+    reviewedAt: '2026-12-20',
+    summary: 'The Legend of Zelda is the 1986 Nintendo adventure that started the series, released first on the Famicom Disk System and later as a cartridge. Link gathers the eight pieces of the Triforce of Wisdom, solves nine dungeons and frees Zelda from Ganon.',
+    description: [
+      'Nintendo released The Legend of Zelda in 1986, first as a Famicom Disk System title and then as a cartridge in 1987, and the top-down room-by-room design became the template for every action-adventure that followed. Link walks into Hyrule with nothing but a sword, and the whole game is about turning a map of blocked passages into a route to Ganon.',
+      'Nine dungeons guard the Triforce fragments, and each one is a small locked maze with its own trick: a key hidden behind a wall, a torch that must be carried, a puzzle of blocks or a boss that only appears once the room is lit. The dungeon map and the compass are what turn a confusing series of rooms into something you can navigate on a second visit.',
+      'Getting stuck is normal, because the rule the game teaches is that a wall you cannot pass is a wall you have not yet found the item for. The browser build here runs the original Nintendo release, and the sword, the bomb and the boomerang behave exactly as they did on the cartridge that shaped what came after it.',
+    ],
+    howToPlay: [
+      'Enter the first dungeon and search every screen before you try to leave it, since the map, the compass and the first Triforce fragment all wait inside. Rumble the bushes and burn the cracked trees, because that is where hearts and rupees hide.',
+      'Push blocks and lift pots to find the staircase down, and carry the torch before you open a locked door in a dark room. A dungeon is a chain of small puzzles rather than a corridor, and each solved puzzle reveals the next.',
+      'Take the Triforce fragment to the princess in the castle, then decide which of the two remaining dungeons to tackle next, because the map is non-linear once the first fragment is yours. Sword upgrades and the second fragment make the later dungeons survivable.',
+    ],
+    tips: [
+      'Rupees buy better arrows and shields from the shop, so collect early instead of hoarding them for decoration.',
+      'Hold A to draw your sword and keep it out when enemies are close, because swinging at range rarely lands.',
+      'The second quest changes the map, so a game that ended badly can still be worth replaying.',
+    ],
+    faq: [
+      {
+        question: 'Is The Legend of Zelda the same game as the original Famicom release?',
+        answer: 'Yes, it is Nintendo’s first entry in the series, released on the Famicom Disk System in Japan in 1986 and on cartridge in 1987. The version here is that original and not a remake, so the early dungeons are as unforgiving as they always were.',
+      },
+      {
+        question: 'How many dungeons are there?',
+        answer: 'Nine. Each holds a Triforce fragment and a boss, and each boss has to be defeated before the fragment can be carried out, so the count of fragments is also the count of bosses you need to beat.',
+      },
+      {
+        question: 'Why does the screen scroll in blocks?',
+        answer: 'The game shows one screen at a time and moves a room at a time when Link crosses a boundary, which is how the hardware handled larger maps. It also means an enemy on the next screen stays unseen until you walk in.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: The Legend of Zelda', href: 'https://ggemu.com/en/game/69cbffda0d582d1c431ff4c2' },
+      { label: 'Wikipedia: The Legend of Zelda (1986 video game)', href: 'https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(1986_video_game)' },
+    ],
+  },
+  'the-need-for-speed-dos-1995': {
+    reviewedAt: '2026-12-20',
+    summary: 'The Need for Speed is Electronic Arts’ 1995 debut in the franchise, a 3D road racer built with advice from Road & Track magazine. Exotic sports cars, visible traffic and police pursuits make speed a problem to manage rather than simply accumulate.',
+    description: [
+      'Electronic Arts published The Need for Speed in 1995 for MS-DOS, developed by EA Canada, after the game first appeared on the 3DO the previous year. The magazine Road & Track helped with the handling model, and the result was a racer that felt like a magazine test drive rather than an arcade chase.',
+      'Eight licensed cars are available, from an RX-7 and a Porsche 911 to a Viper and a Diablo, and each one handles differently enough that a driver learned on one will need to rethink on another. Tracks are a mix of point-to-point routes through a city, along a coast and over an alpine pass, and closed circuits where the racing is cleaner.',
+      'Traffic drives in your lane, which is the source of most of the difficulty, and the police pursue you, ticket you and eventually arrest you, so a clean lap is a lap you finish without a car stopping you. The browser build here runs the DOS original, so the models are the low-polygon ones and the soundtrack is the DOS one.',
+    ],
+    howToPlay: [
+      'Pick one of the slower, more stable cars for the first circuit and learn the braking points before chasing lap times, since the handling rewards smooth inputs and punishes sudden corrections.',
+      'Watch the mirror for police cars as well as for traffic, and use drafting behind a rival to build speed on the straights before you pull out for the pass.',
+      'Take the point-to-point routes early on, because they give you long straights to learn the car’s grip on, and keep the police risk low until you know the roads well enough.',
+    ],
+    tips: [
+      'A clean race beats a fast one whenever a police car decides to pull you over.',
+      'Brake before the corner rather than in it, because the handbrake turns a corner into a spin.',
+      'The unlocked cars are not faster for their price, they are simply different to drive.',
+    ],
+    faq: [
+      {
+        question: 'What makes this different from other arcade racers?',
+        answer: 'The handling model was built with help from Road & Track magazine, so the cars feel heavy and the roads behave predictably. The police and the traffic belong to that simulation rather than being obstacles thrown on top of a track.',
+      },
+      {
+        question: 'Can I race against other people?',
+        answer: 'The original is built around time trials against the clock and against recorded runs, with no live multiplayer. The browser player may add its own net play, but that belongs to the player rather than to the 1995 build.',
+      },
+      {
+        question: 'How do I avoid the police?',
+        answer: 'Keep an eye on the mirror and break line of sight where the route allows, since the police build up a heat level while they can see you. A ticket costs speed and an arrest ends the run, so the calm approach is faster.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: The Need For Speed', href: 'https://ggemu.com/en/game/69dc8e4e0f0fa6c9503e8423' },
+      { label: 'Wikipedia: The Need for Speed (video game)', href: 'https://en.wikipedia.org/wiki/The_Need_for_Speed_(video_game)' },
+    ],
+  },
+  'tmnt-gba-2007': {
+    reviewedAt: '2026-12-20',
+    summary: 'TMNT is Ubisoft’s 2007 Game Boy Advance take on the 2007 film, and it is the only version of that game built as a side-scrolling brawler instead of a 3D arena fighter. Four turtles, familiar weapons, and stages that borrow the film’s own scenes.',
+    description: [
+      'Ubisoft Montreal released TMNT for the Game Boy Advance in March 2007, tied to the film released the same year, and the handheld version was deliberately built differently from the home console games. Where those are 3D arena brawlers, the GBA game is a 2.5D side-scroller in the style of the 1989 arcade original.',
+      'Leonardo fights with katanas, Donatello with a bo staff, Michelangelo with nunchaku and Raphael with sai, and each has a special attack triggered by pressing the attack and jump buttons together. That special costs health, which makes it a deliberate choice rather than a button you mash whenever the screen fills.',
+      'The stages mix fights with platforming, so gaps, ledges and swinging obstacles break up the brawling, and pizza slices restore health along the way. Each level ends with a boss from the film’s roster, and the browser build here runs the 2007 Ubisoft cartridge rather than any of the film-based console versions.',
+    ],
+    howToPlay: [
+      'Start with the turtle whose weapon you understand and learn how far it reaches, because a crowd of Foot Clan grunts closes fast on a small handheld screen. Jump over the first attacker and attack on the way down.',
+      'Treat the platforming sections as part of the fight rather than a break from it, since the enemies keep coming and falling costs a life as surely as being hit. Collect pizza on the way through a stage instead of fighting for it.',
+      'Save the special attack for a boss or a tight group, because it takes health out of the same bar you will need later. A boss in this game is beaten by patience more often than by aggression.',
+    ],
+    tips: [
+      'Donatello’s staff reaches furthest, which makes the early levels much easier on a small screen.',
+      'Pizza in a side passage is often worth more than the health you would lose fighting for it.',
+      'The Game Boy Advance build is a brawler, while the console versions of the same film are arena fighters.',
+    ],
+    faq: [
+      {
+        question: 'Is this the same as the console TMNT game from 2007?',
+        answer: 'No, and the difference is more than graphics. The console versions are 3D arena fighters, while the Game Boy Advance release is a side-scrolling brawler closer to the 1989 arcade game, with jumping gaps and side rooms.',
+      },
+      {
+        question: 'Do I have to play all four turtles?',
+        answer: 'You pick one at the start of a stage and can change later, and each brother brings a different weapon with its own reach and speed. The special attack that costs health is also different for each of them.',
+      },
+      {
+        question: 'Who made the Game Boy Advance version?',
+        answer: 'Ubisoft Montreal developed it and Ubisoft published it in 2007, with the producers credited as Bertrand Helias and Mathieu Beaulieu. The game was written for the film and for a handheld screen that could not hold a 3D brawl.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: TMNT', href: 'https://ggemu.com/en/game/6a4127d8994a41a9f732b96f' },
+      { label: 'Wikipedia: TMNT (Game Boy Advance video game)', href: 'https://en.wikipedia.org/wiki/TMNT_(Game_Boy_Advance_video_game)' },
+    ],
+  },
+  'tony-hawk-s-pro-skater-2-n64-2000': {
+    reviewedAt: '2026-12-20',
+    summary: 'Tony Hawk’s Pro Skater 2 arrived on the Nintendo 64 in 2000 as a port of Neversoft’s PlayStation hit, and it brought the manual to the series. Two minutes per run, five objectives per level, and a balance meter that punishes greed.',
+    description: [
+      'Activision released Tony Hawk’s Pro Skater 2 for the Nintendo 64 in 2000, with the N64 version handled by Edge of Reality while Neversoft built the original on PlayStation. It was one of the last significant releases on Nintendo’s cartridge machine, and it kept the two-minute run format and the five goals per level that defined the series.',
+      'The addition that changed the game is the manual. Pressing up and down keeps the skater balancing on the nose or tail of the board while the timer runs, and linking tricks together during that balance builds a score multiplier that a single jump cannot match. Cash rewards also appear, and collecting enough opens new skaters and new levels.',
+      'Each level asks for five things, such as collecting the letters that spell SKATE, finding a hidden tape, or reaching a target score, and a run ends when the two minutes are up. The browser build here runs the N64 cartridge, so the roster and the goals are the ones Activision shipped for Nintendo rather than the later PlayStation content.',
+    ],
+    howToPlay: [
+      'Roll through a level once before you chase anything, because the objectives are scattered and a first pass with no tricking shows you where the letters and the tapes are. Learning the routes first makes the score targets far easier.',
+      'Start a manual with a trick already rolling rather than standing still, and keep the balance meter in the middle of the bar with small corrections. The longer the manual holds, the higher the multiplier on everything that follows.',
+      'Plan the combination order before you drop in, since a grind into a manual into a flip pays far more than three separate tricks. Save the bail for the ramp section where a fall costs the least.',
+    ],
+    tips: [
+      'Holding up and down between tricks is what turns a good run into a high score.',
+      'The five goals per level often need two runs, so spend the first one scouting.',
+      'Bailing out of a combo is worse than the trick you were attempting, so keep it simple.',
+    ],
+    faq: [
+      {
+        question: 'What are the five goals in a Tony Hawk’s Pro Skater 2 level?',
+        answer: 'They vary by level but typically include collecting the letters S, K, A, T and E, finding a hidden tape, and hitting a score target within one run. Completing all five opens the next level and usually a new skater.',
+      },
+      {
+        question: 'Why is the Nintendo 64 version different from the PlayStation one?',
+        answer: 'The N64 release came later and came from a different developer, Edge of Reality, so its roster and level content differ from Neversoft’s PlayStation original. The core loop of tricks, manuals and timed objectives is the same in both.',
+      },
+      {
+        question: 'How do I keep the balance meter steady?',
+        answer: 'Tap the up and down buttons to nudge the meter back toward the centre rather than holding one direction. The corrections are small and frequent, and a long manual at a steady angle is where the biggest multipliers are earned.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Tony Hawk’s Pro Skater 2', href: 'https://ggemu.com/en/game/69d1929beb21396d619597cf' },
+      { label: 'Wikipedia: Tony Hawk’s Pro Skater 2', href: 'https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2' },
+    ],
+  },
+  'tony-hawk-s-pro-skater-3-n64-2001': {
+    reviewedAt: '2026-12-20',
+    summary: 'Tony Hawk’s Pro Skater 3 reached the Nintendo 64 in 2002 as the final official release on the system, ported by Edge of Reality. The revert trick and hidden combinations are the headline additions, and the N64 roster differs from the PlayStation original.',
+    description: [
+      'Activision brought Tony Hawk’s Pro Skater 3 to the Nintendo 64 in 2002, and it is generally listed as the last official release for that console. Edge of Reality handled the conversion while Neversoft and Shaba Games built the PlayStation and PlayStation 2 versions, so the Nintendo cartridge is a distinct edition rather than a direct copy.',
+      'The trick that defines this entry is the revert. Landing a trick, letting the board flip and catching it again counts as a single connected move that scores more than the two tricks would on their own, and combinations of reverts, grinds and manuals can run for a very long time on one pass through a park.',
+      'Thirteen professional skaters are joined by licensed characters such as Darth Maul, Doomguy and Wolverine, and the levels still ask for the letters S-K-A-T-E, a hidden tape and a score target. The browser build here runs the N64 version, so the objectives, skaters and level list are those in the cartridge rather than the fuller PlayStation set.',
+    ],
+    howToPlay: [
+      'Watch a short clip of the trick you want before you attempt it, because the revert needs an exact landing angle and the input window is short. Practise it on flat ground before trying it off a ramp.',
+      'Fill the special meter through ordinary tricks, because the special move is the fastest route to the score targets on the harder levels and to the hidden combinations. Reserve it for the moment the combo is running cleanly.',
+      'Clear the letters S-K-A-T-E and find the hidden tape before you chase the score goal, since those objectives are what unlock the next level and the next skater. Running out of time on a score hunt still counts as a failed objective.',
+    ],
+    tips: [
+      'A revert landed cleanly is worth more than two ordinary tricks, so practise it deliberately.',
+      'The special meter fills passively, so there is no excuse for arriving at a goal empty.',
+      'Switching to a heavier skater changes how the trick buttons feel, so give it a few runs.',
+    ],
+    faq: [
+      {
+        question: 'How do you perform a revert?',
+        answer: 'You land a trick with the board pointing one way, let it flip and land the trick pointing the other way, without touching the ground in between. The revert counts as a single move, which is why it beats two tricks.',
+      },
+      {
+        question: 'How is the Nintendo 64 version different from the PlayStation release?',
+        answer: 'The N64 version was converted by Edge of Reality and released in 2002 as one of the last official Nintendo 64 games, so it carries its own skater roster and its own level content. The revert and the timed runs match the PlayStation game.',
+      },
+      {
+        question: 'What are the goals in each level?',
+        answer: 'The standard set asks you to collect the letters S, K, A, T and E, to locate a hidden tape, and to reach a score in one run, with some levels substituting a high-scoring trick for the letters.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Tony Hawk’s Pro Skater 3', href: 'https://ggemu.com/en/game/69d19287eb21396d61959769' },
+      { label: 'Wikipedia: Tony Hawk’s Pro Skater 3', href: 'https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_3' },
+    ],
+  },
+  'total-carnage-jaguar-1995': {
+    reviewedAt: '2026-12-20',
+    summary: 'Total Carnage is Midway’s run-and-gun shooter, an arcade game from 1992 built by the team behind Smash TV and given a late Jaguar cartridge in 2005. A commando fights through Kookistan’s wastes to shut down General Akhboob’s factory.',
+    description: [
+      'Midway released Total Carnage in the arcades in 1992, designed by Eugene Jarvis and Mark Turmell, the pair who had just built Smash TV for Williams. The Atari Jaguar version followed much later, when the console was already dead, and it shipped as a cartridge in 2005 through Songbird Productions, so the release date on the box does not match the age of the game.',
+      'The commando moves in eight directions across a scrolling map of trenches, sandbags and ruined buildings, and the machine gun has to be aimed separately from the way you walk, which is the setup that made the game hard. Crowded moments arrive from every edge, and the screen fills faster than a single target can be cleared.',
+      'Power-ups from crates widen the fire pattern, and super weapons clear a whole screen at once, which is the only realistic answer to the density of bodies in the later stages. The boss fights are short and furious, and the ending depends on how much treasure you collected rather than on how you fought.',
+    ],
+    howToPlay: [
+      'Keep moving in circles around the centre of the screen instead of running to the edges, since enemies enter from the sides and the middle is the one ground that stays clear. Keep the aim in the direction you are retreating.',
+      'Take the wider power-up crates early, because a spread shot makes the crowded early rooms survivable. Save the super weapons for the sections where the screen stops being readable at all.',
+      'Shoot the enemy spawn points and the incoming vehicles before they reach the ground, since those arrivals are what turns a manageable room into an unwinnable one. Health pickups matter less than the space you keep.',
+    ],
+    tips: [
+      'Standing still to line up a shot is how the early rooms kill you.',
+      'A super weapon clears a screen that no amount of accurate shooting will.',
+      'Treasure collected changes the ending, so grab what you can on the way out.',
+    ],
+    faq: [
+      {
+        question: 'When did the Jaguar version of Total Carnage actually come out?',
+        answer: 'The arcade original appeared in 1992, and the Jaguar cartridge was finished by Hand Made Software but released only in 2005, long after Nintendo’s machine had been discontinued. A date printed on a Jaguar box can therefore be very misleading.',
+      },
+      {
+        question: 'Why is Total Carnage so hard?',
+        answer: 'Because enemies arrive faster than you can aim, the screen fills without warning, and aiming is separate from moving. Jarvis and Turmell built it for players who like pressure, and the power-ups exist to make that pressure survivable rather than to remove it.',
+      },
+      {
+        question: 'Who is General Akhboob?',
+        answer: 'He is the boss, voiced by Ed Boon, and he runs a factory in Kookistan where Captain Carnage goes to rescue prisoners. The character is widely read as a joke about Saddam Hussein, which made the game a minor talking point when it appeared.',
+      },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Total Carnage', href: 'https://ggemu.com/en/game/69d18742eb21396d6195927f' },
+      { label: 'Wikipedia: Total Carnage', href: 'https://en.wikipedia.org/wiki/Total_Carnage' },
+    ],
+  },
+  'winning-eleven-4-ps1-1999': {
+    reviewedAt: '2026-12-20',
+    summary: 'Winning Eleven 4 is Konami Computer Entertainment Tokyo’s 1999 PlayStation football simulation, published in Europe and North America as ISS Pro Evolution. It brought unlicensed city-named club sides, the Master League transfer mode, ten fictional grounds and a much cleaner one-two passing game to the series.',
+    description: [
+      'Konami Computer Entertainment Tokyo built Winning Eleven 4 for the PlayStation and released it in Japan in September 1999, then shipped the same game overseas under the ISS Pro Evolution name. It is the third entry in the Japanese ISS series, and the first to use real club identities, replacing licensed teams with sixteen fictional sides named after cities such as London and Amsterdam.',
+      'The Master League mode is the centrepiece: you take charge of a club across a season, negotiate transfers and pick a starting eleven from a squad budget, with results decided on the pitch by the simulation rather than by a random number. Match action is shown from a raised broadcast camera, with the direction pad steering the controlled defender or attacker and the face buttons handling passes, through balls, shots and the slide tackle.',
+      'Set pieces, corner routines and a trick-shot option for curving a strike are the tools for breaking a packed defence, while the goalkeeper can be dragged out of position to leave the net exposed. The browser build here runs the original PlayStation disc through an emulator, so the control mapping, the save behaviour and any pause options come from that player rather than from the retail box.',
+    ],
+    howToPlay: [
+      'Choose Master League if you want a career, start a single exhibition match to learn the passing system, and assign one club to your team before kick-off. Let your defenders hold a mid-block shape and resist the urge to slide in on every through ball, since a mistimed tackle leaves a gap for the counter.',
+      'Build attacks with short passes and one-twos, then release a through ball into the space behind the last defender as soon as your runner starts the run. Shoot early and aim for the corners, because the goalkeeper reacts well to power but struggles with a placed finish travelling across him.',
+      'Take your free kicks and corners from the rehearsed routines rather than crossing blindly, and hold the shape you are used to when the score is level late in the match. A counter-attack through the middle is often worth more than a speculative long shot from distance.',
+    ],
+    tips: [
+      'Master the one-two pass before chasing individual skill, because the animation punishes players who dribble into closed shirts.',
+      'Rotate your formation options between attack and defence instead of leaving one preset running for the whole season.',
+      'Shoot with the cross-aimed button when the angle is tight, since a driven strike straight at the keeper wastes possession.',
+    ],
+    faq: [
+      { question: 'Is Winning Eleven 4 the same game as ISS Pro Evolution?', answer: 'Yes. The Japanese release is titled World Soccer: Jikkyou Winning Eleven 4, while the European and North American boxes carry the name ISS Pro Evolution. The gameplay, the squads and the Master League structure are identical across the versions.' },
+      { question: 'Does the Master League mode let you sign new players?', answer: 'It does. After each season you receive a transfer budget and can sign players within the strength limits of your club, and the squad you assemble decides how well the side performs in the following campaign.' },
+      { question: 'Can you play this version of Winning Eleven 4 against a friend in the browser?', answer: 'Multiplayer in the browser depends entirely on the player you are using, since the original PlayStation release carried no online mode. If your player offers local or emulated two-controller support, you can test it there before committing to a match.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: Winning Eleven 4', href: 'https://ggemu.com/en/game/69d1902eeb21396d6195943a' },
+      { label: 'Wikipedia: ISS Pro Evolution', href: 'https://en.wikipedia.org/wiki/ISS_Pro_Evolution' },
+    ],
+  },
+  'x-men-wolverine-s-rage-gb-2001': {
+    reviewedAt: '2026-12-20',
+    summary: 'X-Men: Wolverine’s Rage is Digital Eclipse’s 2001 side-scrolling action game, released for Game Boy Color as the follow-up to X-Men: Mutant Wars. Wolverine fights through twenty timed stages across four chapters while Sabretooth, Lady Deathstrike and Cyber chase him with a destabilizer ray.',
+    description: [
+      'Digital Eclipse developed X-Men: Wolverine’s Rage for Activision, and it arrived in North America and Europe in May and June 2001 on Game Boy Color hardware, even though this catalogue lists it as a Game Boy title. Twenty levels are split into four chapters of five, with a boss encounter closing each chapter, and most of those stages are played against a countdown timer.',
+      'The story picks up from X-Men: Mutant Wars: Lady Deathstrike, Sabretooth and Cyber are assembling a destabilizer ray that would melt Wolverine’s adamantium skeleton, and the claws come out against the men and machines in their way. Health regenerates slowly between hits, so damage taken in a crowded room can be soaked up by backing away for a few seconds rather than by hunting for a health pack.',
+      'A password system lets you carry progress past a game over, which matters given the timer pressure on the later chapters. The browser version runs the handheld cartridge through an emulator, so button assignments, save slots and any link options come from the player you load it in, not from the manual that shipped with the cartridge.',
+    ],
+    howToPlay: [
+      'Move with the direction pad and swing Wolverine’s claws with the attack button, since every ordinary enemy dies in a small number of hits. Read the pattern of a group before committing to a rush, because crowds punish anyone who charges straight at the nearest target.',
+      'Use the jump to clear projectiles and to reach ledges, and climb out of trouble instead of trading blows while your health recovers. Save the special moves for bosses whose armour deflects the plain claw slash.',
+      'Collect health packs and power-ups along the route, and reach the end of a stage before the timer runs out. If you lose a life, take the password the game offers so the next attempt starts further along the chapter.',
+    ],
+    tips: [
+      'Back away from a crowd of enemies while your health regenerates, then attack when the group thins out.',
+      'Learn the boss patterns; several of them only take damage during a short recovery window.',
+      'Sweep every corner of a level for capsules, because a stocked route makes a timed stage far less punishing.',
+    ],
+    faq: [
+      { question: 'How long does X-Men: Wolverine’s Rage take to finish?', answer: 'Twenty levels across four chapters plus four boss fights is a short campaign for a handheld game, though the timers make individual stages demanding. The password system softens the frustration of a bad run considerably.' },
+      { question: 'Does Wolverine’s Rage have more than one playable character?', answer: 'The cartridge centres on Wolverine alone, with no character roster to cycle through. The variety comes from the stage layouts and the range of enemies that occupy them.' },
+      { question: 'Can I play X-Men: Wolverine’s Rage with a mouse in the browser?', answer: 'The original Game Boy Color pad has no pointer input, so control depends on how the player maps the virtual buttons. If the player you use exposes keyboard or mouse mappings, they will appear there rather than inside the game itself.' },
+    ],
+    sources: [
+      { label: 'Upstream catalog: X-Men: Wolverine’s Rage', href: 'https://ggemu.com/en/game/69d19958eb21396d61959c5d' },
+      { label: 'Wikipedia: X-Men: Wolverine’s Rage', href: 'https://en.wikipedia.org/wiki/X-Men:_Wolverine%27s_Rage' },
+    ],
+  },
+
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {

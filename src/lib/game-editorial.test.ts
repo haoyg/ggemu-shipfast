@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { getGameEditorial } from './game-editorial'
+import { getEditorialGameRouteIds, getGameEditorial } from './game-editorial'
 import { getBrowserPlayGuide, getGameDescriptionParagraphs, getGameFaqs, getGameHowToPlayParagraphs, getGameSidebarContent } from './game-detail-content'
 import { getGameMetaDescription, getGameMetaTitle, getGameSearchSeo, getTargetedGameSeo } from './game-seo-targets'
 import { getGameSeoInternalLinks } from './game-seo-links'
@@ -461,4 +461,122 @@ it('describes Chinese Murdoku accurately without enabling another inline player'
   expect(getGameFaqs(game, 'zh-CN', editorial)).toEqual(editorial.faq)
   expect(getGameHowToPlayParagraphs(game, 'zh-CN', editorial)).toEqual(editorial.howToPlay)
   expect(editorial.quickStart?.title).toBe('Murdoku 新手规则与操作')
+})
+
+describe('the pages that carried the same upstream filler text', () => {
+  // A title can hold an exclamation mark and a developer name can hold
+  // initials, so neither of them ends a sentence.
+  const splitSentences = (value: string) =>
+    value
+      .replace(/\b([A-Z])\.(?=\s+[A-Z])/g, '$1')
+      .split(/(?<=[.])\s+|(?<=[。！？])/)
+      .map((sentence) => sentence.trim())
+      .filter((sentence) => sentence.length >= 25)
+
+  // The audit over the whole index found these pages sharing the upstream
+  // sentences of their series or their platform group. Each of them now has
+  // to carry a reviewed copy of its own.
+  const reviewedSlugs = [
+    'arabian-fight-arcade-1992',
+    'bomberman-64-n64-1997',
+    'castlevania-dracula-x-snes-1995',
+    'contra-iii-the-alien-wars-snes-1992',
+    'double-dragon-iii-the-sacred-stones-nes-1991',
+    'dr-stanley-s-home-2-flash-2011',
+    'dr-stanley-s-home-flash-2009',
+    'dragon-fighter-nes-1991',
+    'fifa-2000-major-league-soccer-ps1-1999',
+    'final-fantasy-adventure-gb-1991',
+    'final-fantasy-ii-wsc-2001',
+    'final-fantasy-legend-iii-gb-1991',
+    'final-fantasy-wsc-2000',
+    'hot-wheels-turbo-racing-n64-1999',
+    'initial-d-another-stage-gba-2003',
+    'international-superstar-soccer-64-n64-1997',
+    'international-superstar-soccer-pro-ps1-1997',
+    'mario-kart-64-n64-1996',
+    'mega-bomberman-genesis-1994',
+    'mega-man-v-gb-1994',
+    'mega-men-2-nes-1988',
+    'metal-slug-5-arcade-2003',
+    'metal-slug-arcade-1996',
+    'metal-slug-x-arcade-1999',
+    'mickey-s-speedway-usa-n64-2000',
+    'minnesota-fats-pool-legend-genesis-1995',
+    'monopoly-ds-nds-2010',
+    'monopoly-genesis-1992',
+    'ninja-gaiden-3-nes-1991',
+    'ninja-gaiden-gg-1991',
+    'operation-c-gb-1991',
+    'pok-mon-blue-version-gb-1996',
+    'pok-mon-gold-version-gb-1999',
+    'real-bout-fata-fury-special-arcade-1997',
+    'side-pocket-snes-1993',
+    'sim-city-snes-1991',
+    'simcity-2000-dos-1993',
+    'spawn-gb-1997',
+    'street-fighter-alpha-2-arcade-1996',
+    'streets-of-rage-3-genesis-1994',
+    'super-bomberman-2-snes-1994',
+    'super-bomberman-5-snes-1997',
+    'super-side-kick-3-the-next-glory-arcade-1992',
+    'super-soccer-snes-1991',
+    'teenage-mutant-ninja-turles-2-nes-1991',
+    'teenage-mutant-ninja-turles-3-nes-1992',
+    'teenage-mutant-ninja-turtles-fall-of-the-foot-clan-gb-1990',
+    'teenage-mutant-ninja-turtles-nes-1990',
+    'the-king-of-fighters-2000-arcade-2000',
+    'the-king-of-fighters-2003-arcade-2003',
+    'the-king-of-fighters-96-arcade-1996',
+    'the-legend-of-zelda-nes-1986',
+    'the-need-for-speed-dos-1995',
+    'tmnt-gba-2007',
+    'tony-hawk-s-pro-skater-2-n64-2000',
+    'tony-hawk-s-pro-skater-3-n64-2001',
+    'total-carnage-jaguar-1995',
+    'winning-eleven-4-ps1-1999',
+    'x-men-wolverine-s-rage-gb-2001',
+  ]
+
+  it('gives every page of the group a reviewed copy of its own', () => {
+    for (const url_slug of reviewedSlugs) {
+      const editorial = getGameEditorial({ url_slug }, 'en')
+
+      expect(editorial, url_slug).toBeTruthy()
+      expect(editorial?.reviewedAt, url_slug).toBe('2026-12-20')
+      expect(editorial?.summary.length, url_slug).toBeGreaterThan(0)
+      expect(editorial?.description.length, url_slug).toBeGreaterThanOrEqual(3)
+      expect(editorial?.howToPlay.length, url_slug).toBeGreaterThanOrEqual(3)
+      expect(editorial?.tips.length, url_slug).toBeGreaterThanOrEqual(3)
+      expect(editorial?.faq.length, url_slug).toBeGreaterThanOrEqual(3)
+      expect(editorial?.sources.length, url_slug).toBeGreaterThan(0)
+      expect(editorial?.sources.every((source) => new URL(source.href).protocol === 'https:'), url_slug).toBe(true)
+    }
+  })
+
+  it('keeps every sentence of the reviewed pages to the page it belongs to', () => {
+    // A page of the catalogue that repeats the line of another page reads as
+    // scaled content, so no two of them may carry the same sentence.
+    const owner = new Map<string, string>()
+
+    for (const url_slug of new Set(getEditorialGameRouteIds())) {
+      const editorial = getGameEditorial({ url_slug }, 'en')
+      if (!editorial) continue
+
+      const texts = [
+        editorial.summary,
+        ...editorial.description,
+        ...editorial.howToPlay,
+        ...editorial.tips,
+        ...editorial.faq.flatMap((item) => [item.question, item.answer]),
+      ]
+
+      for (const text of texts) {
+        for (const sentence of splitSentences(text)) {
+          expect(owner.get(sentence), `${sentence} is on ${url_slug} and on ${owner.get(sentence)}`).toBeUndefined()
+          owner.set(sentence, url_slug)
+        }
+      }
+    }
+  })
 })

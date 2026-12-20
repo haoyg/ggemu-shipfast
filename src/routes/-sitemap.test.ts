@@ -261,8 +261,10 @@ describe('sitemap availability', () => {
       return xml.split('<url>').find((entry) => entry.includes(`<loc>https://pokopie.com${loc}</loc>`))
     }
 
-    expect(entryFor('/ja/games/metal-slug-arcade-1996')).toContain('<lastmod>2026-12-06</lastmod>')
-    expect(entryFor('/en/games/metal-slug-arcade-1996')).not.toContain('<lastmod>')
+    expect(entryFor('/ja/games/metal-slug-arcade-1996')).toContain('<lastmod>2026-12-20</lastmod>')
+    expect(entryFor('/en/games/metal-slug-arcade-1996')).toContain('<lastmod>2026-12-20</lastmod>')
+    // A page that carries no reviewed copy of its own reports no change.
+    expect(entryFor('/en/games/007-golden-eye-n64-1997')).not.toContain('<lastmod>')
   })
 
   it('declares the language of the english only pages', async () => {

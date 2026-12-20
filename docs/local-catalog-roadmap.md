@@ -1,5 +1,14 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-21: Gave the last pages of the index copy of their own. The audit
+  over the whole index found 57 English pages that still carried the same
+  upstream filler text as a page of their series or their platform group, and
+  ten pages that already had a reviewed copy repeated a line of their own.
+  Every one of them now carries a summary, a description, three steps of how
+  to play, three tips and three questions written for that game, and the
+  catalogue shares no sentence and no search description any more in any of
+  the ten languages. Local catalog entries and count are unchanged.
+
 - 2026-12-20: Set the two Warriors of Fate II pages right and gave each of
   them its own copy. The 1992 entry is the arcade beat 'em up Capcom released
   on 31 October 1992, known in Japan as Tenchi wo Kurau II: Sekiheki no Tatakai
@@ -153,6 +162,59 @@ replacement must be recorded in the change log with a short reason.
 - Updated public discovery pages are submitted through IndexNow after deploy.
 
 ## Change log
+
+- 2026-12-21: Gave the last of the index copy of its own, so that no page of
+  the catalogue reads as one page written many times. The audit over the whole
+  index compares every sentence of every page of every language, and it found
+  that the copy the site writes for itself was the larger source of repeated
+  sentences: the background line, the browser line, the player tip, the
+  sidebar tips, the answers about downloading and about mobile play and the
+  three paragraphs of the troubleshooting guide were the same words on 1294
+  English pages and on 146 to 155 pages of each of the other nine languages.
+  Every sentence the site now writes names the game it belongs to, and the
+  twenty-one genre names of the catalogue are spelled out in all ten languages,
+  so a Japanese page no longer shows an English genre.
+
+  What was left were 57 English pages that carried the same upstream filler
+  text as a page of their series or their platform group: the three Metal
+  Slug boards, Bomberman 64 and the Bomberman and Super Bomberman pages of
+  the other systems, Mario Kart 64 and Mickey's Speedway USA, the two
+  International Superstar Soccer titles and FIFA 2000, the five Teenage
+  Mutant Ninja Turtles titles of the Famicom, the Game Boy and the Game Boy
+  Advance, the three King of Fighters pages, the four Final Fantasy pages of
+  the handheld and of the WonderSwan, the two Mega Man pages, the two Sim City
+  pages, the two Monopoly pages, the two Super Soccer pages, the pool and the
+  billiards pages, Tony Hawk's Pro Skater 2 and 3, The Need for Speed and Hot
+  Wheels, The Legend of Zelda, Total Carnage, Operation C, Spawn, Streets of
+  Rage 3, the two Pokémon pages of the Game Boy, the two Ninja Gaiden pages,
+  Contra III, Castlevania: Dracula X, Double Dragon III, Real Bout Fatal Fury
+  Special, Street Fighter Alpha 2, Super Side Kick 3, Winning Eleven 4, X-Men:
+  Wolverine's Rage, Arabian Fight, Initial D: Another Stage, Dragon Fighter,
+  the Chinese 三国群英传2 and the two Stanley 博士の家 pages. Each of them now
+  carries a reviewed summary, a description of three paragraphs, three steps of
+  how to play, three tips, three questions with their own answers and its own
+  sources, and the steps and the questions of those pages go into the
+  structured data of the page as well.
+
+  The copy is also honest about what the upstream record got wrong. The 1993
+  Famicom Teenage Mutant Ninja Turtles entry matches no documented Konami
+  release, the Jaguar date of Total Carnage belongs to the cartridge and not to
+  the 1992 arcade board, Super Side Kick 3 is the Neo Geo title of 1995 and not
+  a 1994 Sega one, Initial D: Another Stage is a touge racer of 2002 and not a
+  2003 one, the Chinese 三国群英传2 is the 1999 Windows game and the HTML5 label
+  is its browser release, Mario in the Multiverse is a fan patch and not a
+  Nintendo release, Gals Panic is the area capture game and not the block
+  shooter the upstream describes, and the two Steppenwolf episodes are the
+  Nitrome Flash puzzles and not the adventure series of 2001. Where a game is
+  decided by a random number the page says so, and where it is decided by
+  skill the page does not promise more than the game gives.
+
+  Ten pages that already had a reviewed copy repeated one line of their own,
+  and those lines were rewritten rather than the whole page, so the copy that
+  was checked against its sources in November and in December is kept. The
+  audit over the whole index now reports no shared sentence and no shared meta
+  description in any of the ten languages. The set of URLs in the sitemap and
+  the count of the local catalog are unchanged.
 
 - 2026-12-20: Set the two Warriors of Fate II pages right. The 1992 entry of
   the catalog is Capcom's Warriors of Fate, the arcade beat 'em up of 31
