@@ -4,6 +4,7 @@ import { getBrowserPlayGuide, getGameDescriptionParagraphs, getGameFaqs, getGame
 import { getGameMetaDescription, getGameMetaTitle, getGameSearchSeo, getTargetedGameSeo } from './game-seo-targets'
 import { getGameSeoInternalLinks } from './game-seo-links'
 import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
+import { getGameLocaleSection } from './game-locale-sections'
 import { getReviewedChineseGameRouteIds } from './game-name-aliases'
 
 it('uses distinct short English titles for the four Bing-reported games', () => {
@@ -384,7 +385,10 @@ describe('reviewed English game content', () => {
       // line is only kept where the page has no reviewed copy of its own.
       const expected = getGameLocaleBodyDescription(slugs[0], locale) ?? game.description
       expect(getGameDescriptionParagraphs(game, locale)[0]).toBe(expected)
-      expect(getGameHowToPlayParagraphs(game, locale)[0]).toBe(game.how_to_play)
+      // A Chinese page carries its own steps, so the upstream guide is only
+      // kept where the page has no reviewed copy of its own.
+      const section = getGameLocaleSection(slugs[0], locale)
+      expect(getGameHowToPlayParagraphs(game, locale)[0]).toBe(section ? section.howToPlay[0] : game.how_to_play)
       expect(getGameFaqs(game, locale)).not.toEqual([])
     }
   })

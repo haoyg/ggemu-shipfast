@@ -1,6 +1,7 @@
 import { getI18n } from '#/lib/i18n'
 import type { GameEditorial } from './game-editorial'
 import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
+import { getGameLocaleSection } from './game-locale-sections'
 import { getCanonicalGameRouteId } from './game-route-id'
 import { isBrowserNativePlatform } from './platform-aliases'
 import type { Locale, PublicGame } from '#/lib/ggemu'
@@ -13,7 +14,17 @@ import {
 } from '#/lib/i18n'
 
 export function getGameFaqs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
-  return editorial?.faq ?? getGameDetailFaqs(game, locale)
+  if (editorial) return editorial.faq
+
+  // A Chinese page has no usable upstream guide, so the questions written for
+  // that page take the place of the shared template set.
+  return getLocaleSection(game, locale)?.faq ?? getGameDetailFaqs(game, locale)
+}
+
+// The steps, the questions and the tips written for the page of a game in a
+// local language.
+function getLocaleSection(game: PublicGame, locale: Locale) {
+  return getGameLocaleSection(getCanonicalGameRouteId(game), locale)
 }
 
 export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
@@ -33,6 +44,8 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
 
 export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return editorial.howToPlay
+  const section = getLocaleSection(game, locale)
+  if (section) return section.howToPlay
   if (locale === 'fr' || locale === 'de' || locale === 'it') return [getGameDetailHowToPlay(game, locale)]
   const guide = normalizeText(stripUpstreamFiller(game.how_to_play)) || getGameDetailHowToPlay(game, locale)
   const explicitParagraphs = game.how_to_play
@@ -67,6 +80,8 @@ function stripUpstreamFiller(value: string | undefined) {
 // already shows on the page are published.
 export function getGameHowToSchemaSteps(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return editorial.howToPlay
+  const section = getLocaleSection(game, locale)
+  if (section) return section.howToPlay
   if (locale === 'fr' || locale === 'de' || locale === 'it') return []
   if (!stripUpstreamFiller(game.how_to_play).trim()) return []
 
@@ -174,6 +189,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
   // Browser titles have no emulator to configure, so the tip names the game
   // controls instead of a console mapping menu.
   const browserNative = isBrowserNativePlatform(game.platform)
+  // The tips written for the page of a game replace the shared list, so the
+  // sidebar of a Chinese page reads like the page it belongs to.
+  const section = getLocaleSection(game, locale)
 
   if (locale === 'ko') return { backgroundTitle: '게임 정보', background: `${name}의 플랫폼과 출시 정보는 게임 상세 정보를 확인하세요.`, tipsTitle: '플레이 팁', tips: [`${name}을 시작할 때 게임 화면에 포커스를 둔 후 조작하세요.`, `${name}을 재시작하기 전에 진행 상황을 저장하고, 지원 기능은 플레이어에 따라 다릅니다.`] }
   if (locale === 'zh-TW') {
@@ -181,7 +199,7 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       backgroundTitle: '遊戲背景',
       background: getGameBackgroundText(game, locale),
       tipsTitle: '遊玩技巧',
-      tips: [
+      tips: section?.tips ?? [
         browserNative
           ? `開始 ${name} 前，先查看遊戲內的操作設置，並按自己的鍵盤或手柄習慣調整按鍵。`
           : `開始 ${name} 前，先查看模擬器中的按鍵映射，並按自己的鍵盤或手柄習慣調整操作。`,
@@ -196,7 +214,7 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       backgroundTitle: '游戏背景',
       background: getGameBackgroundText(game, locale),
       tipsTitle: '游玩技巧',
-      tips: [
+      tips: section?.tips ?? [
         browserNative
           ? `开始 ${name} 前，先查看游戏内的操作设置，并按自己的键盘或手柄习惯调整按键。`
           : `开始 ${name} 前，先查看模拟器中的按键映射，并按自己的键盘或手柄习惯调整操作。`,

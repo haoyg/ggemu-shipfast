@@ -1,5 +1,31 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-21: Wrote the guide of every Chinese game page on its own. A
+  Chinese page used to show the steps, the questions and the tips of the
+  catalogue template below its overview, so the how-to-play panel, the
+  question panel and the sidebar of the Chinese pages carried the same
+  guide for every title, and the upstream guide could not be used because
+  it is published in English only. Every indexable Chinese page now
+  carries three to four steps of how to play, two or three questions with
+  their answers and three tips written for that game: one hundred and
+  forty-seven Simplified Chinese pages and one hundred and fifty-one
+  Traditional Chinese pages, the four Traditional pages that have no
+  Simplified counterpart among them being the second Double Dragon, the
+  Murdoku puzzle, the second Romance of the Three Kingdoms and the web
+  Taiko no Tatsujin. The Traditional Chinese copy was
+  written in Traditional Chinese rather than converted from the
+  Simplified text, so the two versions of a page say the same thing in
+  different words instead of repeating one another with the characters
+  changed. The Chinese pages of the mahjong titles that can be read as
+  a wager say plainly that the result of a round is settled by the order
+  the tiles come in, that the site takes no money and that there is no
+  method of winning to practise. A Chinese page now carries HowTo
+  structured data as well,
+  because the steps are its own and no longer empty. The audit over the
+  set reports no sentence shared by two Chinese pages and no Chinese
+  page repeating another, in either language. Local catalog entries and
+  count are unchanged.
+
 - 2026-12-21: Wrote the body of every Chinese game page on its own. The
   overview panel of a Chinese page used to fall back to one template sentence
   that named the platform and the year of the game, so the Chinese pages of
