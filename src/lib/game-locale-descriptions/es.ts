@@ -36,7 +36,7 @@ export const es: Record<string, string> = {
   'double-dragon-v-the-shadow-falls-jaguar-1994':
     'Jaguar "Double Dragon V: The Shadow Falls" se puede jugar en el navegador. Este juego de lucha de 1994 para Atari Jaguar cierra la serie Double Dragon con un torneo uno contra uno contra el Maestro de las Sombras. Aprende dos o tres combos seguros, bloquea lo que no puedas esquivar y castiga los errores de tu rival en lugar de atacar al azar.',
   'doudizhu-gcoin-html5-2013':
-    'HTML5 "Dou Dizhu" se puede jugar en el navegador. Esta edición GCoin del juego de cartas chino de tres jugadores te hace pujar por el papel de terrateniente. Forma combinaciones legales y vacía la mano antes que los dos campesinos.',
+    'La versión GCoin de "Dou Dizhu" se puede jugar en el navegador. Esta edición del juego de cartas chino de tres jugadores te hace pujar por el papel de terrateniente. Forma combinaciones legales y vacía la mano antes que los dos campesinos.',
   'doudizhu-html5-2013':
     'HTML5 "Dou Dizhu" se puede jugar en el navegador. En este juego de cartas chino clásico un terrateniente se enfrenta a dos campesinos. Puja para tomar el papel, organiza tus cartas y vacía la mano primero.',
   'fire-emblem-the-blazing-blade-gba-2003':

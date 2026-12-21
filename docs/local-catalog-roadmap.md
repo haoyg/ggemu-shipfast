@@ -163,6 +163,34 @@ replacement must be recorded in the change log with a short reason.
 
 ## Change log
 
+- 2026-12-21: Gave the fifty-four classic pages a Chinese line of their own, and
+  told the two Spanish Dou Dizhu pages apart.
+
+  The catalogue keeps fifty-four classic titles that enter the index in English,
+  Simplified Chinese and Traditional Chinese. The Japanese, Korean, Spanish,
+  Portuguese, French, German and Italian pages of those games have carried a
+  reviewed line since December, but the Chinese page of each of them fell back
+  to the generic template the site writes when it has nothing better to say:
+  the same sentence with the title swapped, which is what a hundred and
+  thirty-six of the hundred and sixty-five Chinese pages of the index still
+  carry in their overview. The Chinese pages of the classics now carry a
+  reviewed line of their own, one for each of the fifty-four games, naming the
+  platform and what the player actually does in the game, and that line is the
+  meta description and the first line of the page. The Traditional Chinese
+  lines are written in Traditional Chinese rather than converted from the
+  Simplified ones, and a test keeps them free of Simplified characters.
+
+  The two Dou Dizhu pages of the catalogue, the one on the HTML5 list and the
+  one on the GCoin list, opened with the same Spanish sentence. The GCoin page
+  now says that it is the GCoin edition, and the two pages no longer share a
+  line.
+
+  The audit over the Chinese index reports no two pages that show the same meta
+  description, no two pages that show the same line at the top of the page, and
+  no two pages that collapse onto the same text once the title is removed, in
+  Simplified or in Traditional Chinese. The sitemap reports the new day for the
+  classic pages. Catalog count is unchanged.
+
 - 2026-12-21: Gave the games that the catalogue lists twice their own copy, and
   closed the last of the repeated sentences in the Chinese pages.
 
