@@ -1,5 +1,29 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-21: Wrote the body of every Chinese game page on its own. The
+  overview panel of a Chinese page used to fall back to one template sentence
+  that named the platform and the year of the game, so the Chinese pages of
+  the index shared the same opening paragraph with only the title swapped.
+  Every indexable Chinese page now carries a paragraph written for that game:
+  what the game is, how it plays and what a player should expect from it,
+  without the filler paragraph the upstream pads its catalogue records with.
+  The Simplified Chinese index holds one hundred and fifty-seven such
+  paragraphs and the Traditional Chinese index one hundred and sixty-one, and
+  the last eleven pages of the set, among them the Chinese translation of
+  Metal Gear Solid: Ghost Babel, the GBC version of Xuan-Yuan Sword, the
+  HTML5 chess game with the thirty-six stratagems, the Commandos and the Game
+  Boy Advance Pokémon releases, received their paragraph in this pass. The
+  audit over the index reports no template page left in either Chinese
+  language, the indexable pages of the ten languages are the same with and
+  without the new copy, and no Chinese page repeats the meta description of
+  another. The meta description of a page that had none now comes from the
+  leading sentences of its own paragraph and stops at the end of a sentence,
+  which gives forty-six Simplified Chinese and thirteen Traditional Chinese
+  pages a description of their own instead of the shared description of the
+  site: the pages that carry one now hold forty-six and thirteen distinct
+  lines where they held one identical line before. Local catalog entries and
+  count are unchanged.
+
 - 2026-12-21: Gave the last pages of the index copy of their own. The audit
   over the whole index found 57 English pages that still carried the same
   upstream filler text as a page of their series or their platform group, and

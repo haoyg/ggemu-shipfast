@@ -611,7 +611,7 @@ function LocalizedGameDetailPage() {
                 ) : null}
               </div>
 
-              {!editorial ? <ArticlePanel paragraphs={descriptionParagraphs} title={t.overview} /> : null}
+              {!editorial ? <ArticlePanel paragraphs={descriptionParagraphs.filter((paragraph) => paragraph !== summary)} title={t.overview} /> : null}
             </div>
 
             <div className="order-first flex min-w-0 flex-col justify-center gap-3 sm:gap-6 lg:order-none lg:self-center">

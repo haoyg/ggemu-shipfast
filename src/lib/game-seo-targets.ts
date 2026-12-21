@@ -1,6 +1,7 @@
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getClassicGameDescription } from '#/lib/classic-game-descriptions'
 import { getLocaleGameDescription, getLocaleGameDescriptionRouteIds } from '#/lib/game-locale-descriptions'
+import { getGameLocaleBodyMetaDescription } from '#/lib/game-locale-body-descriptions'
 import { getReviewedChineseGameName } from '#/lib/game-name-aliases'
 import { getCanonicalGameRouteId } from '#/lib/game-route-id'
 
@@ -866,7 +867,8 @@ export function getGameMetaDescription(game: PublicGame, locale: Locale) {
   const description =
     reviewedGameMetaDescriptions[locale]?.[routeId] ??
     getClassicGameDescription(routeId, locale) ??
-    getLocaleGameDescription(routeId, locale)
+    getLocaleGameDescription(routeId, locale) ??
+    getGameLocaleBodyMetaDescription(routeId, locale)
   if (description && routeId === murdokuTargetSlug && game.play_device === 1) {
     return `${description}仅限电脑；手机请前往官方页。`
   }

@@ -1,5 +1,7 @@
 import { getI18n } from '#/lib/i18n'
 import type { GameEditorial } from './game-editorial'
+import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
+import { getCanonicalGameRouteId } from './game-route-id'
 import { isBrowserNativePlatform } from './platform-aliases'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import {
@@ -17,7 +19,10 @@ export function getGameFaqs(game: PublicGame, locale: Locale, editorial?: GameEd
 export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return [editorial.summary, ...editorial.description]
   if (locale === 'fr' || locale === 'de' || locale === 'it') return [getGameDetailSummary(game, locale)]
-  const description = normalizeText(game.description) || getGameDetailSummary(game, locale)
+  // A Chinese page has no usable upstream description, so the reviewed body
+  // copy of the game takes its place instead of the shared template line.
+  const body = getGameLocaleBodyDescription(getCanonicalGameRouteId(game), locale)
+  const description = body || normalizeText(game.description) || getGameDetailSummary(game, locale)
 
   return uniqueTexts([
     description,

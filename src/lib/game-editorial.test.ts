@@ -3,6 +3,7 @@ import { getEditorialGameRouteIds, getGameEditorial } from './game-editorial'
 import { getBrowserPlayGuide, getGameDescriptionParagraphs, getGameFaqs, getGameHowToPlayParagraphs, getGameSidebarContent } from './game-detail-content'
 import { getGameMetaDescription, getGameMetaTitle, getGameSearchSeo, getTargetedGameSeo } from './game-seo-targets'
 import { getGameSeoInternalLinks } from './game-seo-links'
+import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
 import { getReviewedChineseGameRouteIds } from './game-name-aliases'
 
 it('uses distinct short English titles for the four Bing-reported games', () => {
@@ -379,7 +380,10 @@ describe('reviewed English game content', () => {
     for (const locale of ['ja', 'zh-TW'] as const) {
       const game = { url_slug: slugs[0], description: 'Original localized copy', how_to_play: 'Original localized instructions' }
       expect(getGameEditorial(game, locale)).toBeUndefined()
-      expect(getGameDescriptionParagraphs(game, locale)[0]).toBe(game.description)
+      // A Chinese page now carries its own reviewed body copy, so the upstream
+      // line is only kept where the page has no reviewed copy of its own.
+      const expected = getGameLocaleBodyDescription(slugs[0], locale) ?? game.description
+      expect(getGameDescriptionParagraphs(game, locale)[0]).toBe(expected)
       expect(getGameHowToPlayParagraphs(game, locale)[0]).toBe(game.how_to_play)
       expect(getGameFaqs(game, locale)).not.toEqual([])
     }
