@@ -18,6 +18,31 @@ export type GameEditorial = {
 // Entries with reviewedAt were checked against their linked sources on that date.
 // Player builds may still differ from the documented original release.
 const editorials: Record<string, GameEditorial> = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   'neighbours-from-hell-flash-2003': {
     reviewedAt: '2026-11-02',
     summary: 'Neighbours from Hell is a 2003 comedy puzzle game about setting up elaborate pranks while staying out of the neighbour’s sight. Each episode rewards careful observation, timing and using household objects in the right place.',
@@ -1128,7 +1153,7 @@ const editorials: Record<string, GameEditorial> = {
     tips: ['Confirm the loaded language and menu layout before beginning a long playthrough.', 'Search by the Chinese title 最游记之唐三藏 when looking for version-specific information.'],
     faq: [
       { question: 'Is Zui You Ji: Tang Sanzang an official Saiyuki game?', answer: 'No licensed manga or anime connection is established by the available catalog records. It is presented here as an unlicensed Chinese-language RPG.' },
-      { question: 'Who developed the game?', answer: 'The cited catalog record attributes the game to Nanjing, a producer of unlicensed Famicom-compatible titles.' },
+      { question: 'Who developed Zui You Ji: Tang Sanzang?', answer: 'The cited catalog record attributes the game to Nanjing, a producer of unlicensed Famicom-compatible titles.' },
       { question: 'Why was the 1996 release year removed?', answer: 'The available public records do not provide a consistent, dependable release date, so the page no longer presents 1996 as verified.' },
     ],
     sources: [{ label: 'FEMOOC catalog: 最游记之唐三藏', href: 'https://www.femooc.com/game/detail?id=20229' }],
@@ -1399,7 +1424,7 @@ const editorials: Record<string, GameEditorial> = {
     tips: ['Restock and save before crossing into an unfamiliar region.', 'Include SNK or Alpha Denshi in searches to avoid similarly named games.'],
     faq: [
       { question: 'What kind of game is Satomi Hakkenden?', answer: 'It is a command-based Famicom role-playing game inspired by the Japanese epic Nansō Satomi Hakkenden.' },
-      { question: 'Who developed the game?', answer: 'Alpha Denshi developed it and SNK published the original Japanese release in 1989.' },
+      { question: 'Who developed Satomi Hakkenden?', answer: 'Alpha Denshi developed it and SNK published the original Japanese release in 1989.' },
       { question: 'Is Satomi Hakkenden the same as Idol Hakkenden?', answer: 'No. They are separate Famicom games with different developers, stories and gameplay.' },
     ],
     sources: [
@@ -4820,6 +4845,1258 @@ const editorials: Record<string, GameEditorial> = {
     ],
   },
 
+  'super-bomberman-3-snes-1995': {
+    reviewedAt: '2026-12-21',
+    summary: 'Super Bomberman 3 is the Super Famicom entry of Hudson Soft’s maze bomber, a game in which the whole of the skill sits in where a bomb is placed and in the way out that is left behind.',
+    description: [
+      'The Super Famicom Bomberman games are short, bright and entirely about space. The screen is a grid of soft blocks that hide the rooms underneath, and Bomberman walks through the gaps while the enemies he has to clear come at him from the far side of the maze. A bomb goes down, the fuse burns, and the cross it opens is the only door that will ever be there, which makes every placement a decision about what you will still be able to do afterwards.',
+      'The catalogue files Super Bomberman 3 as a 1994 Super Famicom release by Hudson Soft under action, with a single player, no online play and an English interface, and it recommends it from the age of seven. It is a fair age for a game whose hardest moment is the half second after you press the button and before you have to be somewhere else, and the age also fits the violence of the explosions, which are drawn as a puff of smoke rather than as anything worse.',
+      'The stages are built to be read quickly. Every screen is small enough to hold in one look, the soft blocks are arranged so that the safe path is a shape rather than a corridor, and the power-ups under the blocks decide how much of the screen you can actually hold. A wider blast opens more of the maze but also catches you; a second bomb in the pack lets you cover two rooms at once and takes one of them away from you when you need to run.',
+      'Enemies that are worth trapping rather than chasing are the part that turns the game from a scramble into a plan. The corners and the soft blocks are where the fight is decided, because an enemy that is caught between two walls cannot get out of the cross, and the exit of the stage opens only once the last of them is down. Nothing about that is random once the pattern of a room has been seen a second time.',
+    ],
+    howToPlay: [
+      'Walk Bomberman through the gaps in the soft blocks and place a bomb with the button, then move away from the cross it will open before the fuse runs out.',
+      'Break the soft blocks that hide the power-ups, since a wider blast, a faster Bomberman or a second bomb changes what a stage asks of you.',
+      'Trap an enemy against a wall or a block so that the blast has nowhere to send it, and keep one clear route open for yourself while you do it.',
+    ],
+    tips: [
+      'Bomb the corner of a room rather than the middle of it, because the corner catches an enemy that the middle would only push away.',
+      'Leave yourself an escape route before the fuse is lit, because a Bomberman caught in his own blast loses a life whatever the stage is worth.',
+      'Take the power-ups under the blocks on the way out of a room rather than on the way in, since the blast that opens the way also usually opens the floor under them.',
+    ],
+    faq: [
+      { question: 'What does the catalogue say about Super Bomberman 3?', answer: 'It lists Super Bomberman 3 as a 1994 Super Famicom release by Hudson Soft, filed under action, with a single player, no online play and an English interface, and it recommends the game from the age of seven.' },
+      { question: 'How do you finish a stage of Super Bomberman 3?', answer: 'Every enemy in the stage has to be cleared before the way out opens. The fight is won by trapping the enemies against the blocks so that a single blast takes them, not by chasing them down.' },
+      { question: 'Can you carry anything in Super Bomberman 3?', answer: 'The block that Bomberman breaks may hold a power-up, and what he carries from one screen to the next is the width of his blast, the number of bombs he can set and how quickly he walks.' },
+      { question: 'Does the Super Bomberman 3 page need a download?', answer: 'No. The site serves this build in the browser, so the game starts from the page and there is nothing to install on the machine.' },
+      { question: 'Is there online play in Super Bomberman 3?', answer: 'Not in this entry. The catalogue lists it with a single player and no online play, so the stages are played alone.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Super Bomberman 3', href: 'https://en.wikipedia.org/wiki/Super_Bomberman_3' },
+      { label: 'Upstream catalog: Super Bomberman 3', href: 'https://ggemu.com/en/game/69ce872782fc0d493a9f697b' },
+    ],
+  },
+  'super-bomberman-4-snes-1996': {
+    reviewedAt: '2026-12-21',
+    summary: 'Super Bomberman 4 is the 1996 Super Famicom Bomberman, an entry whose stages are cleared by trapping the enemies in a maze and whose power-ups add abilities that change how a bomb can be used.',
+    description: [
+      'Super Bomberman 4 keeps the shape of the series: a grid of soft blocks, a character who walks through the gaps, and enemies who have to be cleared before the exit appears. What this entry adds is in the abilities rather than in the layout. The catalogue for this game names a power-up that lets Bomberman kick a bomb along the floor and another that lets him walk through obstacles, and both of those turn the maze from a set of rooms into something that can be rearranged while the enemies are still in it.',
+      'That is the whole difference between this entry and the one before it, and it is a large one. A bomb that can be kicked does not have to be placed where Bomberman is standing, which means a corridor can be closed from the far end of it, and a Bomberman who can walk through obstacles is not bound by the walls he has already blown open. The stage is no longer read as a fixed picture but as a set of pieces that can be moved once the fight has started.',
+      'The catalogue files Super Bomberman 4 as a 1996 Super Famicom release by Hudson Soft under action, with a single player, no online play and an English interface, and it recommends it from the age of seven. It is a game about cutting off routes, which is a kind of thinking that children take to quickly, and the stages are short enough that a first attempt is usually also the first victory.',
+      'The enemies are what make the trapping work, and they are placed so that they are only safe in a corner or behind a block. A bomber who runs at them will meet them in the open, where the fight is even and the blast hurts both sides, while a bomber who waits behind a wall decides the shape of the screen before the fight starts. The soft blocks are the tools for that, and the power-ups decide how many of them Bomberman can open at once.',
+    ],
+    howToPlay: [
+      'Move through the maze with Bomberman, set a bomb with the button and clear the enemies before the exit of the stage appears.',
+      'Open the soft blocks to find the power-ups, and take the ones that let you kick a bomb along the floor or walk through obstacles once they are offered.',
+      'Cut the enemy off instead of running at it, by blowing the path behind it so that the blast has to catch it where it stands.',
+    ],
+    tips: [
+      'Kick a bomb down a corridor rather than walking the length of it, because the corridor stays sealed after Bomberman has gone.',
+      'Save the power-up that lets you walk through obstacles for the room where you are already trapped.',
+      'Bomb the block an enemy is standing next to instead of the enemy, because the wall is what pins it in place.',
+    ],
+    faq: [
+      { question: 'What makes Super Bomberman 4 different from the Bomberman before it?', answer: 'The abilities the power-ups give. This entry adds a bomb that can be kicked along the floor and a Bomberman who can walk through obstacles, so the maze can be rearranged during a fight instead of only before it.' },
+      { question: 'How does the catalogue describe Super Bomberman 4?', answer: 'It lists the game as a 1996 Super Famicom release by Hudson Soft, filed under action, with a single player, no online play and an English interface, and it recommends it from the age of seven.' },
+      { question: 'When does the exit of a stage open in Super Bomberman 4?', answer: 'Once every enemy in the stage has been cleared. Bomberman then has to reach the way out, which is why the last enemy of a room is often the one that decides whether the stage is safe at all.' },
+      { question: 'Does the Super Bomberman 4 page need a download?', answer: 'No. The site serves this build in the browser, so there is no install step and the game starts from the page.' },
+      { question: 'Is there online play in Super Bomberman 4?', answer: 'Not in this entry. The catalogue lists it with a single player and no online play, even though the series itself has a battle mode.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Super Bomberman 4', href: 'https://en.wikipedia.org/wiki/Super_Bomberman_4' },
+      { label: 'Upstream catalog: Super Bomberman 4', href: 'https://ggemu.com/en/game/69ce874d82fc0d493a9f6991' },
+    ],
+  },
+  'balatro-html5-2024': {
+    reviewedAt: '2026-12-21',
+    summary: 'Balatro is the 2024 HTML5 release of LocalThunk’s poker roguelike, in which every hand of playing cards is a scoring puzzle and every blind you beat buys another joker that bends the way the score is counted.',
+    description: [
+      'Balatro starts with an ordinary deck of fifty-two cards and a ladder of blinds, and every round asks the same question: can you build a hand that scores more than the blind demands. The poker hands do the scoring, so a pair, two pair, a flush and a full house each pay out a number of chips multiplied by a number that grows as the run goes on. There is no clock and no opponent watching, so the only pressure in the game is the target on the screen.',
+      'The rounds between the blinds are where the game is actually decided. That is when the shop opens and the money you earned is spent on jokers, tarot cards and enhancements, and those purchases shape everything that follows. A joker that pays out for every pair multiplies the value of the pairs you already make, and a joker that adds chips to a flush pays out on a different hand than the one that pays for a full house. The effects resolve from left to right, so the order of the row matters as much as what is in it.',
+      'It is worth being plain about what the cards are and what the decisions are, because the catalogue files this game under card and casino titles. The deal is random: what you are scored on is the hand the shuffle gives you. What is not random is the deck you build from it, which joker you buy with the money you cannot spend on anything else, which cards you cut out of the deck and which you hold, and when a discard is worth spending. The site takes no money, there is no stake, no buy-in and no cash-out, and the only thing that is won or lost is a number on the screen.',
+      'This entry lists Balatro for HTML5 as a 2024 release by LOCALTHUNK, filed under card and casino, with a single player, no online play and an interface in ten languages. The catalogue recommends it from the age of twelve, which is a fair age for a game that hides the maths of the scoring behind a picture of playing cards.',
+    ],
+    howToPlay: [
+      'Take eight cards from the hand and keep up to five of them that make the poker hand you want to play, then play the hand and score it against the target of the blind.',
+      'Spend the money you earn between rounds in the shop on jokers, tarot cards and enhancements, and put the jokers in an order you like, because their effects resolve from left to right.',
+      'Discard up to five cards a round when the hand you are holding is not worth scoring, and cut the cards that will never be part of a scoring hand out of the deck as the run goes on.',
+    ],
+    tips: [
+      'Read the boss blind before you build for it, because the restriction it puts on the hand changes which jokers are worth buying and which are dead weight.',
+      'Keep one joker that pays out on the hand you actually make rather than the one that sounds strongest, since a joker that never triggers is worth nothing.',
+      'Remove the cards that cannot make a hand as soon as the shop allows it, because every useless card in the deck is a card that can be drawn against you.',
+    ],
+    faq: [
+      { question: 'Is there money or betting in the HTML5 Balatro?', answer: 'No. The site takes no money, the game has no stake and no buy-in, and the chips and multipliers are only numbers on the screen. The catalogue files it under card and casino titles, but there is nothing to gamble here.' },
+      { question: 'Is Balatro a game of skill or of luck?', answer: 'Both, and the split is clear. The cards you are dealt are random, while the deck you build, the jokers you buy and the cards you discard are decisions that decide how well the random hands are scored.' },
+      { question: 'Does the HTML5 Balatro page need a download?', answer: 'No. The site serves this build in the browser, so the page opens the game directly and nothing has to be installed on the machine.' },
+      { question: 'How many languages does the HTML5 Balatro have?', answer: 'The catalogue lists ten languages for this entry, including Simplified Chinese, Traditional Chinese, Japanese and Korean as well as the European languages.' },
+      { question: 'Is there online play in the HTML5 Balatro?', answer: 'No. The catalogue lists this entry with a single player and no online play, so a run is played alone.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Balatro (video game)', href: 'https://en.wikipedia.org/wiki/Balatro_(video_game)' },
+      { label: 'Upstream catalog: Balatro (HTML5)', href: 'https://ggemu.com/en/game/6b121dd03102acf7afa3b733' },
+    ],
+  },
+  'balatro-gba-2025': {
+    reviewedAt: '2026-12-21',
+    summary: 'Balatro for the Game Boy Advance is a 2025 fan demake made by the GBALATRO project, a non-profit re-creation of LocalThunk’s poker roguelike for the handheld, built to look and play like the original rather than to replace it.',
+    description: [
+      'This is not the commercial Balatro that Playstack published. It is a fan demake made by the GBALATRO project, described by its own authors as a non-profit re-creation for the Game Boy Advance that is not affiliated with or endorsed by Playstack or by LocalThunk, and that is not to be sold. The authors also describe it as a minimal tech demo, meant for the players who already own and know the original game. It is worth knowing that before you start, because the page you are reading is about the port rather than about the game it copies.',
+      'The port follows the original closely enough that the structure is recognisable. You still draw eight cards, keep up to five, play a poker hand and score it against the target of the blind in front of you, and you still spend the money you earn between rounds on jokers that change how the scoring works. What the demake adds is the presentation: the pixel art, the animations and the sound are drawn for the handheld rather than copied frame by frame from the original, and that re-creation of the look is the point of the project.',
+      'The controls are the plain ones of the machine. The directional pad moves the cursor, the A button picks a card and confirms a selection, and holding A in the shop swaps the jokers or the playing cards you own. L plays the hand you have selected and R discards it, while B clears the selection. When the cursor is in the joker row, L sells the joker instead. That is the whole of the input scheme, and the game runs without a keyboard.',
+      'This entry lists Balatro for the Game Boy Advance as a 2025 release by GBALATRO, filed under card, with a single player, no online play and an English interface. The catalogue recommends it from the age of twelve, and the original Balatro it is based on was written by LocalThunk.',
+    ],
+    howToPlay: [
+      'Move the cursor with the directional pad, pick cards with the A button and select up to five of them that make the poker hand you want to score.',
+      'Press L to play the selected hand and R to discard it, and press B when you want to clear the selection and start again.',
+      'In the shop, hold A to swap the jokers or the playing cards you own, and press L on the joker row when you want to sell a joker.',
+    ],
+    tips: [
+      'Play a short round first, because the demake is a tech demo and the shops and the joker effects take a moment to get used to.',
+      'Hold A rather than pressing it when you mean to rearrange something, because a short press only picks a card and a held press opens the swap.',
+      'Keep the joker row in one order once it works, since the order is what decides how the multipliers combine.',
+    ],
+    faq: [
+      { question: 'Is this Balatro for the Game Boy Advance the official game?', answer: 'No. It is a fan demake made by the GBALATRO project, a non-profit re-creation that is not affiliated with or endorsed by Playstack or by LocalThunk, and it is not for sale.' },
+      { question: 'How is the Game Boy Advance Balatro different from the original?', answer: 'The original game was written by LocalThunk and published by Playstack. This one is a minimal tech demo that recreates the original for the handheld, with its own pixel art and its own sound.' },
+      { question: 'Does the Game Boy Advance Balatro need a download?', answer: 'No. The site serves this build in the browser, so the page opens the game and there is no install step.' },
+      { question: 'Which keys do I use in the Game Boy Advance Balatro?', answer: 'The directional pad moves the cursor, A picks and confirms, L plays the hand or sells a joker, R discards the hand and B clears the selection. Holding A in the shop swaps the cards or the jokers you own.' },
+      { question: 'Is there online play or any money involved in the Game Boy Advance Balatro?', answer: 'No. The catalogue lists this entry with a single player and no online play, and the site takes no money for it.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Balatro, the roguelike deck builder by LocalThunk', href: 'https://en.wikipedia.org/wiki/Balatro_(video_game)' },
+      { label: 'Wikipedia: Game Boy Advance', href: 'https://en.wikipedia.org/wiki/Game_Boy_Advance' },
+      { label: 'Upstream catalog: Balatro (Game Boy Advance)', href: 'https://ggemu.com/en/game/69f7bff48639a964960f3ef4' },
+    ],
+  },
+  'double-dragon-arcade': {
+    reviewedAt: '2026-12-21',
+    summary: 'Double Dragon is the 1987 Technōs Japan arcade beat ’em up in which two martial artists, Billy and Jimmy Lee, fight through the streets of a city to rescue Marian from the Black Warriors gang.',
+    description: [
+      'The arcade original put two players side by side in a belt-scroll brawler that most later beat ’em ups were measured against. Billy and Jimmy Lee walk left and right through a city that scrolls horizontally, and the fight is the whole of the game: there is no inventory to manage and no menu between stages. Every screen fills with opponents who arrive in a rhythm the player has to learn, and the tension comes from being surrounded rather than from a boss alone.',
+      'The attacks are simple and the timing is not. A punch, a kick and a jump do most of the work, but the move that decides a fight is the grab: walk into an enemy and the brothers take hold of them, and from there the same button turns into an elbow strike, a knee or a throw that bounces the victim across the screen. Learning when to grab rather than to punch is the difference between clearing a street quickly and being flattened by it.',
+      'The stages are short and the objects in them are not decoration. Oil drums, crates and lengths of pipe can be picked up and thrown, and an enemy can be knocked into them as well, so the street itself becomes a weapon. Weapon-carrying opponents have to be dealt with in the right order, because a swing of a heavy pipe leaves the holder standing still for a moment, which is usually long enough for the two brothers to be on the ground.',
+      'This entry lists Double Dragon for arcade as a 1987 release by Technōs Japan, filed under beat ’em up, with two players, online play available and an English interface. The catalogue recommends it from the age of twelve upwards, which fits a game whose difficulty is in the timing of a grab rather than in the reflexes of a young child.',
+    ],
+    howToPlay: [
+      'Use the joystick to move left and right along the street, and the attack buttons to punch, kick and jump at the opponents who come at you.',
+      'Walk into an enemy to grab them, then press the attack button again to turn the grab into an elbow strike, a knee or a throw.',
+      'Pick up the barrels, crates and pipes that lie in the stage and throw them, or shove an enemy into them, to open a path without taking the hit yourself.',
+    ],
+    tips: [
+      'Fight near the edge of the screen so that the enemies that walk in from behind cannot reach you while you are busy with the one in front.',
+      'Throw an enemy into a barrel or a crate instead of into your opponent, because a broken container leaves the ground clear for the next wave.',
+      'Save the two-player game for the last stage, where the brothers fight each other and the player who wants Marian is the one who has to win the fight.',
+    ],
+    faq: [
+      { question: 'How many players can play the arcade Double Dragon?', answer: 'Two. The cabinet takes two players at the same time, and the whole game is built for a second person to stand next to the first.' },
+      { question: 'What is the most useful move in the arcade Double Dragon?', answer: 'The grab. Walking into an enemy and pressing the attack button turns the hit into an elbow strike, a knee or a throw, and a throw sends the opponent out of the way of the next one.' },
+      { question: 'Does the arcade Double Dragon need a download?', answer: 'No. The site serves the arcade build as a browser game, so the page opens the player directly and nothing has to be installed.' },
+      { question: 'Is there online play in the arcade Double Dragon?', answer: 'The catalogue lists this entry with two players and online play available, but the build served here is the arcade game, which is played at the same cabinet or from two browsers on the same machine.' },
+      { question: 'Does this site charge money for the arcade Double Dragon?', answer: 'No. There is no coin, no credit and no wager on this page; it is a free browser build of the arcade game.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Double Dragon', href: 'https://en.wikipedia.org/wiki/Double_Dragon' },
+      { label: 'Upstream catalog: Double Dragon (arcade)', href: 'https://ggemu.com/en/game/6999558d918c0efd7fd060ee' },
+    ],
+  },
+  'double-dragon-nes-1988': {
+    reviewedAt: '2026-12-21',
+    summary: 'Double Dragon is the 1988 Famicom version of Technōs Japan’s belt-scroll brawler, where Billy and Jimmy Lee fight to rescue Marian with fewer buttons than the arcade board and a story that turns against the brothers themselves.',
+    description: [
+      'The Famicom release keeps the arcade game’s bones and cuts most of the muscle. The brothers still move left and right through the same kind of city, still punch, kick, jump and grab, and still have to fight their way to Marian, but the extra buttons of the arcade cabinet are gone. A jump combined with a punch becomes a jumping kick, and that single combination is where most of the game’s offence comes from.',
+      'What changes most is the fighting itself. The arcade version let a player grab an enemy and then choose between several finishing moves; here the grab leads into a throw or an elbow and the timing window is shorter. With fewer tools, the same streets are longer and the enemies come in faster, so the game is less about the damage of a single hit and more about not being caught between two of them.',
+      'Weapons are the answer to the crowding. Defeated enemies leave whips and baseball bats on the ground, and picking one up changes the reach of the attack for as long as it lasts, which is often just long enough to clear the two or three opponents in front of you. A bat swings wide and clears a crowd, a whip reaches further than a punch, and both make the last enemy of a stage much less dangerous.',
+      'The last part of the game is the part that separates this version from the arcade board. The two-player mode of the Famicom release stops being cooperative partway through and turns competitive, and the ending has Billy and Jimmy Lee fighting each other over Marian. The catalogue files this entry as a 1988 Famicom release by Technōs Japan, filed under beat ’em up, with two players, online play available and an interface in English and Japanese, and it recommends it from the age of twelve.',
+    ],
+    howToPlay: [
+      'Move with the directional pad and use the punch and jump buttons to fight the enemies that come from both sides of the screen.',
+      'Press jump and punch together to throw a jumping kick, which reaches further than a standing punch and covers the ground you are walking over.',
+      'Pick up the whips and baseball bats that defeated enemies leave behind, and use them while they last to keep the crowd away from you.',
+    ],
+    tips: [
+      'Hit with the bat once and then step back, because the swing takes long enough that the enemies behind you get a free hit.',
+      'Use the jumping kick to cross a group rather than to finish one opponent, since it moves you as well as damaging them.',
+      'Take the weapon that reaches furthest when a stage is crowded, and take nothing when you are fighting one opponent at a time.',
+    ],
+    faq: [
+      { question: 'How is the Famicom Double Dragon different from the arcade Double Dragon?', answer: 'The Famicom release has fewer buttons, so the grab has fewer outcomes and the jumping kick does much of the work, and it also adds a story in which the two brothers end up fighting each other over Marian.' },
+      { question: 'Can two people play the Famicom Double Dragon together?', answer: 'Yes, the catalogue lists this entry with two players and online play available, and the two-player mode of the game works for a while before it turns into a fight between the two characters.' },
+      { question: 'What do the dropped weapons do in the Famicom Double Dragon?', answer: 'Whips and baseball bats give the brothers a longer reach than their bare hands for as long as they carry them, which is the practical way to clear the crowded screens near the end of a stage.' },
+      { question: 'Does the Famicom Double Dragon need a download?', answer: 'No. The site serves the Famicom build in the browser, so there is no install step and no emulator to set up before the game starts.' },
+      { question: 'Is the Famicom Double Dragon free on this site?', answer: 'Yes. The page takes no money and offers no coin or credit of any kind; it is a browser build of the 1988 release.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Double Dragon', href: 'https://en.wikipedia.org/wiki/Double_Dragon' },
+      { label: 'Upstream catalog: Double Dragon (Famicom)', href: 'https://ggemu.com/en/game/69c1f637a5baa4a7195403e2' },
+    ],
+  },
+  'chrono-trigger-snes-1995': {
+    reviewedAt: '2026-12-21',
+    summary: 'Chrono Trigger is the 1995 Super Famicom role-playing game by Square, in which a party of heroes travels through time to stop Lavos, and its battles happen on the map instead of in a separate screen.',
+    description: [
+      'The Super Famicom release of Chrono Trigger moves between seven eras of the same world, and the party that travels through them is small enough that every member stays useful for the whole game. The story follows a band of young rebels whose fight against Lavos, the machine that will end the world, is broken into a series of personal battles. What makes the journey unusual is that the eras are connected: a decision taken in one age changes what can be done in another, and the game keeps the open-endedness of that structure all the way to its endings.',
+      'Its battles are fought on the same screen as the exploration. There is no transition into a separate battle view, so the party stands where it stood in the field and the enemy steps in. That arrangement is the reason the fights feel fast, and it is also the reason positioning matters: the characters can be lined up so that two of them reach the same enemy at the same time, and the combination attacks called Dual Tech and Triple Tech are triggered by pressing the buttons of two or three characters together.',
+      'Progression is about the abilities of the characters rather than their levels, and the party is assembled as the story goes on rather than recruited from a menu. Characters join as the plot brings them in, each with a weapon of their own, and the techs a party member knows widen as the story gives them new abilities. Later stages therefore have a different feel from the opening ones, not only because the enemies are stronger but because the party can do things it could not do an hour earlier.',
+      'This entry lists Chrono Trigger for the Super Famicom as a 1995 release by Square, filed under roleplaying, with a single player, no online play and a Japanese interface. The catalogue recommends it from the age of seven, which is reasonable for a story that is mostly about talking to people and solving small puzzles between the fights.',
+    ],
+    howToPlay: [
+      'Walk the party through towns and dungeons, talk to the people you meet for the keywords and the story, and open the menus to spend money on equipment and magic.',
+      'Fight in the field where you stand: choose attack, magic, item or defend for each character, and press the buttons of two or three of them together to trigger a Dual Tech or a Triple Tech.',
+      'Change the era you are in when a path is closed, since the same place holds different people and different objects in the past, in the present and in the future.',
+    ],
+    tips: [
+      'Line the party up so that two characters can reach the same enemy, because a combination attack is worth more than two separate hits and costs fewer turns.',
+      'Talk to every person in a town before you leave it, since a keyword you did not collect can close a door that opens much later.',
+      'Keep one character on healing even when the fight is going well, because the difficulty of a boss rises far faster than the difficulty of the streets around it.',
+    ],
+    faq: [
+      { question: 'Why do the battles of the Super Famicom Chrono Trigger happen on the map?', answer: 'The fights take place on the same screen as the exploration, so the party never leaves the field to enter a separate battle scene. That keeps every encounter short and makes the position of the characters on screen a real part of the fight.' },
+      { question: 'What are Dual Techs and Triple Techs in the Super Famicom Chrono Trigger?', answer: 'They are combination attacks: press the buttons of two or three characters at the same time and the party performs a move that one of them could not do alone, usually with a much stronger effect.' },
+      { question: 'Does this Chrono Trigger page need a download?', answer: 'No. The site serves the Super Famicom build in the browser, so the page opens the player directly and nothing has to be installed first.' },
+      { question: 'Is there online play in the Super Famicom Chrono Trigger?', answer: 'No. The catalogue lists this entry with a single player and no online play, so the story runs entirely on the machine that opens the page.' },
+      { question: 'Does this site charge money for the Super Famicom Chrono Trigger?', answer: 'No. There is no purchase, no subscription and no wager; the page is a free browser build of the 1995 release.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Chrono Trigger', href: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+      { label: 'Upstream catalog: Chrono Trigger (Super Famicom)', href: 'https://ggemu.com/en/game/69cee88082fc0d493a9f83ee' },
+    ],
+  },
+  'chrono-trigger-nds-2008': {
+    reviewedAt: '2026-12-21',
+    summary: 'Chrono Trigger is the 2008 Nintendo DS release by Square Enix, a portable retelling of the 1995 role-playing game in which the party of rebels still crosses time to stop Lavos and still combines its attacks in the middle of the field.',
+    description: [
+      'The Nintendo DS version keeps the structure of the 1995 game and rebuilds it for a screen that sits in the hand. The party still travels through the ages to defeat Lavos, the story still turns on the people the heroes meet rather than on a dungeon full of monsters, and the party still grows by gaining new techs from the characters who join it. The differences are mostly in how the game is presented: the dialogue carries the story on the small screen with portraits, and the interface has been rebuilt around the two screens of the handheld.',
+      'The battles are still fought where the party stands, on the same map as the exploration, and that is the change that matters most when the game is played on a handheld. A Dual Tech is triggered by pressing the buttons of two characters together, and a Triple Tech needs three, so the party has to be arranged with the fight in mind rather than left wherever the last encounter ended. The system is easier to enter than the original’s, and the side quests that give the party its best equipment are easier to find.',
+      'Because it was put together for the handheld, this version is a retelling rather than a straight copy. Areas that were long to cross on the Super Famicom are shorter, and the pacing leans on the parts that work on a small screen: the conversations, the character portraits and the encounter with a party member that changes the way a battle is fought. The result is a game that gives the same journey with less of the walking, which suits a session played on a train rather than a session played at a desk.',
+      'This entry lists Chrono Trigger for the Nintendo DS as a 2008 release by Square Enix, filed under roleplaying and adventure, with a single player, no online play and an English interface. The catalogue recommends it from the age of twelve, a little higher than the rating the Super Famicom release carries.',
+    ],
+    howToPlay: [
+      'Talk to the people in each town to move the story along, and open the menu to spend money on weapons, armour and magic before you enter a dungeon.',
+      'Fight on the field with the party where it stands, choosing attack, magic, item or defend for each character, and press two or three buttons together to fire a Dual Tech or a Triple Tech.',
+      'Take the side quests as they appear, because the equipment they give is what makes the later bosses survivable rather than merely reachable.',
+    ],
+    tips: [
+      'Keep the characters you can combine close together on the field, since a Dual Tech needs both of them to be in reach of the same enemy.',
+      'Read the dialogue rather than skipping it, because the party members who join later are the ones that give the combination attacks their power.',
+      'Do the side quests before the story takes you to the final era, because there is little room to recover from a boss in a fight with no spare equipment.',
+    ],
+    faq: [
+      { question: 'How does the Nintendo DS Chrono Trigger differ from the Super Famicom release?', answer: 'It is a retelling built for the handheld: the areas are shorter, the dialogue carries the story with character portraits, and the same battles and combination attacks are kept. The 1995 game remains the longer and deeper of the two.' },
+      { question: 'Do the Dual Techs and Triple Techs work the same way on the Nintendo DS?', answer: 'Yes. The fights still happen on the map where the party stands, and pressing the buttons of two or three characters together triggers the combination attack.' },
+      { question: 'Does the Nintendo DS Chrono Trigger need a download?', answer: 'No. The site serves this release in the browser, so the page starts the game and there is no install step.' },
+      { question: 'Is there online play in the Nintendo DS Chrono Trigger?', answer: 'No. The catalogue lists this entry with a single player and no online play.' },
+      { question: 'Does this site charge money for the Nintendo DS Chrono Trigger?', answer: 'No. The page is free, takes no money and contains no coin system or wager of any kind.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Chrono Trigger', href: 'https://en.wikipedia.org/wiki/Chrono_Trigger' },
+      { label: 'Wikipedia: Nintendo DS', href: 'https://en.wikipedia.org/wiki/Nintendo_DS' },
+      { label: 'Upstream catalog: Chrono Trigger (Nintendo DS)', href: 'https://ggemu.com/en/game/69d19a6aeb21396d6195a0e7' },
+    ],
+  },
+  'final-fantasy-ii-nes-1988': {
+    reviewedAt: '2026-12-21',
+    summary: 'Final Fantasy II is the 1988 Famicom role-playing game by Square, a rebellion against the Palamecian Empire in which the four members of the party grow by what they do in battle rather than by the experience points other role-playing games hand out.',
+    description: [
+      'The second Final Fantasy for the Family Computer puts four characters at the centre of a rebellion against the Palamecian Empire. Firion and his three companions fight a war of their own, and the game is interested in what the party becomes rather than in the number that a monster gives when it falls. There is no experience bar to fill and no level to gain, and the fact that the game is still remembered for that decision is a good measure of how strange it was in 1988.',
+      'The system that replaces levels is a set of proficiencies. A character who is hit in battle grows tougher, because taking damage raises the maximum health that character can carry, and a character who swings a particular weapon improves at that weapon, so the axe and the sword are not the same upgrade for everyone. Spells work the same way and become stronger as they are cast, which means a character who only ever heals is a healer, and one who only ever casts fire becomes something else entirely.',
+      'The conversation system is the other unusual part of the game. The party does not choose from a menu of lines; it collects keywords from the people it meets and then uses those words when it needs to get somewhere, so a phrase picked up in one town is often the key to a door in another. Together with the proficiency system, this gives the game a shape where preparation matters: the useful stat is not the one you can see but the one you have been quietly building.',
+      'This entry lists Final Fantasy II for the Famicom as a 1988 release by Square, filed under roleplaying, with a single player, no online play and an interface in Simplified Chinese. The catalogue recommends it from the age of seven, which suits a game whose hardest moments are conversations rather than fights.',
+    ],
+    howToPlay: [
+      'Walk the party across the world map, enter the towns to buy equipment and magic, and speak to the people you meet to collect the keywords the conversation system needs.',
+      'In battle choose attack, magic, item or defend for each of the four characters, and fight with the weapon and the spell you want that character to get better at.',
+      'Explore the dungeons for the items and the spells that the towns do not sell, because the difficulty of the later castles depends on what you brought back from the earlier ones.',
+    ],
+    tips: [
+      'Use the same weapon with the same character for long stretches, because the proficiency grows with use and the growth is what makes the late game possible.',
+      'Let one character take damage on purpose early on, since the maximum health of a character rises with the hits it survives.',
+      'Collect every keyword you are given even when the conversation seems over, because the words are often the only way into the next part of the story.',
+    ],
+    faq: [
+      { question: 'Why does the Famicom Final Fantasy II have no experience points?', answer: 'The game replaces them with proficiencies: taking damage raises a character’s maximum health, and using a weapon or a spell makes that character better at it, so the party grows through what it does rather than through a level counter.' },
+      { question: 'How does the conversation system work in the Famicom Final Fantasy II?', answer: 'The party collects keywords from the people it meets and uses those words to get further in the story and into places that are otherwise closed, so a phrase heard in one town is often the key to another.' },
+      { question: 'Does the Famicom Final Fantasy II need a download?', answer: 'No. The site serves the Famicom build in the browser, so the game starts from the page and there is nothing to install.' },
+      { question: 'Which language is the Famicom Final Fantasy II in?', answer: 'The catalogue lists this entry with a Simplified Chinese interface, so the dialogue and the menus appear in that script.' },
+      { question: 'Does this site charge money for the Famicom Final Fantasy II?', answer: 'No. There is no purchase and no wager on the page; it is a free browser build of the 1988 release.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Final Fantasy II', href: 'https://en.wikipedia.org/wiki/Final_Fantasy_II' },
+      { label: 'Upstream catalog: Final Fantasy II (Famicom)', href: 'https://ggemu.com/en/game/6a8d411ea283cf9760520358' },
+    ],
+  },
+  'final-fantasy-ii-snes-1991': {
+    reviewedAt: '2026-12-21',
+    summary: 'Final Fantasy II is the 1991 Super Famicom release by Square, the retelling of the 1988 role-playing game in which Firion and his three companions build a rebel army against the Palamecian Empire and grow by their deeds in battle rather than by levels.',
+    description: [
+      'The Super Famicom version was published as part of Final Fantasy I•II, which put the first two Famicom games together for the newer machine. The second of them is the one that changed the way role-playing games were talked about, because it does not give experience points and does not have levels. The party of Firion, Maria, Yangus and Leon fights the Palamecian Empire across an overworld of towns and caves, and what the four of them can do depends on what they have been doing.',
+      'The proficiency system is the heart of it. Every character has a set of skills that improve through use: a sword raises the skill of the sword, a spell raises the skill of the spell, and taking damage in a fight raises the maximum health the character can carry. A party that spreads its training thin ends up with four characters who are mediocre at everything, while a party that commits early to two or three skills grows frighteningly strong in those and merely adequate elsewhere.',
+      'The battles are turn-based, and the party fights while walking across the overworld, so a step on the map can turn into a fight without a screen of its own. Commands are given for each character in turn: attack, cast, use an item or defend. The tension of a boss is usually not the damage but the resources, because the party that spent its last healing spell in the previous encounter arrives with nothing to spend in this one.',
+      'This entry lists Final Fantasy II for the Super Famicom as a 1991 release by Square, filed under roleplaying, with a single player, no online play and a Japanese interface. The catalogue recommends it from the age of seven, and it is the same age rating the Famicom release carries.',
+    ],
+    howToPlay: [
+      'Cross the overworld with the party, enter the towns to buy equipment and magic, and speak to the people you meet to open the story and to learn the keywords the conversations need.',
+      'Give a command to each character in turn during a battle: attack, cast a spell, use an item or defend, and watch for the moment the party steps into an encounter on the map.',
+      'Spend the items you find in the dungeons on the skills you want to grow, rather than spreading them across all four characters.',
+    ],
+    tips: [
+      'Decide early which two characters are the fighters and which two are the casters, because a proficiency that is trained in one direction is never recovered later.',
+      'Save the last healing spell for the boss rather than for the walk to it, since the encounters on the road are what decide whether the boss gets a full fight.',
+      'Buy the equipment in the towns as soon as the money allows, because a dungeon that a party can barely survive is the fastest way to lose a long run.',
+    ],
+    faq: [
+      { question: 'What is the difference between the Super Famicom Final Fantasy II and the Famicom one?', answer: 'The Super Famicom release is the retelling that came with Final Fantasy I•II in 1991, with a fuller world map, more dungeons and the same proficiency system where characters grow from what they do in battle instead of from experience points.' },
+      { question: 'Does the Super Famicom Final Fantasy II have levels?', answer: 'No. It has no level counter and no experience points. Skills rise through use, damage raises a character’s maximum health, and a spell or a weapon becomes stronger the more it is used.' },
+      { question: 'Does the Super Famicom Final Fantasy II need a download?', answer: 'No. The site serves the Super Famicom build in the browser, so the game begins from the page without anything being installed.' },
+      { question: 'Which language is the Super Famicom Final Fantasy II in?', answer: 'The catalogue lists this entry with a Japanese interface.' },
+      { question: 'Does this site charge money for the Super Famicom Final Fantasy II?', answer: 'No. The page takes no money and has no coin, credit or wager of any kind.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Final Fantasy II', href: 'https://en.wikipedia.org/wiki/Final_Fantasy_II' },
+      { label: 'Upstream catalog: Final Fantasy II (Super Famicom)', href: 'https://ggemu.com/en/game/69cecd5f82fc0d493a9f781c' },
+    ],
+  },
+  'prince-of-persia-dos-1989': {
+    reviewedAt: '2026-12-21',
+    summary: 'Prince of Persia is the 1989 DOS release of a cinematic platformer in which a prince crosses a booby-trapped palace to reach a princess before the clock runs out, all rendered with the rotoscoped animation that made the game famous.',
+    description: [
+      'The 1989 DOS version places you inside the palace of a sultan whose vizier has imprisoned the princess, and the whole adventure is one continuous hour of pressure. Every corridor is wired with spikes, collapsing floors and drop blades that kill instantly rather than costing a life. The prince moves with the weight of a real body, stopping dead at edges and sagging into landings.',
+      'Combat is thin and deliberate: a sword, a guard or two, and little else, so the real opponent is the architecture itself. Jars along the way hold health or extra minutes, and the number counting down on screen is the true antagonist. A death sends you back to the beginning of the level with no fountain to save at, which makes the standard rooms worth memorising.',
+      'Movement is handled with the arrow keys, the spacebar jumps, and the shift key performs the careful half-step that lets you edge off a ledge instead of plunging down it. Learning the difference between an ordinary walk and a careful one is the skill the whole game tests. Guard duels reward waiting for a swing to finish before you answer.',
+      'This catalogue entry covers the DOS release of Prince of Persia from 1989, developed by Broderbund and filed as a single-player platformer with English text and an age rating of 12. It is a solo, offline experience: there is no online play in this listing, and the clock is the only thing standing between the prince and the princess.',
+    ],
+    howToPlay: [
+      'Read the level before you commit to a jump, looking for the small slack in the wall and the ledge that looks safe until you see the spikes underneath it.',
+      'Use the careful step on every edge you are not completely sure about, and time your landing so the prince does not skid off the far side.',
+      'Take the potion when health is low, and treat the remaining minutes as the real score, because a level cleared with four minutes left is worth more than one cleared in a panic.',
+    ],
+    tips: [
+      'Learn the pattern of each trap room before running it; the standard rooms are short enough to memorise, and the final rooms punish impatience.',
+      'Take guards one at a time and let them swing first, since a lost fight costs far more time than a careful exchange.',
+      'Avoid sprinting onto open floor tiles, because a loose tile drops you straight into the spikes beneath.',
+    ],
+    faq: [
+      { question: 'What is Prince of Persia on DOS?', answer: 'It is the 1989 Broderbund platformer in which a prince runs a booby-trapped palace to rescue a princess before a one-hour limit runs out.' },
+      { question: 'How do I play this version in a browser?', answer: 'This page runs a browser build served by this site, so nothing has to be downloaded and installed. The site takes no money from players and there is no wagering of any kind on the outcome.' },
+      { question: 'Why do I keep dying on the same ledge?', answer: 'The original computer release offers no save point inside a level, so a death means starting that level over, which is why the first rooms pay for careful study.' },
+      { question: 'Can I fight my way through the palace?', answer: 'Combat is possible but thin; the sword only helps against a handful of guards, and the traps do most of the killing.' },
+      { question: 'Does this DOS version match the later console ports?', answer: 'It is the original PC release, which is harsher than the console conversions because those editions added places to save and far more open room layouts.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Prince of Persia (1989 video game)', href: 'https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)' },
+      { label: 'Upstream catalog: Prince of Persia', href: 'https://ggemu.com/en/game/69c15a37ae50a5875bfc252e' },
+    ],
+  },
+  'prince-of-persia-snes-1992': {
+    reviewedAt: '2026-12-21',
+    summary: 'Prince of Persia on Super Famicom is the 1992 console conversion of the palace-escape platformer, adding save fountains and branching rooms to the original one-hour gauntlet of traps, guards and collapsing floors.',
+    description: [
+      'The Super Famicom conversion keeps the rotoscoped prince and the one-hour countdown, but opens the palace up. Rooms connect in ways the computer original never offered, so backtracking for a missed potion or a hidden passage becomes part of the route. You can wander into a side chamber, find nothing, and lose a minute you do not have.',
+      'The port also introduces magic fountains that work as save points. Standing at one stores your progress, which makes the deep palace levels survivable in a way the computer version never was. Health and extra-time potions are scattered along the corridors, and the hour runs out whether you are ready or not.',
+      'Everything the original got right survives the move to 16-bit hardware: the prince still runs with a runner\'s weight, guards still demand patience, and traps still ignore every attempt at brute force. The control scheme is a plain pad layout with a jump button and a modifier for the careful step.',
+      'This catalogue entry describes Prince of Persia for Super Famicom, released in 1992 by Broderbund, filed as a platformer for one player in English and rated 12. There is no online play attached to this listing, so the hour-long chase is a private contest with the clock.',
+    ],
+    howToPlay: [
+      'Save at every magic fountain you pass, because the palace scrolls long enough that one fatal trap should not undo half an evening.',
+      'Sweep the branching rooms for potions and notes before you commit to the main path, since a detour that finds a health jar is cheaper than a fight you cannot win.',
+      'Wait out the guard\'s swing and answer it once, then push on quickly, because the clock never stops for a careful duel.',
+    ],
+    tips: [
+      'Fountains are cheap insurance; use one every time the layout changes rather than waiting for a death to teach you the route.',
+      'Do not hold the run button near a chasm, because the prince commits to a slide and slides straight past the ledge.',
+      'Leave the potion jars alone until health is low, since an early drink wastes time you might have needed for a detour.',
+    ],
+    faq: [
+      { question: 'What changed between the computer game and this Super Famicom version?', answer: 'The console conversion adds save fountains, opens up branching rooms and loosens the strict level order of the original, while keeping the same rotoscoped animation and the same one-hour limit.' },
+      { question: 'Can I play this in a browser without downloading anything?', answer: 'Yes, this page serves a browser build directly, so no download or install is needed, and the site takes no money and never asks for a wager.' },
+      { question: 'How long does a full run last?', answer: 'The clock allows about an hour, and the prince has to reach the princess before it stops, which turns the last rooms into a sprint rather than a stroll.' },
+      { question: 'Is the sword necessary?', answer: 'Only against the guards that stand in doorways; most of the palace is best crossed without a fight at all.' },
+      { question: 'Is this the same game as the DOS release?', answer: 'It is the same design by Broderbund, but the Super Famicom version is a conversion with its own level layout rather than a straight emulation of the computer original.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Prince of Persia', href: 'https://en.wikipedia.org/wiki/Prince_of_Persia' },
+      { label: 'Upstream catalog: Prince of Persia on Super Famicom', href: 'https://ggemu.com/en/game/69cec97b82fc0d493a9f76b7' },
+    ],
+  },
+  'fire-shark-arcade-1989': {
+    reviewedAt: '2026-12-21',
+    summary: 'Fire Shark is a 1989 TOAPLAN vertical shoot \'em up in which a biplane attacks the invading Strange Fleet across scrolling stages of tanks, battleships and kamikaze planes, upgrading between blue spread shots, green lasers and red flame throwers.',
+    description: [
+      'Fire Shark takes place in the sky above an island that has grown an armed fleet, and the premise is simple: take off, climb, and shoot everything that comes at you. The stage scrolls upward without pause, so the game is a climb that never stops moving. Its dense bullet patterns and tight soundtrack are what made it a fixture in Japanese arcades.',
+      'Armoured zeppelins drop the useful cargo, and each kind of pod changes how the biplane behaves. A blue pod spreads the shot into a wide fan, a green pod focuses it into a piercing laser, and a red pod turns the nose into a short-range flame thrower. A speed marker makes the plane more agile, and extra bombs deepen the safety net.',
+      'Bombs are the panic button: one detonation clears the screen of bullets and briefly makes the plane untouchable. They are limited, so spending one on a light wave leaves nothing for the stage boss. Cabinet configurations offered both a checkpoint rule and a restart rule, which was unusual for a vertical shooter of that period.',
+      'This catalogue entry covers the arcade release of Fire Shark from 1989, developed by TOAPLAN and filed as a shooter for two players with English text, rated 7. Online play is offered for this entry, so the two-player option the catalogue lists can be used over a network as well as in the cabinet.',
+    ],
+    howToPlay: [
+      'Learn the eight-way stick and the separate fire and bomb buttons before anything else, because a vertical shooter punishes a thumb that mixes up the two.',
+      'Collect the pods as they drop and pick the weapon that suits the stage ahead: a wide fan for crowds, a laser for armoured targets, flames for close work.',
+      'Hold your bombs for the dense waves and the boss, and take the speed marker whenever the pattern turns faster than you can track.',
+    ],
+    tips: [
+      'Move in a rhythm rather than randomly, since predictable weaving passes more bullets than constant panic.',
+      'Do not chase the last pod on screen if it drops low, because the ground fire is waiting for slow planes.',
+      'Take the extra bomb icons when they appear, since the stage-ending clusters are where a single bomb matters most.',
+    ],
+    faq: [
+      { question: 'What kind of game is Fire Shark?', answer: 'It is a vertical scrolling shoot \'em up from 1989 in which a biplane climbs a column of enemy stages and fights a whole invading fleet.' },
+      { question: 'How do I play this arcade title here?', answer: 'The page serves a browser build of the cabinet game, so you need no download, and this site takes no money and no bets of any kind.' },
+      { question: 'Which weapon pod should I grab first?', answer: 'A spread shot handles the early formations, and a laser pays off once armoured targets start appearing on the screen.' },
+      { question: 'What do the bombs actually do?', answer: 'A bomb clears the bullets from the screen, damages everything on it and gives the plane a short stretch of protection.' },
+      { question: 'Can I play with someone else?', answer: 'The catalogue lists two players for this entry and offers online play, so a two-player session is possible without sharing one screen.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Fire Shark', href: 'https://en.wikipedia.org/wiki/Fire_Shark' },
+      { label: 'Upstream catalog: Fire Shark', href: 'https://ggemu.com/en/game/6a85952ab6ca93b88c0356a9' },
+    ],
+  },
+  'fire-shark-genesis-1990': {
+    reviewedAt: '2026-12-21',
+    summary: 'Fire Shark on Genesis is the 1990 TOAPLAN home conversion of the vertical biplane shooter, retold with a different set of weapon colours and stages paced for a pad rather than a joystick.',
+    description: [
+      'Toaplan brought Fire Shark to the Genesis itself, and the conversion keeps the upward climb while redrawing the story around an industrial power and a single phantom pilot. The stages remain a vertical run of tanks, ships and aircraft, and the plane still answers to eight directions of movement.',
+      'The power-up colours were shuffled for the console release, and that difference catches players out. On the Genesis the green item spreads the shot wide, the blue item burns with a continuous flame stream, and the yellow item fires a focused laser. Keeping track of which colour you are holding matters more here than old arcade habits.',
+      'The bomb behaves as the panic button it always was, wiping bullets off the screen and hurting everything nearby, but the count is small. Losing a life resets the firepower, so a death costs more than a single life. Stage-ending bosses want the heavy weapon, which is why players learn the pod route early.',
+      'This catalogue entry lists Fire Shark for Genesis, dated 1990 and developed by TOAPLAN, filed as a shooter for a single player with English text and rated 7. No online play is attached to this listing, so it is a solo flight against the pattern.',
+    ],
+    howToPlay: [
+      'Set up the pad mapping first, assigning the eight-way movement, the main shot and the bomb to buttons you can reach without looking down.',
+      'Track the pod colour you are carrying rather than the stage you are in, since the Genesis palette and the arcade palette do not match.',
+      'Approach each boss with the laser already selected and keep weaving while you fire, since heavy targets punish a stationary plane.',
+    ],
+    tips: [
+      'Fire constantly and weave at the same time, because holding the shot button costs nothing and clears a lot of small craft.',
+      'Do not waste bombs on the first wave of a stage, since the boss at the end is where the screen becomes unreadable.',
+      'Take a speed icon whenever one appears, because the Genesis patterns arrive faster than the arcade ones.',
+    ],
+    faq: [
+      { question: 'Is the Genesis version the same game as the arcade Fire Shark?', answer: 'It is the same Toaplan shooter converted to the console, with the same biplane premise and the same upward stages, but the power-up colours are rearranged for the pad version.' },
+      { question: 'Can I play this without downloading a ROM?', answer: 'This page serves a browser build of the Genesis release, so there is nothing to download and the site takes no money for the session.' },
+      { question: 'Why does my weapon change colour mid-stage?', answer: 'Because each pod replaces the current gun, and this console set uses green for spread, blue for flame and yellow for laser.' },
+      { question: 'How tough is the difficulty?', answer: 'It is a hard Toaplan shooter, and the bullet density in the later stages leaves very little room for mistakes.' },
+      { question: 'Does this version support online multiplayer?', answer: 'No, the catalogue lists one player and no online play for this entry, so it is a single-run score attack.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Toaplan', href: 'https://en.wikipedia.org/wiki/Toaplan' },
+      { label: 'Upstream catalog: Fire Shark on Genesis', href: 'https://ggemu.com/en/game/6a859046b6ca93b88c032946' },
+    ],
+  },
+  'silk-worm-arcade-1988': {
+    reviewedAt: '2026-12-21',
+    summary: 'Silk Worm is a 1988 TECMO side-scrolling shoot \'em up that lets you attack a ground and air military column from a jeep or a helicopter, with power cells and shields dropped from destroyed cargo choppers.',
+    description: [
+      'Silk Worm moves sideways through a war zone, and the whole design is about splitting the battlefield in two. The jeep stays on the ground with a machine gun and a turret that swings through a wide arc, while the helicopter owns the sky and can aim its gun straight down. Tanks, jets and landmines arrive from both directions, so neither vehicle alone clears a stage comfortably.',
+      'The supplies arrive by helicopter, and the ones you shoot down drop the useful items. Power cells raise the rate of fire, shields add a layer of protection, and a bomb item clears the screen when the pattern gets too dense. The speed on screen is high, which is the part every home conversion struggled to keep.',
+      'The armoured anti-aircraft guns are the recurring nuisance, because their shields only drop after enough hits and they punish anyone who tries to rush them. The huge multi-part helicopter that shows up as a mini-boss is a segmented machine, so the trick is to break it piece by piece rather than aim for one weak point.',
+      'This catalogue entry describes the arcade release of Silk Worm from 1988, developed by TECMO and filed as a shooter for one player, with English text and a rating of 7. There is no online play on this listing, so the column of enemies is yours to clear alone.',
+    ],
+    howToPlay: [
+      'Decide whether you want ground or air first, then learn the movement pattern of the vehicle you picked, since the jeep jumps over obstacles while the helicopter climbs into open sky.',
+      'Shoot down the cargo helicopters early in a wave and collect the cells and shields they release before the rest of the formation arrives.',
+      'Treat the armoured anti-aircraft guns as a job in themselves: hold position, break their shields down, then move on before the jets return.',
+    ],
+    tips: [
+      'Share the screen if you can, because one player on the jeep and one on the helicopter covers the sky and the road at the same time.',
+      'Do not waste a screen-clearing bomb on a light wave, since the tank columns arrive in numbers a few seconds later.',
+      'Keep the jeep moving between outcrops, since its turret covers only the ground lane and the air still needs the helicopter.',
+    ],
+    faq: [
+      { question: 'What is Silk Worm?', answer: 'It is a 1988 Tecmo side-scrolling shooter in which a jeep and a helicopter push through a column of enemy troops.' },
+      { question: 'Can I play this in a browser?', answer: 'The page serves a browser build of the arcade game, so nothing needs to be downloaded and this site takes no money and no wagering.' },
+      { question: 'Do I have to use the helicopter?', answer: 'No, either vehicle can clear a stage on its own, although the jeep and the helicopter cover different threats.' },
+      { question: 'What drops the power-ups?', answer: 'The supply helicopters you shoot down release cells that raise firepower, shields that block damage and bombs that clear the screen.' },
+      { question: 'Is there a boss to beat?', answer: 'Yes, a large segmented helicopter made of several connected vehicles appears and has to be broken apart piece by piece.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Silkworm (video game)', href: 'https://en.wikipedia.org/wiki/Silkworm_(video_game)' },
+      { label: 'Upstream catalog: Silk Worm', href: 'https://ggemu.com/en/game/6a902d10407b36a9717cc1f1' },
+    ],
+  },
+  'silk-worm-nes-1990': {
+    reviewedAt: '2026-12-21',
+    summary: 'Silk Worm on Famicom is the 1990 TECMO conversion of the two-vehicle side-scrolling shooter, with the G-7225 helicopter and the B-52 jeep kept intact and enemy formations rebuilt for the smaller screen.',
+    description: [
+      'The Famicom version keeps the identity of the arcade game intact, down to the vehicle names. You fly the G-7225 helicopter, which hovers anywhere on screen and drops its nose to fire downwards, or you drive the B-52 jeep along the ground and jump it over obstacles while the turret swings through a wide arc.',
+      'The conversion could not keep the original blistering pace, so the stages were rebuilt around steadier formations and denser bullet timing. Twin-rotor cargo helicopters carry the pickups, and the cells they drop raise weapon power and shield capacity at the same time. The B-52\'s jump becomes genuinely useful against low passes.',
+      'This release is listed for two players, and the pairing works better than in most conversions of that era. One player takes the air and covers what flies, the other drives the road and deals with ground targets from angles the helicopter cannot reach. Working together shortens the stage.',
+      'This catalogue entry lists Silk Worm for Famicom, released in 1990 and developed by TECMO, filed as a shooter for two players with English text and a rating of 7. Online play is offered for this listing, so a second player can join the same run over the network.',
+    ],
+    howToPlay: [
+      'Confirm which machine you are driving, since the helicopter and the jeep have separate movement habits and separate weak spots in an enemy formation.',
+      'Shoot the twin-rotor cargo helicopters as soon as they appear and grab the cells, because weapon power and shield capacity both come from what they drop.',
+      'Use the jeep\'s jump on low passes and keep firing while you move, since holding still is what turns a formation into a wall of bullets.',
+    ],
+    tips: [
+      'Split the screen by lane, with the helicopter player watching the sky and the jeep player watching the road.',
+      'Shoot the anti-aircraft guns while their shields are down, since that is the only window in which they can be damaged.',
+      'Keep a bomb for the boss cluster rather than the opening wave, because the multi-vehicle helicopter only starts breaking apart under concentrated fire.',
+    ],
+    faq: [
+      { question: 'Which vehicles do I use in the Famicom version?', answer: 'The G-7225 helicopter and the B-52 jeep, the same pair as the arcade game, and both have their own movement and firing style.' },
+      { question: 'Do I need a download to play?', answer: 'No download is needed here: the page serves a browser build, so the game opens on its own and the site takes no money for it.' },
+      { question: 'How many players can it take?', answer: 'The catalogue lists two players for this entry, and online play is offered, so a second person can join remotely.' },
+      { question: 'Why is it harder to keep up with the action here?', answer: 'The console version runs at a slower, more readable pace than the arcade original, with formations rebuilt to fit the smaller screen.' },
+      { question: 'What do the cargo helicopters give me?', answer: 'Shooting them down releases power cells that raise weapon power and shield capacity.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Tecmo', href: 'https://en.wikipedia.org/wiki/Tecmo' },
+      { label: 'Upstream catalog: Silk Worm on Famicom', href: 'https://ggemu.com/en/game/6a663c5d87942e19afc64477' },
+    ],
+  },
+  'disney-s-tarzan-ps1-1999': {
+    reviewedAt: '2026-12-21',
+    summary: 'Disney\'s Tarzan for the PlayStation is a side-scrolling platformer based on the 1999 animated film, following the jungle hero from a lost infant to a skilled adult as he swings between vines, climbs trees, fights leopards and baboons and collects hidden tokens across hand-painted jungle stages.',
+    description: [
+      'Disney\'s Tarzan for the PlayStation is a side-scrolling platformer, so the adventure reads like a film reel rather than a jungle you can wander. Layered backdrops of waterfalls, cliffs and dense canopy slide past as you push from left to right. The story traces the Disney plot from a lost infant raised by gorillas to a grown hunter defending his troop.',
+      'Everything revolves around the vine swing, which flings Tarzan across wide gaps when you let go at the right moment. On top of that come running, jumping, tree climbing and sliding down trunks, plus close-range moves such as punches and sliding attacks. Baboons, leopards and other creatures from the film stand in the way, and contact with them costs you health.',
+      'Stages alternate between quiet traversal stretches, short skirmishes and small environmental puzzles, with collectible tokens hidden in corners and behind the scenery. New moves open up as the story moves along, so the first stages feel far more cramped than the later ones. Boss fights drawn from the film\'s antagonists cap several of the longer stages.',
+      'This catalogue entry covers the 1999 PlayStation 1 release from Eurocom, a one-player platformer with English as its only interface language. The entry carries an age rating of 7, and the build has no network features of any kind.',
+    ],
+    howToPlay: [
+      'Learn the vine swing on the opening stage, holding the button to grab a hanging vine and releasing at the top of the arc to clear the wide gaps.',
+      'Punch or slide into baboons and leopards from a short distance rather than walking into them, and use a sliding attack to pass enemies on narrow ledges.',
+      'Sweep each area for tokens and hidden upgrades before moving on, since the later stages only open up once Tarzan has learned the newer abilities.',
+    ],
+    tips: [
+      'Keep moving during a fight, because enemies often leave a brief window in which a single well-timed hit lands and the attacker steps back.',
+      'Check the upper edges of the screen, where tokens and spare health are usually tucked away from the main path.',
+      'Watch the animation cues before a predator lunges, since stepping into a pounce is the usual reason health disappears on this platform.',
+    ],
+    faq: [
+      { question: 'Is Disney\'s Tarzan on the PlayStation a free browser game here?', answer: 'This one is a free browser build of the 1999 PlayStation release, so nothing has to be downloaded and the site takes no money from anyone who tries it.' },
+      { question: 'How many playable characters does the PlayStation Tarzan have?', answer: 'Only Tarzan himself is playable. Other characters from the film appear in the story scenes, but they never take control of the action.' },
+      { question: 'Does the PlayStation version of Tarzan support two players?', answer: 'There is no second player here. The catalogue lists this title as single player, and there is no second controller, versus option or network mode anywhere in the game.' },
+      { question: 'Can I finish the Tarzan game here without installing anything?', answer: 'You do not need to install software or fetch a file. The page runs the game inside your browser, and POKOPIE does not charge anybody to play it.' },
+      { question: 'What sort of game is Disney\'s Tarzan on PlayStation?', answer: 'It is a two-dimensional action platformer in which you swing on vines, climb tree trunks, collect tokens and fight your way across jungle stages.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Tarzan (video game)', href: 'https://en.wikipedia.org/wiki/Tarzan_(video_game)' },
+      { label: 'Wikipedia: Eurocom', href: 'https://en.wikipedia.org/wiki/Eurocom' },
+      { label: 'Upstream catalog: Disney\'s Tarzan (PlayStation 1)', href: 'https://ggemu.com/en/game/69d19035eb21396d6195945e' },
+    ],
+  },
+  'disney-s-tarzan-n64-1999': {
+    reviewedAt: '2026-12-21',
+    summary: 'Disney\'s Tarzan on the Nintendo 64 is the later 2000 edition of the Eurocom platformer, where the young hero swings on vines, climbs trunks, fights the film\'s predators and roams hub areas between stages of a single-player jungle adventure.',
+    description: [
+      'The Nintendo 64 build of Disney\'s Tarzan arrived the year after the PlayStation release and lays the jungle out around hub areas you can walk back through. Where the earlier game crawled along one long side-on path, this one breaks the journey into linked clearings with branches leading off them. The story still follows the animated film, from a lost child in the canopy to the grown jungle hero.',
+      'Swinging on vines is the main way to cross distance here, and it depends on a timing-based release rather than a single button press. Climbing trunks and cliff faces, sliding along branches and dropping onto enemies fill out the movement set. Fights use punches, kicks and whatever environmental objects you can pick up and throw.',
+      'Collectibles are dotted through the stages, including continues and extra lives, and the linear path is broken up by hub areas that let you backtrack for items you missed. Enemies grow tougher as you advance, and later sections mix platforming precision with denser groups of attackers. A health meter runs down as you take hits, so careless entries into a fight are expensive.',
+      'This entry describes the 2000 Nintendo 64 edition built by Eurocom, listed as a platformer and adventure title for a single player. The menus are in English, the age rating is 7, and there is no online play in this entry.',
+    ],
+    howToPlay: [
+      'Practise the timing-based vine release in a safe clearing until the arc lands where you want it, because gaps in this version are much wider than a simple hop can cover.',
+      'Look across a clearing before you cross it, then climb trunks and cliff faces to reach ledges where the attackers have not gathered.',
+      'Sweep the hub areas after each stretch of the story, since continues and extra lives are placed in side routes that are easy to overlook on a first pass.',
+    ],
+    tips: [
+      'Attack from slightly above when you can, because jumping onto a group of enemies hurts you less than walking into them at ground level.',
+      'Pick up environmental objects before the fight starts, since throwing them costs nothing and can thin out a crowd that would otherwise surround you.',
+      'Retreat to a hub area when your health runs low, because damage taken in this game cannot be undone and the later stages punish careless entries.',
+    ],
+    faq: [
+      { question: 'What makes the Nintendo 64 Tarzan different from the PlayStation one?', answer: 'The Nintendo 64 release came out a year later and breaks the jungle into linked hub areas you can revisit, while the PlayStation game stays on one flat side-scrolling track.' },
+      { question: 'Is the Nintendo 64 version of Disney\'s Tarzan playable in a browser on this site?', answer: 'It is, as a browser build served by this page, so nothing has to be downloaded and the site takes no money from anyone who plays it here.' },
+      { question: 'Does the N64 Tarzan game have more than one player mode?', answer: 'There is no versus or cooperative mode. The catalogue lists it as a single-player title, and no second controller or network option hides anywhere in the game.' },
+      { question: 'How long does it take to finish Tarzan on the Nintendo 64?', answer: 'Nobody times it precisely, but a careful run through the linear stages plus the optional hub areas usually takes a good number of evenings.' },
+      { question: 'What does the Nintendo 64 Tarzan ask you to collect while you explore?', answer: 'Tokens and other bonuses are hidden across the stages, and continues plus extra lives are among the pickups tucked into the harder-to-reach corners.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Nintendo 64', href: 'https://en.wikipedia.org/wiki/Nintendo_64' },
+      { label: 'Wikipedia: Tarzan (franchise)', href: 'https://en.wikipedia.org/wiki/Tarzan_(franchise)' },
+      { label: 'Upstream catalog: Disney\'s Tarzan (Nintendo 64)', href: 'https://ggemu.com/en/game/69d1927deb21396d61959736' },
+    ],
+  },
+  'castlevania-n64-1999': {
+    reviewedAt: '2026-12-21',
+    summary: 'The Nintendo 64 entry of Castlevania is a three-dimensional action adventure set inside Dracula\'s castle, where a vampire hunter explores interlocking halls, cracks open locked doors with a whip and sub-weapons, and pushes on toward a final confrontation with the count.',
+    description: [
+      'The Nintendo 64 version of Castlevania is a three-dimensional action adventure, and the castle is explored from behind the hunter rather than from the side. Rooms, stairwells and courtyards connect in loops that pull you back through areas you have already cleared. The mood is the series\' usual one, with a darkened manor, wandering skeletons and the sense that something waits around every corner. Unlike the flat early entries, this one also tracks the hour of the day inside the castle.',
+      'The Vampire Killer whip is the primary attack, swinging in a tight arc in front of the hunter, and because the camera rotates you often have to line up a strike before it lands. Sub-weapons such as axes and holy water are scattered around the castle, and they are what make the tougher groups of monsters manageable. Keys and locked doors gate the deeper parts of the manor.',
+      'Bosses guard the way forward, and several of them hit hard enough that healing items are worth saving for the fight rather than the walk there. Special attacks unlocked through relics widen your options when the standard whip is not enough. Health and magic both run down quickly, so stepping back from a bad position is often the smarter play.',
+      'The catalogue lists this game as a 1999 Nintendo 64 release from Konami, an action and adventure entry for one player with an English interface. The age rating is 12, and nothing in the build supports network play.',
+    ],
+    howToPlay: [
+      'Rotate the camera before you swing the whip, since the arc only covers what is in front of the hunter and enemies often stand just off screen.',
+      'Collect keys and sub-weapons as you go, because the doors that seal the deeper castle rooms will not open without the right key in your pocket.',
+      'Save healing items for a boss attempt and enter the arena with as much health as you can carry, because the count\'s servants punish a careless opening.',
+    ],
+    tips: [
+      'Explore each wing before you push deeper, since the castle layout loops back on itself and backtracking is often the only route to a locked gate.',
+      'Keep circling a tough enemy instead of standing still, because the whip connects more reliably while you move around the outside of its reach.',
+      'Learn the relic special attacks early, as they cost no magic once unlocked and give you an answer the plain whip cannot provide.',
+    ],
+    faq: [
+      { question: 'Is the Nintendo 64 Castlevania the same as the Famicom original?', answer: 'They are not the same game. The Nintendo 64 game explores Dracula\'s castle in three dimensions from behind the hunter, while the 1986 Famicom release is a flat side-scrolling platformer starring Simon Belmont.' },
+      { question: 'Which weapons can you use in the Nintendo 64 Castlevania?', answer: 'The Vampire Killer whip is your main attack, and axes, holy water and other sub-weapons are placed around the castle for the heavier encounters.' },
+      { question: 'Can I play the Castlevania N64 game online through this site?', answer: 'It is a single-player game with no network features, though the browser build served on this page needs no download and the site takes no money for it.' },
+      { question: 'How difficult is the Nintendo 64 Castlevania?', answer: 'It is demanding but fair. The manor is dark, the health drains quickly, and learning what each enemy does before charging a boss usually pays off well.' },
+      { question: 'Do you have to revisit the castle to find items in the N64 Castlevania?', answer: 'Going back is part of it. The layout loops back on itself, and the only route to some locked doors runs through rooms you have already cleared earlier.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Castlevania (Nintendo 64 game)', href: 'https://en.wikipedia.org/wiki/Castlevania_(Nintendo_64_game)' },
+      { label: 'Wikipedia: Konami', href: 'https://en.wikipedia.org/wiki/Konami' },
+      { label: 'Upstream catalog: Castlevania (Nintendo 64)', href: 'https://ggemu.com/en/game/69d19291eb21396d6195979c' },
+    ],
+  },
+  'castlevania-nes-1986': {
+    reviewedAt: '2026-12-21',
+    summary: 'Castlevania for the Famicom is the 1986 original that started the series, a side-scrolling action platformer in which Simon Belmont fights through six stages of Dracula\'s castle, whipping monsters, breaking candles for hearts and picking up sub-weapons such as the axe and holy water.',
+    description: [
+      'The 1986 Famicom release that opened the Castlevania series is a side-scrolling action platformer of exactly the kind the hardware was built for. Simon Belmont fights his way through six stages of Dracula\'s castle while the screen scrolls left and right across stone corridors and gothic halls. The difficulty became famous afterwards, with the first stage taking more lives than a modern tutorial should allow.',
+      'The D-pad moves, the B button throws the whip and the A button jumps, so every fight is decided by spacing and by whether you land a hit before a monster closes in. Candles scattered around each stage break into hearts, and hearts buy sub-weapons such as the dagger, the axe and holy water. Pressing A and B together throws whatever sub-weapon you are carrying.',
+      'Enemies respawn when you scroll back, which makes farming hearts possible if you know where the rooms loop. A stopwatch can freeze everything on screen for a few seconds, and finding it early turns the hardest stretches into something manageable. Every stage closes with a boss, and the last of them is the count himself.',
+      'This catalogue entry covers the 1986 Famicom version developed by Konami, a one-player platformer with English as the only interface language. It is rated 7, and the game was built without any online play.',
+    ],
+    howToPlay: [
+      'Move with the D-pad, strike with B and jump with A, then keep a body length of space between you and any monster that walks toward you.',
+      'Smash the candles as you sweep a corridor, because the hearts they drop are the only way to buy the axe, dagger and holy water sub-weapons.',
+      'Hold A and B together to launch your sub-weapon, and save holy water for a boss rather than spending it on the smaller enemies in the corridors.',
+    ],
+    tips: [
+      'Look for the stopwatch early, since a few frozen seconds can turn an impossible corridor into a slow walk through.',
+      'Scroll back and forth through a room to make enemies reappear, which is the simplest way to refill your heart supply when you are low.',
+      'Stand still before you jump a gap, because the whip swing costs a moment of attention that the pits do not give back.',
+    ],
+    faq: [
+      { question: 'Is this the first Castlevania game?', answer: 'Yes, it is the 1986 Famicom original, the entry that introduced Simon Belmont, the whip and the castle of Dracula to the series.' },
+      { question: 'How do you use sub-weapons in the Famicom Castlevania?', answer: 'Break candles to collect hearts, spend those hearts on a dagger, axe or holy water, then press A and B together to throw the item you carry.' },
+      { question: 'Does the Famicom Castlevania support more than one player?', answer: 'There is no second controller here. The catalogue lists it as a single-player platformer, and the cartridge offers no versus option of any kind.' },
+      { question: 'Can I play the original Castlevania in a browser here?', answer: 'Yes, this page serves a browser build of the Famicom version, there is nothing to download and the site takes no money from players.' },
+      { question: 'Why is the first stage of the Famicom Castlevania so punishing?', answer: 'Enemies respawn when you scroll back and the whip only reaches a short distance, so an early run usually costs several lives before the spacing becomes natural.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Castlevania (1986 video game)', href: 'https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)' },
+      { label: 'Wikipedia: Simon Belmont', href: 'https://en.wikipedia.org/wiki/Simon_Belmont' },
+      { label: 'Upstream catalog: Castlevania (Famicom)', href: 'https://ggemu.com/en/game/69cb81ff9330942a192cf032' },
+    ],
+  },
+  'spider-man-ps1-2000': {
+    reviewedAt: '2026-12-21',
+    summary: 'Spider-Man on the PlayStation is a three-dimensional action adventure that treats the Marvel character like an open playground, letting you web-swing between city towers, climb walls, trade punches with thugs and fight villains such as Venom and Scorpion in a single-player run.',
+    description: [
+      'Spider-Man on the PlayStation is a three-dimensional action adventure that treats the Marvel character like an open playground. The camera sits behind the hero as he moves across rooftops, through building interiors and along scaffolding, and web-swinging between towers is the fastest way to cover ground. The tone is bright and comic-bookish, closer to a Saturday morning cartoon than to a grim vigilante story.',
+      'Movement is the heart of it, with running, wall climbing, crawling along ceilings and web-swinging arcs that snap around tall structures. On the ground you punch, kick and fire web lines to immobilise enemies, and a few puzzle moments ask you to use webbing in less obvious ways. Spider-sense is available to warn you about an incoming blow.',
+      'The villain roster carries most of the drama, with fights against opponents such as Venom and Scorpion built around learning their attack patterns and punishing the recovery. Exploration and combat trade places constantly, so a stage might ask you to clear a room before a gate opens or hide a token behind a wall you can climb. Later levels stack platforming challenges on top of the fights.',
+      'The catalogue lists this entry as a 2000 PlayStation 1 release developed by Neversoft, an action and adventure game for a single player. The menus are in English, the age rating is 12, and the game offers no online multiplayer.',
+    ],
+    howToPlay: [
+      'Learn to web-swing between rooftops early, because the swing arcs cover ground far faster than running and they open routes the streets do not.',
+      'Climb walls and ceilings when a street is blocked, since many tokens and shortcuts sit on surfaces you can only reach with your spider limbs.',
+      'Fight with punches and kicks first, and use the web shot to pin a target while you close the distance for a combo.',
+    ],
+    tips: [
+      'Watch for the spider-sense warning and sidestep the moment it triggers, since a clean dodge usually leaves the villain open for a counter.',
+      'Set the camera straight before you commit to a hit, as the aiming is loose and the swing of the camera decides where a punch lands.',
+      'Spend the quieter rooms looking for hidden tokens, because the stage structure alternates between exploration and combat and rewards a detour.',
+    ],
+    faq: [
+      { question: 'Is the PlayStation Spider-Man game different from the Game Boy version?', answer: 'The two versions differ a lot. The PlayStation release is a three-dimensional adventure with wall climbing and web-swinging between towers, while the Game Boy game is a small side-scrolling platformer.' },
+      { question: 'Which villains does the PlayStation Spider-Man fight?', answer: 'The roster comes straight from the Marvel comics and includes opponents such as Venom and Scorpion, each with an attack pattern you have to learn.' },
+      { question: 'Does Spider-Man on PlayStation have online multiplayer?', answer: 'There is no online multiplayer. The catalogue lists a single-player action game with no network play, although the browser build on this site needs no download and the site takes no money for it.' },
+      { question: 'What does spider-sense do in the PlayStation Spider-Man?', answer: 'It warns you that an attack is about to land, which gives you a short window to jump, swing away or counter before the blow connects.' },
+      { question: 'How long does it take to complete the PlayStation Spider-Man?', answer: 'It varies widely with how much of each stage you explore, since optional routes and hidden tokens reward players who search rather than run straight at the boss.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Spider-Man (2000 video game)', href: 'https://en.wikipedia.org/wiki/Spider-Man_(2000_video_game)' },
+      { label: 'Wikipedia: Neversoft', href: 'https://en.wikipedia.org/wiki/Neversoft' },
+      { label: 'Upstream catalog: Spider-Man (PlayStation 1)', href: 'https://ggemu.com/en/game/69d19029eb21396d61959422' },
+    ],
+  },
+  'spider-man-gb-1990': {
+    reviewedAt: '2026-12-21',
+    summary: 'Spider-Man for the Game Boy is a brisk side-scrolling platformer set across city streets and industrial sites, where you run, jump, shoot webs at armed enemies, climb marked walls and ceilings to reach hidden areas and then fight through to a boss at the end of each stage.',
+    description: [
+      'Spider-Man on the Game Boy is a small, quick side-scroller that squeezes the Marvel hero into a handful of sprites on a narrow handheld screen. City streets, rooftops and industrial interiors make up the stages, and the playfield scrolls sideways as you move between them. It is a pocket-sized version of the same ideas, with far less room for long camera moves.',
+      'You run, jump and throw web lines at armed enemies from a distance, and certain walls and ceilings can be climbed to reach hidden areas or to step over ground hazards. Firing webs first and closing in afterwards is the safer rhythm against the stronger opponents, which hit hard if you trade punches with them head on. Moving platforms and environmental traps tighten up in the later stages.',
+      'Each stage mixes a short route through guarded corridors with a handful of nooks that hide collectibles behind climbable surfaces. Bosses close the levels, and their patterns are simple enough to learn once you have watched them fail to reach you a few times. The pace is brisk, so a full stage goes by quickly on a small handheld screen.',
+      'The catalogue lists this version as a 2000 Game Boy release from BITS Studios, a one-player platformer with English as its interface language. It carries a rating of 7, and the handheld build has no online play.',
+    ],
+    howToPlay: [
+      'Move left and right, jump over the low hazards and fire web lines at enemies from a screen away instead of walking into their range.',
+      'Look for the walls and ceilings you can climb, since they lead to hidden corners and let you skip the ground-level traps entirely.',
+      'Fight the end-of-stage boss by dodging its charge first and striking only after it has finished the swing and stood still again.',
+    ],
+    tips: [
+      'Fire a web, wait for the enemy to be caught, then close in and punch, since a one-on-one exchange against the bigger foes rarely ends well.',
+      'Work the upper half of the screen, where the hidden paths and the safer collectibles usually sit above the enemies\' patrol route.',
+      'Keep your jumps short in the industrial stages, since the moving platforms punish a long leap that lands a frame late.',
+    ],
+    faq: [
+      { question: 'How does Spider-Man on the Game Boy play compared with the PlayStation game?', answer: 'The Game Boy release drops the three-dimensional camera and becomes a quick side-scroller with short stages, web shots and a little ceiling climbing.' },
+      { question: 'Can you climb walls in the Game Boy Spider-Man?', answer: 'You can, on particular surfaces that are drawn differently from ordinary scenery, and climbing them leads to hidden corners and past ground traps.' },
+      { question: 'Is Spider-Man for Game Boy a single-player game?', answer: 'It is a one-player platformer, with no versus mode and no network features listed anywhere in the catalogue entry for this game.' },
+      { question: 'Is a download needed to play Spider-Man on this site?', answer: 'Nothing needs to be downloaded. The game runs as a browser build served by this page, and POKOPIE takes no money from anybody playing it here.' },
+      { question: 'What is the hardest part of the Game Boy Spider-Man stages?', answer: 'The later ones, where moving platforms and traps narrow the safe route and the stage boss leaves very little room to recover from a mistake.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Spider-Man', href: 'https://en.wikipedia.org/wiki/Spider-Man' },
+      { label: 'Wikipedia: Bits Studios', href: 'https://en.wikipedia.org/wiki/Bits_Studios' },
+      { label: 'Upstream catalog: Spider-Man (Game Boy)', href: 'https://ggemu.com/en/game/69d1993deb21396d61959bd6' },
+    ],
+  },
+  'a-bug-s-life-n64-1998': {
+    reviewedAt: '2026-12-21',
+    summary: 'A Bug\'s Life for Nintendo 64 is a three-dimensional platform game from Traveller\'s Tales, released in 1999 and based on the Pixar film of the same name, in which the ant Flik tries to organise the colony against a gang of grasshoppers.',
+    description: [
+      'The Nintendo 64 version of A Bug\'s Life is built around exploration in fully three-dimensional spaces rather than flat scrolling stages. Flik runs across hillsides, inside the anthill and around the surrounding fields while a camera that can be rotated with the shoulder buttons keeps the ground readable. The film licences bring the Pixar cast and the musical score, and the game leans on them to make a story-heavy adventure out of what is essentially a platform game. Traveller\'s Tales, a British studio already known for licensed platform games, handled the whole of this Nintendo 64 conversion.',
+      'Movement is built around a jump that grows higher the longer the button is held, which is what makes almost every obstacle in the game solvable. Flik carries a set of gadgets that open routes rather than weapons that win fights, and a dandelion seed head that floats down like a parachute is the one most players rely on constantly. The anthill contains beetles and other hazards as well as grasshoppers, and some of them are only passable once a particular gadget has been picked up. Health is shown as a shrinking amount of food, so what Flik gathers for the colony doubles as what keeps him alive.',
+      'Levels mix short jumps with the puzzle of deciding which collectible is worth a detour, and seeds, berries and food are hidden in corners that need a wide camera angle to spot. Walking over a wide area of the map finds them faster than jumping at them from below, which matters on the sloping outdoor stages. Bosses come from Hopper\'s gang and generally need the gadgets rather than a direct confrontation. Beating one unlocks the next region and a new device that changes how the remaining stages are played.',
+      'This entry lists A Bug\'s Life for Nintendo 64 as a 1999 release by Traveller\'s Tales, filed under platformer and adventure, with a single player, no online play and an English interface. The age rating carried by the catalogue is seven, which fits a game whose real difficulty is observation rather than reflexes.',
+    ],
+    howToPlay: [
+      'Push the stick to send Flik running and tap the jump button to leap, holding the button so the jump arcs higher and clears ledges that a short hop would miss.',
+      'Collect the seeds and food scattered around each area and carry them back to the colony, since the amount you hold is what keeps Flik alive during a fight.',
+      'Look for gadgets on the ground before you get stuck, because the dandelion parachute and items like it are what turn a wall into a usable route.',
+    ],
+    tips: [
+      'Rotate the camera before you jump, since a quick turn in the wrong direction is the commonest way to miss a collectible that was clearly in view.',
+      'Use the food you pick up to restore Flik rather than hoarding all of it, because a short detour to refill is cheaper than a death in a boss room.',
+      'Finish the optional seeds in each area before moving on, since the wide outdoor stages hide them where the camera has to be swung around the anthill.',
+    ],
+    faq: [
+      { question: 'Can I play A Bug\'s Life for Nintendo 64 in a browser here?', answer: 'Yes. This page serves a browser build of the Nintendo 64 version, so the game starts from the page itself with nothing to download and no account to create. The site takes no money and sells nothing.' },
+      { question: 'What do you actually do in A Bug\'s Life?', answer: 'You play Flik, an ant, and help the colony gather food and seeds while making sure the grasshoppers do not take over the anthill. The story follows the Pixar film of the same name.' },
+      { question: 'Do the film characters and music appear in the game?', answer: 'They do. The title is licensed from the Pixar film, so Flik, Hopper and the rest of the cast are recognisable, and the music is taken from the movie soundtrack.' },
+      { question: 'How difficult is the Nintendo 64 version?', answer: 'It is rated seven and it treats difficulty as observation rather than execution. Most trouble comes from camera angles and from missing a gadget that would have opened the obvious path.' },
+      { question: 'Can I play with someone else on this page?', answer: 'No. The catalogue lists this Nintendo 64 release as a single player game with no online play, so there is no multiplayer mode to join from the browser.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: A Bug\'s Life (video game)', href: 'https://en.wikipedia.org/wiki/A_Bug%27s_Life_(video_game)' },
+      { label: 'Upstream catalog: A Bug\'s Life (Nintendo 64)', href: 'https://ggemu.com/en/game/69d19281eb21396d6195974e' },
+    ],
+  },
+  'a-bug-s-life-gb-1998': {
+    reviewedAt: '2026-12-21',
+    summary: 'A Bug\'s Life for Game Boy is a side-scrolling action platformer built by Tiertex Design Studios in 1999, where the ant Flik fights through the insect world of the Pixar film, gathering berries that serve as both his health and his ammunition.',
+    description: [
+      'The Game Boy version of A Bug\'s Life is a flat, side-on platform game that fits the handheld\'s small screen by simplifying the film\'s crowded world into short linear stages. Tiertex Design Studios, a British outfit that converted many licensed titles to Nintendo\'s portable machine, built it around quick jumps and simple enemy patterns. Where the console releases offer gadgets and large explorable maps, the handheld keeps only what fits on a screen four times smaller. Flik still carries his seed shooter, and the whole stage design is arranged to support it.',
+      'Berries are the resource the game revolves around. They can be eaten to restore Flik after a hit, and they are also the ammunition fired by the seed shooter, so every trip to a berry patch has two competing uses. The shooter can be aimed in several directions, which means a well-timed shot takes down a grasshopper without Flik having to walk into melee range. Hidden rooms tucked into the stages hold extra lives and other bonuses, which reward the player who explores instead of running straight for the exit.',
+      'Each stage ends in a boss taken from Hopper\'s gang, and these fights are the hardest part of an otherwise forgiving game because ammunition is at its most limited right when it matters. Earlier levels are mostly about learning the rhythm of the jumps and the timing of the insect enemies, while later stages add thorn beds, spider webs and moving hazards. Waiting for the right gap is usually quicker than charging through a pattern. Because the game is compact, most players finish it in a single sitting, which makes a second run hunting the hidden rooms an obvious next step.',
+      'This entry lists A Bug\'s Life for Game Boy as a 1999 release by Tiertex Design Studios, filed under platformer, with a single player, no online play and an English interface. The catalogue carries an age rating of seven for this handheld edition.',
+    ],
+    howToPlay: [
+      'Move Flik left and right with the d-pad and jump with the A button, keeping jumps short where a platform is narrow and long where a gap needs clearing.',
+      'Pick up berries as you go and decide at once whether to eat one for health or to hold it back for the seed shooter.',
+      'Shoot at grasshoppers and beetles from a distance, aiming the seed shooter up and down so that you never have to stand beside them.',
+    ],
+    tips: [
+      'Save a couple of berries for every boss instead of emptying the supply on the small enemies that come before it.',
+      'Walk into the edges of each stage and press up or down against suspicious walls, because the hidden rooms are rarely marked on the screen.',
+      'Learn the enemy timing in the first stage rather than rushing the later ones, since the same grasshopper patterns return with quicker movement.',
+    ],
+    faq: [
+      { question: 'Is the Game Boy version playable in a browser here?', answer: 'Yes, this page serves a browser build of the Game Boy edition, so nothing has to be downloaded and no account is required. The site takes no money and does not sell access.' },
+      { question: 'How is the Game Boy version different from the console versions?', answer: 'It is side-on and much shorter, with a seed shooter and berry-based health instead of the explorable three-dimensional areas and gadget puzzles that the console games use.' },
+      { question: 'Are there enough berries to get through the game?', answer: 'There are enough for a careful player and not many to spare. Because berries double as health and ammunition, the stages punish a player who fires at everything that moves.' },
+      { question: 'How long does the handheld game take to finish?', answer: 'It is short by design. The stages are compact and a boss fight closes each one, so a first playthrough usually runs an hour or two at most.' },
+      { question: 'Can two players share this page?', answer: 'No. The catalogue lists the Game Boy entry as single player with no online support, so there is no versus mode to switch on from the browser.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: A Bug\'s Life', href: 'https://en.wikipedia.org/wiki/A_Bug%27s_Life' },
+      { label: 'Upstream catalog: A Bug\'s Life (Game Boy)', href: 'https://ggemu.com/en/game/69d1993feb21396d61959bdc' },
+    ],
+  },
+  'richman-4-java-2005': {
+    reviewedAt: '2026-12-21',
+    summary: 'Richman 4 is the digital version of the Chinese property-trading board game, and this 2005 Java edition from SOFTSTAR turns the classic dice-and-rent loop into a compact casual game with item cards, stock trading and fortune events.',
+    description: [
+      'The Java edition of Richman 4 is the compact member of the series, built to run on a phone or inside a small browser window rather than on a desktop. That constraint shows in the interface, because the board is a tight grid, the menus are shallow and a whole session can be played in a few minutes at a time. SOFTSTAR, the Taiwanese studio behind the Richman series, kept the Chinese interface and the classical styling that gives the game its character. It is a board game about money, though the money is a cartoon prop and the real currency is luck and timing.',
+      'A turn starts with a roll of the dice, which decides how far your piece travels around the board. Land on empty land and you may buy it, land on land somebody owns and you pay rent, and land on a special square and a card, a stock swing or one of the fortune deities changes the situation. The cards are what set this edition apart from a plain Monopoly clone, since a stop card holds a rival in place, a robbery card takes money directly and others defend against an attack. Random events keep every turn slightly uncertain, so a well-built estate is still never a guarantee.',
+      'The catalogue classifies this release as casual rather than deep strategy, and the play supports that reading. Upgrades, stock purchases and the fortune events all reward quick, opportunistic decisions instead of long planning. A player who tries to plan three turns ahead usually does worse than one who reacts to the dice as they fall. Only one player is listed for this version, so the practical way to test the systems is to play against the computer opponents and watch where the money actually goes.',
+      'This entry lists Richman 4 for Java as a 2005 release by SOFTSTAR, filed under casual games, with a single player, no online play and a Simplified Chinese interface. The catalogue marks it as suitable from the age of twelve.',
+    ],
+    howToPlay: [
+      'Press the action button to roll the dice and let your piece move the number of spaces that the roll gives you.',
+      'When you land on an unowned plot, buy it before the opponents can, and hold back enough cash to cover the rent you might owe later.',
+      'Spend cards and stock on purpose, using the stop and robbery options to break up a rival position instead of letting them collect quietly.',
+    ],
+    tips: [
+      'Buy the cheap land early even when it looks dull, because the rent on it is what pays for the expensive plots further down the board.',
+      'Keep a cash reserve rather than buying every piece you land on, since a random event can empty your account without warning.',
+      'Watch the fortune and misfortune draws closely, because a single one can move a comfortable player straight down to last place.',
+    ],
+    faq: [
+      { question: 'Does this Richman 4 page run in the browser?', answer: 'Yes, the Java edition is a browser build served by this site. Nothing has to be downloaded and no account is needed, and the site takes no money from you.' },
+      { question: 'What do you do in this version of Richman 4?', answer: 'You roll dice, move around the board, buy and upgrade land and collect rent from the computer opponents until they are out of money.' },
+      { question: 'Which language is the interface in?', answer: 'The catalogue lists this Java entry as a Simplified Chinese interface, so the menus and the card names appear in that script.' },
+      { question: 'Is there online multiplayer here?', answer: 'Not for this release. The catalogue lists one player and no online play, so the opponents are controlled by the game itself.' },
+      { question: 'What do the special cards actually do?', answer: 'They bend the rules of a turn. Some stop a rival from moving, some take cash outright and others protect your holdings from an incoming attack.' },
+    ],
+    sources: [
+      { label: 'Softstar official release timeline', href: 'https://www.softstar.com.tw/about/about/about_04-1.aspx' },
+      { label: 'Upstream catalog: Richman 4 (Java)', href: 'https://ggemu.com/en/game/6a902b9b407b36a9717cc1a6' },
+    ],
+  },
+  'richman-4-dos-1998': {
+    reviewedAt: '2026-12-21',
+    summary: 'Richman 4 for DOS is the 1998 desktop release of SOFTSTAR\'s Chinese board game, a turn-based property-trading title with districts of differing value, property upgrades and item cards, where the map only makes sense once the money starts running out.',
+    description: [
+      'The DOS edition is the release that established the shape of Richman 4, and it shows that in a fuller board than the later handheld and mobile versions use. The map is a stylised city divided into districts of different value, so where you land matters as much as what you land on. The presentation belongs to an era before most people had met a three-dimensional interface, with flat colours, large readable numbers and a board that fills the screen. SOFTSTAR built it as a serious board simulation with a rulebook\'s worth of options, and the Traditional Chinese interface gives it a distinctly 1990s character.',
+      'Each turn rolls the dice and moves the piece, and the decision that follows is the whole game. Land on a free property and you buy it, or upgrade one you already hold; land on a rival\'s property and the rent is deducted automatically, which is how a careless turn empties an account. Item cards add the tactical layer, since they can freeze a rival\'s move, take money outright or shield you from an incoming attack. Stock buying sits alongside the property game as a way to turn idle cash into more cash, and that matters far more in the later turns than at the start.',
+      'The balance point is cash. Players who spend everything on land early find that a single bad roll leaves them unable to pay rent, while players who hoard never build the portfolio that makes them dangerous. Selling or mortgaging a property is a legitimate way out, and knowing when to do it is the skill the game quietly teaches. The game ends when only one player is still solvent, so the last stretch is a fight to avoid being the first to run out of money.',
+      'This entry lists Richman 4 for DOS as a 1998 release by SOFTSTAR, filed under board and strategy, with a single player, no online play and a Traditional Chinese interface. The catalogue gives this particular edition an age rating of seven.',
+    ],
+    howToPlay: [
+      'Press the roll button to cast the dice and move your piece around the city map by the number shown.',
+      'After moving, choose whether to buy the property you landed on, upgrade the one you already hold, or use an item card.',
+      'Read the map for danger as well as opportunity, because landing in an expensive rival district can cost far more cash than you expected.',
+    ],
+    tips: [
+      'Keep enough money in reserve to survive a landing on a rival\'s developed property, since the rent rises with every upgrade you let them make.',
+      'Buy the middle-value districts early, because they are cheap enough to collect on and hard for opponents to ignore.',
+      'Sell or mortgage a property rather than going bankrupt when your cash drops low, since a smaller estate still pays rent.',
+    ],
+    faq: [
+      { question: 'Is the DOS version available to play on this site?', answer: 'Yes, the site serves a browser build of the DOS release, so there is no download step. It runs straight from the page and the site takes no money.' },
+      { question: 'Why does this Richman 4 page feel different from the other versions?', answer: 'This is the 1998 desktop release with a full city map, property upgrades, item cards and stock trading, and the catalogue files it under board and strategy rather than as a casual title.' },
+      { question: 'Is Richman 4 just a copy of Monopoly?', answer: 'It borrows the same buy-and-rent loop but dresses it differently, adding a Chinese interface, fortune and misfortune deities, stock trading and a card set that can attack a rival directly.' },
+      { question: 'Which language does the interface use?', answer: 'The catalogue lists this DOS entry with a Traditional Chinese interface, so the board labels and the menus appear in that script.' },
+      { question: 'How many people can play this entry?', answer: 'The catalogue lists a single player for this release. The design supports up to four around the table, but the entry itself offers no online play, so the opponents come from the game.' },
+    ],
+    sources: [
+      { label: 'Softstar official release timeline', href: 'https://www.softstar.com.tw/about/about/about_04-1.aspx' },
+      { label: 'Upstream catalog: Richman 4 (DOS)', href: 'https://ggemu.com/en/game/6b0cf535181f11adbe186502' },
+    ],
+  },
+  'pow-prisoners-of-war-arcade-1988': {
+    reviewedAt: '2026-12-21',
+    summary: 'Prisoners of War is SNK\'s 1988 arcade beat \'em up, a two-player military escape in which captured soldiers fight their way out of an enemy camp and take knives and machine guns from the guards they defeat.',
+    description: [
+      'The arcade version of Prisoners of War is a side-scrolling beat \'em up in the tradition of the military escape games of its era. Two prisoners of war take on the camp that holds them, working through military yards, barracks and interior corridors. The camera scrolls sideways and the fighting is a simple mix of punches, kicks and jump attacks, with no blocking system to speak of. What gives the game its texture is the arms lying around it, because guards carry weapons and those weapons are the prize for beating them.',
+      'Enemies arrive from both sides, so the hardest part of the game is not the fighting but the positioning. Standing in the middle of the screen surrounded by soldiers is how runs end early, while holding a corner and letting them walk in is how they survive. A quick strike at an enemy who has crept up behind catches it before it can land a hit, and a jump kick scatters a group that is closing in. Knives are thrown in short arcs, while the machine guns are held forward and fire continuously, which changes the rhythm of a whole area.',
+      'Each area ends with a heavier enemy that takes real ammunition to put down, so the guns collected earlier have to be spent carefully. By the second and third areas the screen fills faster and the ammunition counter matters more than the punching. Weapons are never in short supply, but a given stock never lasts long either. The arcade board also has a two-player setup, so two people can take the camp together from the same cabinet.',
+      'This entry lists Prisoners of War for Arcade as a 1988 release by SNK, filed under beat \'em up, with two players, online play available and a Japanese interface. The catalogue recommends it from the age of twelve upwards.',
+    ],
+    howToPlay: [
+      'Walk the stage with the joystick and use the punch, kick and jump buttons to clear the soldiers coming at you from the left and the right.',
+      'Take out the guards carrying guns first, because a single shot fired from a distance will undo a good run of close fighting.',
+      'Pick up the knife and the machine gun dropped by those guards and spend the ammunition carefully, since the bosses at the end of each area eat it quickly.',
+    ],
+    tips: [
+      'Keep to one side of the screen instead of standing in the middle, so that enemies cannot close in from both directions at once.',
+      'Use the quick back-attack on anything that sneaks up behind you, because an unguarded guard gets a free hit in otherwise.',
+      'Save the machine gun rounds for the heavy enemies at the end of an area rather than spraying them at ordinary soldiers.',
+    ],
+    faq: [
+      { question: 'Can I play Prisoners of War in my browser here?', answer: 'Yes, this page serves a browser build of the arcade version. There is nothing to download and no account to make, and the site takes no money.' },
+      { question: 'What are the weapons in the arcade version?', answer: 'Knives and machine guns, and both come from the guards you defeat. The knife is thrown in a short arc, while the machine gun fires straight ahead and eats through ammunition quickly.' },
+      { question: 'Can two people play at once?', answer: 'The original arcade cabinet was built for two players side by side, and the catalogue lists this entry with two players and online play, although what any given browser port supports varies.' },
+      { question: 'Who is trying to stop the prisoners?', answer: 'The camp soldiers come in numbers large enough to surround you, armed guards shoot from a distance, and a heavier enemy waits at the end of every area.' },
+      { question: 'Is the arcade version hard?', answer: 'It is dated but still demanding, mostly because of the crowding and the limited ammunition. Positions matter far more than the individual attacks.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Prisoners of War (video game)', href: 'https://en.wikipedia.org/wiki/Prisoners_of_War_(video_game)' },
+      { label: 'Wikipedia: Super Neo Geo', href: 'https://en.wikipedia.org/wiki/Super_Neo_Geo' },
+      { label: 'Upstream catalog: Prisoners of War (Arcade)', href: 'https://ggemu.com/en/game/6a886bac62f102055b592cef' },
+    ],
+  },
+  'prisoners-of-war-nes-1990': {
+    reviewedAt: '2026-12-21',
+    summary: 'Prisoners of War on Nintendo Famicom is Konami\'s 1988 stealth-and-combat escape game, in which a captured soldier slips out of an enemy prison camp building by building, using keys, found items and patient timing to reach the outside.',
+    description: [
+      'The Famicom version of Prisoners of War is a different game from the arcade beat \'em up of the same name, and it plays more like a careful escape puzzle than a fight. Konami built it around one soldier who has to work his way out of a guarded camp a screen at a time. The screens are drawn from the side but filled with doors, patrols and hiding places, so the challenge is reading a room before stepping into it. The film and television licence gave the game a clear subject, a prisoner of war camp and the men inside it.',
+      'The core mechanic is the guard. Patrols walk fixed routes, and if one sees the player the screen changes from careful to frantic, because a caught soldier is quickly overwhelmed. That is why timing matters more than fighting, since moving while a patrol looks the other way costs nothing and moving while it is looking costs health and progress. Keys found in each area open the doors that lead deeper into the camp, and items scattered around buy a second chance or remove a guard from its route.',
+      'Combat exists but it is deliberately blunt. The player can strike a guard down for a moment, yet a fist fight rarely wins a room outright, so the standard solution is to avoid the fight entirely. The layouts get busier as the camp deepens, with more patrols crossing the same paths and less room to wait in. Later rooms also strip away the items, which pushes the player into tighter timing. The closing stage of an area brings a larger enemy that cannot be dodged, and that one does require the fighting.',
+      'This entry lists Prisoners of War for Nintendo Famicom as a 1988 release by Konami, filed under action, with a single player, no online play and an English interface. The catalogue rates this edition at seven.',
+    ],
+    howToPlay: [
+      'Move the soldier with the d-pad and check each screen for patrolling guards before you step out of cover.',
+      'Pick up keys and items as you explore, because the doors between camp buildings stay locked until you find the key that matches them.',
+      'Fight only once a patrol has already spotted you, using the strike to buy a moment in which to slip past and reach the next room.',
+    ],
+    tips: [
+      'Stand still in a corner and let a patrol walk past rather than trying to sneak by it, since the guards follow fixed and learnable routes.',
+      'Search the edges of every screen for keys, because a locked door in the middle of the camp usually hides them a short walk away.',
+      'Keep an eye on the items you are carrying, since spending them early on the easiest patrols leaves nothing for the end of the area.',
+    ],
+    faq: [
+      { question: 'Is this Prisoners of War entry a browser game?', answer: 'Yes, the site serves a browser build of the Famicom release, so there is no download and no account to create. The site takes no money.' },
+      { question: 'How is the Famicom game different from the arcade one?', answer: 'It is single player and built around stealth rather than clearing crowds. There are no armed enemies to disarm, and the goal is to slip past patrols rather than to fight through them.' },
+      { question: 'Do the guards really catch you?', answer: 'Yes, and a caught soldier is in trouble quickly because more guards converge on the spot. The safest route is usually the one where you were never spotted at all.' },
+      { question: 'What are the keys for?', answer: 'They open the doors that connect the camp buildings. Each area hides one or more of them, and searching a room carefully is faster than looking for a fight.' },
+      { question: 'Can I play with another person here?', answer: 'Not on this entry. The catalogue lists the Famicom version as a single player action game with no online play.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Konami', href: 'https://en.wikipedia.org/wiki/Konami' },
+      { label: 'Wikipedia: Nintendo Entertainment System', href: 'https://en.wikipedia.org/wiki/Nintendo_Entertainment_System' },
+      { label: 'Upstream catalog: Prisoners of War (Famicom)', href: 'https://ggemu.com/en/game/69ca5ef8b36aa6a7038ef0fb' },
+    ],
+  },
+  'teenage-mutant-ninja-turtles-gba-2003': {
+    reviewedAt: '2026-12-21',
+    summary: 'Teenage Mutant Ninja Turtles for Game Boy Advance is Konami\'s 2003 side-scrolling action game built on the animated series of the same name, where you pick one of four brothers and fight through Foot Clan ranks with the weapon that suits your reach.',
+    description: [
+      'The Game Boy Advance build of Teenage Mutant Ninja Turtles arrived in 2003 from Konami, and it follows the four brothers through street and sewer stages while the Foot Clan and their bosses block the way. Each turtle fights with his own weapon, so Leonardo swings a pair of katana blades, Donatello leans on a bo staff, Michelangelo cracks a pair of nunchaku and Raphael uses sai. The choice is not cosmetic, because reach and speed decide how comfortably you clear a crowd of grunts on a small screen.',
+      'Levels alternate between flat fighting arenas and short platforming stretches, and crates scattered along the route break open to give the pickups you would otherwise have to risk the arena for. Pizza restores your health bar and a scroll grants a stretch of invincibility when a stage turns punishing. A meter fills as you fight and spends on the characters\' special attacks, so it is worth saving those charges for a tight group of soldiers rather than spending them on the first one you meet.',
+      'The 2003 animated series gave the game its look, with coloured bandanas on the brothers and a leaner Foot Clan than in the older Konami brawlers. Bosses turn up more often in this build, and the fights are tuned to a handheld screen where the sprites stay readable even when the crowd around them does not. On a narrow display the same fight fills up much faster than on a television, so a run that looked calm on the console becomes busy here.',
+      'This catalogue entry lists Teenage Mutant Ninja Turtles as a 2003 Game Boy Advance release by KONAMI, filed under the Beat \'em up category, built for one player with no online play and an English interface.',
+    ],
+    howToPlay: [
+      'Choose Leonardo, Donatello, Michelangelo or Raphael at the start, and spend the first stage learning how far your weapon reaches and how fast your turtle moves.',
+      'Clear each wave of Foot Clan soldiers with jumps and basic attacks, then break open the crates and pick up the pizza and scrolls that keep you alive.',
+      'Watch the pattern of every boss before you commit, and strike during its recovery frames while your special meter charges for the attacks you have not used yet.',
+    ],
+    tips: [
+      'Projectile throwers are worth dealing with first, because a rock or a shuriken arriving from off-screen interrupts a combo that took real work to build.',
+      'The jump attack clears a crowd faster than standing hits, and it keeps you moving at the moment the ground under you is the worst place to stand.',
+      'Health refills are scarce on the later stretches, so treat pizza as a resource you plan around rather than a reward you spend on contact.',
+    ],
+    faq: [
+      { question: 'Which turtle should I pick on the Game Boy Advance version?', answer: 'Pick the brother whose weapon reach matches how far you can hold a group off, remembering that Donatello reaches farthest with the bo staff while Michelangelo moves quickest with the nunchaku.' },
+      { question: 'How do the special attacks work in this side-scrolling game?', answer: 'The meter fills while you fight and spends on a heavier attack, so save the charge for a dense group of Foot Clan soldiers instead of tapping it away on the first grunt.' },
+      { question: 'What do the pizza and the scroll pickups do?', answer: 'Pizza puts health back on your bar, and a scroll makes you invincible for a short stretch, which is often the only way past a section that has already emptied your health bar.' },
+      { question: 'Is this page a download of Teenage Mutant Ninja Turtles?', answer: 'No, this page serves a browser build of the Game Boy Advance game, so nothing has to be downloaded or installed, and the site itself takes no money from anyone who plays it.' },
+      { question: 'How many players does this entry support?', answer: 'The catalogue lists a single-player Game Boy Advance title with no online mode, so you work through the Foot Clan on your own rather than against a friend.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Teenage Mutant Ninja Turtles (2003 video game)', href: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(2003_video_game)' },
+      { label: 'Upstream catalog: Teenage Mutant Ninja Turtles (Game Boy Advance)', href: 'https://ggemu.com/en/game/6a4125f4994a41a9f732ab13' },
+    ],
+  },
+  'teenage-mutant-ninja-turtles-arcade-1989': {
+    reviewedAt: '2026-12-21',
+    summary: 'Teenage Mutant Ninja Turtles is Konami\'s 1989 arcade brawler, a four-player romp through New York streets and sewers where the brothers clear Foot Clan ranks and fight Shredder to rescue a kidnapped friend.',
+    description: [
+      'Konami\'s 1989 arcade machine put four players on one screen, and it remains the busiest take on the turtles since the cabinets. You pick one of the brothers and fight along a scrolling stage that folds back on itself, so the view can travel in any direction while the fight moves around it.',
+      'Enemies arrive from above and below as well as from straight ahead, which makes the depth of the screen matter more here than in a flat console brawler. Pizza is the healing item, dropped by civilians who flee past the fight, and it sits on the ground long enough for a busy stretch of combat to move away from it.',
+      'With four people at the cabinet, the screen fills fast and cooperation decides whether a stage is fun or miserable. Splitting the screen so that two players watch the upper half while the others handle what rises from below is the usual answer. The run ends in the Technodrome, where Shredder waits behind the Foot Clan that has to be cleared first.',
+      'This catalogue entry files Teenage Mutant Ninja Turtles as a 1989 arcade release by KONAMI in the Beat \'em up category, for four players, with network play recorded in the catalogue and an English-language interface.',
+    ],
+    howToPlay: [
+      'Choose a turtle and clear the first stretch of street on your own if the cabinet is empty, learning which of the four brothers hits hardest at short range.',
+      'Read the screen in two dimensions, since enemies drop in from the top and rise from the bottom, so keep shifting sideways instead of standing in one lane.',
+      'Grab pizza whenever a civilian drops it, cover the turtle playing beside you in co-op, and save your jumps for the moment a crowd actually forms.',
+    ],
+    tips: [
+      'A group of Foot Clan soldiers is easier to clear with a jump attack than with standing punches, because the jump covers ground and hits several of them in one motion.',
+      'Spread out when a second player joins, since two turtles standing in the same lane get surrounded faster than a single turtle ever does.',
+      'Health does not refill between waves, so the pizza lying on the floor matters more than the damage you are trying to land in the next second.',
+    ],
+    faq: [
+      { question: 'Can four people play this arcade turtles game at the same time?', answer: 'The cabinet was built for four players sharing one screen, and the catalogue lists this entry as a four-player game, so the fight gets crowded the moment the second player joins.' },
+      { question: 'What happens when a player loses all of their health?', answer: 'That turtle drops out of the run while the stage carries on without him, which is why keeping a partner close matters more than chasing a high score.' },
+      { question: 'Does this page let me play the arcade original?', answer: 'This page serves a browser build of the arcade game, so no cabinet, download or emulator install is required, and this site takes no money from the players who use it.' },
+      { question: 'How does the arcade version differ from the console brawlers?', answer: 'The arcade board scrolls in every direction and lets four people share one screen, while the console versions scroll sideways and keep the whole fight on a single line.' },
+      { question: 'What is the goal of the arcade run?', answer: 'You fight through the Foot Clan strongholds to rescue the kidnapped friend, and the run ends when that rescue succeeds or when the last brother has been beaten.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Teenage Mutant Ninja Turtles series overview', href: 'https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles' },
+      { label: 'Upstream catalog: Teenage Mutant Ninja Turtles (Arcade)', href: 'https://ggemu.com/en/game/6999a82c918c0efd7fd0629e' },
+    ],
+  },
+  'crash-bandicoot-flash-2004': {
+    reviewedAt: '2026-12-21',
+    summary: 'Crash Bandicoot on Flash is a 2004 browser-era platformer from the Naughty Dog catalogue, a side-scrolling spin-through of jungle stages where Crash gathers Wumpa fruit, breaks crates and works his way toward Doctor Neo Cortex.',
+    description: [
+      'This Flash entry is a browser adaptation of the classic PlayStation platformer, and it trades the three-dimensional routes of the original for a flat side-scrolling run through jungle stages. Crash runs, jumps and spins his way from left to right, with the arrow keys moving him and the spacebar lifting him over pits, spikes and incoming hazards.',
+      'Crates are the traffic of these stages, because breaking one with a spin frees whatever is inside, and spinning the wrong crate is the classic way to lose a life. Aku Aku masks grant a short spell of protection, and one hundred Wumpa fruit buys an extra life, so a careful crate route is worth more than a panicked dash to the exit.',
+      'Enemy handling is simple in this build, since a spin clears a walker and dropping onto a head defeats anything standing below a ledge. The Flash version keeps the pace brisk and follows the rhythm of the 1996 game, with short stretches and sudden hazards rather than puzzles of its own.',
+      'The catalogue records Crash Bandicoot on FLASH as a 2004 release by NAUGHTY DOG, filed under the Platformer category for a single player, with no online play and English as the interface language.',
+    ],
+    howToPlay: [
+      'Start a stage with the arrow keys and the spacebar, and learn the jump arc early, because most of the pits in the jungle stages punish a mistimed press.',
+      'Spin crates to clear the path, count the Wumpa fruit as you go, and pick up an Aku Aku mask whenever one turns up in a crowded stretch.',
+      'Deal with enemies by spinning into them or jumping on their heads, and check the colour of a crate before you spin it so the wrong one does not cost you the run.',
+    ],
+    tips: [
+      'A mask costs nothing if you collect it early, so take the protection before you reach the section with the tightest jumps.',
+      'One hundred fruit is the extra-life mark, so gathering fruit steadily is worth more than a risky dash to the exit with an empty counter.',
+      'Spinning into a hazard you meant to jump over costs a life in this build, so keep the spin for crates and for enemies standing directly in your way.',
+    ],
+    faq: [
+      { question: 'Is this Crash Bandicoot game a Flash version of the PlayStation original?', answer: 'It is a Flash adaptation of the classic PlayStation platformer, and the catalogue lists it as a 2004 Flash release from Naughty Dog rather than as a disc or cartridge release.' },
+      { question: 'Do I need to install anything before playing this page?', answer: 'This page serves a browser build, so nothing has to be downloaded or installed, and the site takes no money from anyone playing it here.' },
+      { question: 'How do I defeat the enemies in the Flash stages?', answer: 'Use the spin attack mapped to the X or Control key to clear them, or jump straight onto their heads, which works against most of the walkers you meet.' },
+      { question: 'What do the Aku Aku masks and the Wumpa fruit do?', answer: 'An Aku Aku mask protects you from damage for a short time, while every hundred Wumpa fruit you collect adds a life to your count.' },
+      { question: 'Can the crates kill you in this Flash build?', answer: 'Yes, red TNT crates and green nitro crates can end the run, so the colour of a crate decides whether you spin it or walk around it.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Naughty Dog studio overview', href: 'https://en.wikipedia.org/wiki/Naughty_Dog' },
+      { label: 'Upstream catalog: Crash Bandicoot (Flash)', href: 'https://ggemu.com/en/game/6a61ffbcaeb1547220f2fa30' },
+    ],
+  },
+  'crash-bandicoot-ps1-1996': {
+    reviewedAt: '2026-12-21',
+    summary: 'Crash Bandicoot for PlayStation is Naughty Dog\'s 1996 action platformer, a fully three-dimensional run through jungle and temple stages where Crash spins his way to crates, collects Wumpa fruit and tries to rescue Tawna from Doctor Neo Cortex.',
+    description: [
+      'Naughty Dog\'s first Crash game moved the series into three dimensions on the PlayStation, and that shift changed the feel of a run from the start. Crash carries no weapon of his own, so crates become tools: he spins them open, and a crate is often a step, a platform or a hiding place rather than a prize.',
+      'Wumpa fruit scattered along the routes build toward an extra life at one hundred, and relics tucked into secret areas open the bonus stages where the real rewards sit. The stages follow a fixed order, so a route you have already learned on one life is a route you can run faster on the next.',
+      'Bigger hazards replace the small tricks of the earlier games, with chameleons that turn into piranha plants, platforms that drop away under your weight and boss fights that need a pattern rather than a rush. Cortex waits at the end of the run, and Tawna is the reason for the whole trip.',
+      'This catalogue entry lists Crash Bandicoot as a 1996 PlayStation 1 release by Naughty Dog in the Platformer category, for one player with no online play and an English interface.',
+    ],
+    howToPlay: [
+      'Move Crash with the analog stick and the directional pad, and use the spin button to smash crates that block a route or hide a relic.',
+      'Work through the early stages until the jumps need no thought, because the later stages mix moving platforms and drop-away floors into the same attacks.',
+      'Watch for the enemy that lies flat and waits, and count your fruit as you go so that a bad jump costs you one life and not the whole run.',
+    ],
+    tips: [
+      'Crates that look plain often hold a fruit or a secret, and spinning one is cheaper than the seconds you lose trying to walk around it.',
+      'A jump that lands late costs a life, so speed up gradually instead of sprinting into sections you have never practised.',
+      'The bonus stages hold the extra fruit, and even a run with a poor score still has room if you go back for the routes you skipped.',
+    ],
+    faq: [
+      { question: 'Why does Crash need to smash so many crates?', answer: 'Crash carries no weapon of his own, so the crate is how he moves, how he reaches fruit and how he opens the paths that hold relics and bonus stages.' },
+      { question: 'Is this the three-dimensional PlayStation Crash?', answer: 'Yes, this entry covers the 1996 PlayStation game, and unlike the flatter Flash version it uses full three-dimensional stages arranged in a fixed route order.' },
+      { question: 'Can I play this Crash Bandicoot without downloading anything?', answer: 'This page serves a browser build of the PlayStation game, so there is no download and no installation step, and the site takes no money from players.' },
+      { question: 'What happens when Crash runs out of lives?', answer: 'The run ends and you start again from the first stage, which is why the extra life earned at one hundred Wumpa fruit matters so much.' },
+      { question: 'Does the PlayStation version of Crash support online play?', answer: 'No, the catalogue marks this entry as a single-player game with no online mode, so it is an offline run against the stages and the clock.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Crash Bandicoot (video game)', href: 'https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)' },
+      { label: 'Upstream catalog: Crash Bandicoot (PlayStation 1)', href: 'https://ggemu.com/en/game/69ccefd0a1f847282b35c168' },
+    ],
+  },
+  'worms-armageddon-n64-1999': {
+    reviewedAt: '2026-12-21',
+    summary: 'Worms Armageddon on Nintendo 64 is Team17\'s turn-based artillery game, where a squad of worms trades bazookas, grenades and utility gadgets across a destructible landscape and the last team standing wins the round.',
+    description: [
+      'The Nintendo 64 version of Worms Armageddon arrived in 2000, a year after the original computer release, and it brought the artillery formula to a console with a controller in your hands. Each team of worms takes a turn, one worm at a time, walking and jumping over a landscape that can be blown apart in the same way.',
+      'Every shot has an arc, and the wind at the side of the screen bends it, so a bazooka fired at close range can sail over the target entirely. Crates scattered on the ground hold weapons, health and cash, and a crate landing on a worm can crush it outright, which makes the search for supplies part of the fight itself.',
+      'Utilities widen the options beyond a straight shot, since the ninja rope moves a worm out of trouble, the jetpack lifts one over a gap and a teleport can pull a survivor out of a corner. Because the terrain is destructible, a grenade against a ledge can open a hole, and a well-placed shot can drop a foe into the water along the edge of the map.',
+      'The catalogue files this Worms Armageddon entry as a 2000 Nintendo 64 release by Team17, in the Strategy category, for one player with no online play and an English interface.',
+    ],
+    howToPlay: [
+      'Move the selected worm with the control stick and jump, then open the weapon wheel and pick the tool you want before you commit to a target.',
+      'Read the wind gauge and the arc of your shot before firing, and take a crate early on when a bazooka or a health pack lies within reach.',
+      'Plan each turn around the turn timer, and when a worm is low on health use a utility such as the ninja rope or a teleport to get it somewhere safe.',
+    ],
+    tips: [
+      'Kill two birds with one shot by firing at a ledge instead of at the worm, because collapsing the terrain can bury a whole group at once.',
+      'A worm knocked off the edge lands in the water and dies whatever its health bar claimed, so the border of the map is worth aiming at.',
+      'Do not spend every crate on weapons, because the health packs and the cash often decide a round that drags on longer than expected.',
+    ],
+    faq: [
+      { question: 'Is this the Nintendo 64 version of Worms Armageddon?', answer: 'Yes, this entry covers the console release, which the catalogue dates to 2000 and credits to Team17, a year after the original computer game appeared.' },
+      { question: 'How do you aim a shot on the Nintendo 64?', answer: 'You move the aim reticle with the control stick, watch how the wind bends the arc of the projectile, and fire when the line points at the target.' },
+      { question: 'Does the terrain in this build really break apart?', answer: 'Yes, explosions carve craters and can remove whole ledges, which opens new lines of fire and turns the edge of the map into a hazard of its own.' },
+      { question: 'Can I play this without downloading anything?', answer: 'This page serves a browser build of the Nintendo 64 game, so there is nothing to install and no download step, and this site takes no money from anyone who plays a round.' },
+      { question: 'Is there online multiplayer in this entry?', answer: 'The catalogue lists it as a single-player game without online play, so the round is fought between your squad and the computer-controlled one.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Worms Armageddon', href: 'https://en.wikipedia.org/wiki/Worms_Armageddon' },
+      { label: 'Upstream catalog: Worms Armageddon (Nintendo 64)', href: 'https://ggemu.com/en/game/69d19292eb21396d619597a2' },
+    ],
+  },
+  'worms-armageddon-dos-1999': {
+    reviewedAt: '2026-12-21',
+    summary: 'Worms Armageddon for DOS is Team17\'s 1999 turn-based artillery classic, fought with keyboard and mouse across breakable terrain as two squads of worms try to clear each other off the map.',
+    description: [
+      'This is the original computer release of Worms Armageddon, from 1999, and it is the version that defines how the series plays. One worm from your team moves per turn within a time limit, then you choose a weapon, aim it and fire, while the worms on the other side wait for their turn.',
+      'The keyboard and the mouse split the job neatly, since the arrow keys walk a worm around the terrain and Enter makes it jump, while the mouse aims the shot and sets its power. Wind drifts across the sky and pushes every projectile off its straight line, so a bazooka needs either a shorter range or a bigger wind allowance than it appears to.',
+      'Because the ground breaks, a shot can take out a ledge under a worm or drop a survivor into the sea, and that is often cheaper than finishing the job with a weapon. The catalogue lists this build under both Strategy and Action, and the action arrives through the explosions rather than through any test of reflexes.',
+      'The catalogue records Worms Armageddon on DOS as a 1999 release by TEAM17, filed under the Strategy and Action categories for one player, with no online play and an English interface.',
+    ],
+    howToPlay: [
+      'Select a worm, walk it with the arrow keys and press Enter to jump over a gap or onto a raised ledge.',
+      'Aim with the mouse, watch the wind gauge, and fire a bazooka or a grenade where the terrain will do the damage on your behalf.',
+      'Open a crate early in the turn for extra weapons or health, and use the ninja rope or a teleport when a worm is cut off in a bad spot.',
+    ],
+    tips: [
+      'The wind changes from turn to turn, so a shot that sailed wide earlier in the round may land if you try the same angle a little later.',
+      'Water along the edge of the map kills a worm that falls into it, which is a cheap finish against a target with almost no health left.',
+      'Shooting the ground under a group can send a whole cluster down at once, so weigh the terrain before you weigh the health bar.',
+    ],
+    faq: [
+      { question: 'What controls does the DOS version of Worms Armageddon use?', answer: 'The arrow keys move the worm and Enter jumps it, while the mouse aims the shot and fires, with the wind and the turn timer shown on screen.' },
+      { question: 'How does the turn structure work in this game?', answer: 'Each turn one of your worms moves and attacks before control passes to the other team, and the round ends once one side has no worms left standing.' },
+      { question: 'Can I play Worms Armageddon through this page?', answer: 'This page serves a browser build of the DOS game, so no download and no install are needed, and the site takes no money from anyone playing it.' },
+      { question: 'Are the crates scattered over the levels useful?', answer: 'They are, because they carry weapons, health and cash, and a crate that falls on a worm can finish it without a single shot being fired.' },
+      { question: 'Does this DOS entry include online multiplayer?', answer: 'No, the catalogue marks it as a single-player entry with no online play, so you face the computer-controlled squad rather than a friend.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Worms (video game series)', href: 'https://en.wikipedia.org/wiki/Worms_(series)' },
+      { label: 'Upstream catalog: Worms Armageddon (DOS)', href: 'https://ggemu.com/en/game/6b073d5c9a769672429d13fb' },
+    ],
+  },
+  'hook-snes-1992': {
+    reviewedAt: '2026-12-21',
+    summary: 'Hook on the Super Famicom is Sony Imagesoft\'s 1992 side-scrolling action adventure, where Peter Pan works through Neverland with a sword, a jump and a brief flight earned from fairy dust to reach the children Captain Hook has taken.',
+    description: [
+      'The 1991 Steven Spielberg film Hook was still fresh in 1992, and Sony Imagesoft turned it into a home console quest rather than a straight film conversion. The player takes the role of Peter Pan, who must cross Neverland to recover the children kidnapped by Captain Hook. The tone is that of a family adventure, with bright scenery and cartoonish enemies rather than the darker moments of the movie. Nothing in the rules depends on knowing the film, although the story is what gives the levels their setting.',
+      'This is a single-player platform adventure in which Peter Pan starts without his full kit and picks his abilities back up as he advances, which is why early rooms feel restricted and later ones open up. The D-pad moves him, one button jumps and another swings the sword in a short arc that can be aimed upward or downward. Sword timing matters more than sword strength, since most enemies go down in a couple of clean hits. Health and power pickups are scattered through the stages, and taking one is often the difference between finishing a boss room and restarting it.',
+      'Fairy dust is the mechanic that separates this version from the arcade release carrying the same title. Once collected, it lets Peter Pan drift through the air for a few seconds, which opens routes that plain jumping cannot reach and gives a way out of a crowded enemy room. The dust is limited and refills only in small amounts, so spending it to avoid a hit often means it is missing later when a gap has to be crossed. Captain Hook and his stout accomplice close out stages, and each one has a pattern that is easier to read once it has been seen a second time.',
+      'This catalogue entry describes Hook on the Super Famicom, released in 1992 and developed by Sony Imagesoft. It is filed as an action and adventure title for one player, runs with an English interface, carries an age rating of 7 and is not marked for online play. The arcade version of Hook from the same year is a different game with different rules and is listed separately.',
+    ],
+    howToPlay: [
+      'Move with the directional pad and use the jump button for gaps, ledges and enemies on the ground.',
+      'Swing the sword with the attack button, and time the swing so the arc catches a target before it reaches you.',
+      'Gather fairy dust as you go and spend it to float over wide gaps or to leave a group of enemies behind.',
+    ],
+    tips: [
+      'Save the fairy dust for the gaps that a jump cannot clear, since the flight lasts only a moment.',
+      'Collect every health and power pickup you pass, because the sword alone will not win a boss fight.',
+      'Watch an enemy pattern twice before engaging, then attack during the pause rather than during the swing.',
+    ],
+    faq: [
+      { question: 'Is this the Super Famicom version of Hook or the arcade game?', answer: 'It is the Super Famicom version, a single-player platform adventure from Sony Imagesoft, while the arcade Hook from 1992 is a separate two-player title.' },
+      { question: 'How do you fly in this game?', answer: 'Fairy dust collected in the stages lets Peter Pan hover for a short time, which is how the higher routes and the escape routes are reached.' },
+      { question: 'Can I play Hook online on this site?', answer: 'This entry is not marked for online play, so it is played on this site as a single-player game in the browser.' },
+      { question: 'Do I need to download anything to play this page?', answer: 'No, this is a browser build served by this site, so nothing is downloaded, no emulator is installed and the site takes no money from players.' },
+      { question: 'Who made the Super Famicom Hook?', answer: 'Sony Imagesoft developed the 1992 Super Famicom release, and the arcade game with the same title was made by IREM the same year.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Hook (1991 film)', href: 'https://en.wikipedia.org/wiki/Hook_(1991_film)' },
+      { label: 'Upstream catalog: Hook (Super Famicom)', href: 'https://ggemu.com/en/game/69cdaaf082fc0d493a9f589e' },
+    ],
+  },
+  'hook-arcade-1992': {
+    reviewedAt: '2026-12-21',
+    summary: 'Hook is IREM\'s 1992 arcade action title, a two-player side-scrolling brawler where Peter Pan and a companion work through Captain Hook\'s forces with a sword, mixing beat \'em up combat with short platforming passages.',
+    description: [
+      'The arcade Hook takes the same 1991 movie and trades the story quest for a two-player action board. Up to two players share the cabinet and fight side by side through a series of scrolling stages, with the goal of getting the children back from Captain Hook. Instead of one long adventure there is a run of short fights, each one a mixture of swordplay and platforming. The colourful sprites and large cartoon characters suit the arcade audience of the time as well as the small screen the Super Famicom version had to work with.',
+      'Combat is the centre of the design. Peter Pan swings a sword, grabs enemies and throws them, and the second player can help clear the screen when a crowd gathers around. Weapons and health items drop from defeated foes and lie on the floor, and picking them up mid-fight is the difference between holding a line and being pushed back. Learning where the enemies come from and which ones can be thrown is what carries a run of the stages.',
+      'The stages mix ground level stretches with short raised paths, so a stage is not only a fight but also a small platforming problem. Bosses appear at the end of the sections, and the tough ones punish a player who stands still in the middle of a crowd. Because the two players share the screen, one of them can hold off a group on the ground while the other collects what has dropped. Coordinated play is not a luxury here; two players who ignore each other lose ground quickly.',
+      'This catalogue entry describes the arcade release of Hook, dated 1992 and credited to IREM. It is listed as a platformer and beat \'em up for two players, with an English interface and an age rating of 7. Unlike the Super Famicom entry from the same year, this one is marked as supporting online play on this site. The two Hook entries share a title and a film, but not a designer.',
+    ],
+    howToPlay: [
+      'Walk with the joystick and press the attack button to swing the sword at the pirates closing in around you.',
+      'Grab or throw an enemy when you are surrounded, since a thrown body clears space faster than a swing.',
+      'Pick up the weapons and food that fall from defeated enemies before moving to the next section.',
+    ],
+    tips: [
+      'Work as a pair: one player holds the crowd while the other sweeps up the dropped items.',
+      'Do not stand in the middle of the screen, because enemies attack from both sides without warning.',
+      'Learn the pattern of each section before taking on the boss that closes it.',
+    ],
+    faq: [
+      { question: 'How many players does the arcade Hook take?', answer: 'Two players can share the cabinet, and this entry is marked as supporting online play on this site as well.' },
+      { question: 'Is this the same game as the Super Famicom Hook?', answer: 'No, they are separate releases of the same film, with the arcade build by IREM built around two-player brawling and the console build around a solo quest.' },
+      { question: 'What do I do in the arcade Hook?', answer: 'You fight through scrolling stages as Peter Pan, using the sword and thrown enemies to clear the way towards Captain Hook and the children.' },
+      { question: 'Do I need to download the game to play it here?', answer: 'This page runs a browser build served by this site, with no download step, and the site takes no money and sells no part of the game.' },
+      { question: 'What are the items on the floor of the stage for?', answer: 'They are weapons and food dropped by defeated enemies, and they are worth collecting because a good sword can shorten a difficult stage.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Peter Pan', href: 'https://en.wikipedia.org/wiki/Peter_Pan' },
+      { label: 'Upstream catalog: Hook (Arcade)', href: 'https://ggemu.com/en/game/6999a680918c0efd7fd0625f' },
+    ],
+  },
+  'alien-vs-predator-jaguar-1994': {
+    reviewedAt: '2026-12-21',
+    summary: 'Alien vs Predator on the Atari Jaguar is Rebellion\'s 1994 first-person shooter, a single-player game in which you choose a Colonial Marine, an Alien or a Predator and fight a three-way war through dark industrial levels.',
+    description: [
+      'Rebellion developed Alien vs Predator as a first-person shooter at a time when the Atari Jaguar was short of first-person games, and the choice of viewpoint is what gives it its character. You pick one of three species before a stage begins and stay with that character for the whole run, so the game is really three shooters sharing a set of levels. The Colonial Marine walks the corridors with a shotgun and a motion tracker, the Alien crawls along walls and ceilings, and the Predator stalks its prey with a cloak and a shoulder cannon. The result is one campaign that feels different depending on which character you choose at the start.',
+      'Each species has its own resources and its own rules about damage. The Marine carries limited ammunition and heals with medkits, so every shot has to count and every corner is a place to fight from. The Alien regenerates health on its own but has to get close, and it uses the walls and the ceiling to reach places the other two cannot. The Predator cloaks to become nearly invisible, reads the room through a thermal imaging device, can strike from an unseen angle with wrist blades, and the level design leans into these differences with ducts and ledges that only the Alien can use.',
+      'The stages are dark, industrial and full of blind corners, which is what makes the motion tracker and thermal vision more than decoration. Enemies are aggressive and rarely arrive one at a time, so conserving ammunition matters more than clearing a room quickly. Learning the layout of the early areas pays off later, because the later ones reuse familiar geometry in worse lighting. Coming out of hiding and landing the first hit is usually the moment a fight is decided.',
+      'This catalogue entry describes Alien vs Predator for the Atari Jaguar, released in 1994 and developed by Rebellion Developments. It is catalogued as a shooter for a single player, with an English interface and an age rating of 16. No online play is listed for this entry. The arcade release of the same title from the same year is a different game, made by Capcom and played from the side.',
+    ],
+    howToPlay: [
+      'Choose a species at the start of the campaign, then learn what that character can and cannot do before moving on.',
+      'Work through the corridors slowly with the weapon ready, and use the motion tracker or thermal view to check what is around the corner.',
+      'Spend ammunition and medkits carefully, because a failed encounter in a dark area can end the run quickly.',
+    ],
+    tips: [
+      'As the Marine, hold a corner and pick enemies off one at a time rather than pushing into open rooms.',
+      'As the Alien, travel across the ceiling whenever the path allows it, since the Marine cannot follow you there easily.',
+      'As the Predator, cloak while you reposition and save the shoulder cannon for a target that cannot dodge.',
+    ],
+    faq: [
+      { question: 'Do I play as the Marine, the Alien or the Predator?', answer: 'You choose one of the three at the start of the campaign and play it for the whole run, and each species has its own weapons, movement and health rules.' },
+      { question: 'Can I play the Jaguar Alien vs Predator online?', answer: 'This entry is not marked for online play, so it runs as a single-player game in the browser on this site.' },
+      { question: 'How is this different from the arcade Alien vs Predator?', answer: 'The Jaguar game by Rebellion is a first-person shooter where you play one species, while the 1994 Capcom arcade game is a side-scrolling brawler with two players.' },
+      { question: 'Is there anything to download for this page?', answer: 'No, this is a browser build served by this site, so no download or emulator setup is needed, and the site takes no money from players.' },
+      { question: 'What kind of game is Alien vs Predator on the Jaguar?', answer: 'It is a first-person shooter from 1994 by Rebellion Developments, rated for players aged 16 and over, and it runs with an English interface.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Alien vs Predator (video game)', href: 'https://en.wikipedia.org/wiki/Alien_vs._Predator_(video_game)' },
+      { label: 'Upstream catalog: Alien vs Predator (Atari Jaguar)', href: 'https://ggemu.com/en/game/69d1873aeb21396d61959255' },
+    ],
+  },
+  'alien-vs-predator-arcade-1994': {
+    reviewedAt: '2026-12-21',
+    summary: 'Alien vs Predator is Capcom\'s 1994 arcade beat \'em up, a two-player side-scroller in which a Colonial Marine, a Predator or an Alien fights through seven stages of franchise enemies and their bosses.',
+    description: [
+      'While Rebellion was making the first-person Alien vs Predator for home consoles, Capcom produced an arcade version built on the same three characters and the same films. Two players work through seven stages, each one a horizontal run filled with soldiers, xenomorphs and predators, ending in a boss. The camera stays at the side, so the whole fight is a matter of spacing, timing and crowd control. Colour is used more boldly than in the Jaguar game, and the sprites are drawn large so the silhouettes read from a distance.',
+      'The three playable characters are the Colonial Marine, the Predator and the Alien, and they differ in range more than in speed. The Marine fires rifles and shotguns from a distance, the Predator relies on a plasma caster and wrist blades, and the Alien attacks with claws at close range. Each one also has a special move that is triggered by pressing attack and jump together, and that special move costs a slice of health as its price. Using it to clear a tight crowd is worth the cost; using it against a single enemy is a poor trade.',
+      'Weapons lying in the stages, including pulse rifles and smart guns, grant temporary firepower and can rescue a character whose health has already been spent on a special. Health does not come back on its own, so a run that burns through specials early tends to arrive at a boss with nothing left to spend. The boss fights are pattern-based and punishing, and recognising the pattern is worth more than any single special move. Two players who cover each other can also handle a boss that one player would have to fight alone.',
+      'This catalogue entry describes the arcade release of Alien vs Predator, dated 1994 and developed by Capcom. It is filed as a beat \'em up for two players, with an English interface and an age rating of 16, and it is marked as supporting online play on this site. The Atari Jaguar entry from the same year, made by Rebellion, is a first-person shooter and a separate game.',
+    ],
+    howToPlay: [
+      'Walk left and right along the stage, using the attack button for the basic strike and the jump button for the jump.',
+      'Press attack and jump together to unleash the character\'s special move, and remember that it costs part of your health.',
+      'Grab the weapons that appear in the stages, such as pulse rifles and smart guns, before the next wave arrives.',
+    ],
+    tips: [
+      'Hold the special move back until several enemies are lined up, since its health cost is only worth it against a crowd.',
+      'Pick up a dropped weapon when your own health is low, because borrowed firepower is cheaper than a trip to the continue screen.',
+      'Watch the boss pattern for a full round before attacking, and strike in the gap after its attack rather than during it.',
+    ],
+    faq: [
+      { question: 'How many players can play the arcade Alien vs Predator?', answer: 'Two players can play together, and this entry is marked as supporting online play on this site.' },
+      { question: 'Is the arcade Alien vs Predator the same as the Jaguar game?', answer: 'No, the Capcom arcade release of 1994 is a side-scrolling brawler, while the Rebellion Jaguar release of the same year is a first-person shooter for one player.' },
+      { question: 'How do I use the special moves?', answer: 'Press the attack and jump buttons at the same time, and expect the move to take a portion of your health as its cost.' },
+      { question: 'Do I need to install anything to play this on the site?', answer: 'No, this page serves a browser build of the game, there is no download step, and the site takes no money and does not sell access.' },
+      { question: 'How many stages are there in this arcade game?', answer: 'There are seven stages, and each one ends with a boss that has to be recognised and survived before the run continues.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Alien (franchise)', href: 'https://en.wikipedia.org/wiki/Alien_(franchise)' },
+      { label: 'Wikipedia: Capcom', href: 'https://en.wikipedia.org/wiki/Capcom' },
+      { label: 'Upstream catalog: Alien vs Predator (Arcade)', href: 'https://ggemu.com/en/game/69cf98d09bbc9c2ab2daf41b' },
+    ],
+  },
+  'monopoly-gba-2004': {
+    reviewedAt: '2026-12-21',
+    summary: 'Monopoly on the Game Boy Advance is the 2004 portable conversion built by Destination Software, a single-player board game that squeezes the property trading, rent and bankruptcy of the cardboard original into a small screen full of menus.',
+    description: [
+      'The Game Boy Advance brought the property-trading formula of Monopoly to a handheld screen in 2004, and Destination Software handled this conversion. It plays against computer opponents rather than passing cards across a table, and every decision the physical game involves has become a menu choice. The board is seen from above as a compact grid, and the four-sided movement of a token around it is reproduced faithfully. What the small screen cannot show is the physical table itself, so the presentation leans on numbers and short messages instead of props.',
+      'A turn begins with a dice roll and a move, and landing on a free property brings up the option to buy it or to let it go. Land on a rival\'s developed space and rent is due, scaled by how many houses stand there. Chance and Community Chest still turn up, as do taxes and the jail cell, so the pattern of a round follows the familiar board. The tension comes from the cash side, because money that goes into property is money that cannot cover a bad landing.',
+      'The mid-game is about completing colour groups and then protecting them. A set with houses and a hotel on it is a serious threat, which is exactly why trades matter, and the menus here make an offer or a refusal possible with the computer opponents. Mortgaging a deed is the pressure valve when the money runs out, and it freezes any buildings on that property while the loan is outstanding. Building early and building wide are different strategies, and the sensible one depends on which opponents are still in the game.',
+      'This catalogue entry describes Monopoly for the Game Boy Advance, released in 2004 and developed by Destination Software. It is catalogued as a board game for one player, with an English interface, an age rating of 3 and no online play. The Famicom entry for Monopoly in this catalogue is an older conversion from a different developer, with the same rules on different hardware.',
+    ],
+    howToPlay: [
+      'Roll the dice at the start of your turn and move the token the number of spaces shown.',
+      'Choose to buy a property when you land on one that is free, or decline and keep your cash for a better group.',
+      'Open the management menu to place houses and hotels on a complete colour group, and to trade or mortgage when you need to raise money.',
+    ],
+    tips: [
+      'Buy the cheaper spaces of a group first, because a set only pays once every property in it is yours.',
+      'Keep a cash reserve in hand, since rent on a developed group arrives without any warning.',
+      'Mortgage a deed rather than lose the game outright, since a frozen property can be unmortgaged later.',
+    ],
+    faq: [
+      { question: 'How do I play Monopoly on the Game Boy Advance?', answer: 'You roll the dice, move the token around the board, buy or decline the property you land on and pay rent to the opponents who own it.' },
+      { question: 'Can this version be played online?', answer: 'No, this entry is a single-player board game with no online play listed, so you play against the computer opponents.' },
+      { question: 'Is there a download for this page?', answer: 'No, this is a browser build served by this site, so nothing is downloaded and no setup is required, and the site takes no money from players.' },
+      { question: 'Can I trade with the computer players?', answer: 'Yes, trades can be proposed and refused through the menus, which is the main way a colour group gets completed or broken up.' },
+      { question: 'Who developed this Game Boy Advance version?', answer: 'Destination Software developed the 2004 Game Boy Advance release, and it carries an age rating of 3 with an English interface.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Game Boy Advance', href: 'https://en.wikipedia.org/wiki/Game_Boy_Advance' },
+      { label: 'Upstream catalog: Monopoly (Game Boy Advance)', href: 'https://ggemu.com/en/game/6b22df0bde1fa3e1c45988ce' },
+    ],
+  },
+  'monopoly-nes-1991': {
+    reviewedAt: '2026-12-21',
+    summary: 'Monopoly on the Famicom is the 1991 console conversion by Sculptured Software, a single-player board game that puts the full property trading of the classic game on the Japanese version of the NES, with menu-driven buying, building and trading.',
+    description: [
+      'Before the touch screens and the mobile boards came the cartridge, and this 1991 Famicom conversion from Sculptured Software is part of the wave of Monopoly releases that filled the early nineties consoles. It is a plain, workmanlike translation of the cardboard game: a board seen from above, a token, a pair of dice and a stack of computer opponents that play reasonably. The rules are the familiar ones, from Go and Jail to Free Parking and the tax squares. What is missing is the table, which is why the game leans on readable menus rather than animation.',
+      'The play is straightforward: roll the dice, move the token, and when you land on an unowned property the game offers a purchase that you can accept or decline, with the declined space going to auction. Landing on a rival\'s space costs rent, and that rent climbs as houses and then a hotel go up on the group. Buildings can only be placed on a set you own completely, which is what makes the early buying decisions worth some thought. Cards are drawn when the token reaches Chance or Community Chest, and they can move you, charge you or send you to jail.',
+      'Because there is no physical table, trades have to happen through the interface, and the interface here is slower than the modern handhelds. You pick through menus to name a property, offer it and wait for the computer to answer, so a swap that would take two seconds in person takes a good deal longer here. It also means the computer opponents hold their deeds less visibly than a human player would, which is worth remembering before you trust the board state on screen. Money is the score that matters, and a round ends when only one player is still solvent.',
+      'This catalogue entry describes Monopoly for the Famicom, released in 1991 and developed by Sculptured Software. It is listed as a board game for one player, in English, with an age rating of 3 and no online play. The Game Boy Advance entry for the same game in this catalogue is a later conversion from a different developer, with quicker menus.',
+    ],
+    howToPlay: [
+      'Press confirm to roll the dice and move the token the number of spaces the dice show.',
+      'When you land on a free property, choose to buy it or to decline and leave it to the auction.',
+      'Use the menus to place houses and hotels on a completed colour group and to propose trades to the other players.',
+    ],
+    tips: [
+      'Keep money aside for rent, because the computer opponents will land on your developed group when it hurts most.',
+      'Complete a colour group before building, since a house on an unfinished set collects very little.',
+      'Expect trades to take some menu work, so start the negotiation early rather than during a busy turn.',
+    ],
+    faq: [
+      { question: 'What version of Monopoly does this page cover?', answer: 'It covers the 1991 Famicom conversion made by Sculptured Software, which uses the same rules as the other Monopoly releases in this catalogue.' },
+      { question: 'Can I play this with other people online?', answer: 'No, this entry is listed for one player against computer opponents and carries no online play option.' },
+      { question: 'Do I have to download the game to play it?', answer: 'No, this page serves a browser build directly, so there is nothing to install, and the site takes no money and does not charge for access.' },
+      { question: 'How does this compare with the Game Boy Advance Monopoly?', answer: 'The Famicom release is the older conversion with slower menus and no touch input, while the Game Boy Advance version by another developer came later with faster, clearer screens.' },
+      { question: 'What happens when a player runs short of cash?', answer: 'That player is bankrupted and drops out, and the round carries on until one player still has money, which is the win condition in this conversion.' },
+    ],
+    sources: [
+      { label: 'Wikipedia: Monopoly', href: 'https://en.wikipedia.org/wiki/Monopoly' },
+      { label: 'Upstream catalog: Monopoly (Famicom)', href: 'https://ggemu.com/en/game/6b1e56b75edc99b9d64890a5' },
+    ],
+  },
+
 }
 
 const localizedTaikoEditorial: Partial<Record<Locale, GameEditorial>> = {
@@ -5077,7 +6354,7 @@ const chinesePlantsVsZombiesHybridEditorial: GameEditorial = {
     { question: '什么是杂交植物？', answer: '把两种以上原版植物的能力合到一张卡上的植物。这正是这个改编版的核心变化：一张卡可以同时输出和支援。' },
     { question: '需要下载吗？', answer: '目录把这个条目记为 HTML5 网页版本，直接在本页的播放器里就能玩。打开播放器，在游戏里开始即可。' },
     { question: '游戏是什么语言的？', answer: '目录写明只有简体中文，所以即使在本站的英文页或繁体中文页上，游戏界面仍然是简体中文。' },
-    { question: '可以和其他人一起玩吗？', answer: '这个目录条目标记为单人游戏、1 名玩家，所以浏览器版本没有对外说明联机功能。打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
+    { question: '《植物大战僵尸 杂交版》支持多人对战吗？', answer: '这个目录条目标记为单人游戏、1 名玩家，所以浏览器版本没有对外说明联机功能。打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
   ],
   sources: [
     { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
@@ -5112,7 +6389,7 @@ const traditionalChinesePlantsVsZombiesHybridEditorial: GameEditorial = {
     { question: '什麼是雜交植物？', answer: '把兩種以上原版植物的能力合到一張卡上的植物。這正是這個改編版的核心變化：一張卡可以同時輸出和支援。' },
     { question: '需要下載嗎？', answer: '目錄把這個條目記為 HTML5 網頁版本，直接在本頁的播放器裡就能玩。打開播放器，在遊戲裡開始即可。' },
     { question: '遊戲是什麼語言的？', answer: '目錄寫明只有簡體中文，所以即使在本站的英文頁或繁體中文頁上，遊戲介面仍然是簡體中文。' },
-    { question: '可以和其他人一起玩嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家，所以瀏覽器版本沒有對外說明連線功能。打算和朋友一起玩之前，請先確認目前播放器的選單。' },
+    { question: '《植物大戰僵屍 雜交版》支援多人對戰嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家，所以瀏覽器版本沒有對外說明連線功能。打算和朋友一起玩之前，請先確認目前播放器的選單。' },
   ],
   sources: [
     { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
@@ -5146,8 +6423,8 @@ const chinesePlantsVsZombiesEditorial: GameEditorial = {
     { question: '植物大战僵尸可以在线玩吗？', answer: '可以。本页提供浏览器入口，打开播放器就能在网页里玩，不必下载模拟器。实际可玩的内容以加载后的版本为准。' },
     { question: '植物大战僵尸怎么获得阳光？', answer: '阳光会从天而降，点击即可收集，向日葵则持续产出阳光。前期的阳光几乎都该花在向日葵上，因为后面所有的植物都要用阳光来买。' },
     { question: '游戏里都有哪些植物？', answer: '上游玩法说明点名的有三种：负责输出的豌豆射手、负责拖延的坚果墙，以及一次性清场的樱桃炸弹，向日葵负责产出阳光。更多植物以当前播放器里的种子卡片为准。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明只有英语，所以即使在本站的中文页上，游戏界面仍然是英文。' },
-    { question: '可以和其他人一起玩吗？', answer: '这个目录条目标记为单人游戏、1 名玩家、不支持联网，所以浏览器版本没有对外说明联机功能。零售原版同样是单人游戏，打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
+    { question: '《植物大战僵尸》的界面语言是什么？', answer: '目录写明只有英语，所以即使在本站的中文页上，游戏界面仍然是英文。' },
+    { question: '《植物大战僵尸》支持多人对战吗？', answer: '这个目录条目标记为单人游戏、1 名玩家、不支持联网，所以浏览器版本没有对外说明联机功能。零售原版同样是单人游戏，打算和朋友一起玩之前，请先确认当前播放器的菜单。' },
   ],
   sources: [
     { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
@@ -5181,8 +6458,8 @@ const traditionalChinesePlantsVsZombiesEditorial: GameEditorial = {
     { question: '植物大戰殭屍可以在線玩嗎？', answer: '可以。本頁提供瀏覽器入口，打開播放器就能在網頁裡玩，不必下載模擬器。實際可玩的內容以載入後的版本為準。' },
     { question: '植物大戰殭屍怎麼獲得陽光？', answer: '陽光會從天而降，點擊即可收集，向日葵則持續產出陽光。前期的陽光幾乎都該花在向日葵上，因為後面所有的植物都要用陽光來買。' },
     { question: '遊戲裡都有哪些植物？', answer: '上游玩法說明點名的有三種：負責輸出的豌豆射手、負責拖延的堅果牆，以及一次性清場的櫻桃炸彈，向日葵負責產出陽光。更多植物以目前播放器裡的種子卡片為準。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明只有英語，所以即使在本站的中文頁上，遊戲介面仍然是英文。' },
-    { question: '可以和其他人一起玩嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家、不支援連線，所以瀏覽器版本沒有對外說明連線功能。零售原版同樣是單人遊戲，打算和朋友一起玩之前，請先確認目前播放器的選單。' },
+    { question: '《植物大戰僵屍》的介面語言是什麼？', answer: '目錄寫明只有英語，所以即使在本站的中文頁上，遊戲介面仍然是英文。' },
+    { question: '《植物大戰僵屍》支援多人對戰嗎？', answer: '這個目錄條目標記為單人遊戲、1 名玩家、不支援連線，所以瀏覽器版本沒有對外說明連線功能。零售原版同樣是單人遊戲，打算和朋友一起玩之前，請先確認目前播放器的選單。' },
   ],
   sources: [
     { label: 'Steam：Plants vs. Zombies GOTY Edition', href: 'https://store.steampowered.com/app/3590/' },
@@ -5217,7 +6494,7 @@ const chineseKartRiderEditorial: GameEditorial = {
     { question: '跑跑卡丁车怎么漂移加速？', answer: '按住漂移键同时转向进入弯道，在出弯的瞬间松开，车子就会得到一段加速。漂移蓄得越久加速越强，但转过头的弯道会把优势抵消掉。' },
     { question: '跑跑卡丁车有哪些道具？', answer: '上游玩法说明点名的有导弹和护盾两种：导弹用来攻击前面的车，护盾用来挡住别人的攻击。更多道具以当前赛道里的道具箱为准。' },
     { question: '可以用手机玩吗？', answer: '目录把这一条目标记为仅支持电脑端，所以本站不给手机提供内嵌播放器，手机用户请前往官方页面。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言只有简体中文，所以无论在本站的哪种语言页上，游戏界面都是简体中文。' },
+    { question: '《跑跑卡丁车》的界面语言是什么？', answer: '目录写明界面语言只有简体中文，所以无论在本站的哪种语言页上，游戏界面都是简体中文。' },
   ],
   sources: [
     { label: 'Wikipedia：KartRider', href: 'https://en.wikipedia.org/wiki/KartRider' },
@@ -5251,7 +6528,7 @@ const traditionalChineseKartRiderEditorial: GameEditorial = {
     { question: '跑跑卡丁車怎麼漂移加速？', answer: '按住漂移鍵同時轉向進入彎道，在出彎的瞬間鬆開，車子就會得到一段加速。漂移蓄得越久加速越強，但轉過頭的彎道會把優勢抵消掉。' },
     { question: '跑跑卡丁車有哪些道具？', answer: '上游玩法說明點名的有飛彈和護盾兩種：飛彈用來攻擊前面的車，護盾用來擋住別人的攻擊。更多道具以目前賽道裡的道具箱為準。' },
     { question: '可以用手機玩嗎？', answer: '目錄把這一條目標記為僅支援電腦端，所以本站不給手機提供內嵌播放器，手機玩家請前往官方頁面。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言只有簡體中文，所以無論在本站的哪種語言頁上，遊戲介面都是簡體中文。' },
+    { question: '《跑跑卡丁車》的介面語言是什麼？', answer: '目錄寫明介面語言只有簡體中文，所以無論在本站的哪種語言頁上，遊戲介面都是簡體中文。' },
   ],
   sources: [
     { label: 'Wikipedia：KartRider', href: 'https://en.wikipedia.org/wiki/KartRider' },
@@ -5285,7 +6562,7 @@ const chineseTarzanEditorial: GameEditorial = {
     { question: '泰山闯天关2是赌博游戏吗？', answer: '上游把它描述为街机式的博彩游戏，结果由随机数生成器决定，玩家只能选择下注的符号和赔付倍率，没有可以练习的技巧。' },
     { question: '这个游戏支持多人吗？', answer: '目录标记为单人游戏、1 名玩家、不支持联网，所以它没有联机对战玩法。' },
     { question: '玩这个游戏需要付费吗？', answer: '本站提供的是网页入口，游戏内的分数只是游戏内的虚拟计数，本页不提供任何投注、充值或提现功能。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言有简体中文和繁体中文两种。' },
+    { question: '《泰山闯天关2》的界面语言是什么？', answer: '目录写明这一条目的界面同时提供简体中文和繁体中文。' },
   ],
   sources: [
     { label: 'Wikipedia：International Game System', href: 'https://en.wikipedia.org/wiki/International_Game_System' },
@@ -5319,7 +6596,7 @@ const traditionalChineseTarzanEditorial: GameEditorial = {
     { question: '泰山闖天關2是賭博遊戲嗎？', answer: '上游把它描述為街機式的博彩遊戲，結果由隨機數生成器決定，玩家只能選擇下注的符號和賠付倍率，沒有可以練習的技巧。' },
     { question: '這個遊戲支援多人嗎？', answer: '目錄標記為單人遊戲、1 名玩家、不支援連線，所以它沒有連機對戰玩法。' },
     { question: '玩這個遊戲需要付費嗎？', answer: '本站提供的是網頁入口，遊戲內的分數只是遊戲內的虛擬計數，本頁不提供任何投注、充值或提現功能。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言有簡體中文和繁體中文兩種。' },
+    { question: '《泰山闖天關2》的介面語言是什麼？', answer: '目錄寫明這一條目的介面同時提供簡體中文和繁體中文。' },
   ],
   sources: [
     { label: 'Wikipedia：International Game System', href: 'https://en.wikipedia.org/wiki/International_Game_System' },
@@ -5353,7 +6630,7 @@ const chineseDenshiKibanEditorial: GameEditorial = {
     { question: '电子基盘怎么和牌？', answer: '手牌凑齐四组面子加一对雀牌就是和牌型，可以吃、碰、杠，听牌时可以宣言立直。' },
     { question: '电子基盘和普通麻将有什么不同？', answer: '它把四人麻将改成一人对机器的对局机台形式，玩的是完整的日本立直麻将规则，另外还带有换牌之类的特殊机制。' },
     { question: '目录里的年份是哪一个？', answer: '条目地址写的是 1981 年，上游记录的发行年份字段填的是 1993 年，两处对不上，进入游戏后可以先看标题画面确认。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言有简体中文和繁体中文两种。' },
+    { question: '《电子基盘》的界面语言是什么？', answer: '上游记录写明这一款同时提供简体中文和繁体中文界面。' },
   ],
   sources: [
     { label: 'Wikipedia：Nichibutsu', href: 'https://en.wikipedia.org/wiki/Nichibutsu' },
@@ -5388,7 +6665,7 @@ const traditionalChineseDenshiKibanEditorial: GameEditorial = {
     { question: '電子基盤怎麼和牌？', answer: '手牌湊齊四組面子加一對雀牌就是和牌型，可以吃、碰、槓，聽牌時可以宣言立直。' },
     { question: '電子基盤和普通麻將有什麼不同？', answer: '它把四人麻將改成一人對機器的對局機台形式，玩的是完整的日本立直麻將規則，另外還帶有換牌之類的特殊機制。' },
     { question: '目錄裡的年份是哪一個？', answer: '條目地址寫的是 1981 年，上游記錄的發行年份欄位填的是 1993 年，兩處對不上，進入遊戲後可以先看標題畫面確認。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言有簡體中文和繁體中文兩種。' },
+    { question: '《電子基盤》的介面語言是什麼？', answer: '上游記錄寫明這一款同時提供簡體中文和繁體中文介面。' },
   ],
   sources: [
     { label: 'Wikipedia：Nichibutsu', href: 'https://en.wikipedia.org/wiki/Nichibutsu' },
@@ -5491,7 +6768,7 @@ const chineseJianXiaQingYuan2Editorial: GameEditorial = {
     { question: '剑侠情缘 - 贰和新剑侠情缘有什么区别？', answer: '《剑侠情缘 - 贰》更早一年，主角是南宫飞云；页面上的《新剑侠情缘》主角是独孤剑，故事背景同为宋代。' },
     { question: '游戏里的心法是什么？', answer: '心法就是内功招式，属于强力输出手段，不同属性的心法对不同敌人效果不同，配合血瓶一起用才稳。' },
     { question: '战斗是回合制吗？', answer: '不是。战斗直接在地图上实时进行，近战挥剑、心法和吃药都要按时机。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言有简体中文和繁体中文两种。' },
+    { question: '《剑侠情缘 - 贰》的界面语言是什么？', answer: '目录把这一条目的界面语言写成简体中文和繁体中文两种。' },
   ],
   sources: [
     { label: 'Wikipedia：Kingsoft', href: 'https://en.wikipedia.org/wiki/Kingsoft' },
@@ -5525,7 +6802,7 @@ const traditionalChineseJianXiaQingYuan2Editorial: GameEditorial = {
     { question: '劍俠情緣 - 貳和新劍俠情緣有什麼區別？', answer: '《劍俠情緣 - 貳》更早一年，主角是南宮飛雲；頁面上的《新劍俠情緣》主角是獨孤劍，故事背景同為宋代。' },
     { question: '遊戲裡的心法是什麼？', answer: '心法就是內功招式，屬於強力輸出手段，不同屬性的心法對不同敵人效果不同，配合血瓶一起用才穩。' },
     { question: '戰鬥是回合制嗎？', answer: '不是。戰鬥直接在地圖上實時進行，近戰揮劍、心法和吃藥都要按時機。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言有簡體中文和繁體中文兩種。' },
+    { question: '《劍俠情緣 - 貳》的介面語言是什麼？', answer: '目錄把這一條目的介面語言寫成簡體中文和繁體中文兩種。' },
   ],
   sources: [
     { label: 'Wikipedia：Kingsoft', href: 'https://en.wikipedia.org/wiki/Kingsoft' },
@@ -5559,7 +6836,7 @@ const chineseDouDiZhuEditorial: GameEditorial = {
     { question: '超级斗地主几个人玩？', answer: '三人成局，一名地主加两名农民。目录把这一条目标记为单人游戏，网页版可能由电脑充当另外两名玩家。' },
     { question: '炸弹怎么用？', answer: '炸弹压任何普通牌型，火箭压一切，但炸弹数量有限，最好留到对手快要出完牌的时候再用。' },
     { question: '有排位和金币吗？', answer: '上游提到游戏带有排位和虚拟货币机制，那是游戏内部的排行与点数，本站不提供任何充值或提现。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言有简体中文和繁体中文两种。' },
+    { question: '《超级斗地主》的界面语言是什么？', answer: '这一条目录记录给出的界面语言是简体中文和繁体中文两种。' },
   ],
   sources: [
     { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
@@ -5593,7 +6870,7 @@ const traditionalChineseDouDiZhuEditorial: GameEditorial = {
     { question: '超級斗地主幾個人玩？', answer: '三人成局，一名地主加兩名農民。目錄把這一條目標記為單人遊戲，網頁版可能由電腦充當另外兩名玩家。' },
     { question: '炸彈怎麼用？', answer: '炸彈壓任何普通牌型，火箭壓一切，但炸彈數量有限，最好留到對手快要出完牌的時候再用。' },
     { question: '有排位和金幣嗎？', answer: '上游提到遊戲帶有排位和虛擬貨幣機制，那是遊戲內部的排行與點數，本站不提供任何充值或提現。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言有簡體中文和繁體中文兩種。' },
+    { question: '《超級斗地主》的介面語言是什麼？', answer: '這一條目錄記錄給出的介面語言是簡體中文和繁體中文兩種。' },
   ],
   sources: [
     { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
@@ -5627,7 +6904,7 @@ const chineseLongHuBangEditorial: GameEditorial = {
     { question: '龙虎榜 2怎么玩？', answer: '在网格上押龙、虎或其他图案，按下开始让灯号轮转，最后停在哪一格就按那个图案的赔率结算。' },
     { question: '龙虎榜 2能赢钱吗？', answer: '游戏里的分数只是游戏内的虚拟计数，本页不提供任何投注、充值或提现功能。结果由随机数决定，没有可以练习的技巧。' },
     { question: '可以多人一起玩吗？', answer: '目录标记为单人游戏、1 名玩家、不支持联网，没有联机对战玩法。' },
-    { question: '这个游戏是什么语言的？', answer: '目录写明界面语言有简体中文和繁体中文两种。' },
+    { question: '《龙虎榜 2》的界面语言是什么？', answer: '这一款在目录里的界面语言写作简体中文和繁体中文两种。' },
   ],
   sources: [
     { label: 'Wikipedia：International Game System', href: 'https://en.wikipedia.org/wiki/International_Game_System' },
@@ -5661,7 +6938,7 @@ const traditionalChineseLongHuBangEditorial: GameEditorial = {
     { question: '龍虎榜 2怎麼玩？', answer: '在網格上押龍、虎或其他圖案，按下開始讓燈號輪轉，最後停在哪一格就按那個圖案的賠率結算。' },
     { question: '龍虎榜 2能贏錢嗎？', answer: '遊戲裡的分數只是遊戲內的虛擬計數，本頁不提供任何投注、充值或提現功能。結果由隨機數決定，沒有可以練習的技巧。' },
     { question: '可以多人一起玩嗎？', answer: '目錄標記為單人遊戲、1 名玩家、不支援連線，沒有連機對戰玩法。' },
-    { question: '這個遊戲是什麼語言的？', answer: '目錄寫明介面語言有簡體中文和繁體中文兩種。' },
+    { question: '《龍虎榜 2》的介面語言是什麼？', answer: '這一款在目錄裡的介面語言寫作簡體中文和繁體中文兩種。' },
   ],
   sources: [
     { label: 'Wikipedia：International Game System', href: 'https://en.wikipedia.org/wiki/International_Game_System' },
@@ -5671,6 +6948,778 @@ const traditionalChineseLongHuBangEditorial: GameEditorial = {
 
 // The reviewed copy of the pages that are not written in English. A page is
 // only published in a language when it has its own copy in that language.
+
+// The four pages below used to carry the same generated sentences, with only
+// the game title changed, so the Chinese pages of this series are written out
+// one by one here.
+const chineseStreetsOfRageEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage》（怒之铁拳）是 SEGA 1991 年在 Mega Drive 上推出的横版清版动作游戏，本系列的第一作。主角 Axel 与 Blaze 替被黑帮接管的街区清场，逐段推进，最后对上幕后头目。',
+  description: [
+    '这一作把八十年代末的横版清版动作搬到了 Mega Drive（Genesis）上：画面横向卷动，敌人从两侧涌来，你得在屏幕被塞满之前把它们清掉。首发于 1991 年，同一套程序在欧洲和日本分别用过 Bare Knuckle 这样的别名。',
+    '可选主角有 Axel 和 Blaze 两人，背景是黑帮已经接管了城市街区，他们替街区出头。关卡由好几段街区组成，每一段都要先解决掉一整批杂兵再往前走，最后面对的是这一系列最有名的黑帮头目。',
+    '动作系统简单直接：拳、脚、跳跃和必杀技。必杀技会吃掉一点体力，所以它值得按的时刻是被围住的时候，而不是开场清场。敌人还会掉下水管、刀这类武器，捡起来能省不少力气，不过挨打时武器也会脱手。',
+    '目录条目把它记为 1991 年的 Mega Drive 作品，分类为清版动作，标记为单人、不支持联网，建议年龄 12 岁，界面语言为英语。',
+  ],
+  howToPlay: [
+    '先把一段屏幕上的杂兵清干净再往前走，站着不动只会让背后也被围上。',
+    '手里有武器时优先用在杂兵成群的地方，徒手打三四个小兵比想象中费体力。',
+    '必杀技留到被围住或者要打倒杂兵头目时再按，平路上用拳脚推进更划算。',
+  ],
+  tips: [
+    '被堵住时先跳一下再出招，跳击常常能打散围上来的阵型。',
+    '地上掉了武器要记得捡回，少一把刀就等于多打一轮。',
+    '血量偏低的时候不要贪最后一刀，绕开杂兵群先往前走更安全。',
+  ],
+  faq: [
+    { question: '《Streets of Rage》可以在线玩吗？', answer: '可以。这一页在浏览器的播放器里运行，打开页面点击开始就能进入游戏，不必另外下载模拟器。' },
+    { question: '《Streets of Rage》支持两个人一起玩吗？', answer: '不支持。目录把它标记为单人游戏，也不支持联网，这一作没有双人合作模式。' },
+    { question: '《Streets of Rage》怎么打比较省力？', answer: '先清场再推进，武器优先用在杂兵成群的地方，必杀技留到被围住时再按，这三件事做到位，体力消耗会明显下降。' },
+    { question: '《Streets of Rage》是系列的第几作？', answer: '第一作，1991 年推出，后面还有 1992 年的续作和 1994 年的第三代。' },
+    { question: '这个游戏的界面是什么语言的？', answer: '目录写明界面语言为英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage' },
+    { label: '上游目录：Streets of Rage', href: 'https://ggemu.com/en/game/6a5856cd150992256cd03077' },
+  ],
+}
+
+const chineseStreetsOfRage2Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage 2》（怒之铁拳 II）是 SEGA 1992 年的横版清版动作续作。这一作把角色扩到四名、加入了连段与更漂亮的人物立绘，配乐也换成当时最有名的街机摇滚。',
+  description: [
+    '续作在 1992 年推出，画面比初代细腻不少，人物不再只是方块似的像素，而是一张张立绘加上会动的表情，这在当年的 Mega Drive 上是很大的卖相。',
+    '可选角色扩成四名：Axel、Blaze、Skate 和矮人 Gilius Thunderhead。四人各有自己的体型和必杀技，Skate 用滑板动作、Gilius 力量最猛，队伍搭配不同，打法也会跟着变。',
+    '系统上的改动比画面更实在：连续按同一方向和攻击键可以接连段，连段接上必杀技是清掉一整片杂兵最快的办法；必杀技依然会消耗一点体力，所以仍要挑时机按。',
+    '上游把这一条目标为 1992 年的 Mega Drive 清版动作作品，单人游玩、不开放联网，界面语言是英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '同一时间按方向键和攻击键接出连段，把连段最后一下接上必杀技，一轮就能清掉一群小兵。',
+    '选角色时先想清楚要打哪一关：Gilius 靠蛮力，Skate 的滑板攻击范围大，Axel 和 Blaze 的招式更均衡。',
+    '被围住时优先跳出去重排阵型，落地那一瞬间的拳脚通常比硬接必杀技更划算。',
+  ],
+  tips: [
+    '连段一旦断了就不要硬按方向键，改用拳脚把对手打回原位再重新起手。',
+    'Gilius 的力气大但速度慢，把他放在队伍前面顶住第一波比较合适。',
+    '必杀技留着打杂兵头目，前面的小兵用连段清更省体力。',
+  ],
+  faq: [
+    { question: '《Streets of Rage 2》能在浏览器里玩吗？', answer: '能。播放器就嵌在这一页里，点开始游戏即可，键盘和手柄都能操作。' },
+    { question: '《Streets of Rage 2》有几个可选角色？', answer: '四名，分别是 Axel、Blaze、Skate 和 Gilius Thunderhead，各有各的招式和必杀技。' },
+    { question: '《Streets of Rage 2》可以连招吗？', answer: '可以。连续按攻击键能接出连段，把连段接上必杀技是清场最有效率的打法。' },
+    { question: '《Streets of Rage 2》可以联机对战吗？', answer: '不可以。目录把这一条目标记为单人游戏，没有对外说明的联网功能。' },
+    { question: '《Streets of Rage 2》的界面语言是什么？', answer: '上游把它记为英语界面。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage 2', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage_2' },
+    { label: '上游目录：Streets of Rage 2', href: 'https://ggemu.com/en/game/6a5857a3150992256cd0364f' },
+  ],
+}
+
+const chineseStreetsOfRage3Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage 3》（怒之铁拳 III）是 SEGA 1994 年的横版清版动作作品，也是初代三部曲的收尾。加入双人同屏、闪避翻滚、可解锁角色和多条分支路线，结局会随时间变化。',
+  description: [
+    '1994 年的这一作把整个系列推向了新的形态：双人可以同屏配合，一名玩家负责打，另一名照看侧面，后期的关卡也因此好打了不少。',
+    '可选角色从四人扩到六人，起手四人之外还有两名要靠游戏进度解锁。每个人都多了冲刺和闪避翻滚，闪避翻滚不只是逃生手段，它自带一段能打人的动画，是被包围时最划算的动作。',
+    '关卡结构是这一代改动最大的地方：一段关卡会分成两条路线，各有各的地形和敌人配置，你走的路会影响后面的安排。武器改成有耐久，用到一定次数就会断；结局同样看你在关卡里花了多少时间。',
+    '上游记录标注这一作是 1994 年的 Mega Drive 作品，类型为清版动作，单人游玩、不可联网，界面语言为英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '被围住时先翻滚拉开距离，再回头输出，翻滚带攻击，比硬吃一下必杀技划算。',
+    '武器有耐久，快要断的时候提前换一把，别指望它撑完整个房间。',
+    '双人同屏时一人负责清正面，一人盯着侧边补刀，分工比两个人挤在一起打更顺。',
+  ],
+  tips: [
+    '同一个必杀技反复用会变强，轮流换招反而把等级练不上去。',
+    '解锁出来的角色值得换着玩，其中有一位能把地上的武器变成能量弹。',
+    '结局跟时间和难度挂钩，心急跳过支线只会拿到次一点的结局。',
+  ],
+  faq: [
+    { question: '《Streets of Rage 3》支持双人一起玩吗？', answer: '支持，而且这是这一代的主打之一。两名玩家可以同屏打同一关，第二名玩家拿不了武器，部分解锁角色仍然只能单人使用。' },
+    { question: '《Streets of Rage 3》的结局有什么区别？', answer: '游戏里有多个结局，拿到哪一个取决于你选的难度和在这一关花了多少时间，最好的结局还留了给系列后来复活的伏笔。' },
+    { question: '《Streets of Rage 3》的必杀技会掉血吗？', answer: '一开始会，但只要打中敌人把能量槽充满，之后的必杀技就不再扣体力，这也是一直进攻比一味防守更划算的原因。' },
+    { question: '《Streets of Rage 3》是系列的最后一部吗？', answer: '它是最初三部曲的收尾，1994 年之后这个系列改由其他团队接手，以新的名字重新出现过。' },
+    { question: '《Streets of Rage 3》的界面语言是什么？', answer: '目录写明为英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage 3', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage_3' },
+    { label: '上游目录：Streets of Rage 3', href: 'https://ggemu.com/en/game/6a585841150992256cd03af4' },
+  ],
+}
+
+const chineseGoldenAxe2Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Golden Axe II》（黄金斧 II）是 SEGA 1991 年的横版动作砍杀作品，中世纪奇幻背景。玩家从三名英雄中选一人上路，靠巨斧、长剑与魔法打穿敌阵，把黄金斧从黑暗古尔德手里夺回来。',
+  description: [
+    '这一作延续了初代《Golden Axe》的奇幻外壳：城邦被黑暗势力占据，英雄要一路向上爬，最后夺回被带走的黄金斧。它的节奏比街机原作慢一些，关卡也更长。',
+    '三名英雄的差别很大：Ax Battler 用阔斧，攻守均衡；Gilius Thunderhead 是矮人，力量最大，动作也最慢；Tyris Flare 是精灵，体型最小，出手最快，靠火焰魔法取胜。选谁几乎决定了整局的打法。',
+    '除了近身武器，魔法是另一条路。Gilius 的雷电和 Tyris 的火球可以清掉成群的敌人，但魔法有使用次数限制，用完之后剩下的关卡就得靠斧子和剑。',
+    '上游把这一条目记为 1991 年的 Mega Drive 作品，分类为清版动作，单人游玩、不支持联网，界面语言为英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '开局先定路线：想省事就选 Tyris Flare 求快，想硬碰硬就选 Ax Battler 求稳。',
+    '魔法留着打密集的杂兵，等敌人散开以后改用斧子和剑推进。',
+    '被围住时用跳跃攻击脱身，这一作的跳跃键位和攻击键不同，先确认再按。',
+  ],
+  tips: [
+    'Gilius 的动作慢，被敌人围着时反而吃亏，早点拉开距离比硬拼更实际。',
+    '每一关的魔法次数是有限的，别在开头的小兵身上浪费。',
+    '捡到的武器和药水在关卡中途就会消失，不要指望留着下一关用。',
+  ],
+  faq: [
+    { question: '《Golden Axe II》可以在线玩吗？', answer: '可以。游戏在浏览器的模拟器里跑，打开页面点开始就能操作，不需要另外装模拟器。' },
+    { question: '《Golden Axe II》有哪几个角色？', answer: '三个：阔斧战士 Ax Battler、矮人 Gilius Thunderhead 和精灵 Tyris Flare，每个人的武器和魔法都不一样。' },
+    { question: '《Golden Axe II》可以几个人玩？', answer: '目录把这一条目标记为单人游戏、1 名玩家，也不支持联网。' },
+    { question: '《Golden Axe II》的故事讲的是什么？', answer: '黑暗势力夺走了黄金斧，三名英雄各自上路，一路清掉挡路的敌人，最后把黄金斧夺回来。' },
+    { question: '《Golden Axe II》的界面语言是什么？', answer: '上游记录标注的是英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Golden Axe II', href: 'https://en.wikipedia.org/wiki/Golden_Axe_II' },
+    { label: '上游目录：Golden Axe II', href: 'https://ggemu.com/en/game/6ad82762b73eac80ed9b795e' },
+  ],
+}
+
+const chineseKingOfFighters98Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The King of Fighters ’98》（拳皇 ’98）是 SNK 1998 年的街机格斗作品，也是《热血物语》《龙虎之拳》等前作的汇总大会。三名角色一组轮流出战，没有故事限制，是系列里最纯粹的对战版本之一。',
+  description: [
+    '这一代取消了前一年的主线剧情，改成没有胜负限制的梦境擂台：能登场的角色来自《热血物语》《龙虎之拳》《艺术大师》《拳皇》各代，规模大到可以自己组队。',
+    '对战规则是三人一组，按顺序一对一出场，赢下一场就能继续留下，输掉就由下一位顶上。真正拉开差距的还有角色选择画面上的模式设定：ADV 模式有额外设定，2000 模式则把能量与倒地规则统一起来，两种打法的节奏完全不同。',
+    '系统上还有后来被反复研究的无限连段，也就是利用特定的取消关系让一套连击不落地。这让能量槽的分配变得非常讲究，也是街机时代后期玩家争论最多的部分。',
+    '上游条目把它记为 1998 年的街机格斗作品，标记为 2 人、支持联网，界面语言为英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '先决定队伍顺序：把擅长起手或者擅长收尾的人放在前后两端，中间留给能扛的角色。',
+    '选定 ADV 还是 2000 模式再开局，两套规则下的倒地处理和能量节奏差很多，别混着打。',
+    '用普通技把对手逼到墙角再接必杀技，比在场地中央空放一个大招更有效。',
+  ],
+  tips: [
+    '能量不要一次用光，留一段在对手血量见底时收尾。',
+    '把对手打飞后追过去接落地，街机版的伤害往往比空中追击更划算。',
+    '每次出招前先确认站位，格斗游戏里一次走位失误比挨一下还亏。',
+  ],
+  faq: [
+    { question: '《The King of Fighters ’98》可以两个人对战吗？', answer: '可以。上游把这一条目标记为 2 人并支持联网，街机版本本来就是为双人对战设计的。' },
+    { question: '《The King of Fighters ’98》是系列第几作？', answer: '是 1998 年的作品，游戏本身没有主线剧情，属于把历代角色集合起来的对战版本。' },
+    { question: '《The King of Fighters ’98》有几种难度模式？', answer: '难度本身可以调，但更常被讨论的是角色选择画面上的 ADV 模式与 2000 模式，两者的规则并不相同。' },
+    { question: '《The King of Fighters ’98》能在网页里玩吗？', answer: '能，本页提供了浏览器里的入口，街机操作习惯和手柄都可以直接用。' },
+    { question: '《The King of Fighters ’98》的界面语言是什么？', answer: '上游把这一款的界面记为英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：The King of Fighters ’98', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_%2798' },
+    { label: '上游目录：The King of Fighters ’98', href: 'https://ggemu.com/en/game/699955c6918c0efd7fd060f7' },
+  ],
+}
+
+const chineseKingOfFighters2002Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The King of Fighters 2002》（拳皇 2002）是 SNK 2002 年的街机格斗作品，也是系列第九作。这一代取消了前后几作使用的交替追击系统，改成纯三人组队的连续对决。',
+  description: [
+    '2002 年的这一作在系列里算是一次大手术：上一代还保留的交替追击机制被整个拿掉，战斗变成纯粹的三对三排队对决，每名角色各自打完一场。',
+    '可登场的角色来自 SNK 早年的作品库，人数比前作更多，而且没有主线剧情限制，想换谁就换谁。四键的操作方式依旧，拳和脚各有轻重两档，能量槽随着打中对手而累积。',
+    '少了一层追击之后，重心回到单挑的质量上：起身、压制和连段的衔接决定胜负，能量槽什么时候放、留给谁收尾，成了这一代最常被讨论的问题。',
+    '上游把这条目标为 2002 年的街机格斗作品，2 人游玩、开放联网，界面语言为英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '三个人出场顺序要搭配：把起手强的放第一个，收尾强的放第三个，中间那位负责拖时间。',
+    '能量槽在对手倒地时不会自动清空，把它留到自己能连上两三个回合的时候再用。',
+    '这一代没有交替追击，遇到对手倒地就用自己的角色继续压，别指望队友补刀。',
+  ],
+  tips: [
+    '倒地起身的瞬间是最好打的时机，对手刚站起来时防御还没有调整好。',
+    '重脚比轻脚慢但伤害高，进攻时用轻脚牵制，确攻时才动重脚。',
+    '角色熟练度比阵容更重要，先把三个人各自练到能稳定连段再谈队伍搭配。',
+  ],
+  faq: [
+    { question: '《The King of Fighters 2002》和前一代有什么不同？', answer: '最大区别是取消了交替追击系统，战斗改为纯粹的三对三排队对决，没有队友补刀这一层。' },
+    { question: '《The King of Fighters 2002》是系列第几作？', answer: '第九作，2002 年在街机推出，人物规模是当时系列里最大的一次。' },
+    { question: '《The King of Fighters 2002》支持双人对战吗？', answer: '支持，上游记录标记为 2 人并带有联网标记，这是街机格斗的常规配置。' },
+    { question: '《The King of Fighters 2002》可以在线玩吗？', answer: '可以，本页的播放器直接运行街机原版，不需要额外下载。' },
+    { question: '《The King of Fighters 2002》的界面语言是什么？', answer: '目录写明是英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：The King of Fighters 2002', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_2002' },
+    { label: '上游目录：The King of Fighters 2002', href: 'https://ggemu.com/en/game/69ce1c8482fc0d493a9f5fc2' },
+  ],
+}
+
+const chineseOcarinaOfTimeEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The Legend of Zelda: Ocarina of Time》（塞尔达传说：时之笛）是任天堂 1998 年 N64 上的三维动作冒险作品。少年林克走进海拉鲁，收集灵之石与勋章，在时间的两端之间来回奔跑。',
+  description: [
+    '这是把《塞尔达传说》从俯视平面搬到三维里的那一作。1998 年的 N64 撑不起今天习以为常的画面，但有限的多边形配上贴图已经足够让房间、城镇和地牢读得清楚。',
+    '故事从少年林克开始：他在科基里森林长大，梦见一枚三角力量散落到海拉鲁各地。收集三块精灵之石和三枚历代英雄的勋章，才能打开最后的门，而每一次开门都让林克长大一次，于是同一个地点会以少年和成年的两种面貌出现。',
+    '打斗是即时进行的，不是回合制：挥剑、格挡、举盾和锁定都靠手柄按钮完成，敌人的攻击前摇看得出来，学会看那一下就少挨很多。解开谜题的方式也在变，很多机关要靠道具的具体用法而不是单纯的钥匙。',
+    '上游条目把它记为 1998 年的 N64 动作冒险作品，单人游玩、不支持联网，界面语言有日语和英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '进地牢前先把剑术和体力补满，第一层的小怪不练手，后面会很难打。',
+    '遇到拿盾的怪从侧面绕，绕到背后一刀解决比正面硬砍省血。',
+    '同一个地点的少年版和成年版差别很大，回去之前先想清楚自己要找的是哪一面的东西。',
+  ],
+  tips: [
+    '第一次进地牢迷路很正常，记住回去的路比一路清怪更重要。',
+    '拿到新道具先在手柄菜单里读一遍它的说明，很多机关的解法就写在里面。',
+    '别急着打最终头目，把该拿的道具拿齐，战斗难度会差很多。',
+  ],
+  faq: [
+    { question: '《时之笛》可以在线玩吗？', answer: '可以。游戏运行在页面里的 N64 模拟器上，打开页面点击开始即可进入。' },
+    { question: '《时之笛》可以联机吗？', answer: '不行。上游把这一条目标记为单人游戏，没有对外说明的联机功能。' },
+    { question: '《时之笛》讲的是什么故事？', answer: '少年林克为了阻止加农多夫取得三角力量，收集精灵之石与历代英雄的勋章，并在时间的两端之间来回奔跑。' },
+    { question: '《时之笛》属于什么类型？', answer: '动作冒险类，三维视角的即时战斗加上解谜。' },
+    { question: '这个游戏的界面语言有哪些？', answer: '目录写明界面语言有日语和英语两种。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Ocarina of Time', href: 'https://en.wikipedia.org/wiki/Ocarina_of_Time' },
+    { label: '上游目录：The Legend of Zelda: Ocarina of Time', href: 'https://ggemu.com/en/game/69ccc9cae9b9c3b4b736ef66' },
+  ],
+}
+
+const chineseMajoraMaskEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The Legend of Zelda: Majora’s Mask》（塞尔达传说：梦之假面）是任天堂 2000 年 N64 上的动作冒险作品。林克要在三天之内阻止月亮坠向特米那，靠吹奏时间之笛把一天倒回去重来。',
+  description: [
+    '这一作比《时之笛》更狠，也更独特。故事发生在面具王国特米那，一个注定被落下的月亮砸中的世界，林克必须在三天的循环里做完所有事。',
+    '时间既是关卡也是资源。吹响时间之笛可以把一天倒回去、加快或者放慢，倒回过去时大部分进度会重置，但面具、歌曲和重要道具会留下来。三天听起来宽裕，实际上每一个夜晚都要花在赶路上。',
+    '面具是这一代的收集主线：每个面具都来自一位愿意交换的怪人，拿到面具才能进新的区域。面具也换能力，比如变成半透明穿过墙，或者变成青蛙重新跳。',
+    '上游记录标注它是 2000 年的 N64 动作冒险作品，单人游玩、没有联网标记，界面语言有日语和英语，建议年龄 12 岁。',
+  ],
+  howToPlay: [
+    '第一天先跑图把路认熟，别急着打怪，夜晚来得比想象中早。',
+    '面具按区域拿到手再往下走，很多门只有戴上面具才开得动。',
+    '把时间之笛的曲谱早点记熟，倒回一天是这一作最常用的工具。',
+  ],
+  tips: [
+    '同一晚重跑一段路，比第二天重来省时间得多。',
+    '钟塔是这一作的中心，先去那里看一次时间表的走法，后面才不会被倒计时追着跑。',
+    '青蛙形态不能说话但能跳得高，赶路时比走路快。',
+  ],
+  faq: [
+    { question: '《梦之假面》的时间只有三天吗？', answer: '对，整个世界在三天循环里重复，过了三天月亮就会坠下。可以用时间之笛把时间倒回去重来，但大部分进度也会跟着重置。' },
+    { question: '《梦之假面》可以在线玩吗？', answer: '可以，页面内已经放好了入口和操作说明。' },
+    { question: '《梦之假面》和其他塞尔达有什么不同？', answer: '它把时间做成了关卡本身，同一个三天可以重复经历，还加入了会改变能力的面具收集。' },
+    { question: '《梦之假面》能联机对战吗？', answer: '不能，上游把它记为单人游戏。' },
+    { question: '《梦之假面》的界面语言是什么？', answer: '目录写明有日语和英语两种。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Majora’s Mask', href: 'https://en.wikipedia.org/wiki/Majora%27s_Mask' },
+    { label: '上游目录：The Legend of Zelda: Majora’s Mask', href: 'https://ggemu.com/en/game/69ccca51e9b9c3b4b736ef80' },
+  ],
+}
+
+const chineseSuperMarioWorldEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Super Mario World》（超级马里奥世界）是任天堂 1990 年 Super Famicom 上的横版平台作品。马里奥与路易吉在恐龙大陆上奔跑，骑上耀西、拿下羽毛披风，把七个世界的关卡一路打通。',
+  description: [
+    '这一作把横版平台玩法的天花板抬到了新的高度。1990 年的 Super Famicom 上，《Super Mario World》第一次让主角骑在另一只角色背上移动，耀西会跟着跳、会把马里奥甩出去，这个配合后来几乎成了马里奥系列的固定解法。',
+    '地图由七个世界组成，关卡不是一条直线，而是可以上下左右绕的地图。里面藏着各种隐藏通道，通往收集金币的区域或者跳过难题的捷径，这也是当年找收集品时的乐趣所在。',
+    '道具系统也换了思路：蘑菇变大、火之花可以发射火焰球、羽毛披风让马里奥扇动翅膀飞过缺口。三件道具不能同时拿，所以每一关都要决定这一段要的是防御、攻击还是机动。',
+    '上游条目把它记为 1990 年的 Super Famicom 平台作品，单人游玩、不支持联网，界面语言为英语，建议年龄 3 岁。',
+  ],
+  howToPlay: [
+    '进关先看地图，找有没有需要特殊道具的缺口，缺道具绕路比硬冲划算。',
+    '骑上耀西再跳过坑，耀西的跳跃高度比马里奥高很多。',
+    '同一件道具在一关里只能留一件，先想清楚要不要拿火之花。',
+  ],
+  tips: [
+    '蘑菇变小就等于少挨一次伤害，受伤后先找蘑菇再往前走。',
+    '隐藏通道里通常有金币或者出口，进关前扫一眼地图边缘。',
+    '羽毛披风的飞行时间有限，落点不对就要重新走一遍。',
+  ],
+  faq: [
+    { question: '《Super Mario World》可以在线玩吗？', answer: '可以，本页提供浏览器入口，打开后点击开始游戏即可。' },
+    { question: '《Super Mario World》能几个人玩？', answer: '目录把它标记为单人游戏、1 名玩家，也不支持联网。' },
+    { question: '《Super Mario World》有多少个世界？', answer: '七个世界，每个世界里还有不少可以绕行的支路和隐藏通道。' },
+    { question: '《Super Mario World》为什么一定要带耀西？', answer: '耀西是这一代新增的伙伴，骑上它之后跳跃高度和移动方式都会变，很多原本过不去的地方要靠它。' },
+    { question: '《Super Mario World》的界面语言是什么？', answer: '上游记录写的界面语言是英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Super Mario World', href: 'https://en.wikipedia.org/wiki/Super_Mario_World' },
+    { label: '上游目录：Super Mario World', href: 'https://ggemu.com/en/game/69ce8a6f82fc0d493a9f6a3c' },
+  ],
+}
+
+const chineseSuperMarioAllStarsEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Super Mario All-Stars》（超级马里奥收藏家）是任天堂 1993 年 Super Famicom 上的合集作品，把初代到第三代的四款马里奥 NES 游戏重制进 16 位主机，画面和音效全面翻新。',
+  description: [
+    '这一作是一次彻底的整理：NES 上的初代《Super Mario Bros.》《Super Mario Bros. 2》《Super Mario Bros. 3》加上《大金刚 Mario》，被重制进 Super Famicom，画面换成 16 位，音效重新录制。',
+    '四个游戏共用同一套操作和同一套规则，所以搬进新主机的不只是画面。关卡手感变得更顺，按键响应更直接，玩家熟悉的那一套跑法在这里依然成立。',
+    '合集之外还多了两块新内容：《Super Mario Bros. 3》多出一个完整的世界关卡，另外还加入了能让四人轮流抢分的多人对战模式，把原作的分数系统变成了计分竞赛。',
+    '上游把它记为 1993 年的 Super Famicom 平台作品，单人游玩、不支持联网，界面语言为英语，建议年龄 3 岁。',
+  ],
+  howToPlay: [
+    '刚上手时先玩《Super Mario Bros. 3》，它最接近这一代的手感，也最接近现在的习惯。',
+    '多人模式里别急着抢小道具，分数高低由最后拿到什么决定，前期乱冲容易把好牌送人。',
+    '在初代里按 B 键可以跑，习惯之后整卷关卡会快很多。',
+  ],
+  tips: [
+    '四个游戏的道具规则不完全一样，第二代的蘑菇会把你变成大马里奥，方向键再按一次就换道具。',
+    '《Super Mario Bros. 3》的世界地图上可以随时重打已经通过的关卡。',
+    '多人模式是这台主机上少见的热闹玩法，一个人玩久了可以换换。',
+  ],
+  faq: [
+    { question: '《Super Mario All-Stars》包含哪几款游戏？', answer: '四款：初代《Super Mario Bros.》《Super Mario Bros. 2》《Super Mario Bros. 3》和《大金刚 Mario》，全部重制过。' },
+    { question: '《Super Mario All-Stars》可以在线玩吗？', answer: '可以，页面里就有浏览器版入口。' },
+    { question: '《Super Mario All-Stars》支持多人吗？', answer: '这一作在目录里记为单人游戏，但合集本身额外做了一个四人轮流抢分的多人模式。' },
+    { question: '《Super Mario All-Stars》和 NES 原版有什么不同？', answer: '画面换成 16 位、音效重新录制、操作更跟手，还多了世界关卡和多人计分模式。' },
+    { question: '《Super Mario All-Stars》的界面语言是什么？', answer: '上游记录写明为英语。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Super Mario All-Stars', href: 'https://en.wikipedia.org/wiki/Super_Mario_All-Stars' },
+    { label: '上游目录：Super Mario All-Stars', href: 'https://ggemu.com/en/game/69ce8a1482fc0d493a9f6a0f' },
+  ],
+}
+
+const traditionalChineseStreetsOfRageEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage》（怒之鐵拳）是 SEGA 1991 年在 Mega Drive 上推出的橫版清版動作遊戲，本系列的第一作。主角 Axel 與 Blaze 替被黑幫接管的街區清場，逐段推進，最後對上幕後頭目。',
+  description: [
+    '這一作把八十年代末的橫版清版動作搬到了 Mega Drive（Genesis）上：畫面橫向捲動，敵人從兩側湧來，你得在螢幕被塞滿之前把它們清掉。首發於 1991 年，同一套程式在歐洲和日本分別用過 Bare Knuckle 這樣的別名。',
+    '可選主角有 Axel 和 Blaze 兩人，背景是黑幫已經接管了城市街區，他們替街區出頭。關卡由好幾段街區組成，每一段都要先解決掉一整批雜兵再往前走，最後面對的是這一系列最有名的黑幫頭目。',
+    '動作系統簡單直接：拳、腳、跳躍和必殺技。必殺技會吃掉一點體力，所以它值得按的時刻是被圍住的時候，而不是開場清場。敵人還會掉下水管、刀這類武器，撿起來能省不少力氣，不過捱打時武器也會脫手。',
+    '目錄條目把它記為 1991 年的 Mega Drive 作品，分類為清版動作，標記為單人、不支援連線，建議年齡 12 歲，介面語言為英語。',
+  ],
+  howToPlay: [
+    '先把一段螢幕上的雜兵清乾淨再往前走，站著不動只會讓背後也被圍上。',
+    '手裡有武器時優先用在雜兵成群的地方，徒手打三四個小兵比想像中費體力。',
+    '必殺技留到被圍住或者要打倒雜兵頭目時再按，平路上用拳腳推進更划算。',
+  ],
+  tips: [
+    '被堵住時先跳一下再出招，跳擊常常能打散圍上來的陣型。',
+    '地上掉了武器要記得撿回，少一把刀就等於多打一輪。',
+    '血量偏低的時候不要貪最後一刀，繞開雜兵群先往前走更安全。',
+  ],
+  faq: [
+    { question: '《Streets of Rage》可以線上玩嗎？', answer: '可以。這一頁在瀏覽器的播放器裡執行，開啟頁面點選開始就能進入遊戲，不必另外下載模擬器。' },
+    { question: '《Streets of Rage》支援兩個人一起玩嗎？', answer: '不支援。目錄把它標記為單人遊戲，也不支援連線，這一作沒有雙人合作模式。' },
+    { question: '《Streets of Rage》怎麼打比較省力？', answer: '先清場再推進，武器優先用在雜兵成群的地方，必殺技留到被圍住時再按，這三件事做到位，體力消耗會明顯下降。' },
+    { question: '《Streets of Rage》是系列的第幾作？', answer: '第一作，1991 年推出，後面還有 1992 年的續作和 1994 年的第三代。' },
+    { question: '這個遊戲的介面是什麼語言的？', answer: '目錄寫明介面語言為英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage' },
+    { label: '上游目錄：Streets of Rage', href: 'https://ggemu.com/en/game/6a5856cd150992256cd03077' },
+  ],
+}
+
+const traditionalChineseStreetsOfRage2Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage 2》（怒之鐵拳 II）是 SEGA 1992 年的橫版清版動作續作。這一作把角色擴到四名、加入了連段與更漂亮的人物立繪，配樂也換成當時最有名的街機搖滾。',
+  description: [
+    '續作在 1992 年推出，畫面比初代細膩不少，人物不再只是方塊似的畫素，而是一張張立繪加上會動的表情，這在當年的 Mega Drive 上是很大的賣相。',
+    '可選角色擴成四名：Axel、Blaze、Skate 和矮人 Gilius Thunderhead。四人各有自己的體型和必殺技，Skate 用滑板動作、Gilius 力量最猛，隊伍搭配不同，打法也會跟著變。',
+    '系統上的改動比畫面更實在：連續按同一方向和攻擊鍵可以接連段，連段接上必殺技是清掉一整片雜兵最快的辦法；必殺技依然會消耗一點體力，所以仍要挑時機按。',
+    '上游把這一條目標為 1992 年的 Mega Drive 清版動作作品，單人遊玩、不開放連線，介面語言是英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '同一時間按方向鍵和攻擊鍵接出連段，把連段最後一下接上必殺技，一輪就能清掉一群小兵。',
+    '選角色時先想清楚要打哪一關：Gilius 靠蠻力，Skate 的滑板攻擊範圍大，Axel 和 Blaze 的招式更均衡。',
+    '被圍住時優先跳出去重排陣型，落地那一瞬間的拳腳通常比硬接必殺技更划算。',
+  ],
+  tips: [
+    '連段一旦斷了就不要硬按方向鍵，改用拳腳把對手打回原位再重新起手。',
+    'Gilius 的力氣大但速度慢，把他放在隊伍前面頂住第一波比較合適。',
+    '必殺技留著打雜兵頭目，前面的小兵用連段清更省體力。',
+  ],
+  faq: [
+    { question: '《Streets of Rage 2》能在瀏覽器裡玩嗎？', answer: '能。播放器就嵌在這一頁裡，點開始遊戲即可，鍵盤和手柄都能操作。' },
+    { question: '《Streets of Rage 2》有幾個可選角色？', answer: '四名，分別是 Axel、Blaze、Skate 和 Gilius Thunderhead，各有各的招式和必殺技。' },
+    { question: '《Streets of Rage 2》可以連招嗎？', answer: '可以。連續按攻擊鍵能接出連段，把連段接上必殺技是清場最有效率的打法。' },
+    { question: '《Streets of Rage 2》可以連線對戰嗎？', answer: '不可以。目錄把這一條目標記為單人遊戲，沒有對外說明的連線功能。' },
+    { question: '《Streets of Rage 2》的介面語言是什麼？', answer: '上游把它記為英語介面。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage 2', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage_2' },
+    { label: '上游目錄：Streets of Rage 2', href: 'https://ggemu.com/en/game/6a5857a3150992256cd0364f' },
+  ],
+}
+
+const traditionalChineseStreetsOfRage3Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Streets of Rage 3》（怒之鐵拳 III）是 SEGA 1994 年的橫版清版動作作品，也是初代三部曲的收尾。加入雙人同屏、閃避翻滾、可解鎖角色和多條分支路線，結局會隨時間變化。',
+  description: [
+    '1994 年的這一作把整個系列推向了新的形態：雙人可以同屏配合，一名玩家負責打，另一名照看側面，後期的關卡也因此好打了不少。',
+    '可選角色從四人擴到六人，起手四人之外還有兩名要靠遊戲進度解鎖。每個人都多了衝刺和閃避翻滾，閃避翻滾不只是逃生手段，它自帶一段能打人的動畫，是被包圍時最划算的動作。',
+    '關卡結構是這一代改動最大的地方：一段關卡會分成兩條路線，各有各的地形和敵人配置，你走的路會影響後面的安排。武器改成有耐久，用到一定次數就會斷；結局同樣看你在關卡里花了多少時間。',
+    '上游記錄標註這一作是 1994 年的 Mega Drive 作品，型別為清版動作，單人遊玩、不可連線，介面語言為英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '被圍住時先翻滾拉開距離，再回頭輸出，翻滾帶攻擊，比硬吃一下必殺技划算。',
+    '武器有耐久，快要斷的時候提前換一把，別指望它撐完整個房間。',
+    '雙人同屏時一人負責清正面，一人盯著側邊補刀，分工比兩個人擠在一起打更順。',
+  ],
+  tips: [
+    '同一個必殺技反覆用會變強，輪流換招反而把等級練不上去。',
+    '解鎖出來的角色值得換著玩，其中有一位能把地上的武器變成能量彈。',
+    '結局跟時間和難度掛鉤，心急跳過支線只會拿到次一點的結局。',
+  ],
+  faq: [
+    { question: '《Streets of Rage 3》支援雙人一起玩嗎？', answer: '支援，而且這是這一代的主打之一。兩名玩家可以同屏打同一關，第二名玩家拿不了武器，部分解鎖角色仍然只能單人使用。' },
+    { question: '《Streets of Rage 3》的結局有什麼區別？', answer: '遊戲裡有多個結局，拿到哪一個取決於你選的難度和在這一關花了多少時間，最好的結局還留了給系列後來復活的伏筆。' },
+    { question: '《Streets of Rage 3》的必殺技會掉血嗎？', answer: '一開始會，但只要打中敵人把能量槽充滿，之後的必殺技就不再扣體力，這也是一直進攻比一味防守更划算的原因。' },
+    { question: '《Streets of Rage 3》是系列的最後一部嗎？', answer: '它是最初三部曲的收尾，1994 年之後這個系列改由其他團隊接手，以新的名字重新出現過。' },
+    { question: '《Streets of Rage 3》的介面語言是什麼？', answer: '目錄寫明為英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Streets of Rage 3', href: 'https://en.wikipedia.org/wiki/Streets_of_Rage_3' },
+    { label: '上游目錄：Streets of Rage 3', href: 'https://ggemu.com/en/game/6a585841150992256cd03af4' },
+  ],
+}
+
+const traditionalChineseGoldenAxe2Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Golden Axe II》（黃金斧 II）是 SEGA 1991 年的橫版動作砍殺作品，中世紀奇幻背景。玩家從三名英雄中選一人上路，靠巨斧、長劍與魔法打穿敵陣，把黃金斧從黑暗顧爾德手裡奪回來。',
+  description: [
+    '這一作延續了初代《Golden Axe》的奇幻外殼：城邦被黑暗勢力佔據，英雄要一路向上爬，最後奪回被帶走的黃金斧。它的節奏比街機原作慢一些，關卡也更長。',
+    '三名英雄的差別很大：Ax Battler 用闊斧，攻守均衡；Gilius Thunderhead 是矮人，力量最大，動作也最慢；Tyris Flare 是精靈，體型最小，出手最快，靠火焰魔法取勝。選誰幾乎決定了整局的打法。',
+    '除了近身武器，魔法是另一條路。Gilius 的雷電和 Tyris 的火球可以清掉成群的敵人，但魔法有使用次數限制，用完之後剩下的關卡就得靠斧子和劍。',
+    '上游把這一條目記為 1991 年的 Mega Drive 作品，分類為清版動作，單人遊玩、不支援連線，介面語言為英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '開局先定路線：想省事就選 Tyris Flare 求快，想硬碰硬就選 Ax Battler 求穩。',
+    '魔法留著打密集的雜兵，等敵人散開以後改用斧子和劍推進。',
+    '被圍住時用跳躍攻擊脫身，這一作的跳躍鍵位和攻擊鍵不同，先確認再按。',
+  ],
+  tips: [
+    'Gilius 的動作慢，被敵人圍著時反而吃虧，早點拉開距離比硬拼更實際。',
+    '每一關的魔法次數是有限的，別在開頭的小兵身上浪費。',
+    '撿到的武器和藥水在關卡中途就會消失，不要指望留著下一關用。',
+  ],
+  faq: [
+    { question: '《Golden Axe II》可以線上玩嗎？', answer: '可以。遊戲在瀏覽器的模擬器裡跑，開啟頁面點開始就能操作，不需要另外裝模擬器。' },
+    { question: '《Golden Axe II》有哪幾個角色？', answer: '三個：闊斧戰士 Ax Battler、矮人 Gilius Thunderhead 和精靈 Tyris Flare，每個人的武器和魔法都不一樣。' },
+    { question: '《Golden Axe II》可以幾個人玩？', answer: '目錄把這一條目標記為單人遊戲、1 名玩家，也不支援連線。' },
+    { question: '《Golden Axe II》的故事講的是什麼？', answer: '黑暗勢力奪走了黃金斧，三名英雄各自上路，一路清掉擋路的敵人，最後把黃金斧奪回來。' },
+    { question: '《Golden Axe II》的介面語言是什麼？', answer: '上游記錄標註的是英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Golden Axe II', href: 'https://en.wikipedia.org/wiki/Golden_Axe_II' },
+    { label: '上游目錄：Golden Axe II', href: 'https://ggemu.com/en/game/6ad82762b73eac80ed9b795e' },
+  ],
+}
+
+const traditionalChineseKingOfFighters98Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The King of Fighters ’98》（拳皇 ’98）是 SNK 1998 年的街機格鬥作品，也是《熱血物語》《龍虎之拳》等前作的彙總大會。三名角色一組輪流出戰，沒有故事限制，是系列裡最純粹的對戰版本之一。',
+  description: [
+    '這一代取消了前一年的主線劇情，改成沒有勝負限制的夢境擂臺：能登場的角色來自《熱血物語》《龍虎之拳》《藝術大師》《拳皇》各代，規模大到可以自己組隊。',
+    '對戰規則是三人一組，按順序一對一出場，贏下一場就能繼續留下，輸掉就由下一位頂上。真正拉開差距的還有角色選擇畫面上的模式設定：ADV 模式有額外設定，2000 模式則把能量與倒地規則統一起來，兩種打法的節奏完全不同。',
+    '系統上還有後來被反覆研究的無限連段，也就是利用特定的取消關係讓一套連擊不落地。這讓能量槽的分配變得非常講究，也是街機時代後期玩家爭論最多的部分。',
+    '上游條目把它記為 1998 年的街機格鬥作品，標記為 2 人、支援連線，介面語言為英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '先決定隊伍順序：把擅長起手或者擅長收尾的人放在前後兩端，中間留給能扛的角色。',
+    '選定 ADV 還是 2000 模式再開局，兩套規則下的倒地處理和能量節奏差很多，別混著打。',
+    '用普通技把對手逼到牆角再接必殺技，比在場地中央空放一個大招更有效。',
+  ],
+  tips: [
+    '能量不要一次用光，留一段在對手血量見底時收尾。',
+    '把對手打飛後追過去接落地，街機版的傷害往往比空中追擊更划算。',
+    '每次出招前先確認站位，格鬥遊戲裡一次走位失誤比挨一下還虧。',
+  ],
+  faq: [
+    { question: '《The King of Fighters ’98》可以兩個人對戰嗎？', answer: '可以。上游把這一條目標記為 2 人並支援連線，街機版本本來就是為雙人對戰設計的。' },
+    { question: '《The King of Fighters ’98》是系列第幾作？', answer: '是 1998 年的作品，遊戲本身沒有主線劇情，屬於把歷代角色集合起來的對戰版本。' },
+    { question: '《The King of Fighters ’98》有幾種難度模式？', answer: '難度本身可以調，但更常被討論的是角色選擇畫面上的 ADV 模式與 2000 模式，兩者的規則並不相同。' },
+    { question: '《The King of Fighters ’98》能在網頁裡玩嗎？', answer: '能，本頁提供了瀏覽器裡的入口，街機操作習慣和手柄都可以直接用。' },
+    { question: '《The King of Fighters ’98》的介面語言是什麼？', answer: '上游把這一款的介面記為英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：The King of Fighters ’98', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_%2798' },
+    { label: '上游目錄：The King of Fighters ’98', href: 'https://ggemu.com/en/game/699955c6918c0efd7fd060f7' },
+  ],
+}
+
+const traditionalChineseKingOfFighters2002Editorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The King of Fighters 2002》（拳皇 2002）是 SNK 2002 年的街機格鬥作品，也是系列第九作。這一代取消了前後幾作使用的交替追擊系統，改成純三人組隊的連續對決。',
+  description: [
+    '2002 年的這一作在系列裡算是一次大手術：上一代還保留的交替追擊機制被整個拿掉，戰鬥變成純粹的三對三排隊對決，每名角色各自打完一場。',
+    '可登場的角色來自 SNK 早年的作品庫，人數比前作更多，而且沒有主線劇情限制，想換誰就換誰。四鍵的操作方式依舊，拳和腳各有輕重兩檔，能量槽隨著打中對手而累積。',
+    '少了一層追擊之後，重心回到單挑的品質上：起身、壓制和連段的銜接決定勝負，能量槽什麼時候放、留給誰收尾，成了這一代最常被討論的問題。',
+    '上游把這條目標為 2002 年的街機格鬥作品，2 人遊玩、開放連線，介面語言為英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '三個人出場順序要搭配：把起手強的放第一個，收尾強的放第三個，中間那位負責拖時間。',
+    '能量槽在對手倒地時不會自動清空，把它留到自己能連上兩三個回合的時候再用。',
+    '這一代沒有交替追擊，遇到對手倒地就用自己的角色繼續壓，別指望隊友補刀。',
+  ],
+  tips: [
+    '倒地起身的瞬間是最好打的時機，對手剛站起來時防禦還沒有調整好。',
+    '重腳比輕腳慢但傷害高，進攻時用輕腳牽制，確攻時才動重腳。',
+    '角色熟練度比陣容更重要，先把三個人各自練到能穩定連段再談隊伍搭配。',
+  ],
+  faq: [
+    { question: '《The King of Fighters 2002》和前一代有什麼不同？', answer: '最大區別是取消了交替追擊系統，戰鬥改為純粹的三對三排隊對決，沒有隊友補刀這一層。' },
+    { question: '《The King of Fighters 2002》是系列第幾作？', answer: '第九作，2002 年在街機推出，人物規模是當時系列裡最大的一次。' },
+    { question: '《The King of Fighters 2002》支援雙人對戰嗎？', answer: '支援，上游記錄標記為 2 人並帶有連線標記，這是街機格鬥的常規配置。' },
+    { question: '《The King of Fighters 2002》可以線上玩嗎？', answer: '可以，本頁的播放器直接執行街機原版，不需要額外下載。' },
+    { question: '《The King of Fighters 2002》的介面語言是什麼？', answer: '目錄寫明是英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：The King of Fighters 2002', href: 'https://en.wikipedia.org/wiki/The_King_of_Fighters_2002' },
+    { label: '上游目錄：The King of Fighters 2002', href: 'https://ggemu.com/en/game/69ce1c8482fc0d493a9f5fc2' },
+  ],
+}
+
+const traditionalChineseOcarinaOfTimeEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The Legend of Zelda: Ocarina of Time》（塞爾達傳說：時之笛）是任天堂 1998 年 N64 上的三維動作冒險作品。少年林克走進海拉魯，收集靈之石與勳章，在時間的兩端之間來回奔跑。',
+  description: [
+    '這是把《塞爾達傳說》從俯視平面搬到三維裡的那一作。1998 年的 N64 撐不起今天習以為常的畫面，但有限的多邊形配上貼圖已經足夠讓房間、城鎮和地牢讀得清楚。',
+    '故事從少年林克開始：他在科基裡森林長大，夢見一枚三角力量散落到海拉魯各地。收集三塊精靈之石和三枚歷代英雄的勳章，才能開啟最後的門，而每一次開門都讓林克長大一次，於是同一個地點會以少年和成年的兩種面貌出現。',
+    '打鬥是即時進行的，不是回合制：揮劍、格擋、舉盾和鎖定都靠手柄按鈕完成，敵人的攻擊前搖看得出來，學會看那一下就少挨很多。解開謎題的方式也在變，很多機關要靠道具的具體用法而不是單純的鑰匙。',
+    '上游條目把它記為 1998 年的 N64 動作冒險作品，單人遊玩、不支援連線，介面語言有日語和英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '進地牢前先把劍術和體力補滿，第一層的小怪不練手，後面會很難打。',
+    '遇到拿盾的怪從側面繞，繞到背後一刀解決比正面硬砍省血。',
+    '同一個地點的少年版和成年版差別很大，回去之前先想清楚自己要找的是哪一面的東西。',
+  ],
+  tips: [
+    '第一次進地牢迷路很正常，記住回去的路比一路清怪更重要。',
+    '拿到新道具先在手柄選單裡讀一遍它的說明，很多機關的解法就寫在裡面。',
+    '別急著打最終頭目，把該拿的道具拿齊，戰鬥難度會差很多。',
+  ],
+  faq: [
+    { question: '《時之笛》可以線上玩嗎？', answer: '可以。遊戲執行在頁面裡的 N64 模擬器上，開啟頁面點選開始即可進入。' },
+    { question: '《時之笛》可以連線嗎？', answer: '不行。上游把這一條目標記為單人遊戲，沒有對外說明的連線功能。' },
+    { question: '《時之笛》講的是什麼故事？', answer: '少年林克為了阻止加農多夫取得三角力量，收集精靈之石與歷代英雄的勳章，並在時間的兩端之間來回奔跑。' },
+    { question: '《時之笛》屬於什麼型別？', answer: '動作冒險類，三維視角的即時戰鬥加上解謎。' },
+    { question: '這個遊戲的介面語言有哪些？', answer: '目錄寫明介面語言有日語和英語兩種。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Ocarina of Time', href: 'https://en.wikipedia.org/wiki/Ocarina_of_Time' },
+    { label: '上游目錄：The Legend of Zelda: Ocarina of Time', href: 'https://ggemu.com/en/game/69ccc9cae9b9c3b4b736ef66' },
+  ],
+}
+
+const traditionalChineseMajoraMaskEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《The Legend of Zelda: Majora’s Mask》（塞爾達傳說：夢之假面）是任天堂 2000 年 N64 上的動作冒險作品。林克要在三天之內阻止月亮墜向特米那，靠吹奏時間之笛把一天倒回去重來。',
+  description: [
+    '這一作比《時之笛》更狠，也更獨特。故事發生在面具王國特米那，一個註定被落下的月亮砸中的世界，林克必須在三天的迴圈裡做完所有事。',
+    '時間既是關卡也是資源。吹響時間之笛可以把一天倒回去、加快或者放慢，倒回過去時大部分進度會重置，但面具、歌曲和重要道具會留下來。三天聽起來寬裕，實際上每一個夜晚都要花在趕路上。',
+    '面具是這一代的收集主線：每個面具都來自一位願意交換的怪人，拿到面具才能進新的區域。面具也換能力，比如變成半透明穿過牆，或者變成青蛙重新跳。',
+    '上游記錄標註它是 2000 年的 N64 動作冒險作品，單人遊玩、沒有連線標記，介面語言有日語和英語，建議年齡 12 歲。',
+  ],
+  howToPlay: [
+    '第一天先跑圖把路認熟，別急著打怪，夜晚來得比想像中早。',
+    '面具按區域拿到手再往下走，很多門只有戴上面具才開得動。',
+    '把時間之笛的曲譜早點記熟，倒回一天是這一作最常用的工具。',
+  ],
+  tips: [
+    '同一晚重跑一段路，比第二天重來省時間得多。',
+    '鐘塔是這一作的中心，先去那裡看一次時間表的走法，後面才不會被倒計時追著跑。',
+    '青蛙形態不能說話但能跳得高，趕路時比走路快。',
+  ],
+  faq: [
+    { question: '《夢之假面》的時間只有三天嗎？', answer: '對，整個世界在三天迴圈裡重複，過了三天月亮就會墜下。可以用時間之笛把時間倒回去重來，但大部分進度也會跟著重置。' },
+    { question: '《夢之假面》可以線上玩嗎？', answer: '可以，頁面內已經放好了入口和操作說明。' },
+    { question: '《夢之假面》和其他塞爾達有什麼不同？', answer: '它把時間做成了關卡本身，同一個三天可以重複經歷，還加入了會改變能力的面具收集。' },
+    { question: '《夢之假面》能連線對戰嗎？', answer: '不能，上游把它記為單人遊戲。' },
+    { question: '《夢之假面》的介面語言是什麼？', answer: '目錄寫明有日語和英語兩種。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Majora’s Mask', href: 'https://en.wikipedia.org/wiki/Majora%27s_Mask' },
+    { label: '上游目錄：The Legend of Zelda: Majora’s Mask', href: 'https://ggemu.com/en/game/69ccca51e9b9c3b4b736ef80' },
+  ],
+}
+
+const traditionalChineseSuperMarioWorldEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Super Mario World》（超級瑪利歐世界）是任天堂 1990 年 Super Famicom 上的橫版平臺作品。瑪利歐與路易吉在恐龍大陸上奔跑，騎上耀西、拿下羽毛披風，把七個世界的關卡一路打通。',
+  description: [
+    '這一作把橫版平臺玩法的天花板抬到了新的高度。1990 年的 Super Famicom 上，《Super Mario World》第一次讓主角騎在另一隻角色背上移動，耀西會跟著跳、會把瑪利歐甩出去，這個配合後來幾乎成了瑪利歐系列的固定解法。',
+    '地圖由七個世界組成，關卡不是一條直線，而是可以上下左右繞的地圖。裡面藏著各種隱藏通道，通往收集金幣的區域或者跳過難題的捷徑，這也是當年找收集品時的樂趣所在。',
+    '道具系統也換了思路：蘑菇變大、火之花可以發射火焰球、羽毛披風讓瑪利歐扇動翅膀飛過缺口。三件道具不能同時拿，所以每一關都要決定這一段要的是防禦、攻擊還是機動。',
+    '上游條目把它記為 1990 年的 Super Famicom 平臺作品，單人遊玩、不支援連線，介面語言為英語，建議年齡 3 歲。',
+  ],
+  howToPlay: [
+    '進關先看地圖，找有沒有需要特殊道具的缺口，缺道具繞路比硬衝划算。',
+    '騎上耀西再跳過坑，耀西的跳躍高度比瑪利歐高很多。',
+    '同一件道具在一關裡只能留一件，先想清楚要不要拿火之花。',
+  ],
+  tips: [
+    '蘑菇變小就等於少挨一次傷害，受傷後先找蘑菇再往前走。',
+    '隱藏通道里通常有金幣或者出口，進關前掃一眼地圖邊緣。',
+    '羽毛披風的飛行時間有限，落點不對就要重新走一遍。',
+  ],
+  faq: [
+    { question: '《Super Mario World》可以線上玩嗎？', answer: '可以，本頁提供瀏覽器入口，開啟後點擊開始遊戲即可。' },
+    { question: '《Super Mario World》能幾個人玩？', answer: '目錄把它標記為單人遊戲、1 名玩家，也不支援連線。' },
+    { question: '《Super Mario World》有多少個世界？', answer: '七個世界，每個世界裡還有不少可以繞行的支路和隱藏通道。' },
+    { question: '《Super Mario World》為什麼一定要帶耀西？', answer: '耀西是這一代新增的夥伴，騎上它之後跳躍高度和移動方式都會變，很多原本過不去的地方要靠它。' },
+    { question: '《Super Mario World》的介面語言是什麼？', answer: '上游記錄寫的介面語言是英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Super Mario World', href: 'https://en.wikipedia.org/wiki/Super_Mario_World' },
+    { label: '上游目錄：Super Mario World', href: 'https://ggemu.com/en/game/69ce8a6f82fc0d493a9f6a3c' },
+  ],
+}
+
+const traditionalChineseSuperMarioAllStarsEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《Super Mario All-Stars》（超級瑪利歐收藏家）是任天堂 1993 年 Super Famicom 上的合集作品，把初代到第三代的四款瑪利歐 NES 遊戲重製進 16 位主機，畫面和音效全面翻新。',
+  description: [
+    '這一作是一次徹底的整理：NES 上的初代《Super Mario Bros.》《Super Mario Bros. 2》《Super Mario Bros. 3》加上《大金剛 Mario》，被重製進 Super Famicom，畫面換成 16 位，音效重新錄製。',
+    '四個遊戲共用同一套操作和同一套規則，所以搬進新主機的不只是畫面。關卡手感變得更順，按鍵響應更直接，玩家熟悉的那一套跑法在這裡依然成立。',
+    '合集之外還多了兩塊新內容：《Super Mario Bros. 3》多出一個完整的世界關卡，另外還加入了能讓四人輪流搶分的多人對戰模式，把原作的分數系統變成了計分競賽。',
+    '上游把它記為 1993 年的 Super Famicom 平臺作品，單人遊玩、不支援連線，介面語言為英語，建議年齡 3 歲。',
+  ],
+  howToPlay: [
+    '剛上手時先玩《Super Mario Bros. 3》，它最接近這一代的手感，也最接近現在的習慣。',
+    '多人模式裡別急著搶小道具，分數高低由最後拿到什麼決定，前期亂衝容易把好牌送人。',
+    '在初代裡按 B 鍵可以跑，習慣之後整卷關卡會快很多。',
+  ],
+  tips: [
+    '四個遊戲的道具規則不完全一樣，第二代的蘑菇會把你變成大瑪利歐，方向鍵再按一次就換道具。',
+    '《Super Mario Bros. 3》的世界地圖上可以隨時重打已經通過的關卡。',
+    '多人模式是這臺主機上少見的熱鬧玩法，一個人玩久了可以換換。',
+  ],
+  faq: [
+    { question: '《Super Mario All-Stars》包含哪幾款遊戲？', answer: '四款：初代《Super Mario Bros.》《Super Mario Bros. 2》《Super Mario Bros. 3》和《大金剛 Mario》，全部重製過。' },
+    { question: '《Super Mario All-Stars》可以線上玩嗎？', answer: '可以，頁面裡就有瀏覽器版入口。' },
+    { question: '《Super Mario All-Stars》支援多人嗎？', answer: '這一作在目錄裡記為單人遊戲，但合集本身額外做了一個四人輪流搶分的多人模式。' },
+    { question: '《Super Mario All-Stars》和 NES 原版有什麼不同？', answer: '畫面換成 16 位、音效重新錄製、操作更跟手，還多了世界關卡和多人計分模式。' },
+    { question: '《Super Mario All-Stars》的介面語言是什麼？', answer: '上游記錄寫明為英語。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Super Mario All-Stars', href: 'https://en.wikipedia.org/wiki/Super_Mario_All-Stars' },
+    { label: '上游目錄：Super Mario All-Stars', href: 'https://ggemu.com/en/game/69ce8a1482fc0d493a9f6a0f' },
+  ],
+}
+
+const chineseDoudizhuEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《全民斗地主》是 2013 年收录的经典三人斗地主网页游戏，一副 54 张牌去掉大小王，三名玩家里一人当地主、另外两人当农民，谁先把手牌出完谁就赢。',
+  description: [
+    '这一版是纯粹的单人网页牌局，你在页面里和另外两个由电脑接管的对手轮流出牌。除了发牌和出牌速度由系统决定，规则和常见的斗地主一致：单张、对子、三张、顺子、连对、飞机和炸弹都能出，后手出的牌要比先手大。',
+    '开局先叫地主，轮到你的时候可以叫，也可以不叫，最后叫到的人拿走三张底牌。底牌往往决定这一局好不好打，所以手牌整齐的时候叫地主更稳，牌很散的时候不叫也是一种策略。',
+    '两个农民的牌合在一起才能赢，但轮到你时只能打自己手上的牌。留意队友已经出过什么牌型，别抢队友接得顺的那一手，把拆不开的散牌早点处理掉。',
+    '上游条目把它记为 2013 年的 HTML5 网页作品，分类为卡牌，标记为单人游戏，界面语言只有简体中文，建议年龄 3 岁。它以网页版的形式收录在本站，打开页面就能开局，本站不提供任何充值或投注。',
+  ],
+  howToPlay: [
+    '先数清自己手牌里的顺子、三张和炸弹各有几手，再决定要不要抢地主。',
+    '出牌先处理散牌，把连得上的牌留到最后一段一起出，能省下一手。',
+    '当地主时留意两个对手的出牌习惯，记住谁爱跟牌、谁爱压牌。',
+  ],
+  tips: [
+    '炸弹留到对手快走完牌的时候再用，开局丢出去往往白送一手牌权。',
+    '底牌拿到之后重新理一遍牌型，三张底牌常常正好补成一手顺子。',
+    '打顺子之前先看还有没有更长的连对，能一次出更多就不要分成两手。',
+  ],
+  faq: [
+    { question: '《全民斗地主》是几个人玩？', answer: '三个人成局，一名地主加两名农民，网页版里另外两位由电脑接管。' },
+    { question: '《全民斗地主》需要下载吗？', answer: '不需要，这是浏览器里运行的网页版，打开页面点开始就能玩，不用先装模拟器。' },
+    { question: '《全民斗地主》有排位和金币吗？', answer: '上游只写了经典斗地主的玩法，没有提到排位或者虚拟货币机制。' },
+    { question: '《全民斗地主》的界面语言是什么？', answer: '上游记录写的是简体中文。' },
+    { question: '本站在这个游戏上收费吗？', answer: '不收，本站只提供浏览器里的游戏入口和玩法说明，没有任何充值或投注。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
+    { label: '上游目录：全民斗地主', href: 'https://ggemu.com/en/game/6a53d3e093023d4670691986' },
+  ],
+}
+
+const chineseDoudizhuGCoinEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《全民斗地主 GCoin》是同一款三人斗地主的 GCoin 网页版本，2013 年收录，用 GCoin 平台的游戏币记录当局成绩，卡牌规则本身和常见的斗地主一致。',
+  description: [
+    '和普通的斗地主网页版相比，这一版挂在 GCoin 平台上：每一局的成绩折算成游戏币的输赢。币数只存在于这个网页游戏内部，不能兑换，也不能提现。',
+    '牌局规则没有变化：一副 54 张牌去掉大小王，三人成局，先叫到地主的人多拿三张底牌，地主一个人对付两个农民，能出的牌型有单张、对子、三张、顺子、连对、飞机和炸弹。',
+    '既然胜负要折算成游戏币，节奏会比普通版更明显：出牌要算着来，能少出一手是一手，因为被压一手就可能把这一局的收益吐回去。',
+    '上游把这一条目标为 2013 年的 HTML5 网页作品，分类为卡牌，标记为单人游戏，界面语言为简体中文，建议年龄 12 岁。本站只提供浏览器入口和玩法说明，不涉及任何充值或提现。',
+  ],
+  howToPlay: [
+    '开局先看清楚游戏币的结算方式，再决定要不要叫地主。',
+    '出牌顺序尽量紧凑，能一手出完的牌型不要拆成两手。',
+    '对手只剩几张牌的时候，优先用小牌逼他出大牌，把炸弹留到最后。',
+  ],
+  tips: [
+    '炸弹用得越早越不值，牌权换不回游戏币。',
+    '农民一方记得队友出过什么，别把队友能顺利接下的那一手抢掉。',
+    '底牌和手牌凑成顺子时优先走顺子，出牌省事也更容易逼出对手的牌。',
+  ],
+  faq: [
+    { question: '《全民斗地主 GCoin》和普通斗地主有什么不同？', answer: '玩法规则一样，区别是这一版挂在 GCoin 平台上，每一局的成绩折算成游戏币的输赢。' },
+    { question: 'GCoin 可以兑换或者提现吗？', answer: '不能，游戏币只存在于这个网页游戏内部，本站不提供任何充值或提现。' },
+    { question: '《全民斗地主 GCoin》是几个人玩？', answer: '三个人成局，一名地主加上两名农民，对手由电脑扮演。' },
+    { question: '《全民斗地主 GCoin》需要下载吗？', answer: '不需要，页面里的网页版直接就能开局，不用先安装模拟器。' },
+    { question: '《全民斗地主 GCoin》的界面语言是什么？', answer: '上游把它记为简体中文界面。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
+    { label: '上游目录：全民斗地主 GCoin', href: 'https://ggemu.com/en/game/6a9c5f5d7edb5b8bafdfa725' },
+  ],
+}
+
+const traditionalChineseDoudizhuEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《全民鬥地主》是 2013 年收錄的經典三人鬥地主網頁遊戲，一副 54 張牌去掉大小王，三名玩家裡一人當地主、另外兩人當農民，誰先把手牌出完誰就贏。',
+  description: [
+    '這一版是純粹的單人網頁牌局，你在頁面裡和另外兩個由電腦接管的對手輪流出牌。除了發牌和出牌速度由系統決定，規則和常見的鬥地主一致：單張、對子、三張、順子、連對、飛機和炸彈都能出，後手出的牌要比先手大。',
+    '開局先叫地主，輪到你的時候可以叫，也可以不叫，最後叫到的人拿走三張底牌。底牌往往決定這一局好不好打，所以手牌整齊的時候叫地主更穩，牌很散的時候不叫也是一種策略。',
+    '兩個農民的牌合在一起才能贏，但輪到你時只能打自己手上的牌。留意隊友已經出過什麼牌型，別搶隊友接得順的那一手，把拆不開的散牌早點處理掉。',
+    '上游條目把它記為 2013 年的 HTML5 網頁作品，分類為卡牌，標記為單人遊戲，介面語言只有簡體中文，建議年齡 3 歲。它以網頁版的形式收錄在本站，開啟頁面就能開局，本站不提供任何充值或投注。',
+  ],
+  howToPlay: [
+    '先數清自己手牌裡的順子、三張和炸彈各有幾手，再決定要不要搶地主。',
+    '出牌先處理散牌，把連得上的牌留到最後一段一起出，能省下一手。',
+    '當地主時留意兩個對手的出牌習慣，記住誰愛跟牌、誰愛壓牌。',
+  ],
+  tips: [
+    '炸彈留到對手快走完牌的時候再用，開局丟出去往往白送一手牌權。',
+    '底牌拿到之後重新理一遍牌型，三張底牌常常正好補成一手順子。',
+    '打順子之前先看還有沒有更長的連對，能一次出更多就不要分成兩手。',
+  ],
+  faq: [
+    { question: '《全民鬥地主》是幾個人玩？', answer: '三個人成局，一名地主加兩名農民，網頁版裡另外兩位由電腦接管。' },
+    { question: '《全民鬥地主》需要下載嗎？', answer: '不需要，這是瀏覽器裡執行的網頁版，開啟頁面點開始就能玩，不用先裝模擬器。' },
+    { question: '《全民鬥地主》有排位和金幣嗎？', answer: '上游只寫了經典鬥地主的玩法，沒有提到排位或者虛擬貨幣機制。' },
+    { question: '《全民鬥地主》的介面語言是什麼？', answer: '上游記錄寫的是簡體中文。' },
+    { question: '本站在這個遊戲上收費嗎？', answer: '不收，本站只提供瀏覽器裡的遊戲入口和玩法說明，沒有任何充值或投注。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
+    { label: '上游目錄：全民鬥地主', href: 'https://ggemu.com/en/game/6a53d3e093023d4670691986' },
+  ],
+}
+
+const traditionalChineseDoudizhuGCoinEditorial: GameEditorial = {
+  reviewedAt: '2026-12-21',
+  summary: '《全民鬥地主 GCoin》是同一款三人鬥地主的 GCoin 網頁版本，2013 年收錄，用 GCoin 平臺的遊戲幣記錄當局成績，卡牌規則本身和常見的鬥地主一致。',
+  description: [
+    '和普通的鬥地主網頁版相比，這一版掛在 GCoin 平臺上：每一局的成績折算成遊戲幣的輸贏。幣數只存在於這個網頁遊戲內部，不能兌換，也不能提現。',
+    '牌局規則沒有變化：一副 54 張牌去掉大小王，三人成局，先叫到地主的人多拿三張底牌，地主一個人對付兩個農民，能出的牌型有單張、對子、三張、順子、連對、飛機和炸彈。',
+    '既然勝負要折算成遊戲幣，節奏會比普通版更明顯：出牌要算著來，能少出一手是一手，因為被壓一手就可能把這一局的收益吐回去。',
+    '上游把這一條目標為 2013 年的 HTML5 網頁作品，分類為卡牌，標記為單人遊戲，介面語言為簡體中文，建議年齡 12 歲。本站只提供瀏覽器入口和玩法說明，不涉及任何充值或提現。',
+  ],
+  howToPlay: [
+    '開局先看清楚遊戲幣的結算方式，再決定要不要叫地主。',
+    '出牌順序儘量緊湊，能一手出完的牌型不要拆成兩手。',
+    '對手只剩幾張牌的時候，優先用小牌逼他出大牌，把炸彈留到最後。',
+  ],
+  tips: [
+    '炸彈用得越早越不值，牌權換不迴遊戲幣。',
+    '農民一方記得隊友出過什麼，別把隊友能順利接下的那一手搶掉。',
+    '底牌和手牌湊成順子時優先走順子，出牌省事也更容易逼出對手的牌。',
+  ],
+  faq: [
+    { question: '《全民鬥地主 GCoin》和普通鬥地主有什麼不同？', answer: '玩法規則一樣，區別是這一版掛在 GCoin 平臺上，每一局的成績折算成遊戲幣的輸贏。' },
+    { question: 'GCoin 可以兌換或者提現嗎？', answer: '不能，遊戲幣只存在於這個網頁遊戲內部，本站不提供任何充值或提現。' },
+    { question: '《全民鬥地主 GCoin》是幾個人玩？', answer: '三個人成局，一名地主加上兩名農民，對手由電腦扮演。' },
+    { question: '《全民鬥地主 GCoin》需要下載嗎？', answer: '不需要，頁面裡的網頁版直接就能開局，不用先安裝模擬器。' },
+    { question: '《全民鬥地主 GCoin》的介面語言是什麼？', answer: '上游把它記為簡體中文介面。' },
+  ],
+  sources: [
+    { label: 'Wikipedia：Dou Dizhu', href: 'https://en.wikipedia.org/wiki/Dou_Dizhu' },
+    { label: '上游目錄：全民鬥地主 GCoin', href: 'https://ggemu.com/en/game/6a9c5f5d7edb5b8bafdfa725' },
+  ],
+}
+
 const localizedEditorials: Readonly<Record<string, Partial<Record<Locale, GameEditorial>>>> = {
   'age-of-empires-ii-dos-1999': {
     'zh-CN': chineseAgeOfEmpiresIiEditorial,
@@ -5715,6 +7764,54 @@ const localizedEditorials: Readonly<Record<string, Partial<Record<Locale, GameEd
   'xin-jian-xia-qing-yuan-html5-2001': {
     'zh-CN': chineseXinJianXiaQingYuanEditorial,
     'zh-TW': traditionalChineseXinJianXiaQingYuanEditorial,
+  },
+  'streets-of-rage-genesis-1991': {
+    'zh-CN': chineseStreetsOfRageEditorial,
+    'zh-TW': traditionalChineseStreetsOfRageEditorial,
+  },
+  'streets-of-rage-2-genesis-1992': {
+    'zh-CN': chineseStreetsOfRage2Editorial,
+    'zh-TW': traditionalChineseStreetsOfRage2Editorial,
+  },
+  'streets-of-rage-3-genesis-1994': {
+    'zh-CN': chineseStreetsOfRage3Editorial,
+    'zh-TW': traditionalChineseStreetsOfRage3Editorial,
+  },
+  'golden-axe-ii-genesis-1991': {
+    'zh-CN': chineseGoldenAxe2Editorial,
+    'zh-TW': traditionalChineseGoldenAxe2Editorial,
+  },
+  'the-king-of-fighters-98-arcade-1998': {
+    'zh-CN': chineseKingOfFighters98Editorial,
+    'zh-TW': traditionalChineseKingOfFighters98Editorial,
+  },
+  'the-king-of-fighters-2002-arcade-2002': {
+    'zh-CN': chineseKingOfFighters2002Editorial,
+    'zh-TW': traditionalChineseKingOfFighters2002Editorial,
+  },
+  'the-legend-of-zelda-ocarina-of-time-n64-1998': {
+    'zh-CN': chineseOcarinaOfTimeEditorial,
+    'zh-TW': traditionalChineseOcarinaOfTimeEditorial,
+  },
+  'the-legend-of-zelda-majora-s-mask-n64-2000': {
+    'zh-CN': chineseMajoraMaskEditorial,
+    'zh-TW': traditionalChineseMajoraMaskEditorial,
+  },
+  'super-mario-world-snes-1990': {
+    'zh-CN': chineseSuperMarioWorldEditorial,
+    'zh-TW': traditionalChineseSuperMarioWorldEditorial,
+  },
+  'super-mario-all-stars-snes-1993': {
+    'zh-CN': chineseSuperMarioAllStarsEditorial,
+    'zh-TW': traditionalChineseSuperMarioAllStarsEditorial,
+  },
+  'doudizhu-html5-2013': {
+    'zh-CN': chineseDoudizhuEditorial,
+    'zh-TW': traditionalChineseDoudizhuEditorial,
+  },
+  'doudizhu-gcoin-html5-2013': {
+    'zh-CN': chineseDoudizhuGCoinEditorial,
+    'zh-TW': traditionalChineseDoudizhuGCoinEditorial,
   },
 }
 

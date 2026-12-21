@@ -579,4 +579,69 @@ describe('the pages that carried the same upstream filler text', () => {
       }
     }
   })
+
+  it.each(['zh-CN', 'zh-TW'] as const)('keeps every sentence of the %s pages to the page it belongs to', (locale) => {
+    // The Chinese pages fall back to the generated text when they have no
+    // reviewed copy, so the same test runs on the pages that were written in
+    // Chinese. A Chinese sentence carries more meaning per character, so the
+    // floor is lower than the one of the English pages.
+    const splitChineseSentences = (value: string) =>
+      value
+        .split(/(?<=[。！？])|(?<=[.!?])\s+/)
+        .map((sentence) => sentence.trim())
+        .filter((sentence) => sentence.length >= 12)
+
+    const owner = new Map<string, string>()
+
+    for (const url_slug of new Set(getEditorialGameRouteIds())) {
+      const editorial = getGameEditorial({ url_slug }, locale)
+      if (!editorial) continue
+
+      const texts = [
+        editorial.summary,
+        ...editorial.description,
+        ...editorial.howToPlay,
+        ...editorial.tips,
+        ...editorial.faq.flatMap((item) => [item.question, item.answer]),
+      ]
+
+      for (const text of texts) {
+        for (const sentence of splitChineseSentences(text)) {
+          const previous = owner.get(sentence)
+          if (previous && previous !== url_slug) {
+            expect(previous, `${sentence} is on ${url_slug} and on ${previous}`).toBeUndefined()
+          }
+          owner.set(sentence, url_slug)
+        }
+      }
+    }
+  })
+
+  it.each(['en', 'zh-CN', 'zh-TW'] as const)('keeps every line of the %s pages to the page it belongs to', (locale) => {
+    // Even a short line, a question without a title for instance, reads as
+    // shared content when two pages carry the same one.
+    const owner = new Map<string, string>()
+
+    for (const url_slug of new Set(getEditorialGameRouteIds())) {
+      const editorial = getGameEditorial({ url_slug }, locale)
+      if (!editorial) continue
+
+      const texts = [
+        editorial.summary,
+        ...editorial.description,
+        ...editorial.howToPlay,
+        ...editorial.tips,
+        ...editorial.faq.flatMap((item) => [item.question, item.answer]),
+      ]
+
+      for (const text of texts) {
+        const line = text.trim()
+        const previous = owner.get(line)
+        if (previous && previous !== url_slug) {
+          expect(previous, `${line} is on ${url_slug} and on ${previous}`).toBeUndefined()
+        }
+        owner.set(line, url_slug)
+      }
+    }
+  })
 })

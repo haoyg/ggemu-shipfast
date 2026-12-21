@@ -163,6 +163,62 @@ replacement must be recorded in the change log with a short reason.
 
 ## Change log
 
+- 2026-12-21: Gave the games that the catalogue lists twice their own copy, and
+  closed the last of the repeated sentences in the Chinese pages.
+
+  The catalogue lists twenty-four games under two platforms under the same name,
+  and because the two pages of a pair carry the same title, the guide the site
+  writes for itself came out as the same sentence on both of them. Prince of
+  Persia on DOS and on the Super Famicom, Fire Shark on arcade and on Genesis,
+  Silk Worm on arcade and on Famicom, Double Dragon, Chrono Trigger, Final
+  Fantasy II, Disney's Tarzan, Castlevania, Spider-Man, A Bug's Life, Richman 4,
+  Prisoners of War, Teenage Mutant Ninja Turtles, Crash Bandicoot, Worms
+  Armageddon, Hook, Alien vs Predator, Monopoly and Balatro: forty pages in
+  twenty pairs. Each of them now carries a reviewed summary, three paragraphs
+  of description, three steps of how to play, three tips, five questions with
+  their own answers and its own sources, and the copy names the version it
+  describes rather than the series it belongs to. Super Bomberman 3 and Super
+  Bomberman 4 were the last two pages of the catalogue whose whole description
+  was the same line as the page of the other number in the series, and they now
+  carry their own copy as well.
+
+  The copy is honest about what these pages are. The Game Boy Advance Balatro
+  is a fan demake made by the GBALATRO project, a non-profit re-creation that
+  is not affiliated with or endorsed by Playstack or by LocalThunk, and the
+  page says so rather than presenting it as the game it copies. The HTML5
+  Balatro is filed by the catalogue under card and casino titles, so that page
+  states plainly that the site takes no money, that there is no stake and no
+  buy-in, and that the cards are dealt at random while the deck you build from
+  them is the part that is your own decision. The Chrono Trigger pages say
+  that the 2008 Nintendo DS release is a retelling of the 1995 Super Famicom
+  game rather than the same thing again, and the Final Fantasy II pages say
+  that the game has no levels at all, because its characters grow from what
+  they do in battle instead of from experience points.
+
+  The Chinese pages were audited the same way. Ten of the classic games, the
+  three Streets of Rage boards, Golden Axe II, The King of Fighters '98 and
+  2002, The Legend of Zelda: Ocarina of Time and Majora's Mask, Super Mario
+  World and Super Mario All-Stars, repeated the line the upstream record
+  carries, so they now carry a reviewed summary, description, how-to-play, tips
+  and questions in Simplified and in Traditional Chinese. The two Dou Dizhu
+  pages of the catalogue, the one on the HTML5 list and the one on the GCoin
+  list, shared a Chinese line, and each of them now carries its own. Forty-four
+  questions in the two Chinese languages asked about the interface language or
+  about the developer without saying which game they belonged to, and they now
+  name their game; twenty-six lines of the Simplified Chinese summaries and
+  forty-one of the Traditional Chinese ones ended with the same closing
+  sentence, and those now name their game as well.
+
+  The audit now reports no pair of pages that collapse onto the same text once
+  the title is removed, in any of the ten languages, no two pages that show the
+  same line at the top of the page, and no Chinese page that repeats a sentence
+  of another page. The longest stretch of text that an English page now shares
+  with another page is 23 per cent of its sentences, and that figure belongs to
+  the measurement rather than to the copy: the sentence splitter counts the
+  full stop in WarioWare D.I.Y. as the end of a sentence, so the fragment in
+  front of it looks the same on every page of that series. Catalog count is
+  unchanged.
+
 - 2026-12-21: Gave the last of the index copy of its own, so that no page of
   the catalogue reads as one page written many times. The audit over the whole
   index compares every sentence of every page of every language, and it found
