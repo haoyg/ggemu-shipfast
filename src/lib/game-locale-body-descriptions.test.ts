@@ -11,6 +11,10 @@ import { simplifiedCharacters } from './simplified-chinese-characters'
 
 const chineseGameLocales: ReadonlyArray<Locale> = ['zh-CN', 'zh-TW']
 
+// The Chinese words that Japanese does not write. A line that carries one of
+// them was copied in the wrong language.
+const chineseOnlyWords = ['玩家', '任务', '关卡', '等级', '敌人', '生命', '技能', '分数']
+
 function splitSentences(value: string) {
   return value
     .split(/(?<=[。！？])/)
@@ -230,6 +234,69 @@ describe('game locale body descriptions', () => {
 
       for (const sentence of description.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
         if (sentence.length < 25) continue
+        const owner = sentences.get(sentence)
+        if (owner) repeated.push(`${owner}:${routeId}`)
+        sentences.set(sentence, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
+
+  it('gives every indexable Japanese page without editorial its own body paragraph', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      if (!isIndexableGameDetail(game, 'ja')) continue
+      if (getGameEditorial(game, 'ja')) continue
+      if (!getGameLocaleBodyDescription(routeId, 'ja')) missing.push(routeId)
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the Japanese body copy in Japanese', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ja')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ja') ?? ''
+
+      if (!/[぀-ゟ゠-ヿ]/.test(description)) wrong.push(`${routeId}:kana`)
+      if (/[가-힯Ѐ-ӿ]/.test(description)) wrong.push(`${routeId}:script`)
+      if (chineseOnlyWords.some((word) => description.includes(word))) wrong.push(`${routeId}:chinese`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps every Japanese body paragraph long enough to read as a page body', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ja')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ja') ?? ''
+
+      if (description.length < 80) wrong.push(`${routeId}:short`)
+      if (description.length > 190) wrong.push(`${routeId}:long`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a paragraph or a sentence inside the Japanese pages', () => {
+    const repeated: string[] = []
+    const paragraphs = new Map<string, string>()
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ja')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ja') ?? ''
+
+      if (paragraphs.has(description)) repeated.push(routeId)
+      paragraphs.set(description, routeId)
+
+      for (const sentence of description.split(/(?<=[。！？])/).map((item) => item.trim())) {
+        if (sentence.length < 15) continue
         const owner = sentences.get(sentence)
         if (owner) repeated.push(`${owner}:${routeId}`)
         sentences.set(sentence, routeId)

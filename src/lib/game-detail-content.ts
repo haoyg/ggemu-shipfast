@@ -44,6 +44,11 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
   // the browser line, while the facts of the game stay in the sidebar.
   if (locale === 'pt') return uniqueTexts([description, getBrowserPlayText(game, locale)])
 
+  // A Japanese page keeps that layout as well. The reviewed paragraph and the
+  // browser line fill the overview, and the facts of the game stay in the
+  // sidebar so that the panel does not print the same line twice.
+  if (locale === 'ja') return uniqueTexts([description, getBrowserPlayText(game, locale)])
+
   return uniqueTexts([
     description,
     getGameBackgroundText(game, locale),
@@ -269,7 +274,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
       backgroundTitle: 'ゲームの背景',
       background: getGameBackgroundText(game, locale),
       tipsTitle: 'プレイのヒント',
-      tips: [
+      // The tips written for the page of a game replace the shared list, so
+      // the sidebar of a Japanese page reads like the page it belongs to.
+      tips: section?.tips ?? [
         browserNative
           ? `${name} を始める前に、ゲームの操作設定を確認し、キーボードやゲームパッドに合わせて調整してください。`
           : `${name} を始める前に、エミュレーターのキー設定を確認し、キーボードやゲームパッドに合わせて調整してください。`,
@@ -335,11 +342,11 @@ function getGameBackgroundText(game: PublicGame, locale: Locale) {
   }
 
   if (locale === 'ja') {
-    const release = year ? `${year}年に発売された` : 'クラシックな'
-    const platformText = platform ? `${platform}向けの` : ''
-    const developerText = developer ? `、${developer}が開発した` : ''
-    const categoryText = categories.length > 0 ? `、ジャンルは${categories.join('、')}です` : ''
-    return `${name} は${release}${platformText}作品で${developerText}ゲームです${categoryText}。`
+    const release = year ? `${year}年に` : '当時の'
+    const platformText = platform ? `${platform}向けとして` : ''
+    const developerText = developer ? `${developer}が開発した` : 'で作られた'
+    const categoryText = categories.length > 0 ? `${categories.join('・')}の` : ''
+    return `${name}は${release}${platformText}${developerText}${categoryText}ゲームです。`
   }
 
   const release = year ? `a ${year} release` : 'a classic retro title'

@@ -1,5 +1,6 @@
 import type { Locale } from './ggemu'
 import { es } from './game-locale-body-descriptions/es'
+import { ja } from './game-locale-body-descriptions/ja'
 import { pt } from './game-locale-body-descriptions/pt'
 import { zhCN } from './game-locale-body-descriptions/zh-cn'
 import { zhTW } from './game-locale-body-descriptions/zh-tw'
@@ -11,6 +12,7 @@ import { zhTW } from './game-locale-body-descriptions/zh-tw'
 // page of the catalogue.
 const bodyDescriptions: Partial<Record<Locale, Record<string, string>>> = {
   es,
+  ja,
   pt,
   'zh-CN': zhCN,
   'zh-TW': zhTW,
