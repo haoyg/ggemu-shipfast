@@ -1,4 +1,5 @@
 import type { Locale } from './ggemu'
+import { es } from './game-locale-body-descriptions/es'
 import { zhCN } from './game-locale-body-descriptions/zh-cn'
 import { zhTW } from './game-locale-body-descriptions/zh-tw'
 
@@ -8,6 +9,7 @@ import { zhTW } from './game-locale-body-descriptions/zh-tw'
 // panel of a Chinese page falls back to the same template sentence on every
 // page of the catalogue.
 const bodyDescriptions: Partial<Record<Locale, Record<string, string>>> = {
+  es,
   'zh-CN': zhCN,
   'zh-TW': zhTW,
 }
@@ -17,14 +19,18 @@ export function getGameLocaleBodyDescription(routeId: string, locale: Locale) {
 }
 
 // A meta description that a search result shows is shorter than the body
-// paragraph, and cutting a Chinese sentence at an arbitrary character reads
-// badly. The meta line therefore keeps the leading sentences of the body copy
-// and stops at the end of one.
+// paragraph, and cutting a sentence at an arbitrary character reads badly.
+// The meta line therefore keeps the leading sentences of the body copy and
+// stops at the end of one.
 export function getGameLocaleBodyMetaDescription(routeId: string, locale: Locale) {
   const body = getGameLocaleBodyDescription(routeId, locale)
   if (!body) return undefined
 
-  const sentences = body.split(/(?<=[。！？])/).filter(Boolean)
+  // A Chinese sentence ends with its own punctuation, a Spanish one with a
+  // full stop, so the split follows the punctuation of the language.
+  const sentences = locale === 'es'
+    ? body.split(/(?<=[.!?])\s+/).filter(Boolean)
+    : body.split(/(?<=[。！？])/).filter(Boolean)
   let meta = ''
 
   for (const sentence of sentences) {

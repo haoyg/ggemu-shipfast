@@ -9,6 +9,7 @@ import {
 import { simplifiedCharacters } from './simplified-chinese-characters'
 
 const chineseGameLocales: ReadonlyArray<Locale> = ['zh-CN', 'zh-TW']
+const spanishGameLocales: ReadonlyArray<Locale> = ['es']
 
 function splitSentences(value: string) {
   return value
@@ -149,5 +150,72 @@ describe('game locale sections', () => {
 
   it('returns nothing for a page without sections', () => {
     expect(getGameLocaleSection('sonic-the-hedgehog-ps1-1991', 'zh-CN')).toBeUndefined()
+  })
+
+  it('gives every indexable Spanish page without editorial its own sections', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      for (const locale of spanishGameLocales) {
+        if (!isIndexableGameDetail(game, locale)) continue
+        if (getGameEditorial(game, locale)) continue
+        if (!getGameLocaleSection(routeId, locale)) missing.push(`${locale}:${routeId}`)
+      }
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the sections in Spanish', () => {
+    const wrong: string[] = []
+
+    for (const locale of spanishGameLocales) {
+      for (const routeId of getGameLocaleSectionRouteIds(locale)) {
+        const section = getGameLocaleSection(routeId, locale)
+        if (!section) continue
+
+        for (const text of getSectionTexts(section)) {
+          if (/[　-鿿぀-ヿ가-힯Ѐ-ӿ]/.test(text)) wrong.push(`${locale}:${routeId}`)
+        }
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a step, a question, an answer or a tip inside the Spanish pages', () => {
+    const repeated: string[] = []
+    const texts = new Map<string, string>()
+
+    for (const routeId of getGameLocaleSectionRouteIds('es')) {
+      const section = getGameLocaleSection(routeId, 'es')
+      if (!section) continue
+
+      for (const text of getSectionTexts(section)) {
+        const key = text.trim()
+        const owner = texts.get(key)
+        if (owner) repeated.push(`${owner}:${routeId}:${key}`)
+        texts.set(key, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
+
+  it('keeps the upstream filler sentence off the Spanish pages', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleSectionRouteIds('es')) {
+      const section = getGameLocaleSection(routeId, 'es')
+      if (!section) continue
+
+      for (const text of getSectionTexts(section)) {
+        if (text.includes('Start each session by identifying what the game')) wrong.push(routeId)
+      }
+    }
+
+    expect(wrong).toEqual([])
   })
 })

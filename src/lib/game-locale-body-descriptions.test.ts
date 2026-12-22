@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import type { Locale } from '#/lib/ggemu'
+import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getClassicGameRouteIds } from './classic-game-index'
+import { getGameEditorial } from './game-editorial'
+import { getIndexableGameRouteIds, isIndexableGameDetail } from './game-index-policy'
 import {
   getGameLocaleBodyDescription,
   getGameLocaleBodyDescriptionRouteIds,
@@ -105,5 +107,71 @@ describe('game locale body descriptions', () => {
 
   it('returns nothing for a page without a body paragraph', () => {
     expect(getGameLocaleBodyDescription('sonic-the-hedgehog-ps1-1991', 'zh-CN')).toBeUndefined()
+  })
+
+  it('gives every indexable Spanish page without editorial its own body paragraph', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      if (!isIndexableGameDetail(game, 'es')) continue
+      if (getGameEditorial(game, 'es')) continue
+      if (!getGameLocaleBodyDescription(routeId, 'es')) missing.push(routeId)
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the Spanish body copy in Spanish', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('es')) {
+      const description = getGameLocaleBodyDescription(routeId, 'es') ?? ''
+
+      if (/[　-鿿぀-ヿ가-힯Ѐ-ӿ]/.test(description)) wrong.push(routeId)
+      if ((description.match(/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]/g) ?? []).length < 20) {
+        wrong.push(`${routeId}:latin`)
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps every Spanish body paragraph long enough to read as a page body', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('es')) {
+      const description = getGameLocaleBodyDescription(routeId, 'es') ?? ''
+
+      if (description.length < 120) wrong.push(`${routeId}:short`)
+      if (description.length > 260) wrong.push(`${routeId}:long`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a paragraph or a sentence inside the Spanish pages', () => {
+    const repeated: string[] = []
+    const paragraphs = new Map<string, string>()
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('es')) {
+      const description = getGameLocaleBodyDescription(routeId, 'es') ?? ''
+
+      if (paragraphs.has(description)) repeated.push(routeId)
+      paragraphs.set(description, routeId)
+
+      // A short fragment only repeats when a name carries a full stop, so the
+      // check looks at the sentences that carry meaning.
+      for (const sentence of description.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
+        if (sentence.length < 25) continue
+        const owner = sentences.get(sentence)
+        if (owner) repeated.push(`${owner}:${routeId}`)
+        sentences.set(sentence, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
   })
 })

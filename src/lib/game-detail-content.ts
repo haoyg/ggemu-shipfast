@@ -35,6 +35,11 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
   const body = getGameLocaleBodyDescription(getCanonicalGameRouteId(game), locale)
   const description = body || normalizeText(game.description) || getGameDetailSummary(game, locale)
 
+  // A Spanish page shows the reviewed paragraph and the browser line here.
+  // The facts of the game belong to the sidebar, so repeating them in the
+  // panel would print the same sentence twice on one page.
+  if (locale === 'es') return uniqueTexts([description, getBrowserPlayText(game, locale)])
+
   return uniqueTexts([
     description,
     getGameBackgroundText(game, locale),
@@ -176,7 +181,7 @@ const editorialSidebarTitles: Partial<Record<Locale, { background: string; tips:
 }
 
 export function getGameSidebarContent(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
-  if (locale === 'es' || locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') {
+  if (locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') {
     const guide = getBrowserPlayGuide(locale, game, editorial)
     return { backgroundTitle: getI18n(locale).detail.details, background: getGameDetailSummary(game, locale), tipsTitle: guide.title, tips: guide.paragraphs }
   }
@@ -192,6 +197,21 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
   // The tips written for the page of a game replace the shared list, so the
   // sidebar of a Chinese page reads like the page it belongs to.
   const section = getLocaleSection(game, locale)
+
+  if (locale === 'es') {
+    return {
+      backgroundTitle: 'Sobre el juego',
+      background: getGameBackgroundText(game, locale),
+      tipsTitle: 'Consejos de juego',
+      tips: section?.tips ?? [
+        browserNative
+          ? `Antes de empezar ${name}, revisa los controles dentro del juego y ajusta las teclas a tu teclado o a tu mando.`
+          : `Antes de empezar ${name}, revisa el mapeo de teclas del emulador y ajústalo a tu teclado o a tu mando.`,
+        playerTip,
+        `Si el reproductor de ${name} ofrece opciones de guardado o de exportación, prueba a guardar y a cargar una vez y no des por hecho que el progreso sobrevive al cerrar la pestaña.`,
+      ],
+    }
+  }
 
   if (locale === 'ko') return { backgroundTitle: '게임 정보', background: `${name}의 플랫폼과 출시 정보는 게임 상세 정보를 확인하세요.`, tipsTitle: '플레이 팁', tips: [`${name}을 시작할 때 게임 화면에 포커스를 둔 후 조작하세요.`, `${name}을 재시작하기 전에 진행 상황을 저장하고, 지원 기능은 플레이어에 따라 다릅니다.`] }
   if (locale === 'zh-TW') {
@@ -254,12 +274,20 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
 }
 
 function getGameBackgroundText(game: PublicGame, locale: Locale) {
-  if (locale === 'es' || locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') return getGameDetailSummary(game, locale)
+  if (locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') return getGameDetailSummary(game, locale)
   const name = game.name?.trim() || getFallbackName(locale)
   const platform = getLocalizedPlatformLabel(game.platform, locale)
   const year = game.released_year?.trim()
   const developer = game.developer?.trim()
   const categories = getLocalizedCategoryLabels(game.categories, locale).slice(0, 3)
+
+  if (locale === 'es') {
+    const release = year ? `un juego de ${year}` : 'un clásico retro'
+    const platformText = platform ? ` para ${platform}` : ''
+    const developerText = developer ? `, creado por ${developer}` : ''
+    const categoryText = categories.length > 0 ? `, de los géneros ${categories.join(', ')}` : ''
+    return `${name} es ${release}${platformText}${developerText}${categoryText}.`
+  }
 
   if (locale === 'ko') return `${name}${platform ? ` · ${platform}` : ''}${year ? ` · ${year}` : ''}${developer ? ` · ${developer}` : ''}${categories.length ? ` · ${categories.join(', ')}` : ''}`
   if (locale === 'zh-TW') {
@@ -302,8 +330,12 @@ function getGameBackgroundText(game: PublicGame, locale: Locale) {
 }
 
 function getBrowserPlayText(game: PublicGame, locale: Locale) {
-  if (locale === 'es' || locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') return getGameDetailSummary(game, locale)
+  if (locale === 'pt' || locale === 'fr' || locale === 'de' || locale === 'it') return getGameDetailSummary(game, locale)
   const name = game.name?.trim() || getFallbackName(locale)
+
+  if (locale === 'es') {
+    return `Puedes abrir ${name} directamente en el navegador sin instalar nada más, y la guía de abajo explica los controles que puedes ajustar antes de empezar la partida.`
+  }
 
   if (locale === 'ko') return `${name}은 브라우저에서 바로 시작할 수 있고, 실제 조작과 저장 옵션은 플레이어 메뉴에서 확인할 수 있습니다.`
   if (locale === 'zh-TW') {
@@ -323,6 +355,10 @@ function getBrowserPlayText(game: PublicGame, locale: Locale) {
 
 function getPlayerTip(name: string, players: number | undefined, locale: Locale) {
   if ((players ?? 1) > 1) {
+    if (locale === 'es') {
+      return `Los datos originales de ${name} indican ${players} jugadores, así que comprueba si este reproductor ofrece multijugador y si la partida es simultánea o por turnos.`
+    }
+
     if (locale === 'zh-TW') {
       return `${name} 的原作資料標註為 ${players} 人遊戲；瀏覽器版本能否多人遊玩、是否輪流操作，以播放器實際提供的選項為準。`
     }
@@ -336,6 +372,10 @@ function getPlayerTip(name: string, players: number | undefined, locale: Locale)
     }
 
     return `${name} lists ${players} players in its original game data, so check whether this browser player offers multiplayer and whether play is simultaneous or turn-based.`
+  }
+
+  if (locale === 'es') {
+    return `Practica los controles de movimiento, acción y pausa de ${name} antes de una partida completa, así una pulsación de más te cuesta menos.`
   }
 
   if (locale === 'zh-TW') {
