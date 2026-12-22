@@ -109,6 +109,7 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   },
   'jin-yong-qun-xia-zhuan-dos-1996': {
     name: { en: 'Heroes of Jin Yong' },
+    developer: 'Heluo Studio',
   },
   'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001': {
     name: {

@@ -185,4 +185,21 @@ describe('browser titles', () => {
     expect(paragraphs[0]).toContain('Contra')
     expect(paragraphs.join(' ')).not.toContain('sin instalar un emulador')
   })
+
+  it('shows the reviewed Portuguese copy instead of the shared template', () => {
+    const game = { ...contra, url_slug: 'contra-nes-1988' }
+    const sidebar = getGameSidebarContent(game, 'pt')
+    const paragraphs = getGameDescriptionParagraphs(game, 'pt')
+    const guide = getBrowserPlayGuide('pt', game)
+
+    // The background of the sidebar carries the facts of the game and the
+    // tips carry the copy written for the page.
+    expect(sidebar.background).toContain('Konami')
+    expect(sidebar.background).toContain('1988')
+    expect(sidebar.tips).toHaveLength(3)
+    expect(sidebar.tips).not.toEqual(guide.paragraphs)
+    // The overview panel shows the paragraph written for the page.
+    expect(paragraphs[0]).toContain('Contra')
+    expect(paragraphs.join(' ')).not.toContain('sem instalar um emulador')
+  })
 })
