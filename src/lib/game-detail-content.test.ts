@@ -55,7 +55,11 @@ describe('game detail visible content', () => {
       getGameHowToPlayParagraphs(contra, 'en'),
     )
     expect(getGameHowToSchemaSteps({ name: 'Contra' }, 'en')).toEqual([])
-    expect(getGameHowToSchemaSteps(contra, 'de')).toEqual([])
+    // A German page publishes the steps that were written for it.
+    expect(getGameHowToSchemaSteps(contra, 'de')).toEqual(
+      getGameHowToPlayParagraphs(contra, 'de'),
+    )
+    expect(getGameHowToSchemaSteps(contra, 'de').length).toBeGreaterThan(0)
   })
 
   it('drops the upstream filler paragraph from the guide', () => {
@@ -218,5 +222,23 @@ describe('browser titles', () => {
     // The overview panel shows the paragraph written for the page.
     expect(paragraphs[0]).toContain('Contra')
     expect(paragraphs.join(' ')).not.toContain('sans installer un émulateur')
+  })
+
+  it('shows the reviewed German copy instead of the shared template', () => {
+    const game = { ...contra, url_slug: 'contra-nes-1988' }
+    const sidebar = getGameSidebarContent(game, 'de')
+    const paragraphs = getGameDescriptionParagraphs(game, 'de')
+    const guide = getBrowserPlayGuide('de', game)
+
+    // The background of the sidebar carries the facts of the game and the
+    // tips carry the copy written for the page.
+    expect(sidebar.background).toContain('Konami')
+    expect(sidebar.background).toContain('1988')
+    expect(sidebar.tips).toHaveLength(3)
+    expect(sidebar.tips).not.toEqual(guide.paragraphs)
+    // The overview panel shows the paragraph written for the page and not
+    // the shared template of the other languages.
+    expect(paragraphs[0]).toContain('Konami')
+    expect(paragraphs.join(' ')).not.toContain('You can launch')
   })
 })
