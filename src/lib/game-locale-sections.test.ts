@@ -12,6 +12,7 @@ const chineseGameLocales: ReadonlyArray<Locale> = ['zh-CN', 'zh-TW']
 const spanishGameLocales: ReadonlyArray<Locale> = ['es']
 const portugueseGameLocales: ReadonlyArray<Locale> = ['pt']
 const japaneseGameLocales: ReadonlyArray<Locale> = ['ja']
+const koreanGameLocales: ReadonlyArray<Locale> = ['ko']
 
 // The Chinese words that Japanese does not write. A line that carries one of
 // them was copied in the wrong language.
@@ -429,4 +430,106 @@ describe('game locale sections', () => {
     expect(wrong).toEqual([])
   })
 
+  it('gives every indexable Korean page without editorial its own sections', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      for (const locale of koreanGameLocales) {
+        if (!isIndexableGameDetail(game, locale)) continue
+        if (getGameEditorial(game, locale)) continue
+        if (!getGameLocaleSection(routeId, locale)) missing.push(`${locale}:${routeId}`)
+      }
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('writes the steps, the questions and the tips of every Korean page', () => {
+    const wrong: string[] = []
+
+    for (const locale of koreanGameLocales) {
+      for (const routeId of getGameLocaleSectionRouteIds(locale)) {
+        const section = getGameLocaleSection(routeId, locale)
+        if (!section) continue
+
+        if (section.howToPlay.length < 3 || section.howToPlay.length > 4) wrong.push(`${locale}:${routeId}:steps`)
+        if (section.faq.length < 2 || section.faq.length > 3) wrong.push(`${locale}:${routeId}:faq`)
+        if (section.tips.length !== 3) wrong.push(`${locale}:${routeId}:tips`)
+
+        for (const step of section.howToPlay) {
+          if (step.length < 8 || step.length > 55) wrong.push(`${locale}:${routeId}:step-length`)
+        }
+
+        for (const item of section.faq) {
+          if (!item.question.trim() || !item.answer.trim()) wrong.push(`${locale}:${routeId}:faq-empty`)
+          if (item.answer.length < 15 || item.answer.length > 110) wrong.push(`${locale}:${routeId}:answer-length`)
+        }
+
+        for (const tip of section.tips) {
+          if (tip.length < 8 || tip.length > 60) wrong.push(`${locale}:${routeId}:tip-length`)
+        }
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps the sections in Korean', () => {
+    const wrong: string[] = []
+
+    for (const locale of koreanGameLocales) {
+      for (const routeId of getGameLocaleSectionRouteIds(locale)) {
+        const section = getGameLocaleSection(routeId, locale)
+        if (!section) continue
+
+        for (const text of getSectionTexts(section)) {
+          if (!/[가-힯]/.test(text)) wrong.push(`${locale}:${routeId}:hangul`)
+          if (/[　-鿿぀-ゟ゠-ヿЀ-ӿ]/.test(text)) wrong.push(`${locale}:${routeId}:script`)
+          if (chineseOnlyWords.some((word) => text.includes(word))) wrong.push(`${locale}:${routeId}:chinese`)
+        }
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a sentence inside the Korean pages', () => {
+    const repeated: string[] = []
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleSectionRouteIds('ko')) {
+      const section = getGameLocaleSection(routeId, 'ko')
+      if (!section) continue
+
+      for (const text of getSectionTexts(section)) {
+        // A short answer repeats by nature, so only the sentences that carry a
+        // topic of their own are compared.
+        for (const sentence of text.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
+          if (sentence.length < 15) continue
+          const owner = sentences.get(sentence)
+          if (owner) repeated.push(`${owner}:${routeId}:${sentence}`)
+          sentences.set(sentence, routeId)
+        }
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
+
+  it('keeps the upstream filler sentence off the Korean pages', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleSectionRouteIds('ko')) {
+      const section = getGameLocaleSection(routeId, 'ko')
+      if (!section) continue
+
+      for (const text of getSectionTexts(section)) {
+        if (text.includes('Start each session by identifying what the game')) wrong.push(routeId)
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
 })

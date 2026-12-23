@@ -49,6 +49,11 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
   // sidebar so that the panel does not print the same line twice.
   if (locale === 'ja') return uniqueTexts([description, getBrowserPlayText(game, locale)])
 
+  // A Korean page keeps the same layout. The reviewed paragraph and the
+  // browser line fill the overview, and the facts of the game stay in the
+  // sidebar so that the panel does not print the same line twice.
+  if (locale === 'ko') return uniqueTexts([description, getBrowserPlayText(game, locale)])
+
   return uniqueTexts([
     description,
     getGameBackgroundText(game, locale),
@@ -222,7 +227,22 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
     }
   }
 
-  if (locale === 'ko') return { backgroundTitle: '게임 정보', background: `${name}의 플랫폼과 출시 정보는 게임 상세 정보를 확인하세요.`, tipsTitle: '플레이 팁', tips: [`${name}을 시작할 때 게임 화면에 포커스를 둔 후 조작하세요.`, `${name}을 재시작하기 전에 진행 상황을 저장하고, 지원 기능은 플레이어에 따라 다릅니다.`] }
+  if (locale === 'ko') {
+    return {
+      backgroundTitle: '게임 정보',
+      background: getGameBackgroundText(game, locale),
+      tipsTitle: '플레이 팁',
+      // The tips written for the page of a game replace the shared list, so
+      // the sidebar of a Korean page reads like the page it belongs to.
+      tips: section?.tips ?? [
+        browserNative
+          ? `${name}을 시작하기 전에 게임 안의 조작 설정을 확인하고 키보드나 게임패드에 맞춰 조정하세요.`
+          : `${name}을 시작하기 전에 에뮬레이터의 키 설정을 확인하고 키보드나 게임패드에 맞춰 조정하세요.`,
+        playerTip,
+        `${name} 플레이어에 저장이나 내보내기 기능이 있다면 한 번 저장하고 불러오는 동작을 시험해 보세요. ${name}의 진행 상황이 탭을 닫아도 남는다고 단정할 수는 없습니다.`,
+      ],
+    }
+  }
 
   if (locale === 'pt') {
     return {
@@ -414,6 +434,10 @@ function getPlayerTip(name: string, players: number | undefined, locale: Locale)
       return `${name} の元の作品は ${players} 人用と記載されています。${name} のブラウザー版で複数人プレイや交代プレイができるかは、プレーヤーの対応状況を確認してください。`
     }
 
+    if (locale === 'ko') {
+      return `${name}의 원작 자료에는 ${players}인 게임으로 표기되어 있습니다. ${name}의 브라우저 버전에서 여러 명이 함께 플레이하거나 번갈아 조작할 수 있는지는 플레이어의 지원 여부를 확인하세요.`
+    }
+
     return `${name} lists ${players} players in its original game data, so check whether this browser player offers multiplayer and whether play is simultaneous or turn-based.`
   }
 
@@ -435,6 +459,10 @@ function getPlayerTip(name: string, players: number | undefined, locale: Locale)
 
   if (locale === 'ja') {
     return `${name} 本編を始める前に、移動、攻撃、ポーズなどの基本操作を確認すると誤操作を減らせます。`
+  }
+
+  if (locale === 'ko') {
+    return `${name} 본편을 시작하기 전에 이동, 공격, 일시정지 같은 기본 조작을 익혀 두면 실수가 줄어듭니다.`
   }
 
   return `Practise the movement, action and pause controls of ${name} before a full run, so a stray input costs you less.`

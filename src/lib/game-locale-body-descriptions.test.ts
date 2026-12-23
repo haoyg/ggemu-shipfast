@@ -306,4 +306,66 @@ describe('game locale body descriptions', () => {
     expect(repeated).toEqual([])
   })
 
+  it('gives every indexable Korean page without editorial its own body paragraph', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      if (!isIndexableGameDetail(game, 'ko')) continue
+      if (getGameEditorial(game, 'ko')) continue
+      if (!getGameLocaleBodyDescription(routeId, 'ko')) missing.push(routeId)
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the Korean body copy in Korean', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ko')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ko') ?? ''
+
+      if (!/[가-힯]/.test(description)) wrong.push(`${routeId}:hangul`)
+      if (/[一-鿿぀-ゟ゠-ヿЀ-ӿ]/.test(description)) wrong.push(`${routeId}:script`)
+      if (chineseOnlyWords.some((word) => description.includes(word))) wrong.push(`${routeId}:chinese`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps every Korean body paragraph long enough to read as a page body', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ko')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ko') ?? ''
+
+      if (description.length < 80) wrong.push(`${routeId}:short`)
+      if (description.length > 190) wrong.push(`${routeId}:long`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a paragraph or a sentence inside the Korean pages', () => {
+    const repeated: string[] = []
+    const paragraphs = new Map<string, string>()
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('ko')) {
+      const description = getGameLocaleBodyDescription(routeId, 'ko') ?? ''
+
+      if (paragraphs.has(description)) repeated.push(routeId)
+      paragraphs.set(description, routeId)
+
+      for (const sentence of description.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
+        if (sentence.length < 15) continue
+        const owner = sentences.get(sentence)
+        if (owner) repeated.push(`${owner}:${routeId}`)
+        sentences.set(sentence, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
 })
