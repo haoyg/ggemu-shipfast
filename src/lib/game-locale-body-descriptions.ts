@@ -1,5 +1,6 @@
 import type { Locale } from './ggemu'
 import { es } from './game-locale-body-descriptions/es'
+import { fr } from './game-locale-body-descriptions/fr'
 import { ja } from './game-locale-body-descriptions/ja'
 import { ko } from './game-locale-body-descriptions/ko'
 import { pt } from './game-locale-body-descriptions/pt'
@@ -13,6 +14,7 @@ import { zhTW } from './game-locale-body-descriptions/zh-tw'
 // page of the catalogue.
 const bodyDescriptions: Partial<Record<Locale, Record<string, string>>> = {
   es,
+  fr,
   ja,
   ko,
   pt,
@@ -33,9 +35,9 @@ export function getGameLocaleBodyMetaDescription(routeId: string, locale: Locale
   if (!body) return undefined
 
   // A Chinese or a Japanese sentence ends with its own punctuation, a
-  // Spanish, a Portuguese or a Korean one with a full stop, so the split
-  // follows the punctuation of the language.
-  const sentences = locale === 'es' || locale === 'pt' || locale === 'ko'
+  // Spanish, a Portuguese, a French or a Korean one with a full stop, so the
+  // split follows the punctuation of the language.
+  const sentences = locale === 'es' || locale === 'pt' || locale === 'fr' || locale === 'ko'
     ? body.split(/(?<=[.!?])\s+/).filter(Boolean)
     : body.split(/(?<=[。！？])/).filter(Boolean)
   let meta = ''
