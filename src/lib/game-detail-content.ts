@@ -1,4 +1,3 @@
-import { getI18n } from '#/lib/i18n'
 import type { GameEditorial } from './game-editorial'
 import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
 import { getGameLocaleSection } from './game-locale-sections'
@@ -29,7 +28,6 @@ function getLocaleSection(game: PublicGame, locale: Locale) {
 
 export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return [editorial.summary, ...editorial.description]
-  if (locale === 'it') return [getGameDetailSummary(game, locale)]
   // A Chinese page has no usable upstream description, so the reviewed body
   // copy of the game takes its place instead of the shared template line.
   const body = getGameLocaleBodyDescription(getCanonicalGameRouteId(game), locale)
@@ -47,6 +45,9 @@ export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, e
 
   // A German page follows the same layout as the French one.
   if (locale === 'de') return uniqueTexts([description, getBrowserPlayText(game, locale)])
+
+  // An Italian page follows the same layout as the German one.
+  if (locale === 'it') return uniqueTexts([description, getBrowserPlayText(game, locale)])
 
   // A Portuguese page follows the Spanish layout: the reviewed paragraph and
   // the browser line, while the facts of the game stay in the sidebar.
@@ -73,7 +74,6 @@ export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, edi
   if (editorial) return editorial.howToPlay
   const section = getLocaleSection(game, locale)
   if (section) return section.howToPlay
-  if (locale === 'it') return [getGameDetailHowToPlay(game, locale)]
   const guide = normalizeText(stripUpstreamFiller(game.how_to_play)) || getGameDetailHowToPlay(game, locale)
   const explicitParagraphs = game.how_to_play
     ?.split(/\r?\n\s*\r?\n/)
@@ -109,7 +109,6 @@ export function getGameHowToSchemaSteps(game: PublicGame, locale: Locale, editor
   if (editorial) return editorial.howToPlay
   const section = getLocaleSection(game, locale)
   if (section) return section.howToPlay
-  if (locale === 'it') return []
   if (!stripUpstreamFiller(game.how_to_play).trim()) return []
 
   return getGameHowToPlayParagraphs(game, locale, editorial)
@@ -203,10 +202,6 @@ const editorialSidebarTitles: Partial<Record<Locale, { background: string; tips:
 }
 
 export function getGameSidebarContent(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
-  if (locale === 'it') {
-    const guide = getBrowserPlayGuide(locale, game, editorial)
-    return { backgroundTitle: getI18n(locale).detail.details, background: getGameDetailSummary(game, locale), tipsTitle: guide.title, tips: guide.paragraphs }
-  }
   if (editorial) {
     const titles = editorialSidebarTitles[locale] ?? { background: 'About this version', tips: 'Play tips' }
     return { backgroundTitle: titles.background, background: editorial.description[0], tipsTitle: titles.tips, tips: editorial.tips }
@@ -265,6 +260,23 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
           : `Prüfen Sie vor dem Start von ${name} die Tastenbelegung des Emulators und passen Sie sie an Ihre Tastatur oder Ihr Gamepad an.`,
         playerTip,
         `Bietet der Player von ${name} Optionen zum Speichern oder Exportieren an, probieren Sie einmal aus und laden Sie einmal, und gehen Sie nicht davon aus, dass der Fortschritt das Schließen des Tabs übersteht.`,
+      ],
+    }
+  }
+
+  if (locale === 'it') {
+    return {
+      backgroundTitle: 'Informazioni sul gioco',
+      background: getGameBackgroundText(game, locale),
+      tipsTitle: 'Consigli di gioco',
+      // The tips written for the page of a game replace the shared list, so
+      // the sidebar of an Italian page reads like the page it belongs to.
+      tips: section?.tips ?? [
+        browserNative
+          ? `Prima di iniziare ${name}, controlla i comandi dentro il gioco e adattali alla tua tastiera o al tuo controller.`
+          : `Prima di iniziare ${name}, controlla la mappatura dei tasti dell'emulatore e adattala alla tua tastiera o al tuo controller.`,
+        playerTip,
+        `Se il player di ${name} offre opzioni di salvataggio o di esportazione, prova a salvare e a ricaricare una volta e non dare per scontato che i progressi sopravvivano alla chiusura della scheda.`,
       ],
     }
   }
@@ -363,7 +375,6 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
 }
 
 function getGameBackgroundText(game: PublicGame, locale: Locale) {
-  if (locale === 'it') return getGameDetailSummary(game, locale)
   const name = game.name?.trim() || getFallbackName(locale)
   const platform = getLocalizedPlatformLabel(game.platform, locale)
   const year = game.released_year?.trim()
@@ -392,6 +403,14 @@ function getGameBackgroundText(game: PublicGame, locale: Locale) {
     const developerText = developer ? `, entwickelt von ${developer}` : ''
     const categoryText = categories.length > 0 ? `, aus dem Genre ${categories.join(', ')}` : ''
     return `${name} ist ${release}${platformText}${developerText}${categoryText}.`
+  }
+
+  if (locale === 'it') {
+    const release = year ? `un gioco del ${year}` : 'un classico retrò'
+    const platformText = platform ? ` per ${platform}` : ''
+    const developerText = developer ? `, creato da ${developer}` : ''
+    const categoryText = categories.length > 0 ? `, del genere ${categories.join(', ')}` : ''
+    return `${name} è ${release}${platformText}${developerText}${categoryText}.`
   }
 
   if (locale === 'pt') {
@@ -443,7 +462,6 @@ function getGameBackgroundText(game: PublicGame, locale: Locale) {
 }
 
 function getBrowserPlayText(game: PublicGame, locale: Locale) {
-  if (locale === 'it') return getGameDetailSummary(game, locale)
   const name = game.name?.trim() || getFallbackName(locale)
 
   if (locale === 'es') {
@@ -456,6 +474,10 @@ function getBrowserPlayText(game: PublicGame, locale: Locale) {
 
   if (locale === 'de') {
     return `Sie können ${name} direkt im Browser öffnen, ohne etwas zu installieren, und die Anleitung unten erklärt die Tasten, die Sie vor dem Spiel einstellen können.`
+  }
+
+  if (locale === 'it') {
+    return `Puoi aprire ${name} direttamente nel browser senza installare nient'altro, e la guida qui sotto spiega i comandi che puoi regolare prima di iniziare la partita.`
   }
 
   if (locale === 'pt') {
@@ -496,6 +518,10 @@ function getPlayerTip(name: string, players: number | undefined, locale: Locale)
       return `Die Originaldaten von ${name} nennen ${players} Spieler, prüfen Sie also, ob dieser Player Mehrspieler anbietet und ob die Partie gleichzeitig oder im Wechsel gespielt wird.`
     }
 
+    if (locale === 'it') {
+      return `I dati originali di ${name} indicano ${players} giocatori, quindi controlla se questo player offre il multiplayer e se la partita è simultanea o a turni.`
+    }
+
     if (locale === 'zh-TW') {
       return `${name} 的原作資料標註為 ${players} 人遊戲；瀏覽器版本能否多人遊玩、是否輪流操作，以播放器實際提供的選項為準。`
     }
@@ -529,6 +555,10 @@ function getPlayerTip(name: string, players: number | undefined, locale: Locale)
 
   if (locale === 'de') {
     return `Üben Sie vor einer ganzen Runde die Bewegung, die Aktion und die Pause von ${name}, damit sich ein Tastendruck weniger auszahlt.`
+  }
+
+  if (locale === 'it') {
+    return `Prova i comandi di movimento, azione e pausa di ${name} prima di una partita completa, così una pressione in più costa meno.`
   }
 
   if (locale === 'zh-TW') {

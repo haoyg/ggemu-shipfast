@@ -496,4 +496,68 @@ describe('game locale body descriptions', () => {
 
     expect(repeated).toEqual([])
   })
+
+  it('gives every indexable Italian page without editorial its own body paragraph', () => {
+    const missing: string[] = []
+
+    for (const routeId of getIndexableGameRouteIds()) {
+      const game = { url_slug: routeId } as PublicGame
+
+      if (!isIndexableGameDetail(game, 'it')) continue
+      if (getGameEditorial(game, 'it')) continue
+      if (!getGameLocaleBodyDescription(routeId, 'it')) missing.push(routeId)
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the Italian body copy in Italian', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('it')) {
+      const description = getGameLocaleBodyDescription(routeId, 'it') ?? ''
+
+      if (/[　-鿿぀-ゟ゠-ヿ가-힯Ѐ-ӿ]/.test(description)) wrong.push(routeId)
+      if ((description.match(/[A-Za-zÀ-ÿ]/g) ?? []).length < 20) {
+        wrong.push(`${routeId}:latin`)
+      }
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps every Italian body paragraph long enough to read as a page body', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('it')) {
+      const description = getGameLocaleBodyDescription(routeId, 'it') ?? ''
+
+      if (description.length < 120) wrong.push(`${routeId}:short`)
+      if (description.length > 280) wrong.push(`${routeId}:long`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a paragraph or a sentence inside the Italian pages', () => {
+    const repeated: string[] = []
+    const paragraphs = new Map<string, string>()
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('it')) {
+      const description = getGameLocaleBodyDescription(routeId, 'it') ?? ''
+
+      if (paragraphs.has(description)) repeated.push(routeId)
+      paragraphs.set(description, routeId)
+
+      for (const sentence of description.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
+        if (sentence.length < 25) continue
+        const owner = sentences.get(sentence)
+        if (owner) repeated.push(`${owner}:${routeId}`)
+        sentences.set(sentence, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
 })
