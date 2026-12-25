@@ -295,6 +295,103 @@ export const zhTwGuides: Record<string, Guide> = {
       { label: '復古遊戲手把操作指南', href: '/$locale/guides/retro-game-controller-guide' },
     ],
   },
+  'flash-games-guide': {
+    title: 'Flash 遊戲在瀏覽器裡：還玩得到什麼，玩起來又是什麼感覺',
+    description: '在瀏覽器裡玩 Flash 遊戲：了解 Flash 執行環境做了什麼、畫面為何會發糊，以及哪些經典適合用鍵盤、滑鼠或手機來玩。',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Flash 原本是 Macromedia 開發、後來由 Adobe 推出的瀏覽器外掛程式，從 2000 年代初一路到 2020 年正式停止支援，當年絕大多數的瀏覽器遊戲都架構在它上面。',
+      '這個系列的作品由 POKOPIE 播放器內建的 Flash 相容執行環境提供，你不必安裝，也不會被要求安裝任何外掛程式。',
+      'Flash 遊戲當年是照著很小的視窗繪製，所以放大之後邊緣多半是糊掉的像素，而不是清楚的畫面。',
+    ],
+    faqs: [
+      { question: '還需要安裝當年的 Flash Player 嗎？', answer: '不需要。POKOPIE 以自帶的瀏覽器播放器提供這些作品，那個已經退役的外掛程式並沒有參與。若是別的網站跳出要你安裝 Flash Player，那是那個網站的要求，不是本站的。' },
+      { question: '為什麼 Flash 遊戲視窗變大之後會發糊？', answer: '原畫面是照現代螢幕一小塊的解析度畫出來的，播放器把它拉大填滿頁面。把瀏覽器縮放調小一點，原本的像素顆粒反而看得更清楚。' },
+      { question: '手機上玩得動 Flash 遊戲嗎？', answer: '不少玩得動。靠滑鼠操作或是一口氣要按多個鍵的作品，需要觸控鍵盤或實體鍵盤，開始之前先看遊戲頁上的裝置說明。' },
+      { question: 'Flash 遊戲會不會替我記住進度？', answer: '要看作品。很多老遊戲把進度放在瀏覽器的儲存空間裡，清掉網站資料就沒了；最短的那一批則根本不做存檔。' },
+    ],
+    sources: [
+      { label: 'Flash（軟體）', href: 'https://en.wikipedia.org/wiki/Flash_(software)' },
+      { label: 'Adobe Flash', href: 'https://en.wikipedia.org/wiki/Adobe_Flash' },
+    ],
+    sections: [
+      { heading: 'Flash 執行環境究竟做了什麼', paragraphs: ['Flash 原本是外掛程式：瀏覽器載入一小段程式，由它自己繪製動畫、聲音與遊戲。從 2000 年代初到 2020 年正式停止支援，它是上架網頁遊戲的標準做法，一整代跑跳、堆塔、撲克與單鍵小遊戲都建立在它上面。', '這個系列的作品不需要你把外掛程式請回來。它們由看得懂同一批 Flash 檔案的執行環境提供，直接畫在 POKOPIE 的播放器裡，因此 2005 年的遊戲今天依然能從自己的頁面打開。執行環境做不到的是把外掛程式的一切都還原，依賴 3D 場景、內嵌影片或特殊指令功能的作品可能開不起來，或者畫面走樣。'] },
+      { heading: '操作、解析度，以及它們玩起來的感覺', paragraphs: ['Flash 遊戲的個性主要由兩件事決定。一是視窗大小：多數作品當年是照現代螢幕一小塊的解析度作畫，畫面被拉開、邊緣發糊，把頁面縮放調小，粗顆粒的像素反而看得清楚。', '二是操作方式。系列裡有很大一部分只靠一個鍵或滑鼠指標完成，例如堆塔遊戲、撲克遊戲與單鍵格鬥。真正需要同時按多個鍵的，多半是跑跳或射擊，這類作品在手機上會很彆扭，也更值得配一把鍵盤或手把。'] },
+      { heading: '第一款 Flash 遊戲怎麼挑', paragraphs: ['先挑一款十秒內就能告訴你裝置行不行的。Tower Bloxx 只要用滑鼠擺方塊就立刻有反應；Governor of Poker 是撲克遊戲，點一下就算下注。', 'Grow Cube 與 Sword and Sandals 系列需要的不只一種輸入，比較適合留到第二次再玩。開始之前先讀遊戲頁列出的操作方式，也看一眼預期時長——這些作品多半被設計成坐下來一次就能打完。'] },
+      { heading: '時長、存檔，以及該說實話的部分', paragraphs: ['Flash 遊戲很少帶存檔系統，因為多數本來就短到不需要。會存的那幾個通常把進度放在瀏覽器裡，也就跟著瀏覽器設定與裝置走：清掉網站資料就沒了，無痕視窗則從零開始。', '系列裡有一部分原本是為中文玩家製作，畫面仍是中文，開始前先看一下遊戲頁標示的語言。至於某個作品打不開，老實的說法是執行環境沒有涵蓋它需要的功能，而不是這個遊戲暫時壞掉。'] },
+    ],
+    links: [
+      { label: '瀏覽 Flash 遊戲', href: '/$locale/flash-games' },
+      { label: '玩 Governor of Poker', href: '/$locale/games/governor-of-poker-flash-2005' },
+      { label: '玩 Neighbours From Hell', href: '/$locale/games/neighbours-from-hell-flash-2003' },
+      { label: '讀瀏覽器復古遊戲指南', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'nds-games-guide': {
+    title: 'NDS 遊戲在瀏覽器裡：兩塊螢幕是怎麼處理的',
+    description: '在瀏覽器裡玩 NDS 遊戲：看懂上下兩塊螢幕、觸控操作與載入時間，以及長篇冒險之前該先試什麼。',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      '任天堂 DS 於 2004 年上市，帶著兩塊螢幕：下屏負責觸控，上屏顯示地圖、對手或狀態列。',
+      '瀏覽器播放器會把兩塊螢幕上下疊起來，因此 DS 遊戲比單螢幕遊戲更佔垂直空間。',
+      '把選單放在下屏的作品需要觸控螢幕、手寫筆或滑鼠，只有一把鍵盤的電腦是最麻煩的情況。',
+    ],
+    faqs: [
+      { question: '玩這些遊戲需要一台 NDS 或另外下載模擬器嗎？', answer: '兩樣都不需要。支援的作品從各自的 POKOPIE 頁面打開，直接在瀏覽器播放器裡執行，既不用主機也不用下載。' },
+      { question: 'DS 的兩塊螢幕在瀏覽器裡怎麼顯示？', answer: '播放器把兩塊螢幕上下疊起來，觸控面板仍占原本下方那個位置。手機上這樣最自然；電腦上則需要視窗夠高，或是把手機橫過來。' },
+      { question: 'DS 遊戲比 Game Boy、GBA 載入更慢嗎？', answer: '通常更慢。DS 作品要帶兩塊螢幕、觸控和更多聲音資料，首次載入更久，裝置偏弱時影格率也會掉。' },
+      { question: 'DS 遊戲可以存檔嗎？', answer: '不一定可靠。許多 DS 卡帶本身沒有電池，長篇冒險只能停在最後一次紀錄，瀏覽器額外存了多少要看作品與播放器。' },
+    ],
+    sources: [
+      { label: '任天堂硬體沿革', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+      { label: 'Nintendo DS', href: 'https://en.wikipedia.org/wiki/Nintendo_DS' },
+    ],
+    sections: [
+      { heading: 'DS 與其他掌上機有什麼不同', paragraphs: ['Game Boy 只要方向鍵和兩個按鍵。2004 年的 DS 多了一塊螢幕與一塊可觸控的下屏，硬體上的這次改動催生了一整批短流程、選單導向和需要指尖操作的小遊戲。', '第二塊螢幕不是裝飾。很多作品把地圖、狀態列或對手放在上屏，把要點的內容放在下屏。正是這個分工，讓瀏覽器裡的 DS 遊戲與同時代的 Game Boy 遊戲感受不同，也讓它比單螢幕作品更吃注意力。'] },
+      { heading: '在瀏覽器裡玩雙螢幕遊戲', paragraphs: ['播放器把兩塊螢幕上下疊起來，頁面因此變得很高。手機上這就是正常玩法，下屏直接回應指尖。電腦端則需要滑鼠、手寫板或觸控螢幕才點得到下屏，把選單放在下面的遊戲沒有這些會很彆扭。', '方向鍵與按鍵仍然由鍵盤負責，所以不需要點擊的動作遊戲用鍵盤或手把都玩得下去。開始之前先在播放器的操作選單確認對應，因為上下屏的分工在頭一分鐘很容易看錯。'] },
+      { heading: '載入時間與執行表現', paragraphs: ['DS 檔案比 Game Boy 作品大，瀏覽器得先啟動機器、聲音與兩塊螢幕才畫出第一個畫面。第一次造訪時的短暫等待是正常的，不代表遊戲失敗；第二次造訪通常更快，因為資料已經快取。', '畫面卡頓多半是瀏覽器的責任：開了太多分頁、系統省電模式，或裝置同時處理觸控與聲音。讓播放器分頁在啟動時保持在前景，把用不到的分頁關掉，會好很多。'] },
+      { heading: '第一款 NDS 遊戲怎麼挑', paragraphs: ['Rhythm Heaven 是最容易上手的入口。它的迷你遊戲很短，教學直接在畫面上教觸控動作，一回合一分鐘左右就結束，很快能看出你的裝置輸入是否正常。', 'Taiko no Tatsujin DS 與 Grand Theft Auto: Chinatown Wars 則真正動用下屏做事：敲鼓，或者用劃手勢去接線開鎖。這兩款適合放在第二、第三次玩，等你摸清觸控對應再說。開始長篇冒險前，先讀遊戲頁的裝置說明，並試一次存檔與讀檔。'] },
+    ],
+    links: [
+      { label: '瀏覽 NDS 遊戲', href: '/$locale/nds-games' },
+      { label: '玩 Rhythm Heaven', href: '/$locale/games/rhythm-heaven-nds-2008' },
+      { label: '玩 Taiko no Tatsujin DS', href: '/$locale/games/taiko-no-tatsujin-ds-touch-de-dokodon-nds-2005' },
+      { label: '讀瀏覽器復古遊戲指南', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'sega-genesis-games-guide': {
+    title: '世嘉 Genesis 遊戲在瀏覽器裡：一份實用指南',
+    description: '在瀏覽器裡玩世嘉 Genesis 遊戲：了解三鍵與六鍵手把的差別、畫面為何是 4:3，以及哪些作品適合一次短時間玩完。',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      '世嘉 Genesis 於 1989 年在北美推出，在歐洲與日本同一台機器叫 Mega Drive，它把 16 位元畫面與立體聲帶進了家用主機。',
+      '原配手把只有三個按鍵；後來推出的六鍵手把在上方又加了三個，幾款街機移植作品正是為它而設計。',
+      'Genesis 遊戲依 4:3 的比例繪製，因此在現代寬螢幕上兩側經常是空的。',
+    ],
+    faqs: [
+      { question: '玩這些遊戲需要世嘉主機或模擬器嗎？', answer: '不需要。支援的作品從各自的頁面打開，在瀏覽器播放器裡執行，不用找主機，也不用安裝任何東西。' },
+      { question: '一定要六鍵手把嗎？', answer: '一開始不需要。多數遊戲是照三個按鍵設計的，鍵盤就能玩；多出來的按鍵只對用得到額外輸入的街機移植作品有影響。' },
+      { question: '為什麼畫面看起來偏窄，或是兩側有黑邊？', answer: '原始畫面是 4:3。播放器保留這個比例而不把畫面拉寬，所以寬螢幕上遊戲區域的兩邊會空出來。' },
+      { question: 'Genesis 遊戲會存進度嗎？', answer: '多半不會。那個年代的卡帶不帶電池，長篇遊戲只能停在最近的檢查點，瀏覽器額外存了多少要看作品與播放器。' },
+    ],
+    sources: [
+      { label: 'Sega Genesis', href: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+      { label: 'Mega Drive', href: 'https://en.wikipedia.org/wiki/Mega_Drive' },
+      { label: '第六世代電子遊戲主機', href: 'https://en.wikipedia.org/wiki/Sixth_generation_of_video_game_consoles' },
+    ],
+    sections: [
+      { heading: 'Genesis 改變了什麼', paragraphs: ['世嘉是拿街機主板做出這台機器的：16 位元角色畫面、能同時響多個聲道的立體聲晶片，以及一批偏向快速橫版動作與街機移植的作品。Streets of Rage 這類遊戲玩起來像有配樂的清版動作，而街機版在家用機上發售在當年是常態，不是例外。', '名稱也常讓人困惑。同一台機器在日本與歐洲叫 Mega Drive，在北美叫 Genesis，所以目錄與系列裡兩個名字都會出現。'] },
+      { heading: '手把、按鍵與街機移植', paragraphs: ['起點是三鍵手把：方向鍵加三個動作鍵。世嘉後來推出的六鍵手把在上方加了 Y、Z、X，有少數作品（大多是街機移植）拿它們來做特殊招式或第二名玩家的輸入。', '鍵盤對應很好用，因為三個鍵一隻手就按得完。有真實十字鍵的手把更接近當年的手感；開街機移植作品（例如 Contra - Hard Corps）時，值得找一副六鍵手把。'] },
+      { heading: '畫面與螢幕比例', paragraphs: ['Genesis 遊戲以 320×224 像素繪製，顯示在 4:3 的電視上。瀏覽器播放器保留這個比例，畫面不會被拉開，寬螢幕兩側則留白。把頁面放大一點，比看被撐寬的畫面更舒服。', '聲音是這些作品今天依然好玩的第二個原因。Genesis 的聲音晶片能同時處理多個聲道，街機移植聽起來比前面的 8 位元機器更飽滿，一副好耳機仍然聽得出差別。'] },
+      { heading: '從系列裡挑哪一款開始', paragraphs: ['喜歡打架的話，Streets of Rage 系列是最好的入口：橫版清版動作，節奏清楚，關卡短，後兩代還有簡易難度。', 'Urban Strike 與 Contra - Hard Corps 屬於街機移植，難度更高，也更適合用手把。The Lion King 和 Tiny Toon Adventures - Buster\'s Hidden Treasure 相對溫和，都是一局之內打得完的橫版跳躍。開始前讀一下遊戲頁的裝置說明，並先確認操作方式。'] },
+    ],
+    links: [
+      { label: '瀏覽世嘉 Genesis 遊戲', href: '/$locale/sega-genesis-games' },
+      { label: '玩 Streets of Rage', href: '/$locale/games/streets-of-rage-genesis-1991' },
+      { label: '玩 Urban Strike', href: '/$locale/games/urban-strike-genesis-1994' },
+      { label: '讀瀏覽器復古遊戲指南', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
 }
 
 export const zhTwUi: GuidesUiCopy = {

@@ -36,10 +36,18 @@ export async function loadCollectionPageData(request: CollectionPageRequest) {
     }).catch(() => null),
   ])
 
+  // The guide of the platform is written in every language, so the page can
+  // point at the copy of the language of the page.
+  const { getCollectionRelatedGuide } = await import('#/lib/guides/related-guide')
+  const relatedGuide = await getCollectionRelatedGuide(collection.platform, request.locale)
+  const page = relatedGuide
+    ? { ...collection.page, relatedGuide }
+    : collection.page
+
   return result
-    ? { collection, locale: request.locale, origin, ...result }
+    ? { collection: { ...collection, page }, locale: request.locale, origin, ...result }
     : {
-        collection,
+        collection: { ...collection, page },
         locale: request.locale,
         games: [],
         loadFailed: true,

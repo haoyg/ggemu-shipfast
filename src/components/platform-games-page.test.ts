@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { getRelatedGuide } from './platform-games-page'
+import { getCollectionGuideSlug, getCollectionRelatedGuide, getGameGuideSlug } from '#/lib/guides/related-guide'
 import { getLocalizedPlatformCollection } from '#/lib/collections/platform'
 import { getLocalizedArcadeCollection, getLocalizedArcadePageConfig } from '#/lib/collections/arcade'
 import { getLocalizedPs1Collection } from '#/lib/collections/ps1'
@@ -103,12 +103,31 @@ describe('platform guide links', () => {
   })
 
   it('connects each supported platform collection to a relevant guide', () => {
-    expect(getRelatedGuide('Game Boy Advance')?.href).toBe('/en/guides/retro-platform-comparison')
-    expect(getRelatedGuide('Nintendo 64')?.href).toBe('/en/guides/retro-game-controller-guide')
-    expect(getRelatedGuide('Famicom')?.href).toBe('/en/guides/nes-vs-snes-games')
-    expect(getRelatedGuide('Super Famicom')?.href).toBe('/en/guides/nes-vs-snes-games')
-    expect(getRelatedGuide('Genesis')?.href).toBe('/en/guides/browser-retro-gaming-guide')
-    expect(getRelatedGuide('Game Boy,Game Boy Color')?.href).toBe('/en/guides/game-boy-browser-guide')
+    expect(getCollectionGuideSlug('Game Boy Advance')).toBe('retro-platform-comparison')
+    expect(getCollectionGuideSlug('Nintendo 64')).toBe('retro-game-controller-guide')
+    expect(getCollectionGuideSlug('Famicom')).toBe('nes-vs-snes-games')
+    expect(getCollectionGuideSlug('Super Famicom')).toBe('nes-vs-snes-games')
+    expect(getCollectionGuideSlug('Genesis')).toBe('sega-genesis-games-guide')
+    expect(getCollectionGuideSlug('Game Boy,Game Boy Color')).toBe('game-boy-browser-guide')
+    expect(getCollectionGuideSlug('Nintendo DS')).toBe('nds-games-guide')
+    expect(getCollectionGuideSlug('FLASH')).toBe('flash-games-guide')
+    expect(getCollectionGuideSlug('Unknown Platform')).toBeUndefined()
+  })
+
+  it('reads the guide of a platform in the language of the page', async () => {
+    const english = await getCollectionRelatedGuide('Nintendo DS', 'en')
+    const chinese = await getCollectionRelatedGuide('Nintendo DS', 'zh-CN')
+
+    expect(english?.href).toBe('/en/guides/nds-games-guide')
+    expect(chinese?.href).toBe('/zh-CN/guides/nds-games-guide')
+    expect(chinese?.label).not.toBe(english?.label)
+    expect(chinese?.description).not.toBe(english?.description)
+  })
+
+  it('keeps the save guide on the Game Boy Advance game pages', () => {
+    expect(getGameGuideSlug('Game Boy Advance')).toBe('how-browser-game-saves-work')
+    expect(getGameGuideSlug('FLASH')).toBe('flash-games-guide')
+    expect(getGameGuideSlug('Java')).toBe('browser-retro-gaming-guide')
   })
 
   it('reports only explicit desktop-only flags in collection compatibility data', () => {

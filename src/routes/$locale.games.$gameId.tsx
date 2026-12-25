@@ -2,6 +2,7 @@ import { isPspGame } from '#/lib/game-embed'
 import type { GameEditorial } from '#/lib/game-editorial'
 import { GameDetailLoadError, getGameDetailLoadErrorCopy } from '#/components/game-detail-load-error'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
+import { relatedGuideHeadings } from '#/components/game-collection-page'
 import { temporaryGameDetailHeaders } from '#/lib/game-detail-request'
 import { useState } from 'react'
 import { trackEvent } from '#/lib/analytics'
@@ -137,6 +138,13 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
 
     const editorial = getGameEditorial(detail.game, locale)
     const indexableLocales = getIndexableGameLocales(detail.game)
+    // The guide of the platform is written in every language, so a page in any
+    // language can point at the copy of its own language.
+    const { getGameRelatedGuide } = await import('#/lib/guides/related-guide')
+    const relatedGuide = await getGameRelatedGuide(
+      getCanonicalPlatformName(detail.game.platform ?? ''),
+      locale,
+    )
 
     return {
       ...detail,
@@ -152,6 +160,7 @@ export const Route = createFileRoute('/$locale/games/$gameId')({
       ),
       metaTitle: gameSeo.getGameMetaTitle(detail.game, locale),
       relatedGames,
+      relatedGuide,
       searchSeo: gameSeo.getGameSearchSeo(detail.game, locale),
       targetedSeo: gameSeo.getTargetedGameSeo(detail.game, locale),
     }
@@ -541,6 +550,7 @@ function LocalizedGameDetailPage() {
     editorial,
     game,
     relatedGames,
+    relatedGuide: localizedGuide,
     searchSeo,
     targetedSeo,
   } = data
@@ -561,7 +571,9 @@ function LocalizedGameDetailPage() {
   const manifestHref = buildGameManifestHref(lang)
   const useInlinePlayer = Boolean(targetedSeo) && !isPspGame(game)
   const seoInternalLinks = getGameSeoInternalLinks(game, lang)
-  const relatedGuide = lang === 'en' ? getRelatedGuideForGame(game) : undefined
+  // The English page keeps its own wording for the guide, and every other
+  // language uses the title and the summary of the guide in that language.
+  const relatedGuide = lang === 'en' ? getRelatedGuideForGame(game) : localizedGuide
 
   if (pathname.endsWith('/play')) {
     return <Outlet />
@@ -780,7 +792,7 @@ function LocalizedGameDetailPage() {
               <ArticlePanel paragraphs={browserGuide.paragraphs} title={browserGuide.title} />
               {relatedGuide ? (
                 <section className="rounded-xl border border-primary/25 bg-primary/10 p-5 shadow-sm">
-                  <h2 className="text-lg font-bold text-white">Related guide</h2>
+                  <h2 className="text-lg font-bold text-white">{relatedGuideHeadings[lang]}</h2>
                   <p className="mt-2 text-sm leading-6 text-white/70">{relatedGuide.description}</p>
                   <a className="link link-primary mt-3 inline-block" href={relatedGuide.href} onClick={() => {
                     if (relatedGuide.href === '/en/card-games-that-start-with-m') trackEvent('guide_click', { source_game: gameId, guide_id: 'm_card_games' })
@@ -924,6 +936,22 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
+  if (platform === 'Nintendo DS') {
+    return {
+      href: '/en/guides/nds-games-guide',
+      label: 'Read: How Nintendo DS games run in the browser',
+      description: 'See how the two screens are stacked, what the touch input needs, and what to test before a long adventure.',
+    }
+  }
+
+  if (platform === 'FLASH') {
+    return {
+      href: '/en/guides/flash-games-guide',
+      label: 'Read: How Flash games run in the browser',
+      description: 'See what the Flash runtime does, why the picture looks soft, and which short classics suit your device.',
+    }
+  }
+
   if (platform === 'PlayStation 1') {
     return {
       href: '/en/guides/retro-platform-comparison',
@@ -942,13 +970,13 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
 
   if (platform === 'Genesis') {
     return {
-      href: '/en/guides/browser-retro-gaming-guide',
-      label: 'Read: Browser Retro Gaming Guide',
-      description: 'Review browser, controller, and save basics before starting a Sega Genesis game.',
+      href: '/en/guides/sega-genesis-games-guide',
+      label: 'Read: How Sega Genesis games run in the browser',
+      description: 'Compare the three-button and six-button pads, and learn why the picture keeps its 4:3 shape.',
     }
   }
 
-  if (platform === 'HTML5' || platform === 'FLASH' || platform === 'Java') {
+  if (platform === 'HTML5' || platform === 'Java') {
     return {
       href: '/en/guides/browser-retro-gaming-guide',
       label: 'Read: Browser Retro Gaming Guide',

@@ -299,6 +299,106 @@ export const itGuides: Record<string, Guide> = {
       { label: 'Guida ai controller per i giochi retro', href: '/$locale/guides/retro-game-controller-guide' },
     ],
   },
+  'flash-games-guide': {
+    title: 'Giochi Flash nel browser: cosa funziona ancora e come si sente',
+    seoTitle: 'Giochi Flash online nel tuo browser: una guida pratica | POKOPIE',
+    description: 'Giochi Flash nel browser: come lavora il runtime, perché l\'immagine appare sfocata e quali classici brevi si adattano a tastiera, mouse o telefono.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Flash era un plugin per browser creato da Macromedia e poi da Adobe, e ha retto la maggior parte dei giochi usciti fra l\'inizio degli anni Duemila e la fine del supporto ufficiale nel 2020.',
+      'I titoli di questa raccolta passano da un runtime compatibile con Flash dentro il player di POKOPIE, quindi non c\'è alcun plugin da attivare e non devi installare niente.',
+      'I giochi Flash sono stati disegnati per una finestra piccola, ed è per questo che la maggior parte si allarga con bordi sfocati invece di restare nitida.',
+    ],
+    faqs: [
+      { question: 'Devo installare il vecchio Flash Player?', answer: 'No. POKOPIE carica questi titoli con il proprio player, quindi il plugin ormai ritirato non c\'entra. Se un altro sito ti chiede di installare Flash Player, quella richiesta arriva da quel sito e non da qui.' },
+      { question: 'Perché i giochi Flash appaiono sfocati su una finestra grande?', answer: 'L\'immagine è stata disegnata su una frazione di uno schermo moderno e il player la riscala per adattarla alla pagina. Zoomando il browser verso l\'esterno i pixel originali tornano leggibili invece che sfocati.' },
+      { question: 'Posso giocare ai giochi Flash su un telefono?', answer: 'Molti sì. I titoli costruiti attorno al mouse o a più tasti premuti insieme richiedono una tastiera su schermo o una tastiera fisica, quindi leggi la nota sul dispositivo in fondo alla pagina di gioco prima di iniziare.' },
+      { question: 'I giochi Flash ricordano i miei progressi tra una visita e l\'altra?', answer: 'Dipende dal titolo. Molti dei più vecchi tengono la sessione nell\'archiviazione del browser, quindi il progresso sparisce quando cancelli i dati del sito, e i giochi più brevi quasi non salvano affatto.' },
+    ],
+    sources: [
+      { label: 'Flash (software)', href: 'https://en.wikipedia.org/wiki/Flash_(software)' },
+      { label: 'Adobe Flash', href: 'https://en.wikipedia.org/wiki/Adobe_Flash' },
+    ],
+    sections: [
+      { heading: 'Che cosa fa davvero il runtime Flash', paragraphs: ['Flash era un plugin, cioè un piccolo programma che il browser scaricava per permettere a una pagina di disegnare da sé animazioni, suoni e giochi. Fra l\'inizio degli anni Duemila e il 2020 è stato il modo standard di pubblicare un gioco per browser, e su quella base sono nate intere generazioni di platform, giochi a torre, giochi di carte e prove con un solo tasto.', 'I titoli di questa raccolta non ti chiedono di riportare quel plugin. Passano da un runtime che legge gli stessi file Flash e li disegna dentro il player di POKOPIE, ed è per questo che un gioco del 2005 si apre ancora dalla sua pagina. Quello che il runtime non riesce a fare è riprodurre tutto ciò che faceva il plugin, quindi un titolo che dipende da ambienti 3D, video incorporati o funzioni di script particolari può non partire o non disegnarsi correttamente.'] },
+      { heading: 'Comandi, risoluzione e sensazioni di gioco', paragraphs: ['Due elementi danno il carattere a un gioco Flash. Il primo è la dimensione della finestra: quasi tutti questi titoli sono stati disegnati a una risoluzione pari a una frazione di uno schermo moderno, quindi l\'immagine viene allargata e i bordi restano morbidi. Zoomando la pagina i pixel grossolani tornano leggibili.', 'Il secondo è il comando. Buona parte del catalogo nasce attorno a un tasto solo o al puntatore del mouse, come in una pila di torri, in un gioco di carte o in un piccolo picchiatore a un pulsante. I titoli che chiedono più tasti contemporaneamente, di solito un platform o uno sparatutto, sono quelli che stanno peggio su un telefono, e sono anche quelli per cui una tastiera o un gamepad fa la differenza.'] },
+      { heading: 'Scegliere il primo gioco Flash', paragraphs: ['Meglio iniziare da qualcosa che in dieci secondi ti dice se l\'impianto funziona. Tower Bloxx ti chiede di posizionare un blocco con il mouse e risponde subito, e Governor of Poker è un gioco di carte in cui basta un clic per puntare.', 'Grow Cube e la serie Sword and Sandals vogliono più di un input alla volta, quindi sono più adatti a una seconda sessione. Leggi i comandi elencati nella pagina del gioco prima di premere play e controlla quanto dovrebbe durare, perché quasi tutti questi titoli sono stati progettati per essere conclusi in una seduta sola.'] },
+      { heading: 'Sessioni, salvataggi e limiti da conoscere', paragraphs: ['I giochi Flash portavano di rado un sistema di salvataggio, perché erano abbastanza brevi da non averne bisogno. Quelli che lo hanno di solito conservano il progresso nel browser: appartiene al profilo e al dispositivo che hai usato, quindi cancellare i dati del sito lo cancella e una finestra privata riparte da zero.', 'Una parte del catalogo è stata pensata per un pubblico di lingua cinese e contiene ancora testi in cinese, quindi controlla la lingua indicata nella pagina del gioco. Se un titolo non parte, la risposta onesta è che il runtime non copre tutto quello che il gioco richiedeva, non che il gioco sia rotto per il momento.'] },
+    ],
+    links: [
+      { label: 'Sfoglia i giochi Flash', href: '/$locale/flash-games' },
+      { label: 'Gioca a Governor of Poker', href: '/$locale/games/governor-of-poker-flash-2005' },
+      { label: 'Gioca a Neighbours From Hell', href: '/$locale/games/neighbours-from-hell-flash-2003' },
+      { label: 'Guida introduttiva ai giochi retro nel browser', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'nds-games-guide': {
+    title: 'Giochi Nintendo DS nel browser: come funzionano i due schermi',
+    seoTitle: 'Giochi Nintendo DS online nel tuo browser | POKOPIE',
+    description: 'Giochi Nintendo DS nel browser: schermi sovrapposti, comando col dito, tempi di caricamento e cosa provare prima di un\'avventura DS lunga.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Il Nintendo DS è arrivato nel 2004 con due schermi: quello inferiore che risponde allo stilo e quello superiore che mostra la mappa, l\'avversario o la barra di stato.',
+      'Il player del browser impila i due schermi uno sopra l\'altro, quindi un gioco DS chiede più spazio verticale di un titolo a schermo singolo.',
+      'I titoli che tengono i menu sullo schermo inferiore richiedono un touch screen, uno stilo o un mouse, e un desktop dotato solo di tastiera è il caso più difficile.',
+    ],
+    faqs: [
+      { question: 'Mi serve un Nintendo DS o un emulatore a parte?', answer: 'Né l\'uno né l\'altro. I titoli supportati si aprono dalla loro pagina su POKOPIE e girano dentro il player del browser, quindi non c\'è console e non c\'è download.' },
+      { question: 'Come appaiono i due schermi di un gioco DS nel browser?', answer: 'Il player li mette uno sopra l\'altro e il pannello touch conserva la posizione inferiore che aveva sulla console. Su un telefono questa disposizione è naturale, su un desktop chiede una finestra alta o un telefono ruotato.' },
+      { question: 'I giochi DS caricano più lentamente di quelli Game Boy o GBA?', answer: 'Di solito sì. Un titolo DS porta due schermi, input touch e più dati audio rispetto alle vecchie portatili, quindi il primo caricamento dura di più e il frame rate può scendere su un apparecchio meno potente.' },
+      { question: 'Posso salvare i progressi in un gioco DS?', answer: 'Non in modo affidabile. Molte cartucce DS non avevano nemmeno la batteria di salvataggio, quindi un\'avventura lunga finisce all\'ultimo punto di controllo, e ciò che il browser aggiunge dipende dal titolo e dal player.' },
+    ],
+    sources: [
+      { label: 'Cronologia dell\'hardware Nintendo', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+      { label: 'Nintendo DS', href: 'https://en.wikipedia.org/wiki/Nintendo_DS' },
+    ],
+    sections: [
+      { heading: 'Perché il DS è una portatile diversa', paragraphs: ['Il Game Boy chiedeva una croce direzionale e due pulsanti. Il DS, arrivato nel 2004, aggiunse un secondo schermo e un pannello inferiore sensibile al tocco, e la libreria nacque attorno a quella scelta: sessioni brevi guidate da menu, e rompicapo che si risolvono con un dito.', 'Il secondo schermo non è decorazione. In molti titoli quello superiore ospita la mappa, la barra di stato o l\'avversario, e quello inferiore ospita ciò che tocchi. Questa divisione è il motivo per cui un gioco DS si sente diverso da un titolo Game Boy della stessa epoca, e il motivo per cui richiede più attenzione di uno schermo singolo.'] },
+      { heading: 'Giocare a un gioco a due schermi nel browser', paragraphs: ['Il player impila i due schermi, quindi la pagina diventa alta. Su un telefono è il modo normale di giocare e il touch risponde direttamente al dito. Su un desktop servono un mouse, una tavoletta con stilo o uno schermo touch per raggiungere il pannello inferiore, e i titoli che ci mettono i menu sono proprio quelli che risultano scomodi senza.', 'La tastiera resta comunque comoda per la croce direzionale e i pulsanti, quindi i titoli d\'azione che non chiedono mai un tocco vanno bene con tastiera o gamepad. Apri il menu dei comandi del player e verifica la mappatura prima di partire, perché la divisione fra i due schermi si legge male nel primo minuto.'] },
+      { heading: 'Caricamento e prestazioni', paragraphs: ['Un titolo DS è un file più grande di un gioco Game Boy, e il browser deve avviare l\'emulatore, l\'audio e i due schermi prima del primo fotogramma. Una breve attesa alla prima visita è normale e non significa che il caricamento sia fallito; la seconda visita di solito è più rapida perché i dati restano in cache.', 'Se l\'immagine scatta, la causa è quasi sempre il browser: troppe schede aperte, una modalità di risparmio energetico, oppure un apparecchio che deve gestire insieme touch e audio. Tieni la scheda del player in primo piano mentre si avvia e chiudi quelle che non ti servono.'] },
+      { heading: 'Scegliere il primo gioco DS', paragraphs: ['Rhythm Heaven è il punto di ingresso più gentile. I minigiochi sono brevi, il tutorial spiega a schermo il comando touch e un giro dura circa un minuto, quindi ti dice subito se l\'input funziona sul tuo apparecchio.', 'Taiko no Tatsujin DS e Grand Theft Auto: Chinatown Wars vanno nella direzione opposta e usano lo schermo inferiore per un lavoro vero: colpi di tamburo e un minigioco di manomissione che chiede un gesto. Sono buone seconde e terze sessioni, una volta capito che il touch risponde. Leggi la nota sul dispositivo nella pagina del gioco e prova il salvataggio prima di un\'avventura lunga.'] },
+    ],
+    links: [
+      { label: 'Sfoglia i giochi Nintendo DS', href: '/$locale/nds-games' },
+      { label: 'Gioca a Rhythm Heaven', href: '/$locale/games/rhythm-heaven-nds-2008' },
+      { label: 'Gioca a Taiko no Tatsujin DS', href: '/$locale/games/taiko-no-tatsujin-ds-touch-de-dokodon-nds-2005' },
+      { label: 'Guida introduttiva ai giochi retro nel browser', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'sega-genesis-games-guide': {
+    title: 'Giochi Sega Genesis nel browser: una guida pratica',
+    seoTitle: 'Giochi Sega Genesis online nel tuo browser | POKOPIE',
+    description: 'Giochi Sega Genesis nel browser: le differenze fra pad a tre e a sei pulsanti, il formato 4:3 dell\'immagine e i titoli che stanno bene in una seduta breve.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Il Sega Genesis arrivato in Nord America nel 1989, e in Europa come Mega Drive, ha portato grafica a 16 bit e audio stereo nella console casalinga.',
+      'Il pad originale aveva tre pulsanti; il successivo a sei pulsanti ne aggiungeva altri tre sopra, e diverse conversioni da sala sono state progettate attorno a questi ultimi.',
+      'I giochi Genesis sono stati disegnati per uno schermo 4:3, quindi l\'immagine è più alta di un monitor widescreen e ai lati della pagina spesso resta spazio vuoto.',
+    ],
+    faqs: [
+      { question: 'Mi serve una console Sega o un emulatore?', answer: 'No. I titoli supportati si aprono dalla loro pagina e girano nel player del browser, quindi non c\'è console da cercare e nulla da installare.' },
+      { question: 'Serve per forza un controller a sei pulsanti?', answer: 'Non per iniziare. Quasi tutti i giochi sono scritti per tre pulsanti e vanno bene con la tastiera, e la disposizione aggiuntiva conta solo per le conversioni da sala che usano quegli input in più.' },
+      { question: 'Perché il gioco appare stretto, o con le barre ai lati?', answer: 'L\'immagine originale è in 4:3. Il player mantiene quel rapporto invece di allungarla, quindi su un monitor largo restano spazi vuoti ai bordi dell\'area di gioco.' },
+      { question: 'I giochi Genesis salvano i progressi?', answer: 'Quasi nessuno. Le cartucce di quell\'epoca non avevano batteria, quindi una partita lunga si ferma all\'ultimo checkpoint, e ciò che il browser aggiunge dipende dal titolo e dal player.' },
+    ],
+    sources: [
+      { label: 'Sega Genesis', href: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+      { label: 'Mega Drive', href: 'https://en.wikipedia.org/wiki/Mega_Drive' },
+      { label: 'Sesta generazione di console', href: 'https://en.wikipedia.org/wiki/Sixth_generation_of_video_game_consoles' },
+    ],
+    sections: [
+      { heading: 'Che cosa ha cambiato il Genesis', paragraphs: ['Sega costruì la macchina su una base arcade: sprite a 16 bit, un chip audio stereo e una libreria che punta sull\'azione a scorrimento laterale e sulle conversioni dei giochi da sala. Un titolo come Streets of Rage si muove come un picchiattore a cinghia con una colonna sonora dietro, e la versione domestica di una scheda da sala era un\'uscita normale, non un\'eccezione.', 'Il nome confonde ancora. Il Mega Drive era la macchina in Giappone e in Europa, il Genesis in Nord America, e le due etichette indicano lo stesso identico hardware, ed è per questo che cataloghi e raccolte usano l\'una o l\'altra.'] },
+      { heading: 'Pad, pulsanti e la questione arcade', paragraphs: ['Il pad a tre pulsanti è la base: una croce direzionale e tre tasti faccia. Il pad a sei pulsanti, che Sega rilasciò più avanti, aggiunse Y, Z e X sopra i tasti faccia, e una manciata di giochi, quasi tutti conversioni da sala, li usa per mosse speciali o per un secondo giocatore.', 'Sulla tastiera la mappatura funziona bene, perché tre pulsanti sono pochi e restano comodi da raggiungere. Un gamepad con una croce direzionale vera si avvicina di più all\'originale, e la disposizione a sei pulsanti vale la pena cercarla quando affronti una conversione arcade come Contra - Hard Corps.'] },
+      { heading: 'L\'immagine e la forma dello schermo', paragraphs: ['I giochi Genesis venivano disegnati a 320 per 224 pixel e proiettati su un televisore 4:3. Il player conserva quel rapporto, quindi l\'immagine non viene mai allungata e i lati di uno schermo largo restano vuoti. Zoomare la pagina è più comodo per gli occhi di un\'immagine stirata.', 'L\'audio è la seconda ragione per cui questi giochi funzionano ancora bene. Il chip audio del Genesis gestiva più canali contemporaneamente, ed è per questo che le conversioni arcade suonano più piene delle macchine a 8 bit che le precedevano, e un paio di casse decenti fa ancora la differenza.'] },
+      { heading: 'Da dove cominciare nella raccolta', paragraphs: ['I giochi Streets of Rage sono il punto di ingresso migliore per chi ama il fighting: picchiattori a scorrimento laterale con un ritmo chiaro e livelli brevi, e le voci successive offrono anche una difficoltà più facile da scegliere.', 'Urban Strike e Contra - Hard Corps sono le conversioni arcade, quindi sono più difficili e si aspettano un gamepad. The Lion King e Tiny Toon Adventures - Buster\'s Hidden Treasure sono le scelte più leggere, entrambi platform che finiscono dentro una seduta sola. Leggi la nota sul dispositivo nella pagina del gioco e controlla i comandi prima di iniziare.'] },
+    ],
+    links: [
+      { label: 'Sfoglia i giochi Sega Genesis', href: '/$locale/sega-genesis-games' },
+      { label: 'Gioca a Streets of Rage', href: '/$locale/games/streets-of-rage-genesis-1991' },
+      { label: 'Gioca a Urban Strike', href: '/$locale/games/urban-strike-genesis-1994' },
+      { label: 'Guida introduttiva ai giochi retro nel browser', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
 }
 
 export const itUi: GuidesUiCopy = {

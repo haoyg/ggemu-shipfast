@@ -606,3 +606,28 @@ replacement must be recorded in the change log with a short reason.
   the guide, the collection and the pages form one group of links. The
   sitemap lists the guide in the ten languages, the sitemap count rises by
   ten and the local catalog entries and count are unchanged.
+
+- 2026-12-25: Wrote three more guides for the ten languages, and let every
+  collection and every game page point at the guide of its own language. The
+  Flash, the Nintendo DS and the Sega Genesis each had a collection page but
+  no guide, so a reader who wanted to know what the runtime of the Flash
+  titles actually does, how the two screens of a DS game are arranged in a
+  browser, or why a Genesis game keeps a narrow picture with empty sides had
+  nothing to read. The three new guides are the ninth, the tenth and the
+  eleventh of the site: each opens with three facts, answers four questions
+  and walks through four sections, from what the hardware changed, through
+  the controls and the picture, to the honest limits of the saves and of the
+  devices. Each language writes them in its own words and keeps its own
+  wording for every question, and the copy of the guides stays on the server
+  so the browser never carries the pages a visitor does not open. The
+  collection page of a platform and the game pages of that platform now
+  point at the guide in the language of the page instead of at an English
+  article, so the twenty-seven non-English guides of the site are no longer
+  reachable only from the index of the guides, and the heading that names
+  the block is written in the language of the page as well. The audit of the
+  shape of the index found that no platform takes a large share of any
+  language, the largest share being about thirteen percent in English and
+  about eleven percent in the other languages, so the new guides grow the
+  index without bending its shape. The sitemap lists the three guides in the
+  ten languages, the sitemap count rises by thirty and the local catalog
+  entries and count are unchanged.

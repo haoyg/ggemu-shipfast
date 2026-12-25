@@ -57,6 +57,9 @@ const guideSlugs = [
   'nes-vs-snes-games',
   'retro-platform-comparison',
   'game-boy-browser-guide',
+  'flash-games-guide',
+  'nds-games-guide',
+  'sega-genesis-games-guide',
   'how-browser-game-saves-work',
   'wasm-arcade-review',
   'gta-games-browser-guide',
@@ -67,6 +70,9 @@ const guideLastModified: Record<string, string> = {
   'wasm-arcade-review': '2026-10-13',
   'gta-games-browser-guide': '2026-12-06',
   'game-boy-browser-guide': '2026-12-25',
+  'flash-games-guide': '2026-12-25',
+  'nds-games-guide': '2026-12-25',
+  'sega-genesis-games-guide': '2026-12-25',
 }
 
 type SitemapEntry = {

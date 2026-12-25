@@ -299,6 +299,106 @@ export const enGuides: Record<string, Guide> = {
       { label: 'Retro game controller guide', href: '/$locale/guides/retro-game-controller-guide' },
     ],
   },
+  'flash-games-guide': {
+    title: 'Flash Games in the Browser: What Still Runs, and How They Feel',
+    seoTitle: 'Play Flash Games Online in Your Browser: A Practical Guide | POKOPIE',
+    description: 'Play Flash games in your browser. See what the Flash runtime does, why the picture looks soft, and which short classics suit a keyboard, a mouse or a phone.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Flash was a browser plugin made by Macromedia and later by Adobe, and it powered most of the browser games released between the early 2000s and the end of its official support in 2020.',
+      'The titles in this collection are served through a Flash-compatible runtime inside the POKOPIE player, so there is no plugin to enable and nothing to install.',
+      'Flash games were drawn for a small window, which is why most of them scale up with soft edges rather than a sharp picture.',
+    ],
+    faqs: [
+      { question: 'Do I need to install the old Flash Player?', answer: 'No. POKOPIE serves these titles through its own browser player, so the retired plugin plays no part in it. If another site asks you to install Flash Player, that request comes from that site and not from here.' },
+      { question: 'Why do Flash games look soft when the window is large?', answer: 'The artwork was drawn at a fraction of a modern screen and the player scales it to fit the page. Zooming the browser out makes the original pixels readable again instead of blurred.' },
+      { question: 'Can I play Flash games on a phone?', answer: 'Many of them can. Titles built around the mouse or around several keys at once need a touchscreen keyboard or a physical keyboard, so read the device note on the game page before you start.' },
+      { question: 'Do Flash games remember my progress between visits?', answer: 'It depends on the title. Many of the older ones keep the session in the storage of the browser, so the progress disappears when you clear the site data, and the shortest games rarely save at all.' },
+    ],
+    sources: [
+      { label: 'Flash (software)', href: 'https://en.wikipedia.org/wiki/Flash_(software)' },
+      { label: 'Adobe Flash', href: 'https://en.wikipedia.org/wiki/Adobe_Flash' },
+    ],
+    sections: [
+      { heading: 'What the Flash runtime actually does', paragraphs: ['Flash was a plugin: a small program that the browser loaded so a page could draw its own animation, sound and games. Between the early 2000s and the end of official support in 2020 it was the standard way to publish a browser game, and a whole generation of platformers, tower games, card games and one-button experiments was built on it.', 'The games in this collection do not ask you to bring that plugin back. They are served through a runtime that reads the same Flash files and draws them inside the POKOPIE player, which is why a game from 2005 still opens from its own page today. What the runtime cannot do is recreate everything the plugin did, so a title that leans on 3D stages, embedded video or unusual scripting features may fail to start or to draw correctly.'] },
+      { heading: 'Controls, resolution and the way these games feel', paragraphs: ['Two things give a Flash game its character. The first is the size of the window: most of these titles were drawn at a resolution a fraction of a modern screen, so the picture is stretched and the edges are soft. Zooming the page down makes the blocky pixels readable again.', 'The second is the control. Much of the catalogue is built around one key or around the mouse pointer, as in a tower stack, a card game or a one-button fighter. The titles that ask for several keys at once, usually a platformer or a shooter, are the ones that feel wrong on a phone, and those are also the ones where a keyboard or a gamepad pays off.'] },
+      { heading: 'Choosing a first Flash game', paragraphs: ['Start with something that tells you in ten seconds whether the setup works. Tower Bloxx asks you to place a block with the mouse and answers instantly, and Governor of Poker is a card game where a single click is enough to bet.', 'Grow Cube and the Sword and Sandals series want more than one input, so they suit a second session better. Read the controls listed on the game page before you press play, and note how long the game is expected to take, because most of these titles were designed to be finished inside one sitting.'] },
+      { heading: 'Sessions, saves and honest limits', paragraphs: ['Flash games rarely carried a save system, since most of them were short enough not to need one. The ones that do keep progress usually store it in the browser, so it belongs to the browser profile and the device you used: clearing the site data removes it, and a private window starts from nothing.', 'A part of the catalogue was built for a Chinese-language audience and still carries Chinese text, so check the language shown on the game page. Where a title refuses to run, the honest answer is that the runtime does not cover everything the game needed, not that the game is broken for the moment.'] },
+    ],
+    links: [
+      { label: 'Browse Flash games', href: '/$locale/flash-games' },
+      { label: 'Play Governor of Poker', href: '/$locale/games/governor-of-poker-flash-2005' },
+      { label: 'Play Neighbours From Hell', href: '/$locale/games/neighbours-from-hell-flash-2003' },
+      { label: 'Read the browser retro gaming guide', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'nds-games-guide': {
+    title: 'Nintendo DS Games in the Browser: How the Two Screens Work',
+    seoTitle: 'Play Nintendo DS Games Online in Your Browser | POKOPIE',
+    description: 'Play Nintendo DS games in your browser. Understand the stacked screens, the touch input, the loading time and what to test before a long DS adventure.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'The Nintendo DS arrived in 2004 with two screens: a lower one that reacts to a stylus and an upper one that shows the map, the opponent or the status bar.',
+      'The browser player stacks the two screens one above the other, so a DS game asks for more vertical room than a single-screen game.',
+      'Titles that keep their menus on the lower screen need a touchscreen, a stylus or a mouse, and a desktop with only a keyboard is the hardest case of all.',
+    ],
+    faqs: [
+      { question: 'Do I need a Nintendo DS or a separate emulator to play these games?', answer: 'Neither one. The supported DS titles open from their own POKOPIE page and run inside the browser player, so there is no console and no download involved.' },
+      { question: 'How do the two screens of a DS game appear in the browser?', answer: 'The player places them one above the other, and the touch panel keeps the lower position it had on the handheld. On a phone that arrangement is natural; on a desktop it asks for a tall window or a rotated phone.' },
+      { question: 'Are DS games slower to load than Game Boy or GBA games?', answer: 'Usually yes. A DS title carries two screens, touch input and more sound data than the older handhelds, so the first load takes longer and the frame rate can drop on a weaker device.' },
+      { question: 'Can I save my progress in a DS game?', answer: 'Not reliably. Many DS cartridges carried no save battery at all, so a long adventure can end at the last save point, and what the browser keeps on top of that depends on the title and on the player.' },
+    ],
+    sources: [
+      { label: 'Nintendo hardware history', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+      { label: 'Nintendo DS', href: 'https://en.wikipedia.org/wiki/Nintendo_DS' },
+    ],
+    sections: [
+      { heading: 'Why the DS is a different kind of handheld', paragraphs: ['The Game Boy asked for a direction pad and two buttons. The DS, launched in 2004, added a second screen and a touch-sensitive lower panel, and the design answered that with a library built around short menu-driven sessions and puzzles that want a fingertip.', 'The second screen is not decoration. In many titles the upper screen holds the map, the status bar or the opponent, and the lower one holds the things you tap. That split is the reason a DS game feels different in the browser than a Game Boy game of the same period, and the reason it needs more of your attention than a single-screen title.'] },
+      { heading: 'Playing a two-screen game in a browser', paragraphs: ['The player stacks the two screens, so the page becomes tall. On a phone that is the ordinary way to play, and the touch panel answers to your fingertip directly. On a desktop you need a mouse, a stylus tablet or a touch screen to reach the lower panel, and the games that put their menus down there are the ones that feel awkward without one.', 'The keyboard still covers the direction pad and the buttons, so action titles that never ask for a tap work with a keyboard or a gamepad. Open the controls menu of the player and confirm the mapping before you start, because the division between the two screens is easy to misread in the first minute.'] },
+      { heading: 'Loading time and performance', paragraphs: ['A DS title is a larger file than a Game Boy title, and the browser has to bring up the machine, the sound and the two screens before the first frame. A short wait on the first visit is normal and does not mean the game failed, and a second visit is usually quicker because the data is cached.', 'When the picture stutters, the browser is usually the reason: heavy tabs, a power-saving mode, or a device asked to handle touch input and sound at the same time. Keep the player tab in the foreground while it starts and close the tabs you do not need.'] },
+      { heading: 'Choosing a first DS game', paragraphs: ['Rhythm Heaven is the friendliest entry point. Its minigames are short, the tutorial explains the touch action on screen, and a round is over in about a minute, so it tells you quickly whether the input works on your device.', 'Taiko no Tatsujin DS and Grand Theft Auto: Chinatown Wars go the other way and use the lower screen for real work: drum hits, and a hot-wiring mini-game that asks for a gesture. They are good second and third sessions once you know the touch mapping works. Read the device note on the game page first, and test the save function before you start a long adventure.'] },
+    ],
+    links: [
+      { label: 'Browse Nintendo DS games', href: '/$locale/nds-games' },
+      { label: 'Play Rhythm Heaven', href: '/$locale/games/rhythm-heaven-nds-2008' },
+      { label: 'Play Taiko no Tatsujin DS', href: '/$locale/games/taiko-no-tatsujin-ds-touch-de-dokodon-nds-2005' },
+      { label: 'Read the browser retro gaming guide', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
+  'sega-genesis-games-guide': {
+    title: 'Sega Genesis Games in the Browser: A Practical Guide',
+    seoTitle: 'Play Sega Genesis Games Online in Your Browser | POKOPIE',
+    description: 'Play Sega Genesis games in your browser. Learn how the three-button and six-button pads differ, why the picture is 4:3, and which titles suit a short session.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'The Sega Genesis reached North America in 1989 and Europe under the name Mega Drive, and it brought 16-bit graphics and stereo sound into the home console slot.',
+      'The original pad carried three buttons; a later six-button pad added three more on top, and a number of arcade conversions were built around them.',
+      'Genesis games were drawn for a 4:3 screen, so the picture is taller than a modern widescreen display and the sides of the page often stay empty.',
+    ],
+    faqs: [
+      { question: 'Do I need a Sega console or an emulator to play these games?', answer: 'No. The supported Genesis titles open from their own page and run in the browser player, so there is no console to find and nothing to install.' },
+      { question: 'Is a six-button controller necessary?', answer: 'Not to begin with. Most games are written for three buttons and work with a keyboard, and the extra layout only matters for the arcade conversions that use the additional inputs.' },
+      { question: 'Why does the game look narrow, or why are there bars at the sides?', answer: 'The original picture is 4:3. The player keeps that ratio instead of stretching the image, so a wide monitor shows empty space at the edges of the game area.' },
+      { question: 'Do Genesis games save my progress?', answer: 'Most of them do not. The cartridges of that era carried no battery, so a long game stops at the last checkpoint, and whatever the browser adds on top depends on the title and on the player.' },
+    ],
+    sources: [
+      { label: 'Sega Genesis', href: 'https://en.wikipedia.org/wiki/Sega_Genesis' },
+      { label: 'Mega Drive', href: 'https://en.wikipedia.org/wiki/Mega_Drive' },
+      { label: 'Sixth generation of video game consoles', href: 'https://en.wikipedia.org/wiki/Sixth_generation_of_video_game_consoles' },
+    ],
+    sections: [
+      { heading: 'What the Genesis changed', paragraphs: ['Sega built the machine on the arcade board: 16-bit sprites, a stereo sound chip, and a library that leaned on fast side-scrolling action and on conversions of arcade games. A title such as Streets of Rage plays like a belt scroller with a soundtrack behind it, and a home version of an arcade board was a normal release rather than an exception.', 'The name still confuses people. The Mega Drive was the machine in Japan and Europe, the Genesis in North America, and the two names describe the same hardware, which is why catalogues and collections use both of them.'] },
+      { heading: 'Pads, buttons and the arcade question', paragraphs: ['The three-button pad is the starting point: a direction pad and three face buttons. The six-button pad Sega released later added Y, Z and X above the face buttons, and a handful of games, most of them arcade conversions, use them for special moves or for a second player.', 'On a keyboard the mapping works well, because three buttons are few enough to reach. A gamepad with a real D-pad feels closer to the original, and the six-button layout is worth looking for when you start an arcade conversion such as Contra - Hard Corps.'] },
+      { heading: 'The picture and the screen shape', paragraphs: ['Genesis games were drawn at 320 by 224 pixels and shown on a 4:3 television. The browser player keeps that ratio, so the image is never stretched and the sides of a wide screen stay empty. Zooming the page is easier on the eyes than a stretched picture.', 'The sound is the second reason these games still feel good. The Genesis sound chip handled several channels at once, which is why the arcade conversions sound fuller than the 8-bit machines before them, and a pair of decent speakers still makes a difference.'] },
+      { heading: 'Where to start in the collection', paragraphs: ['The Streets of Rage games are the best entry point for anyone who enjoys a fight: they are side-scrolling brawlers with a clear rhythm and short stages, and the later entries even carry an easy difficulty option.', 'Urban Strike and Contra - Hard Corps are the arcade conversions, so they are harder and expect a gamepad. The Lion King and Tiny Toon Adventures - Buster\'s Hidden Treasure are the gentler choices, and both are platformers that end inside a single sitting. Read the device note on the game page, and check the controls before you start.'] },
+    ],
+    links: [
+      { label: 'Browse Sega Genesis games', href: '/$locale/sega-genesis-games' },
+      { label: 'Play Streets of Rage', href: '/$locale/games/streets-of-rage-genesis-1991' },
+      { label: 'Play Urban Strike', href: '/$locale/games/urban-strike-genesis-1994' },
+      { label: 'Read the browser retro gaming guide', href: '/$locale/guides/browser-retro-gaming-guide' },
+    ],
+  },
 }
 
 export const enUi: GuidesUiCopy = {

@@ -19,6 +19,24 @@ export type GameCollectionFaq = {
   answer: string
 }
 
+/**
+ * The heading of the box that points at the guide of the platform. The guide
+ * itself carries its own title in every language, so only this short label
+ * needs a translation here.
+ */
+export const relatedGuideHeadings: Record<Locale, string> = {
+  'zh-CN': '相关指南',
+  'zh-TW': '相關指南',
+  en: 'Related guide',
+  ja: '関連するガイド',
+  ko: '관련 가이드',
+  es: 'Guía relacionada',
+  pt: 'Guia relacionado',
+  fr: 'Guide associé',
+  de: 'Weiterführende Anleitung',
+  it: 'Guida correlata',
+}
+
 export type CollectionIconName = keyof typeof collectionIconPaths
 
 export type GameCollectionGenre = {
@@ -224,9 +242,9 @@ export function GameCollectionPage({
             </div>
             {config.relatedGuide ? (
               <aside className="mt-7 rounded-xl border border-primary/25 bg-primary/10 p-5">
-                <h3 className="font-bold text-white">{locale === 'fr' ? 'Guide associé (anglais)' : locale === 'de' ? 'Weiterführende Anleitung (Englisch)' : locale === 'es' ? 'Guía relacionada (inglés)' : locale === 'pt' ? 'Guia relacionado (inglês)' : 'Related guide'}</h3>
-                <p className="mt-2 text-sm leading-6 text-white/70">{locale === 'fr' ? 'Consultez le guide en anglais pour en savoir plus.' : locale === 'de' ? 'Lies die englische Anleitung für weitere Informationen.' : locale === 'es' ? 'Lee la guía para obtener más información sobre esta plataforma.' : locale === 'pt' ? 'Leia o guia para saber mais sobre esta plataforma.' : config.relatedGuide.description}</p>
-                <a className="link link-primary mt-3 inline-block" href={config.relatedGuide.href}>{locale === 'fr' ? 'Lire le guide en anglais' : locale === 'de' ? 'Englische Anleitung lesen' : locale === 'es' ? 'Leer guía en inglés' : locale === 'pt' ? 'Ler guia em inglês' : config.relatedGuide.label}</a>
+                <h3 className="font-bold text-white">{relatedGuideHeadings[locale]}</h3>
+                <p className="mt-2 text-sm leading-6 text-white/70">{config.relatedGuide.description}</p>
+                <a className="link link-primary mt-3 inline-block" href={config.relatedGuide.href}>{config.relatedGuide.label}</a>
               </aside>
             ) : null}
             {locale === 'en' ? (
