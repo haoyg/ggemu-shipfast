@@ -24,6 +24,7 @@ const englishCollectionPaths = [
   '/ps5-games-on-xbox-series-x',
   '/arcade-games',
   '/flash-games',
+  '/game-boy-games',
   '/gba-games',
   '/gta-games',
   '/html5-games',
@@ -36,6 +37,7 @@ const englishCollectionPaths = [
   '/snes-games',
 ] as const
 const localizedCollectionPaths = new Set([
+  '/game-boy-games',
   '/gba-games',
   '/gta-games',
   '/n64-games',

@@ -15,6 +15,7 @@ const platformNavLinks = [
   { path: '/nes-games', label: 'NES' },
   { path: '/snes-games', label: 'SNES' },
   { path: '/gba-games', label: 'GBA' },
+  { path: '/game-boy-games', label: 'Game Boy' },
   { path: '/ps1-games', label: 'PS1' },
   { path: '/n64-games', label: 'N64' },
   { path: '/arcade-games', label: 'Arcade' },

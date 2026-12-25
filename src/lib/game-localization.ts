@@ -50,6 +50,9 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
   'dad-n-me-flash-2005': {
     name: { en: "Dad 'n Me" },
   },
+  'detective-conan-temple-murder-case-game-boy-color-1999': {
+    name: { en: 'Detective Conan: The Temple Murder Case' },
+  },
   'double-dragon-ii-revenge-nes-1989': {
     name: { en: 'Double Dragon II: The Revenge — Chinese Translation' },
     developer: 'Technōs Japan',
@@ -211,6 +214,9 @@ const localizedGameOverrides: Record<string, LocalizedGameOverride> = {
     name: { en: 'Heroes of the Three Kingdoms 2' },
     developer: 'Odin Soft',
     releasedYear: '1999',
+  },
+  'san-ri-si-gb-2002': {
+    name: { en: 'San Ri Si: Three Days of Death' },
   },
   'saint-seiya-ougon-densetsu-kanketsu-hen-cn-nes-1988': {
     name: { en: 'Saint Seiya: Ougon Densetsu Kanketsu Hen — Chinese Translation', ja: '聖闘士星矢 中国語版' },

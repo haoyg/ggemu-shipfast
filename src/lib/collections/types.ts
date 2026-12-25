@@ -2,6 +2,7 @@ import type { GameCollectionPageConfig } from '#/components/game-collection-page
 
 export type PlatformCollectionKey =
   | 'flash'
+  | 'gameBoy'
   | 'gba'
   | 'html5'
   | 'n64'
@@ -30,6 +31,15 @@ export type PlatformCollectionCopy = {
   title: string
   unavailableMessage: string
 }
+
+/**
+ * The copy of a collection in one language that writes every part of the page
+ * for itself. A collection that shares the rest of the site text with the
+ * other collections needs this, because the article, the benefits and the
+ * questions have to be its own.
+ */
+export type PlatformCollectionPageCopy = PlatformCollectionCopy &
+  Pick<GameCollectionPageConfig, 'benefits' | 'genresTitle' | 'genres' | 'faqs'>
 
 /**
  * The copy and the routing information of one game collection. The server

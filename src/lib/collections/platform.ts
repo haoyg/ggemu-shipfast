@@ -18,8 +18,19 @@ import {
   webPlatformSlugs,
   type WebPlatformKey,
 } from '#/lib/collections/web-platforms'
+import {
+  gameBoyCollection,
+  getLocalizedGameBoyCollection,
+} from '#/lib/collections/game-boy'
+
+/**
+ * The collections of the platforms that the browser runs on its own and the
+ * handheld that the upstream splits in two platform fields.
+ */
+type SharedPlatformKey = Exclude<PlatformCollectionKey, WebPlatformKey | 'gameBoy'>
 
 const localizedPlatformSlugs: Record<PlatformCollectionKey, string> = {
+  gameBoy: 'game-boy-games',
   gba: 'gba-games',
   n64: 'n64-games',
   nes: 'nes-games',
@@ -82,7 +93,7 @@ const localizedPlatformCopy = {
     ...Object.fromEntries(Object.entries({ gba: 'Game Boy Advance', n64: 'Nintendo 64', nes: 'Famicom', segaGenesis: 'Sega Genesis', snes: 'Super Famicom' }).map(([key, value]) => [key, {
       title: `${value} 온라인 게임 | POKOPIE`, description: `POKOPIE에서 ${value} 게임 목록을 살펴보고 다음에 즐길 클래식 작품을 골라보세요. 게임 표지를 열면 작품 소개, 조작법과 기기 호환성을 확인할 수 있습니다. 관련 게임도 비교하고, 키보드나 게임패드 지원을 확인한 뒤 지원되는 작품을 브라우저 플레이어에서 시작하세요.`, schemaName: `${value} 게임`, breadcrumbName: `${value} 게임`,
       heroTitle: `${value} 온라인 게임`, heroDescription: '설치 없이 브라우저에서 클래식 게임을 찾아보세요.', ctaLabel: '게임 보기', libraryTitle: '게임 목록', libraryDescription: '게임 {total}개', unavailableMessage: '게임을 불러오지 못했습니다. 잠시 후 다시 시도하세요.', featuredLabel: '추천 게임', coverAlt: '게임 표지',
-    }])) as Record<Exclude<PlatformCollectionKey, WebPlatformKey>, { title: string; description: string; schemaName: string; breadcrumbName: string; heroTitle: string; heroDescription: string; ctaLabel: string; libraryTitle: string; libraryDescription: string; unavailableMessage: string; featuredLabel: string; coverAlt: string }>,
+    }])) as Record<SharedPlatformKey, { title: string; description: string; schemaName: string; breadcrumbName: string; heroTitle: string; heroDescription: string; ctaLabel: string; libraryTitle: string; libraryDescription: string; unavailableMessage: string; featuredLabel: string; coverAlt: string }>,
     ...webPlatformCopy.ko,
   },
   'zh-TW': {
@@ -613,11 +624,12 @@ const consolePlatformCollections = {
       ],
     },
   },
-} satisfies Record<Exclude<PlatformCollectionKey, WebPlatformKey>, CollectionRouteConfig>
+} satisfies Record<SharedPlatformKey, CollectionRouteConfig>
 
 export const platformCollections = {
   ...consolePlatformCollections,
   ...webPlatformCollections,
+  gameBoy: gameBoyCollection,
 } satisfies Record<PlatformCollectionKey, CollectionRouteConfig>
 
 /**
@@ -632,6 +644,12 @@ export function getLocalizedPlatformCollection(
   key: PlatformCollectionKey,
   locale: Locale,
 ): CollectionRouteConfig {
+  // The Game Boy collection carries its own copy in every language, because
+  // the upstream keeps the handheld and the color one in two platform fields.
+  if (key === 'gameBoy') {
+    return getLocalizedGameBoyCollection(locale)
+  }
+
   const collection = platformCollections[key]
   if (locale === 'en') {
     return collection

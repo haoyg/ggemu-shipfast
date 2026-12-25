@@ -47,6 +47,20 @@ export const seoPriorityGames: ReadonlyArray<SeoPriorityGame> = [
     platform: 'HTML5',
     slug: 'plants-vs-zombies-hybrid-html5-2024',
   },
+  {
+    name: 'Tetris DX',
+    platform: 'Game Boy',
+    slug: 'tetris-dx-gb-1998',
+    collectionPath: '/en/game-boy-games',
+    description: 'Block-stacking classic · short rounds, deep score chasing',
+  },
+  {
+    name: 'Pokémon Gold',
+    platform: 'Game Boy Color',
+    slug: 'pokemon-gold-gbc-1999',
+    collectionPath: '/en/game-boy-games',
+    description: 'A Johto adventure · hundreds of hours in one cartridge',
+  },
 ]
 
 const chinesePlatformPicks: ReadonlyArray<SeoPriorityGame> = [
@@ -62,6 +76,8 @@ const chinesePlatformPicks: ReadonlyArray<SeoPriorityGame> = [
   { name: '古惑狼 2', platform: 'PS1', slug: 'crash-bandicoot-2-cortex-strikes-back-ps1-1997', collectionPath: '/zh-CN/ps1-games', description: '动作闯关 · 练习跳跃和旋转', playNote: '在第一关先测试方向、跳跃和旋转按键。通过关卡后可回到传送房间，再选择下一关。' },
   { name: '铁拳', platform: 'PS1', slug: 'tekken-ps1-1995', collectionPath: '/zh-CN/ps1-games', description: '一对一格斗 · 练习四个拳脚按键', playNote: '分别确认左拳、右拳、左脚和右脚的按键。先测试方向和防守，再练一组短连招。' },
   { name: '星际宝贝：天堂危机', platform: 'PS1', slug: 'lilo-stitch-trouble-in-paradise-ps1-2002', collectionPath: '/zh-CN/ps1-games', description: '平台冒险 · 按角色能力应对障碍', playNote: '进入关卡后先确认当前角色。莉萝和史迪奇的能力不同，遇到障碍时可先查看关卡提示和操作按键。' },
+  { name: '俄罗斯方块 DX', platform: 'Game Boy', slug: 'tetris-dx-gb-1998', collectionPath: '/zh-CN/game-boy-games', description: '方块堆叠 · 短局高分', playNote: '开始前确认方向键与 A、B 键。速度档位越靠后落块越快，先用低速熟悉旋转方向，再挑战高分。' },
+  { name: '宝可梦 金', platform: 'Game Boy Color', slug: 'pokemon-gold-gbc-1999', collectionPath: '/zh-CN/game-boy-games', description: '城都旅程 · 长线养成', playNote: '选好初始伙伴后先在游戏菜单保存一次，并测试能否读取，再开始长时间的冒险。' },
 ]
 
 export function getCollectionPriorityGames(routePath: string) {

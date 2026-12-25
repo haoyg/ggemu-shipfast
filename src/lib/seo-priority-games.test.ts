@@ -4,7 +4,7 @@ import { getChinesePlatformPlayNote, getCollectionPriorityGames, seoPriorityGame
 import { isIndexableGameDetail } from './game-index-policy'
 
 describe('SEO priority games', () => {
-  it('keeps the seven current ranking opportunities on the English homepage', () => {
+  it('keeps the current ranking opportunities on the English homepage', () => {
     expect(seoPriorityGames.map((game) => game.slug)).toEqual([
       'super-mario-bros-the-lost-levels-enhanced-snes-1993',
       'paperboy-n64-1999',
@@ -13,6 +13,8 @@ describe('SEO priority games', () => {
       'tekken-ps1-1995',
       'bfcm-2026-skate-html5-2026',
       'plants-vs-zombies-hybrid-html5-2024',
+      'tetris-dx-gb-1998',
+      'pokemon-gold-gbc-1999',
     ])
   })
 
@@ -21,6 +23,10 @@ describe('SEO priority games', () => {
       'paperboy-n64-1999',
     ])
     expect(getCollectionPriorityGames('/en/gba-games')).toEqual([])
+    expect(getCollectionPriorityGames('/en/game-boy-games').map((game) => game.slug)).toEqual([
+      'tetris-dx-gb-1998',
+      'pokemon-gold-gbc-1999',
+    ])
   })
 })
 it.each([
@@ -29,6 +35,7 @@ it.each([
   ['/zh-CN/nes-games', 3],
   ['/zh-CN/snes-games', 1],
   ['/zh-CN/n64-games', 2],
+  ['/zh-CN/game-boy-games', 2],
 ])('links reviewed games with play notes from %s', (path, count) => {
   const picks = getCollectionPriorityGames(path)
   expect(picks).toHaveLength(count)

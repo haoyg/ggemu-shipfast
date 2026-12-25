@@ -8,6 +8,8 @@ describe('game platform collection links', () => {
     ['NES', '/en/nes-games'],
     ['Super Famicom', '/en/snes-games'],
     ['Game Boy Advance', '/en/gba-games'],
+    ['Game Boy', '/en/game-boy-games'],
+    ['Game Boy Color', '/en/game-boy-games'],
     ['Nintendo 64', '/en/n64-games'],
     ['PlayStation 1', '/en/ps1-games'],
     ['Genesis', '/en/sega-genesis-games'],
@@ -24,10 +26,10 @@ describe('game platform collection links', () => {
     expect(getGamePlatformCollectionPath('PS1', 'ja')).toBe('/ja/ps1-games')
     expect(getGamePlatformCollectionPath('HTML5', 'zh-CN')).toBe('/zh-CN/html5-games')
     expect(getGamePlatformCollectionPath('Nintendo DS', 'ja')).toBe('/ja/nds-games')
+    expect(getGamePlatformCollectionPath('Game Boy', 'zh-CN')).toBe('/zh-CN/game-boy-games')
   })
 
   it('does not invent a collection for unsupported platforms', () => {
-    expect(getGamePlatformCollectionPath('Game Boy', 'en')).toBeUndefined()
     expect(getGamePlatformCollectionPath('DOS', 'en')).toBeUndefined()
     expect(getGamePlatformCollectionPath(undefined, 'en')).toBeUndefined()
   })

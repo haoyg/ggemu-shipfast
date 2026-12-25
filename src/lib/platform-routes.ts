@@ -5,6 +5,7 @@ import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 
 const platformCollectionKeys: Record<string, PlatformCollectionKey> = {
   'flash-games': 'flash',
+  'game-boy-games': 'gameBoy',
   'gba-games': 'gba',
   'html5-games': 'html5',
   'n64-games': 'n64',
@@ -19,6 +20,7 @@ export function getPlatformCollectionKey(slug: string) {
 }
 
 const localizedCollectionPaths = new Set([
+  '/en/game-boy-games',
   '/en/gba-games',
   '/en/n64-games',
   '/en/nes-games',
@@ -45,7 +47,9 @@ const gamePlatformCollectionPaths: Record<string, string> = {
   flash: '/en/flash-games',
   gba: '/en/gba-games',
   genesis: '/en/sega-genesis-games',
+  'game boy': '/en/game-boy-games',
   'game boy advance': '/en/gba-games',
+  'game boy color': '/en/game-boy-games',
   html5: '/en/html5-games',
   'mega drive': '/en/sega-genesis-games',
   n64: '/en/n64-games',

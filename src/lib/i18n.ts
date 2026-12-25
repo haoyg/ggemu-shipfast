@@ -120,11 +120,11 @@ function isLocalizedText(value: string, locale: Locale) {
 }
 
 const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
-  es: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
-  pt: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
-  fr: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
-  de: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
-  it: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  es: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  pt: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  fr: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  de: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
+  it: { Arcade: 'Arcade', Famicom: 'NES', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', 'PlayStation 1': 'PS1', 'Super Famicom': 'SNES' },
   en: {},
   'zh-TW': {
     Arcade: '街機',
@@ -142,7 +142,7 @@ const localizedPlatformLabels: Record<Locale, Record<string, string>> = {
     'Sega Genesis': 'Sega Genesis',
     'Super Famicom': 'SNES',
   },
-  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', Platform: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES' },
+  ko: { Arcade: '아케이드', Action: '액션', Adventure: '어드벤처', Cards: '카드', Educational: '교육', Famicom: 'NES', Fighting: '격투', 'Game Boy Advance': 'GBA', 'Game Boy': 'GB', 'Game Boy Color': 'GBC', Genesis: 'Sega Genesis', 'Nintendo 64': 'N64', Platform: '플랫포머', 'PlayStation 1': 'PS1', Puzzle: '퍼즐', Racing: '레이싱', Role: '롤플레잉', RPG: '롤플레잉', Shooter: '슈팅', Simulation: '시뮬레이션', Sports: '스포츠', Strategy: '전략', 'Super Famicom': 'SNES' },
   'zh-CN': {
     Arcade: '街机',
     Famicom: '红白机',

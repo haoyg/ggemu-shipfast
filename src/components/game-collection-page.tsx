@@ -75,7 +75,7 @@ export function GameCollectionPage({
       localePaths={Object.fromEntries(
         (['zh-CN', 'zh-TW', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it'] as const).map((nextLocale) => {
           const suffix = config.routePath.split('/').slice(2).join('/')
-          const hasLocalizedRoute = /^(arcade|gba|n64|nes|ps1|sega-genesis|snes)-games$/.test(suffix)
+          const hasLocalizedRoute = /^(arcade|game-boy|gba|n64|nes|ps1|sega-genesis|snes)-games$/.test(suffix)
           return [nextLocale, hasLocalizedRoute || nextLocale === locale ? `/${nextLocale}/${suffix}` : `/${nextLocale}`]
         }),
       )}

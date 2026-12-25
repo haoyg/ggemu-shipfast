@@ -60,6 +60,7 @@ import { Route as EnHtml5GamesRouteImport } from './routes/en.html5-games'
 import { Route as EnGenesisGamesRouteImport } from './routes/en.genesis-games'
 import { Route as EnGbaGamesRouteImport } from './routes/en.gba-games'
 import { Route as EnGbaRouteImport } from './routes/en.gba'
+import { Route as EnGameBoyGamesRouteImport } from './routes/en.game-boy-games'
 import { Route as EnFlashGamesRouteImport } from './routes/en.flash-games'
 import { Route as EnCardGamesThatStartWithMRouteImport } from './routes/en.card-games-that-start-with-m'
 import { Route as EnArcadeGamesRouteImport } from './routes/en.arcade-games'
@@ -356,6 +357,11 @@ const EnGbaRoute = EnGbaRouteImport.update({
   path: '/en/gba',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnGameBoyGamesRoute = EnGameBoyGamesRouteImport.update({
+  id: '/en/game-boy-games',
+  path: '/en/game-boy-games',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnFlashGamesRoute = EnFlashGamesRouteImport.update({
   id: '/en/flash-games',
   path: '/en/flash-games',
@@ -611,6 +617,7 @@ export interface FileRoutesByFullPath {
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
   '/en/flash-games': typeof EnFlashGamesRoute
+  '/en/game-boy-games': typeof EnGameBoyGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
@@ -703,6 +710,7 @@ export interface FileRoutesByTo {
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
   '/en/flash-games': typeof EnFlashGamesRoute
+  '/en/game-boy-games': typeof EnGameBoyGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
@@ -796,6 +804,7 @@ export interface FileRoutesById {
   '/en/arcade-games': typeof EnArcadeGamesRoute
   '/en/card-games-that-start-with-m': typeof EnCardGamesThatStartWithMRoute
   '/en/flash-games': typeof EnFlashGamesRoute
+  '/en/game-boy-games': typeof EnGameBoyGamesRoute
   '/en/gba': typeof EnGbaRoute
   '/en/gba-games': typeof EnGbaGamesRoute
   '/en/genesis-games': typeof EnGenesisGamesRoute
@@ -890,6 +899,7 @@ export interface FileRouteTypes {
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
     | '/en/flash-games'
+    | '/en/game-boy-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
@@ -982,6 +992,7 @@ export interface FileRouteTypes {
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
     | '/en/flash-games'
+    | '/en/game-boy-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
@@ -1074,6 +1085,7 @@ export interface FileRouteTypes {
     | '/en/arcade-games'
     | '/en/card-games-that-start-with-m'
     | '/en/flash-games'
+    | '/en/game-boy-games'
     | '/en/gba'
     | '/en/gba-games'
     | '/en/genesis-games'
@@ -1153,6 +1165,7 @@ export interface RootRouteChildren {
   EnArcadeGamesRoute: typeof EnArcadeGamesRoute
   EnCardGamesThatStartWithMRoute: typeof EnCardGamesThatStartWithMRoute
   EnFlashGamesRoute: typeof EnFlashGamesRoute
+  EnGameBoyGamesRoute: typeof EnGameBoyGamesRoute
   EnGbaRoute: typeof EnGbaRoute
   EnGbaGamesRoute: typeof EnGbaGamesRoute
   EnGenesisGamesRoute: typeof EnGenesisGamesRoute
@@ -1542,6 +1555,13 @@ declare module '@tanstack/react-router' {
       path: '/en/gba'
       fullPath: '/en/gba'
       preLoaderRoute: typeof EnGbaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/game-boy-games': {
+      id: '/en/game-boy-games'
+      path: '/en/game-boy-games'
+      fullPath: '/en/game-boy-games'
+      preLoaderRoute: typeof EnGameBoyGamesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/flash-games': {
@@ -1950,6 +1970,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnArcadeGamesRoute: EnArcadeGamesRoute,
   EnCardGamesThatStartWithMRoute: EnCardGamesThatStartWithMRoute,
   EnFlashGamesRoute: EnFlashGamesRoute,
+  EnGameBoyGamesRoute: EnGameBoyGamesRoute,
   EnGbaRoute: EnGbaRoute,
   EnGbaGamesRoute: EnGbaGamesRoute,
   EnGenesisGamesRoute: EnGenesisGamesRoute,

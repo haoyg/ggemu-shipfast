@@ -35,6 +35,14 @@ export function PlatformGamesPage({
 }
 
 export function getRelatedGuide(platform: string) {
+  if (platform === 'Game Boy,Game Boy Color') {
+    return {
+      href: '/en/guides/retro-game-controller-guide',
+      label: 'Read: Retro Game Controller Guide',
+      description: 'See why a D-pad and two face buttons suit the Game Boy, and how to connect a controller before a session.',
+    }
+  }
+
   if (platform === 'Famicom' || platform === 'Super Famicom') {
     return {
       href: '/en/guides/nes-vs-snes-games',
