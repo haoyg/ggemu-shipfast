@@ -75,6 +75,33 @@ export const deGuides: Record<string, Guide> = {
     ],
     links: [{ label: 'GBA-Spiele ansehen', href: '/$locale/gba-games' }, { label: 'PS1-Spiele ansehen', href: '/$locale/ps1-games' }, { label: 'N64-Spiele ansehen', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: 'Game-Boy-Spiele im Browser: Ein praktischer Leitfaden',
+    seoTitle: 'Game-Boy-Spiele online im Browser spielen: Ein praktischer Leitfaden',
+    description: 'Game-Boy- und Game-Boy-Color-Klassiker im Browser spielen. Erfahre, was die beiden Handhelds verändert haben, wie die Steuerung liegt und wie du vor langen Abenteuern sicherst.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'Der Game Boy startete 1989 mit einem 160 x 144 Pixel großen Display, das ausschließlich vier Graustufen darstellte.',
+      'Der Game Boy Color erschien 1998 mit Farbe und Hintergrundbeleuchtung, behielt aber dieselben acht Tasten.',
+      'Der Game Boy Color spielt die Cartridges des Original-Game-Boy, deshalb funktionieren beide Bibliotheken über dieselbe Tastenanordnung.',
+    ],
+    faqs: [
+      { question: 'Muss ich für Game-Boy-Spiele im Browser einen Emulator installieren?', answer: 'Nein. Die unterstützten Titel öffnen sich auf ihrer eigenen Spielseite in einem aktuellen Browser. Es gibt nichts zu installieren und kein Konto, das du vor dem Start anlegen müsstest.' },
+      { question: 'Stehen die Original-Game-Boy-Spiele und die Game-Boy-Color-Spiele in derselben Liste?', answer: 'Ja. Die Game-Boy-Sammlung führt beide Bibliotheken nebeneinander, weil das Farbgerät die alten Cartridges abspielt und beide Geräte dieselben Tasten nutzen.' },
+      { question: 'Läuft ein Game-Boy-Spiel auf dem Handy?', answer: 'Viele tun es. Kleiner Bildschirm und wenige Tasten passen gut zum Touchscreen, manche Titel erwarten aber Tastatur oder Gamepad. Lies deshalb den Gerätehinweis auf der Spielseite, bevor du startest.' },
+      { question: 'Kann ich in einem Game-Boy-Spiel meinen Fortschritt speichern?', answer: 'Das hängt vom Titel ab. Manche speichern von selbst, andere behalten nur die laufende Sitzung, und der Browser-Player bietet manchmal einen zusätzlichen Schnellspeicher an. Teste Speichern und Laden, bevor du ein langes Abenteuer beginnst.' },
+    ],
+    sources: [
+      { label: 'Nintendo-Hardwaregeschichte', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: 'Was die beiden Handhelds wirklich verändert haben', paragraphs: ['Das Original von 1989 war bewusst karg gestaltet: ein 160 x 144 Pixel großes Dot-Matrix-Display, vier Graustufen und Spiele, die nichts weiter verlangten als ein Steuerkreuz und zwei Tasten. Diese Sparsamkeit ist der Grund, warum in der Bibliothek kleine Rätsel neben mehrwöchigen Rollenspielen liegen.', 'Der Game Boy Color von 1998 behielt Bauform und die acht Tasten und veränderte stattdessen das Bild. Farbe und ein beleuchtetes Display halfen bei Platformern und Monsterkämpfen, und jede Cartridge des Original-Game-Boy lief darauf weiter.'] },
+      { heading: 'Ein Game-Boy-Spiel im Browser spielen', paragraphs: ['Öffne ein Spiel aus der Game-Boy-Sammlung und der Player startet direkt auf der Seite. Es gibt keinen Emulator zum Herunterladen, keinen Installer und kein Konto, und für die Game-Boy-Color-Titel derselben Liste gilt das Gleiche.', 'Wichtiger als die Hardware ist das Tastenlayout. Steuerkreuz sowie A- und B-Taste bilden das gesamte Vokabular der meisten dieser Spiele, deshalb fühlt sich eine Tastatur oder ein Gamepad mit echtem Steuerkreuz von Anfang an richtig an. Beginne mit einem kurzen Rätsel oder einem Platformer, so merkst du sofort, ob die Zuordnung zu dir passt.'] },
+      { heading: 'Das erste Spiel wählen und die Spielzeit einplanen', paragraphs: ['Tetris DX eignet sich als kurzer Einstieg: Die Regeln sind in Sekunden erfasst und eine Runde endet schnell, damit lässt sich prüfen, ob Rotation und Fallen auf deinem Setup gut funktionieren.', 'Pokémon Gold ist die gegensätzliche Wahl. Das Rollenspiel hat eine lange Reise vor dir, deshalb lohnt es sich, Speichern und Laden zu testen, bevor du die erste Stadt verlässt. Wenn die Steuerung sitzt, ist die Sammlung nach Genre und Beliebtheit sortiert, die beiden Arten des Einstiegs also nur einen Klick entfernt.'] },
+      { heading: 'Speichern, Handy und Gamepad', paragraphs: ['Lange Runden stehen und fallen mit dem Speicherstand. Manche dieser Titel speichern von selbst, andere behalten nur die gerade geöffnete Sitzung, und der Player kann einen Schnellspeicher anbieten. Ein Speichern-und-Laden-Test in den ersten zehn Minuten kostet wenig und rettet einen Abend.', 'Auf dem Handy erledigt der Touchscreen Steuerkreuz und die beiden Tasten gut, weil das Original so wenig verlangte. Am Laptop ist ein Gamepad mit Steuerkreuz bei Action-Spielen angenehmer als die Pfeiltasten, und für die langen Rollenspiele hält ein Kabel-Controller die Eingabe stabil.'] },
+    ],
+    links: [{ label: 'Game-Boy-Spiele ansehen', href: '/$locale/game-boy-games' }, { label: 'Tetris DX spielen', href: '/$locale/games/tetris-dx-gb-1998' }, { label: 'Pokémon Gold spielen', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: 'Retro-Controller-Guide lesen', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: 'Wie Spielstände im Browser funktionieren',
     description: 'Erfahre den Unterschied zwischen Spielständen und Emulator-Save-States. Warum Browserprofile und gelöschte Websitedaten zählen und wann du ein Backup exportieren kannst.',

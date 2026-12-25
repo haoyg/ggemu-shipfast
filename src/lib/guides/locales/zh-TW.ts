@@ -75,6 +75,29 @@ export const zhTwGuides: Record<string, Guide> = {
     ],
     links: [{ label: '瀏覽 GBA 遊戲', href: '/$locale/gba-games' }, { label: '瀏覽 PS1 遊戲', href: '/$locale/ps1-games' }, { label: '瀏覽 N64 遊戲', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: '在瀏覽器裡玩 Game Boy 遊戲：一份實用指南',
+    seoTitle: '在瀏覽器裡線上玩 Game Boy 遊戲：實用指南',
+    description: '在瀏覽器裡玩 Game Boy 與 Game Boy Color 的經典作品。看看兩代掌機差在哪裡、按鍵怎麼對應，以及投入長篇冒險前該怎麼確認存檔。',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: ['Game Boy 在 1989 年上市，160×144 的點陣螢幕只有四階灰階。', 'Game Boy Color 於 1998 年登場，加進彩色與背光螢幕，按鍵數量仍是原本的八顆。', 'Game Boy Color 能跑初代 Game Boy 的卡帶，兩代作品的按鍵因此完全一致。'],
+    faqs: [
+      { question: '在瀏覽器裡玩 Game Boy 遊戲要先裝模擬器嗎？', answer: '不用。站上收錄的遊戲會直接在各自的遊戲頁面開啟，既不用下載安裝，也不用先註冊會員。' },
+      { question: '初代 Game Boy 與 Game Boy Color 的遊戲放在同一份清單裡嗎？', answer: '是同一份。Game Boy 集合頁把兩代作品排在一起，因為彩色掌機能執行初代卡帶，操作方式也沒有分別。' },
+      { question: 'Game Boy 遊戲能用手機玩嗎？', answer: '很多可以。掌機螢幕小、按鍵少，觸控操作剛好夠用；但部分作品需要鍵盤或手把，開始前先讀遊戲頁面上的裝置說明。' },
+      { question: 'Game Boy 遊戲能存檔嗎？', answer: '要看作品。有的會自行存檔，有的只保留當下這一次遊玩，瀏覽器播放器有時還會另外提供快速存檔。準備走長路之前，先存一次再讀一次試試。' },
+    ],
+    sources: [
+      { label: '任天堂硬體歷史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: '兩代掌機究竟差在哪', paragraphs: ['1989 年的 Game Boy 從設計上就相當克制：160×144 的點陣螢幕、四階灰階，方向鍵加 A、B 兩顆按鍵就足以撐起多數遊戲。也正因如此，它的目錄裡既有幾分鐘就玩完的益智小品，也有能玩上數週的角色扮演作品。', '1998 年的 Game Boy Color 外型與那八顆按鍵都留了下來，改動的是畫面。彩色與背光讓橫版關卡與怪獸對戰更容易辨識，而初代卡帶放到它上面照樣能跑。'] },
+      { heading: '在瀏覽器裡怎麼玩', paragraphs: ['在 Game Boy 集合頁打開一款遊戲，播放器就嵌在頁面裡直接跑起來。沒有模擬器要下載，沒有安裝程式要執行，也不必先申請帳號，Game Boy Color 的作品同樣在瀏覽器裡啟動。', '這批遊戲的關鍵在操作，而不在硬體。方向鍵加 A、B 兩鍵幾乎就是全部輸入，所以拿有十字鍵的手把或鍵盤很快就上手。先挑短篇益智或橫版跳躍試試，幾分鐘內就能確認按鍵對應是否合手。'] },
+      { heading: '第一款玩什麼，打算玩多久', paragraphs: ['俄羅方塊 DX 適合作為短局的第一站：規則幾秒就懂，一回合也收得快，正好用來確認旋轉與落下在你的裝置上順不順手。', '寶可夢 金 則是另一種選擇。這是一段走很遠的角色扮演旅程，所以在離開第一座城鎮之前，先把存檔與讀檔測過一遍。確認操作沒問題之後，集合頁可以依類型與人氣排序，兩種第一局很快就近在手邊。'] },
+      { heading: '存檔、手機與手把', paragraphs: ['長局能不能接續，全看存檔。這些作品有的會自己存，有的只保留當前這一局，播放器有時還多提供一個快速存檔。花十分鐘做一次存檔與讀檔的測試很划算，可以省下一整晚。', '手機上，觸控足以應付方向鍵與兩顆按鍵，因為原機本來就只要求這麼多。筆記型電腦上，動作類遊戲用有十字鍵的手把比方向鍵更舒適，長篇角色扮演則建議使用有線手把，輸入比較穩定。'] },
+    ],
+    links: [{ label: '瀏覽 Game Boy 遊戲', href: '/$locale/game-boy-games' }, { label: '玩俄羅方塊 DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: '玩寶可夢 金', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: '讀手把指南', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: '瀏覽器遊戲的存檔是如何運作的',
     description: '了解遊戲內存檔與模擬器存檔狀態（save state）有何不同。看看瀏覽器個人檔案與清除網站資料為何重要，以及何時能匯出備份。',

@@ -75,6 +75,33 @@ export const enGuides: Record<string, Guide> = {
     ],
     links: [{ label: 'Browse GBA games', href: '/$locale/gba-games' }, { label: 'Browse PS1 games', href: '/$locale/ps1-games' }, { label: 'Browse N64 games', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: 'Game Boy Games in Your Browser: A Practical Guide',
+    seoTitle: 'Play Game Boy Games Online in Your Browser: A Practical Guide',
+    description: 'Play Game Boy and Game Boy Color classics in your browser. Learn what the two handhelds changed, how the controls map, and how to save before a long adventure.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'The Game Boy launched in 1989 with a 160 by 144 pixel screen that drew everything in four shades of grey.',
+      'The Game Boy Color arrived in 1998 with a colour palette and a backlit screen, and it kept the same eight buttons.',
+      'A Game Boy Color plays the original Game Boy cartridges, so both libraries answer to the same control layout.',
+    ],
+    faqs: [
+      { question: 'Do I need to install an emulator to play Game Boy games in the browser?', answer: 'No. The supported titles open from their own game page in a current browser, so there is nothing to install and no account to create before you start.' },
+      { question: 'Are the original Game Boy games and the Game Boy Color games in the same list?', answer: 'Yes. The Game Boy collection holds both libraries side by side, because the colour handheld plays the original cartridges and the two answer to the same buttons.' },
+      { question: 'Does a Game Boy game work on a phone?', answer: 'Many of them do. The small screen and the few buttons suit a touch screen, but some titles expect a keyboard or a gamepad, so read the device note on the game page before you start.' },
+      { question: 'Can I save my progress in a Game Boy game?', answer: 'It depends on the title. Some games save on their own, some keep only the current session, and the browser player may offer a separate quick save. Test saving and loading before you start a long adventure.' },
+    ],
+    sources: [
+      { label: 'Nintendo hardware history', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: 'What the two handhelds actually changed', paragraphs: ['The Game Boy of 1989 was plain by design: a 160 by 144 pixel dot-matrix screen, four shades of grey, and a set of games that asked for nothing more than a direction pad and two buttons. That restraint is why the library holds puzzles that fit inside a coffee break as well as role-playing games that run for weeks.', 'The Game Boy Color of 1998 kept the shape of the machine and the same eight buttons, and changed the picture instead. Colour and a backlit screen made the platform games and the monster battles easier to read, and every original Game Boy cartridge still ran on it.'] },
+      { heading: 'Playing a Game Boy game in the browser', paragraphs: ['Open a game from the Game Boy collection and the player loads inside the page. There is no emulator to download, no installer to run, and no account to create, and the same holds for the Game Boy Color titles that sit in the same list.', 'The control layout matters more than the hardware. The direction pad and the A and B buttons are the whole vocabulary of most of these games, so a keyboard or a gamepad with a real D-pad feels right straight away. Start with a short puzzle or a platform game, because those show whether the mapping suits you before you commit to a longer quest.'] },
+      { heading: 'Choosing a first game, and how long it takes', paragraphs: ['Tetris DX is a good first stop for a short session: the rules arrive in seconds and a round ends quickly, which makes it easy to check that the rotation and the drop feel right on your setup.', 'Pokémon Gold is the opposite kind of choice. It is a role-playing game with a long journey ahead of it, so it pays to test the save and load function before you leave the first town. When you know the controls are right, the collection is sorted by genre and by popularity, so the two kinds of first game are a click apart.'] },
+      { heading: 'Saves, phones, and gamepads', paragraphs: ['Long sessions live or die by the save. Some of these titles save on their own, others keep only the session that is open right now, and the player may add a quick save of its own. A save and load test in the first ten minutes costs little and saves an evening.', 'On a phone the touch screen handles the direction pad and the two buttons well, because the original hardware asked for so little. On a laptop a gamepad with a D-pad is more comfortable than the arrow keys for action games, and for the long role-playing games a wired controller keeps the input steady.'] },
+    ],
+    links: [{ label: 'Browse Game Boy games', href: '/$locale/game-boy-games' }, { label: 'Play Tetris DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: 'Play Pokémon Gold', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: 'Read the controller guide', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: 'How Browser Game Saves Work',
     description: 'Learn how in-game saves and emulator save states differ. Find out why browser profiles and cleared site data matter, and when you can export a backup.',

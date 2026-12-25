@@ -75,6 +75,33 @@ export const frGuides: Record<string, Guide> = {
     ],
     links: [{ label: 'Parcourir les jeux GBA', href: '/$locale/gba-games' }, { label: 'Parcourir les jeux PS1', href: '/$locale/ps1-games' }, { label: 'Parcourir les jeux N64', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: 'Jouer aux jeux Game Boy dans le navigateur : un guide concret',
+    seoTitle: 'Jouez aux jeux Game Boy dans votre navigateur : guide pratique',
+    description: 'Choisissez votre premier jeu Game Boy ou Game Boy Color et jouez dans le navigateur. Commandes, sauvegardes et conseils selon la console.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'La Game Boy est sortie en 1989 avec un écran de 160 sur 144 pixels qui dessinait tout en quatre nuances de gris.',
+      'La Game Boy Color est arrivée en 1998 avec une palette couleur et un écran rétroéclairé, en conservant les huit mêmes boutons.',
+      'Une Game Boy Color fait tourner les cartouches d’origine de la Game Boy, si bien que les deux bibliothèques partagent la même disposition de commandes.',
+    ],
+    faqs: [
+      { question: 'Faut-il installer un émulateur pour jouer aux jeux Game Boy dans le navigateur ?', answer: 'Non. Les titres pris en charge se lancent depuis leur propre page de jeu dans un navigateur récent : rien à installer et aucun compte à créer avant de commencer.' },
+      { question: 'Les jeux Game Boy et Game Boy Color sont-ils regroupés dans la même liste ?', answer: 'Oui. La collection Game Boy réunit les deux catalogues côte à côte, car la console colorée fait tourner les cartouches d’origine et les deux partagent les mêmes boutons.' },
+      { question: 'Un jeu Game Boy fonctionne-t-il sur un téléphone ?', answer: 'Beaucoup d’entre eux oui. Le petit écran et le nombre réduit de boutons conviennent bien au tactile, mais certains titres attendent un clavier ou une manette : lisez la note sur les appareils affichée sur la page du jeu avant de lancer la partie.' },
+      { question: 'Peut-on sauvegarder sa progression dans un jeu Game Boy ?', answer: 'Cela dépend du titre. Certains enregistrent tout seuls, d’autres ne gardent que la session en cours, et le lecteur du navigateur peut proposer une sauvegarde rapide à part. Testez l’enregistrement et le rechargement avant de vous lancer dans une longue aventure.' },
+    ],
+    sources: [
+      { label: 'Histoire du matériel Nintendo', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: 'Ce que les deux consoles ont vraiment changé', paragraphs: ['La Game Boy de 1989 était austère par choix : un écran matriciel de 160 sur 144 pixels, quatre nuances de gris, et des jeux qui ne demandaient qu’un pave directionnel et deux boutons. Cette sobriété explique que le catalogue contienne des énigmes qui tiennent dans une pause café comme des jeux de rôle qui durent des semaines.', 'La Game Boy Color de 1998 a gardé la forme de la machine et ses huit boutons, et a changé l’image. La couleur et l’écran rétroéclairé ont facilité la lecture des jeux de plateforme et des combats de monstres, et toutes les cartouches Game Boy d’origine continuaient de fonctionner.'] },
+      { heading: 'Jouer à un jeu Game Boy dans le navigateur', paragraphs: ['Ouvrez un jeu depuis la collection Game Boy : le lecteur s’ouvre dans la page elle-même. Aucun émulateur à télécharger, aucun installeur à lancer, aucun compte à créer, et le site ne prélève aucune somme. Tous les titres ne se comportent pas pareil : la compatibilité dépend du jeu et du lecteur intégré.', 'La disposition des commandes compte davantage que la machine. Le pave directionnel et les boutons A et B forment tout le vocabulaire de la plupart de ces jeux, si bien qu’un clavier ou une manette avec un vrai pave directionnel convient tout de suite. Commencez par une courte énigme ou un jeu de plateforme, cela vous dira si la correspondance vous va avant de vous engager dans une quête plus longue.'] },
+      { heading: 'Choisir un premier jeu et prévoir la durée', paragraphs: ['Tetris DX est un bon point de départ pour une session courte : les règles sont comprises en quelques secondes et une partie se termine vite, ce qui permet de vérifier que la rotation et la chute des pièces conviennent à votre installation.', 'Pokémon Gold représente le choix inverse. C’est un jeu de rôle qui annonce un long voyage, alors autant tester la sauvegarde et le rechargement avant de quitter la première ville. Une fois les commandes validées, la collection est triée par genre et par popularité : les deux genres de premier jeu sont à un clic l’un de l’autre.'] },
+      { heading: 'Sauvegardes, téléphones et manettes', paragraphs: ['Les longues sessions tiennent à la sauvegarde. Certains de ces titres enregistrent d’eux-mêmes, d’autres ne conservent que la session ouverte sur le moment, et le lecteur peut ajouter une sauvegarde rapide. Un test de sauvegarde et de rechargement dans les dix premières minutes coûte peu et peut vous faire gagner une soirée.', 'Sur un téléphone, l’écran tactile se débrouille bien avec le pave directionnel et les deux boutons, puisque le matériel d’origine demandait si peu. Sur un ordinateur portable, une manette avec un pave directionnel est plus agréable que les flèches pour les jeux d’action, et pour les longs jeux de rôle une manette filaire garde une entrée stable.'] },
+    ],
+    links: [{ label: 'Parcourir les jeux Game Boy', href: '/$locale/game-boy-games' }, { label: 'Jouer à Tetris DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: 'Jouer à Pokémon Gold', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: 'Lire le guide des manettes rétro', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: 'Comment fonctionnent les sauvegardes des jeux dans le navigateur',
     description: 'Découvrez la différence entre sauvegardes internes et états d’émulateur. Pourquoi les profils et les données effacées comptent, et quand exporter une copie.',

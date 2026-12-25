@@ -56,6 +56,7 @@ const guideSlugs = [
   'retro-game-controller-guide',
   'nes-vs-snes-games',
   'retro-platform-comparison',
+  'game-boy-browser-guide',
   'how-browser-game-saves-work',
   'wasm-arcade-review',
   'gta-games-browser-guide',
@@ -65,6 +66,7 @@ const guidesLastModified = '2026-09-06'
 const guideLastModified: Record<string, string> = {
   'wasm-arcade-review': '2026-10-13',
   'gta-games-browser-guide': '2026-12-06',
+  'game-boy-browser-guide': '2026-12-25',
 }
 
 type SitemapEntry = {

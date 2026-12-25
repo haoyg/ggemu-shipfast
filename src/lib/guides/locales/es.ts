@@ -75,6 +75,33 @@ export const esGuides: Record<string, Guide> = {
     ],
     links: [{ label: 'Explora los juegos de GBA', href: '/$locale/gba-games' }, { label: 'Explora los juegos de PS1', href: '/$locale/ps1-games' }, { label: 'Explora los juegos de N64', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: 'Juegos de Game Boy en el navegador: una guía práctica',
+    seoTitle: 'Juega a juegos de Game Boy y Game Boy Color online en tu navegador | POKOPIE',
+    description: 'Juega a clásicos de Game Boy y Game Boy Color desde el navegador. Mira qué cambió entre las dos consolas, cómo mapear los controles y cuándo guardar.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'La Game Boy llegó al mercado en 1989 con una pantalla de 160 por 144 píxeles que dibujaba todo en cuatro tonos de gris.',
+      'La Game Boy Color apareció en 1998 con paleta de color y pantalla retroiluminada, y conservó los mismos ocho botones.',
+      'Una Game Boy Color ejecuta los cartuchos de la Game Boy original, así que las dos bibliotecas comparten el mismo reparto de controles.',
+    ],
+    faqs: [
+      { question: '¿Necesito instalar un emulador para jugar a juegos de Game Boy en el navegador?', answer: 'No. Los títulos admitidos se abren desde su propia página de juego en un navegador actualizado, así que no hay nada que instalar ni ninguna cuenta que crear antes de empezar.' },
+      { question: '¿Los juegos de Game Boy y los de Game Boy Color están en la misma lista?', answer: 'Sí. La colección de Game Boy reúne ambas bibliotecas una al lado de la otra, porque la consola en color lee los cartuchos originales y las dos responden a los mismos botones.' },
+      { question: '¿Funciona un juego de Game Boy en el móvil?', answer: 'Muchos funcionan. La pantalla pequeña y los pocos botones encajan bien con una pantalla táctil, pero hay títulos que esperan teclado o mando, así que lee la nota de compatibilidad de la página del juego antes de empezar.' },
+      { question: '¿Puedo guardar mi progreso en un juego de Game Boy?', answer: 'Depende del título. Algunos se guardan solos, otros mantienen únicamente la sesión actual y el reproductor del navegador puede ofrecer un guardado rápido aparte. Prueba a guardar y cargar antes de meterte en una aventura larga.' },
+    ],
+    sources: [
+      { label: 'Historia del hardware de Nintendo', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: 'Qué cambiaron de verdad las dos consolas', paragraphs: ['La Game Boy de 1989 era austera por diseño: pantalla de matriz de puntos de 160 por 144 píxeles, cuatro grises y una lista de juegos que no pedía más que una cruceta y dos botones. Esa sobriedad explica que la biblioteca tenga puzles que caben en un descanso de café y también juegos de rol que se alargan durante semanas.', 'La Game Boy Color de 1998 conservó la forma del aparato y los mismos ocho botones, y cambió la imagen. El color y la pantalla retroiluminada hicieron más legibles los juegos de plataformas y los combates de monstruos, y todo cartucho original de Game Boy siguió funcionando en ella.'] },
+      { heading: 'Jugar a un juego de Game Boy en el navegador', paragraphs: ['Abre un juego desde la colección de Game Boy y el reproductor se carga dentro de la página. No hay emulador que descargar, ni instalador que ejecutar, ni cuenta que crear, y lo mismo vale para los títulos de Game Boy Color que comparten esa lista.', 'El reparto de los botones importa más que la máquina. La cruceta y los botones A y B son todo el vocabulario de la mayoría de estos juegos, así que un teclado o un mando con cruceta real se siente bien desde el primer momento. Empieza con un puzle corto o un juego de plataformas, porque te dirá si el mapeo te encaja antes de comprometerte con una aventura larga.'] },
+      { heading: 'Elegir el primer juego y cuánto te lleva', paragraphs: ['Tetris DX es buena primera parada si la sesión va a ser breve: las reglas se aprenden en segundos y una ronda acaba pronto, así que compruebas enseguida si la rotación y la caída funcionan con tu equipo.', 'Pokémon Gold es la elección contraria. Es un juego de rol con un viaje largo por delante, así que conviene comprobar el guardado y la carga antes de salir del primer pueblo. Cuando tengas los controles claros, la colección está ordenada por género y por popularidad, de modo que los dos tipos de primer juego están a un clic.'] },
+      { heading: 'Guardados, móviles y mandos', paragraphs: ['Las sesiones largas dependen del guardado. Algunos de estos títulos se guardan por su cuenta, otros conservan solo la sesión abierta en ese momento y el reproductor puede añadir un guardado rápido. Una prueba de guardar y cargar en los primeros diez minutos te cuesta poco y te ahorra una tarde.', 'En el móvil la pantalla táctil cubre bien la cruceta y los dos botones, porque el aparato original pedía tan poco. En un portátil, un mando con cruceta resulta más cómodo que las flechas en los juegos de acción, y para los rol largos un controlador con cable mantiene la entrada estable.'] },
+    ],
+    links: [{ label: 'Explora los juegos de Game Boy', href: '/$locale/game-boy-games' }, { label: 'Juega a Tetris DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: 'Juega a Pokémon Gold', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: 'Lee la guía de mandos retro', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: 'Cómo funcionan las partidas guardadas en el navegador',
     description: 'Aprende la diferencia entre las partidas guardadas del juego y los estados de guardado del emulador. Descubre por qué importan el perfil y los datos borrados.',

@@ -75,6 +75,29 @@ export const zhCnGuides: Record<string, Guide> = {
     ],
     links: [{ label: '浏览 GBA 游戏', href: '/$locale/gba-games' }, { label: '浏览 PS1 游戏', href: '/$locale/ps1-games' }, { label: '浏览 N64 游戏', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: '在浏览器里玩 Game Boy 游戏：一份实用指南',
+    seoTitle: '在浏览器里在线玩 Game Boy 游戏：实用指南',
+    description: '在浏览器里玩 Game Boy 与 Game Boy Color 的经典作品。了解两代掌机的差别、按键如何对应，以及在投入长篇冒险前如何确认存档。',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: ['Game Boy 于 1989 年上市，160×144 的点阵屏幕只有四阶灰度。', 'Game Boy Color 于 1998 年推出，加入彩色与背光屏幕，按键仍是原来那八个。', 'Game Boy Color 可以运行初代 Game Boy 卡带，所以两代作品共用一套操作方式。'],
+    faqs: [
+      { question: '在浏览器里玩 Game Boy 游戏需要先装模拟器吗？', answer: '不需要。收录的作品会直接在各自的游戏页面里打开，不用下载安装，也不用注册账号。' },
+      { question: '初代 Game Boy 和 Game Boy Color 的游戏在同一个列表里吗？', answer: '在同一个列表里。Game Boy 集合页把两代作品放在一起，因为彩色掌机能跑初代卡带，两代的操作方式也完全一致。' },
+      { question: 'Game Boy 游戏能在手机上玩吗？', answer: '很多都能。掌机屏幕小、按键少，触屏操作刚好够用；但有些作品需要键盘或手柄，开始前先看游戏页面上的设备说明。' },
+      { question: 'Game Boy 游戏可以存档吗？', answer: '要看作品。有的会自己存档，有的只保留当前这一局，浏览器播放器有时还会另外提供一个快速存档。投入长篇冒险前，先存一次再读一次试试。' },
+    ],
+    sources: [
+      { label: '任天堂硬件历史', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: '两代掌机到底差在哪里', paragraphs: ['1989 年的 Game Boy 从设计上就很克制：160×144 的点阵屏幕、四阶灰度，方向键加 A、B 两个按钮就足够撑起大多数游戏。也正因为这样，它的目录里既有几分钟能玩完的益智小品，也有能玩上好几个星期的角色扮演作品。', '1998 年的 Game Boy Color 保留了机器的外形和那八个按键，改的是画面。彩色与背光让平台跳跃和怪兽对战更容易看清，而初代卡带在它上面照样能跑。'] },
+      { heading: '在浏览器里怎么玩', paragraphs: ['在 Game Boy 集合页里打开一款游戏，播放器会直接嵌在页面里运行。没有模拟器要下载，没有安装程序要跑，也不用注册账号，Game Boy Color 的作品同样在浏览器里启动。', '这些游戏的操作比硬件本身更重要。方向键加 A、B 两键几乎就是全部输入，所以带十字键的手柄或键盘上手就会很顺。先从短篇益智或平台跳跃开始，几分钟内就能确认按键映射是否合手。'] },
+      { heading: '第一款玩什么，要玩多久', paragraphs: ['俄罗斯方块 DX 适合作为短局的第一站：规则几秒就懂，一局很快结束，正好用来确认旋转和下落在你的设备上是否顺手。', '宝可梦 金 则是另一种选择。这是一款长线角色扮演游戏，路还很长，所以在离开第一个城镇前先把存档和读取测一遍。等确认操作没问题，集合页按类型和热度排序，两种第一局很快就近在手边。'] },
+      { heading: '存档、手机与手柄', paragraphs: ['长局能不能继续，全看存档。这些作品里有的会自己存，有的只保留当前这一局，播放器有时还会额外提供一个快速存档。花十分钟做一次存档与读取的测试很划算，能省下一整个晚上。', '手机上，触屏足以应付方向键和两个按键，因为原机本来就只要求这么多。笔记本上，动作类游戏用带十字键的手柄比方向键更舒服，长篇角色扮演则建议用有线手柄，输入更稳定。'] },
+    ],
+    links: [{ label: '浏览 Game Boy 游戏', href: '/$locale/game-boy-games' }, { label: '玩俄罗斯方块 DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: '玩宝可梦 金', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: '读手柄指南', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: '浏览器游戏存档是如何运作的',
     description: '了解游戏内存档与模拟器存档状态的区别，弄清浏览器配置文件和清除站点数据为何重要，以及何时可以导出备份。',

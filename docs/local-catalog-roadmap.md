@@ -589,3 +589,20 @@ replacement must be recorded in the change log with a short reason.
   and the European pages of the two do not show Chinese characters. The
   sitemap count rises by ten and the local catalog entries and count are
   unchanged.
+
+- 2026-12-25: Wrote a guide of the Game Boy for the ten languages. The Game
+  Boy pages of the catalogue had a collection to sit in but no guide, so a
+  reader who wanted to know what the two handhelds changed, how the controls
+  map, and what to test before a long game had nothing to read. The new
+  guide is the eighth of the site: it opens with the three facts that the
+  two handhelds are built on, answers four questions, and walks through four
+  sections, from what the 1989 grey screen and the 1998 colour screen mean
+  for a title, through the browser player and the control layout, to the
+  save test that a long role-playing game asks for. Each language writes it
+  in its own words, and the guide links to the Game Boy collection, to
+  Tetris DX, to Pokemon Gold and to the controller guide, which it cites
+  for the hardware history together with the other guides. The collection
+  and the ninety-two Game Boy pages of the catalogue point at the guide, so
+  the guide, the collection and the pages form one group of links. The
+  sitemap lists the guide in the ten languages, the sitemap count rises by
+  ten and the local catalog entries and count are unchanged.

@@ -37,9 +37,9 @@ export function PlatformGamesPage({
 export function getRelatedGuide(platform: string) {
   if (platform === 'Game Boy,Game Boy Color') {
     return {
-      href: '/en/guides/retro-game-controller-guide',
-      label: 'Read: Retro Game Controller Guide',
-      description: 'See why a D-pad and two face buttons suit the Game Boy, and how to connect a controller before a session.',
+      href: '/en/guides/game-boy-browser-guide',
+      label: 'Read: Game Boy Games in Your Browser',
+      description: 'See what the two handhelds changed, how the controls map, and what to test before a long Game Boy adventure.',
     }
   }
 

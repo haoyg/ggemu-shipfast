@@ -75,6 +75,33 @@ export const ptGuides: Record<string, Guide> = {
     ],
     links: [{ label: 'Ver jogos de GBA', href: '/$locale/gba-games' }, { label: 'Ver jogos de PS1', href: '/$locale/ps1-games' }, { label: 'Ver jogos de N64', href: '/$locale/n64-games' }],
   },
+  'game-boy-browser-guide': {
+    title: 'Jogos de Game Boy no navegador: um guia prático',
+    seoTitle: 'Jogar jogos de Game Boy online no navegador: um guia prático',
+    description: 'Jogue clássicos de Game Boy e Game Boy Color no navegador. Veja o que mudou entre os dois portáteis, como os comandos estão mapeados e como guardar o progresso.',
+    publishedAt: '2026-12-25', updatedAt: '2026-12-25',
+    facts: [
+      'O Game Boy chegou ao mercado em 1989 com um ecrã de 160 por 144 píxeis que desenhava tudo em quatro tons de cinzento.',
+      'O Game Boy Color apareceu em 1998, com paleta de cor e ecrã retroiluminado, e manteve os mesmos oito botões.',
+      'Um Game Boy Color corre as cartuchos originais do Game Boy, por isso as duas bibliotecas respondem ao mesmo esquema de comandos.',
+    ],
+    faqs: [
+      { question: 'Preciso de instalar um emulador para jogar os jogos de Game Boy no navegador?', answer: 'Não. Os títulos suportados abrem a partir da própria página do jogo num navegador atual, por isso não há nada para instalar nem contas para criar antes de começar.' },
+      { question: 'Os jogos originais de Game Boy e os de Game Boy Color estão na mesma lista?', answer: 'Sim. A coleção de Game Boy reúne as duas bibliotecas lado a lado, já que o portátil a cores aceita as cartuchos originais e ambas partilham os mesmos botões.' },
+      { question: 'Um jogo de Game Boy funciona no telemóvel?', answer: 'Muitas vezes sim. O ecrã pequeno e os poucos botões combinam com um ecrã tátil, mas alguns títulos esperam teclado ou gamepad, por isso leia a nota de dispositivo na página do jogo antes de começar.' },
+      { question: 'Posso guardar o progresso num jogo de Game Boy?', answer: 'Depende do título. Alguns gravam sozinhos, outros mantêm apenas a sessão aberta naquele momento, e o player do navegador pode oferecer um save rápido à parte. Teste a gravação e o carregamento antes de uma aventura longa.' },
+    ],
+    sources: [
+      { label: 'História do hardware da Nintendo', href: 'https://www.nintendo.com/en-gb/Hardware/Nintendo-History/' },
+    ],
+    sections: [
+      { heading: 'O que mudou de facto entre os dois portáteis', paragraphs: ['O Game Boy de 1989 era sóbrio por desenho: um ecrã de matriz de pontos de 160 por 144 píxeis, quatro tons de cinzento e uma coleção de jogos que só pediam uma direcional e dois botões. Essa contenção explica a variedade da biblioteca, com puzzles que cabem numa pausa para o café ao lado de jogos de rôle que duram semanas.', 'O Game Boy Color de 1998 manteve o formato da máquina e os mesmos oito botões, e mudou a imagem. A cor e a retroiluminação facilitaram a leitura dos jogos de plataforma e das lutas de monstros, e qualquer cartucho original do Game Boy continuava a funcionar nele.'] },
+      { heading: 'Jogar um jogo de Game Boy no navegador', paragraphs: ['Abra um título da coleção de Game Boy e o player é carregado dentro da própria página. Não há emulador para descarregar, nem instalador para correr, nem conta para criar, e o mesmo vale para os títulos de Game Boy Color que estão na lista ao lado.', 'O esquema de comandos importa mais do que o hardware. A direcional e os botões A e B são todo o vocabulário de grande parte destes jogos, por isso um teclado ou um gamepad com direcional real encaixa de imediato. Comece por um puzzle ou um jogo de plataforma curto, porque mostram se o mapeamento lhe serve antes de se comprometer com uma aventura mais longa.'] },
+      { heading: 'Escolher o primeiro jogo e saber quanto tempo leva', paragraphs: ['Tetris DX é uma boa primeira paragem para uma sessão curta: as regras percebem-se em segundos e uma ronda acaba depressa, o que torna fácil verificar se a rotação e a descida respondem bem no seu equipamento.', 'Pokémon Gold é a escolha oposta. É um jogo de rôle com uma viagem longa à frente, por isso vale a pena testar o save e o load antes de sair da primeira aldeia. Assim que souber que os comandos estão certos, a coleção está ordenada por género e por popularidade, e os dois tipos de primeira escolha ficam à distância de um clique.'] },
+      { heading: 'Saves, telemóveis e gamepads', paragraphs: ['Sessões longas vivem ou morrem do save. Alguns destes títulos gravam sozinhos, outros guardam apenas a sessão aberta naquele momento, e o player pode acrescentar um save rápido próprio. Um teste de gravação e carregamento nos primeiros dez minutos custa pouco e poupa uma noite inteira.', 'No telemóvel, o ecrã tátil trata bem a direcional e os dois botões, porque o hardware original pedia tão pouco. No computador portátil, um gamepad com direcional é mais confortável do que as setas nos jogos de ação, e nas longas campanhas de RPG um controlador com cabo mantém a resposta estável.'] },
+    ],
+    links: [{ label: 'Ver jogos de Game Boy', href: '/$locale/game-boy-games' }, { label: 'Jogar Tetris DX', href: '/$locale/games/tetris-dx-gb-1998' }, { label: 'Jogar Pokémon Gold', href: '/$locale/games/pokemon-gold-gbc-1999' }, { label: 'Ler o guia de controles', href: '/$locale/guides/retro-game-controller-guide' }],
+  },
   'how-browser-game-saves-work': {
     title: 'Como funcionam os salvamentos de jogos no navegador',
     description: 'Entenda como os salvamentos do jogo e os estados do emulador diferem. Descubra por que perfis do navegador e dados apagados importam e quando dá para exportar um backup.',

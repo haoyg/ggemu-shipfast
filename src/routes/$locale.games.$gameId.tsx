@@ -916,6 +916,14 @@ export function getRelatedGuideForGame(game: Pick<PublicGame, 'platform' | 'url_
     }
   }
 
+  if (platform === 'Game Boy' || platform === 'Game Boy Color') {
+    return {
+      href: '/en/guides/game-boy-browser-guide',
+      label: 'Read: How Game Boy games run in the browser',
+      description: 'See what the two handhelds changed, how the controls map, and what to test before a long adventure.',
+    }
+  }
+
   if (platform === 'PlayStation 1') {
     return {
       href: '/en/guides/retro-platform-comparison',

@@ -108,6 +108,7 @@ describe('platform guide links', () => {
     expect(getRelatedGuide('Famicom')?.href).toBe('/en/guides/nes-vs-snes-games')
     expect(getRelatedGuide('Super Famicom')?.href).toBe('/en/guides/nes-vs-snes-games')
     expect(getRelatedGuide('Genesis')?.href).toBe('/en/guides/browser-retro-gaming-guide')
+    expect(getRelatedGuide('Game Boy,Game Boy Color')?.href).toBe('/en/guides/game-boy-browser-guide')
   })
 
   it('reports only explicit desktop-only flags in collection compatibility data', () => {
