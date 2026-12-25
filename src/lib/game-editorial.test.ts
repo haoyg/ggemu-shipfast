@@ -6,6 +6,7 @@ import { getGameSeoInternalLinks } from './game-seo-links'
 import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
 import { getGameLocaleSection } from './game-locale-sections'
 import { getReviewedChineseGameRouteIds } from './game-name-aliases'
+import { getChanceGameNotice } from './game-chance-notices'
 
 it('uses distinct short English titles for the four Bing-reported games', () => {
   const slugs = [
@@ -366,7 +367,13 @@ describe('reviewed English game content', () => {
   it.each(slugs)('replaces inaccurate upstream copy consistently for %s', (url_slug) => {
     const game = { url_slug, description: 'Incorrect upstream description', how_to_play: 'Incorrect upstream guide' }
     const editorial = getGameEditorial(game, 'en')!
-    expect(getGameDescriptionParagraphs(game, 'en', editorial)).toEqual([editorial.summary, ...editorial.description])
+    // A game of money carries its own notice under the body of the page.
+    const notice = getChanceGameNotice(url_slug, 'en')
+    expect(getGameDescriptionParagraphs(game, 'en', editorial)).toEqual([
+      editorial.summary,
+      ...editorial.description,
+      ...(notice ? [notice] : []),
+    ])
     expect(getGameHowToPlayParagraphs(game, 'en', editorial)).toEqual(editorial.howToPlay)
     expect(getGameSidebarContent(game, 'en', editorial).tips).toEqual(editorial.tips)
     expect(getGameFaqs(game, 'en', editorial)).toEqual(editorial.faq)

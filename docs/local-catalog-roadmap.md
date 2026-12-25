@@ -631,3 +631,28 @@ replacement must be recorded in the change log with a short reason.
   index without bending its shape. The sitemap lists the three guides in the
   ten languages, the sitemap count rises by thirty and the local catalog
   entries and count are unchanged.
+
+- 2026-12-25: Told the pages of the games of money what the site is and
+  what the outcome is. Twenty-nine titles of the catalogue are played for
+  points, chips or a pot: the mahjong variants, the Dou Dizhu pages, the
+  two Governor of Poker pages, the two Balatro pages, the poker and card
+  titles, the Monopoly and Richman boards, the two slot machines of the
+  arcade list and the Chinese arcade betting games. The rule of the site
+  is that such a page has to say three things plainly, that the result
+  that matters is decided by chance, that the site takes no money and that
+  there is no technique to practise, and the audit over the index found
+  that only two of the twenty-five English pages said it, while the same
+  title said it in one language and stayed silent in the next. Each of
+  those pages now carries a notice of its own in the language of the
+  page, written for that game and naming the step that decides it: the
+  shuffle of the wall, the deal of the cards, the three cards of the
+  landlord, the throw of the dice, the lamp that stops on a symbol. The
+  pages that already carried the statement keep their own wording, and
+  the notice only fills the part that was missing, so no page says the
+  same thing twice. The Monopoly and Richman pages are the exception the
+  rule allows: their money is a number on a board, the dice only pick the
+  square, and buying and building decide the round, so their notice
+  names the random part and the money and does not claim that the game
+  has no skill. The notices were written per language and no sentence of
+  one language is shared by two pages. The index, the sitemap and the
+  local catalog entries and count are unchanged.

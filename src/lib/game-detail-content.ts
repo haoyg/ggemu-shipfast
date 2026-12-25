@@ -1,6 +1,7 @@
 import type { GameEditorial } from './game-editorial'
 import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
 import { getGameLocaleSection } from './game-locale-sections'
+import { getChanceGameNotice } from './game-chance-notices'
 import { getCanonicalGameRouteId } from './game-route-id'
 import { isBrowserNativePlatform } from './platform-aliases'
 import type { Locale, PublicGame } from '#/lib/ggemu'
@@ -27,6 +28,13 @@ function getLocaleSection(game: PublicGame, locale: Locale) {
 }
 
 export function getGameDescriptionParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
+  const paragraphs = getBaseDescriptionParagraphs(game, locale, editorial)
+  const notice = getChanceGameNotice(getCanonicalGameRouteId(game), locale)
+
+  return notice ? [...paragraphs, notice] : paragraphs
+}
+
+function getBaseDescriptionParagraphs(game: PublicGame, locale: Locale, editorial?: GameEditorial) {
   if (editorial) return [editorial.summary, ...editorial.description]
   // A Chinese page has no usable upstream description, so the reviewed body
   // copy of the game takes its place instead of the shared template line.
