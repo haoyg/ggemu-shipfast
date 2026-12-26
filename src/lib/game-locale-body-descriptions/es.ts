@@ -178,6 +178,8 @@ export const es: Record<string, string> = {
     '«Pokémon Emerald» amplía Hoenn con la Zona de Batalla, una batería de pruebas finales que mezcla duelos individuales y pruebas por parejas. Las Máquinas Ocultas abren caminos bloqueados y las ventajas elementales mandan en cada combate.',
   'pokemon-firered-game-boy-advance-2004':
     '«Pokémon FireRed» es la revisión de los clásicos de Game Boy con gráficos renovados, zonas nuevas y enlace por el adaptador inalámbrico de Advance. El grupo debe estar equilibrado en tipos, porque los rivales de Kanto castigan al que se apoya en uno solo.',
+  'pokemon-gold-gbc-1999':
+    '«Pokémon Gold» es un RPG por turnos en la región de Johto. Capturas y entrenas Pokémon salvajes, ganas las ocho insignias de gimnasio y desafías a la Elite Four para ser Campeón. Ho-Oh y el Team Rocket te esperan por el camino.',
   'pokemon-leafgreen-game-boy-advance-2004':
     '«Pokémon LeafGreen» es un RPG en el que atrapas criaturas salvajes con Poké Balls y entrenas a un equipo de seis por el país. Cada combate se decide por turnos y por las ventajas de tipo, así que necesitas variedad en la bolsa.',
   'pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005':
@@ -274,6 +276,8 @@ export const es: Record<string, string> = {
     '«Tekken» inauguraba el combate tridimensional con un botón por extremidad, dentro del torneo del Rey del Puño de Hierro. Quien mejor lee los patrones del rival gana, porque esquivar y devolver vale más que encadenar golpes.',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000':
     '«Tenchu 2: Birth of the Stealth Assassins» sigue a los ninjas Rikimaru y Ayame por el Japón feudal, con dos rutas para cada encargo. El sistema de evaluación premia los remates silenciosos frente al cuerpo a cuerpo, y el ruido delata tu posición.',
+  'tetris-dx-gb-1998':
+    '«Tetris DX» es el puzle de bloques que Nintendo llevó a Game Boy en 1998. Cuatro tetrominós caen, los rotas y deslizas para completar líneas que suman puntos. La caída se acelera y la partida acaba cuando la pila llega arriba.',
   'the-killing-blade-arcade-1998':
     'Lucha 2D ambientada en la China antigua, donde peleas con dos luchadores y cambias de uno al otro en cualquier instante. Cada uno lleva un arma distinta, y un medidor que se carga golpeando o al recibir daño permite desatar un super demoledor.',
   'the-king-of-fighters-2002-arcade-2002':

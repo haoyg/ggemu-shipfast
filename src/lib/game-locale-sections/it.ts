@@ -796,6 +796,15 @@ export const it: Record<string, GameLocaleSection> = {
     ],
     tips: ['Una squadra di tre tipi diversi batte una squadra monocritica.', 'Cattura prima di allenarti: il Pokédex si riempie durante il viaggio.', 'Il tunnel sotto il fiume si apre con la bicicletta.'],
   },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: ['Scegli lo starter al laboratorio del professor Oak.', 'Cattura i Pokémon selvatici con le Palline nelle rotte di Johto.', 'Affronta i trainer per ottenere gli otto distintivi delle palestre.', 'Curati al Centro Pokémon prima di ogni palestra: è gratis.'],
+    faq: [
+      { question: 'Pokémon Oro o Pokémon Gold?', answer: 'Lo stesso gioco: Oro è il titolo italiano, Gold quello originale inglese usato nel resto del mondo.' },
+      { question: 'Quanto costa curare la squadra?', answer: 'Nulla: ogni Centro Pokémon riporta i Pokémon alla salute e restituisce le mosse usate, senza costi né riserve.' },
+      { question: 'Quanti distintivi servono?', answer: 'Otto, uno per ogni palestra della regione: solo dopo l’ottavo si aprono le porte della Lega Pokémon.' },
+    ],
+    tips: ['Una squadra con molti tipi regge meglio di una monocritica.', 'Curati spesso nei Centro Pokémon: è il modo più rapido per rimettere in gioco la squadra.', 'Le Palline scarseggiano: non buttarle su Pokémon troppo deboli.'],
+  },
   'pokemon-leafgreen-game-boy-advance-2004': {
     howToPlay: ['Scegli il Pokémon iniziale nella stanza del professor Oak.', 'Cattura i Pokémon selvatici con le Palline, una per esemplare.', 'Affronta i trainer: ogni battaglia a turni premia il tipo giusto.', 'Raggiungi le palestre per ottenere i distintivi, poi la Lega Pokémon.'],
     faq: [
@@ -1227,6 +1236,15 @@ export const it: Record<string, GameLocaleSection> = {
       { question: 'Come si usa la spada?', answer: 'Una volta scoperto ti serve per liberarti in fretta: colpisci i nemici che ti assalgono e premi per uscire.' },
     ],
     tips: ['Le guardie si affidano al suono, quindi cammina piano vicino a loro.', 'Non sprecare le medicine finché non sei già in fuga.', 'Il fumo copre la vista, ma non cancella il rumore prodotto prima.'],
+  },
+  'tetris-dx-gb-1998': {
+    howToPlay: ['La croce direzionale sposta il blocco e il tasto A lo ruota.', 'Una riga completa sparisce e assegna punti subito.', 'Lascia libera la parte bassa dello schermo per i blocchi successivi.', 'La velocità sale con il tempo e la pila decide quando finisce.'],
+    faq: [
+      { question: 'C’è una versione italiana?', answer: 'L’originale è in inglese, ma la pagina spiega i comandi e le regole in italiano, così la partita si segue senza dubbi.' },
+      { question: 'Si può salvare la partita?', answer: 'Questa versione include il salvataggio, ma nel browser dipende dalle opzioni del lettore del gioco.' },
+      { question: 'Si gioca in due?', answer: 'No, è un gioco per un solo giocatore: lo schermo mostra una sola pila e non c’è una modalità a due.' },
+    ],
+    tips: ['Libera subito la riga più bassa: il terreno piatto lascia spazio.', 'Quattro righe insieme valgono di più, ma la pila non deve salire troppo.', 'La velocità non smette di crescere: salva tra una partita e l’altra.'],
   },
   'the-killing-blade-arcade-1998': {
     howToPlay: ['Scegli due lottatori da mettere in squadra.', 'Premi il tasto di cambio per passare al partner.', 'Colpisci con pugni e calci, poi carica il Super Meter.', 'Con il misuratore pieno lancia la super e chiudi il round.'],

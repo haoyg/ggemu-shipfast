@@ -210,6 +210,21 @@ const chineseGameNames: Readonly<Record<string, ChineseGameName>> = {
     searchAliases: ['三剑圣', '三劍聖', '三国志2 三剑圣', '吞食天地2 三剑圣'],
     searchName: 'Warriors of Fate II - Sanjiansheng',
   },
+  // The two handheld titles the Game Boy guide recommends. Their Chinese pages
+  // carry their own reviewed copy, so the pages can enter the index.
+  'tetris-dx-gb-1998': {
+    en: 'Tetris DX',
+    'zh-CN': '俄罗斯方块 DX',
+    'zh-TW': '俄羅方塊 DX',
+    searchAliases: ['俄罗斯方块DX', '俄羅方塊DX', '俄罗斯方块dx'],
+  },
+  'pokemon-gold-gbc-1999': {
+    en: 'Pokémon Gold',
+    'zh-CN': '宝可梦 金',
+    'zh-TW': '寶可夢 金',
+    searchAliases: ['宝可梦金', '寶可夢金', '口袋妖怪金', '口袋妖怪金版'],
+    searchName: 'Pokemon Gold',
+  },
 }
 
 // The English pages carry the same alias coverage as the Chinese ones, so a

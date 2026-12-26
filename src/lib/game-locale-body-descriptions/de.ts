@@ -178,6 +178,8 @@ export const de: Record<string, string> = {
     'GAME FREAKs GBA-Version von 2004 bringt die Mischung aus Wüste, Vulkan und Unterwasser in den Kampf. Zwei Gangs jagen dabei Rayquaza, und in der Battle Frontier warten sechs Spezialanlagen, die Ihr Team bis an die Grenze fordern.',
   'pokemon-firered-game-boy-advance-2004':
     'Das GBA-Remake von 2004 führt zurück in die erste Generation und schärft die Texturen der alten Karten nach. In den Labyrinthen und Höhlen zählt nicht rohe Stärke, sondern ein Team, dessen Typen zueinander passen.',
+  'pokemon-gold-gbc-1999':
+    'GAME FREAK bringt 1999 Pokémon Gold auf den Game Boy Color und Sie in die Johto-Region. Als junger Trainer fangen Sie wilde Pokémon, kämpfen gegen andere Trainer und sammeln acht Abzeichen für die Vier Ehrenen. Ein gemischtes Team macht die Reise leichter.',
   'pokemon-leafgreen-game-boy-advance-2004':
     'Pokémon LeafGreen ist der aufgefrischte Kanto-Neuabzug für den Game Boy Advance und beginnt mit einem wilden Pokémon vor Pallet Town. Sie fangen Figuren in Poké Bällen, sammeln acht Abzeichen von Arenleitern und bringen ein Team von sechs bis zum Finale der Pokémon Liga.',
   'pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005':
@@ -274,6 +276,8 @@ export const de: Record<string, string> = {
     'Namcos Pionierwerk von 1995 begründete das 3D-Kampfspiel mit einer einfachen Tastensteuerung und einem Turnier um die Eisenfaust. Jeder Kämpfer bringt eigene Kampfkünste und Würfe mit, und wer seinen Gegner kennt, gewinnt auch mit wenigen sicheren Kombinationen.',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000':
     'Zwei Ninja, Rikimaru und Ayame, erhalten im feudalen Japan den Auftrag, Feinde lautlos zu beseitigen. Nicht Kraft, sondern List entscheidet: Ein Bewertungsraster belohnt heimliche Angriffe und straft Lärm sowie offene Kämpfe.',
+  'tetris-dx-gb-1998':
+    'Nintendo bringt 1998 das Blockstapeln auf den Game Boy. Vier Steine fallen von oben, Sie drehen und schieben sie zu vollen Reihen, die verschwinden und Punkte bringen. Das Tempo steigt, bis der Stapel den Rand erreicht. Diese Fassung bringt neue Modi und Speicherfunktion mit.',
   'the-killing-blade-arcade-1998':
     'Dieses Arcade-Kampfspiel aus dem alten China stellt zwei Kämpfer in ein Team, die Sie mit einem Knopfdruck abwechseln lassen. Jeder kämpft mit eigener Waffe und eigenen Spezialbewegungen, während die Super-Meter-Leiste bei jedem Angriff und jedem Treffer wächst.',
   'the-king-of-fighters-2002-arcade-2002':

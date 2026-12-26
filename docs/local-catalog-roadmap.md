@@ -1,5 +1,34 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-26: Pointed the guides of the site at pages that are in the index.
+  The audit over the game links of the ten guides found that the Flash, the
+  Nintendo DS, the Sega Genesis and the Game Boy guide recommended titles
+  whose pages were kept out of the index in the translated languages, so a
+  reader who followed the guide of his own language arrived at a page the
+  search engines had been told not to show. Three of the four guides now
+  recommend a title that is indexed in the ten languages, and the text around
+  the link was rewritten in each language so that the guide and the link say
+  the same thing: the Flash guide opens with Space is Key and Neighbours From
+  Hell instead of a poker title, the Nintendo DS guide points at Grand Theft
+  Auto: Chinatown Wars instead of a drum title, and the Sega Genesis guide
+  points at Contra - Hard Corps instead of Urban Strike. The Game Boy guide
+  keeps the two titles it always recommended, Tetris DX and Pokémon Gold, and
+  the two pages were given what they were missing: a summary, three or four
+  steps of how to play, two or three questions with their answers and three
+  tips written for that game in each of the ten languages, the Chinese pages
+  also carrying their own name, their own search description and their own
+  search aliases. The copy follows the upstream record: Nintendo's 1998 Game
+  Boy falls in four tetromino shapes that the player rotates and slides to
+  complete horizontal lines while the fall speeds up, and GAME FREAK's 1999
+  Game Boy Color sends the player across Johto to collect eight badges and
+  face the Elite Four, where the type match-ups, the free healing at the
+  Pokémon Centers and the clock that follows the real time decide how a
+  session goes. The Traditional Chinese pages were written in Traditional
+  Chinese rather than converted from the Simplified ones, and the copy of the
+  two pages shares no sentence inside a language. The audit over the guides
+  now reports no link that leaves the index, the sitemap gains eighteen game
+  pages, and the local catalog entries and count are unchanged.
+
 - 2026-12-21: Wrote the guide of every Chinese game page on its own. A
   Chinese page used to show the steps, the questions and the tips of the
   catalogue template below its overview, so the how-to-play panel, the

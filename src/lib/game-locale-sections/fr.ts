@@ -796,6 +796,15 @@ export const fr: Record<string, GameLocaleSection> = {
     ],
     tips: ['Affaiblissez la cible avant de lancer la boule de capture.', 'Explorer le fond des cartes prépare les surprises, gardez un remplaçant.', 'Le Pokédex se remplit aussi en apercevant les créatures au loin.'],
   },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: ['Sur les routes de Johto, une Poké Ball bien visée remplit l’équipe.', 'Chaque gymnase affronté laisse un badge et ouvre la région suivante.', 'Variez les types de l’équipe : six Pokémon du même type bloquent.', 'Soignez l’équipe dans un centre Pokémon avant chaque gymnase.'],
+    faq: [
+      { question: 'Pokémon Or ou Pokémon Gold ?', answer: 'Les deux titres désignent le même jeu : Or est le nom de la version française, Gold celui du titre anglais.' },
+      { question: 'Les soins sont-ils payants ?', answer: 'Non, les centres Pokémon soignent l’équipe gratuitement, un détail qui compte quand les provisions sont comptées.' },
+      { question: 'Combien de badges faut-il ?', answer: 'Il faut huit badges, un par gymnase de la région, avant d’affronter la Ligue de Johto.' },
+    ],
+    tips: ['Six emplacements, six types différents : la couverture protège du premier coup.', 'Passez par un centre Pokémon avant chaque gymnase, les soins sont gratuits.', 'Les Poké Ball sont comptées, ne les gaspillez pas sur des cibles faibles.'],
+  },
   'pokemon-leafgreen-game-boy-advance-2004': {
     howToPlay: ['Au laboratoire, le choix du starter engage toute votre équipe.', 'Explorez Kanto et affrontez les dresseurs au tour par tour.', 'Lancez une Poké Ball sur les Pokémon sauvages pour les capturer.', 'Gagnez les badges des gymnases pour ouvrir de nouvelles zones.'],
     faq: [
@@ -1227,6 +1236,15 @@ export const fr: Record<string, GameLocaleSection> = {
       { question: 'Faut-il se battre à l\'épée ?', answer: 'Parfois, mais un duel bruyant risque d\'alerter tout le secteur avant la fin de la mission.' },
     ],
     tips: ['Observez une ronde entière avant de vous engager dans la cour.', 'Les shurikens détournent l\'attention, mais ils font du bruit.', 'Visez la sortie de zone avant le combat : la mission finit plus vite.'],
+  },
+  'tetris-dx-gb-1998': {
+    howToPlay: ['La croix directionnelle déplace le bloc, la touche A le fait tourner.', 'Une ligne entière se remplit, disparaît et rapporte des points.', 'Gardez le bas de l’écran dégagé pour laisser entrer les blocs.', 'Plus la pile monte, plus les blocs descendent vite.'],
+    faq: [
+      { question: 'Le jeu est-il disponible en français ?', answer: 'La version d’origine est en anglais, mais la page décrit les touches et les règles en français pour suivre la partie.' },
+      { question: 'Peut-on sauvegarder la partie ?', answer: 'Cette version propose une sauvegarde, mais la progression dans le navigateur dépend des options du lecteur.' },
+      { question: 'Jouable à plusieurs ?', answer: 'Non, c’est un jeu solo : un seul bloc tombe à l’écran et rien n’est prévu pour un deuxième joueur.' },
+    ],
+    tips: ['Videz d’abord la ligne du bas pour garder le terrain plat.', 'Le quadruple rapport vaut mieux qu’une pile haute, mais n’en abusez pas.', 'La cadence monte sans arrêt : sauvegardez entre deux parties.'],
   },
   'the-killing-blade-arcade-1998': {
     howToPlay: ['Choosez deux combattants pour former l’équipe avant le duel.', 'Frappez pour vider la jauge adverse, elle monte à chaque coup porté.', 'Changez de combattant avec le bouton dédié pour enchaîner un combo.', 'Quand la jauge est pleine, le super retire une grosse part de vie.'],

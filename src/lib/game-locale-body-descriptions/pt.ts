@@ -178,6 +178,8 @@ export const pt: Record<string, string> = {
     '«Pokémon Emerald» é o RPG da Game Freak de 2004 para Game Boy Advance, ambientado na região de Hoenn. A versão testada aqui usa textos em chinês tradicional, e trocar o idioma do site não muda o jogo. Sua meta é as oito insígnias de ginásio e o clima extremo da região.',
   'pokemon-firered-game-boy-advance-2004':
     '«Pokémon FireRed» refaz «Pokémon Red» com o visual do Game Boy Advance, lançado em 2004 na região de Kanto. O mapa é maior que o do original, tem dungeons com puzzles e as Ilhas Sevii liberadas depois da liga. Você treina o grupo e junta as oito insígnias da liga.',
+  'pokemon-gold-gbc-1999':
+    '«Pokémon Gold» é o RPG por turnos da Game Freak para o Game Boy Color, na região de Johto. Você captura e treina Pokémon selvagens, reúne as oito insígnias de ginásio e desafia a Elite dos Quatro. O relógio segue o tempo real, com dia e noite, e o Centro Pokémon cura de graça.',
   'pokemon-leafgreen-game-boy-advance-2004':
     '«Pokémon LeafGreen» é a recriação de Game Freak para Game Boy Advance da aventura original de Kanto, com Pikachu como inicial. Você captura criaturas, treina a equipe e reúne as oito insígnias de ginásio explorando a região.',
   'pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005':
@@ -274,6 +276,8 @@ export const pt: Record<string, string> = {
     '«Tekken» é a versão de PlayStation do primeiro jogo de luta 3D da Namco, com quatro botões de ataque e rounds de um contra um. O projeto de combate é direto, e a diferença entre os lutadores aparece no tempo de resposta de cada golpe.',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000':
     '«Tenchu 2: Birth of the Stealth Assassins» é o prequel de ação furtiva da Acquire, em que você cumpre ordens sem ser visto. Telhados, sombras e passagens formam o caminho, e cada missão pune o combate desnecessário com alarme e perseguição.',
+  'tetris-dx-gb-1998':
+    '«Tetris DX» é o puzzle de blocos da Nintendo para o Game Boy, de 1998, com quatro tetraminós que caem do topo. Você gira e desloca cada peça para fechar linhas, que somem e pontuam. A queda acelera até a pilha chegar ao topo. Há modos novos e função de salvar.',
   'the-killing-blade-arcade-1998':
     '«The Killing Blade» é um jogo de luta 2D da IGS ambientado na China antiga, onde você alterna entre dois lutadores durante o combate. Cada um tem arma e golpes especiais próprios, e a troca rápida de parceiro abre espaço para combos longos.',
   'the-king-of-fighters-2002-arcade-2002':

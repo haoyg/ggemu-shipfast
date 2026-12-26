@@ -789,6 +789,15 @@ export const pt: Record<string, GameLocaleSection> = {
     ],
     tips: ['Equipe tipos diferentes, como Fogo, Água e Planta, para cobrir os líderes de ginásio.', 'Cada Pokémon do grupo precisa de nível parecido, senão a luta fica quase impossível.', 'Guarde uma Pokébola boa para o lendário e não use todas nas capturas comuns.'],
   },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: ['Fale com o professor da vila e escolha o seu Pokémon inicial.', 'Ande pela grama alta e enfraqueça os selvagens antes de capturar.', 'Entre nos ginásios e derrote os líderes para ganhar as oito insígnias.', 'Desafie a Elite dos Quatro depois das insígnias para virar Campeão.'],
+    faq: [
+      { question: 'Em que região o jogo acontece?', answer: 'A aventura se passa na região de Johto, com cidades, rotas e cavernas para explorar.' },
+      { question: 'Quantas insígnias são necessárias?', answer: 'São oito insígnias de ginásio, e depois delas o jogador enfrenta a Elite dos Quatro para virar Campeão.' },
+      { question: 'O relógio do jogo segue o tempo real?', answer: 'Sim, o relógio do jogo avança como o do mundo real, e o ciclo de dia e noite muda o que aparece nas rotas.' },
+    ],
+    tips: ['Leve ao menos um Pokémon de cada tipo para cobrir as fraquezas dos ginásios.', 'Treine contra os selvagens e os treinadores antes de encarar um ginásio.', 'Guarde a partida pelo menu, porque a campanha é longa e o relógio não para.'],
+  },
   'pokemon-leafgreen-game-boy-advance-2004': {
     howToPlay: ['Escolha entre Charmander, Bulbasaur e Squirtle como Pokémon inicial.', 'Use o direcional para andar e o botão A nos diálogos do mapa.', 'Lance Poké Bolas nos Pokémon selvagens e leve os capturados à equipe.', 'Salve antes de enfrentar um ginásio e volte ao centro de cura.'],
     faq: [
@@ -1213,6 +1222,15 @@ export const pt: Record<string, GameLocaleSection> = {
       { question: 'O gancho funciona em qualquer lugar?', answer: 'Ele se prende a vigas e bordas de paredes, então procure pontos altos antes de tentar saltos longos.' },
     ],
     tips: ['Agachar reduz o barulho e esconde o personagem em passagens baixas.', 'Mate apenas quando não houver rota alternativa; cada corpo encontrado gera alerta.', 'Explore o mapa antes de aceitar a ordem: os segredos ficam nos desvios.'],
+  },
+  'tetris-dx-gb-1998': {
+    howToPlay: ['Gire a peça com o botão e desloque-a para os lados.', 'Encaixe as peças para fechar uma linha horizontal inteira.', 'Mantenha a pilha baixa para não perder a partida logo cedo.', 'Guarde a partida no menu de salvar antes de continuar depois.'],
+    faq: [
+      { question: 'Quantas formas de peça caem no campo?', answer: 'São quatro tetraminós, as formas que descem do topo da tela e que você gira e desloca para encaixar linhas.' },
+      { question: 'Quando a partida acaba?', answer: 'O jogo termina quando os blocos empilhados chegam ao topo da tela e não sobra espaço para a peça seguinte.' },
+      { question: 'Esta versão guarda o progresso?', answer: 'Sim, a edição de Game Boy tem função de salvar além de modos novos e dos gráficos atualizados.' },
+    ],
+    tips: ['Feche uma linha de cada vez e mantenha o fundo da tela plano.', 'Gire a peça antes de escolher a coluna, porque a rotação muda o encaixe.', 'A queda acelera com o tempo, então quanto antes limpar linhas, melhor.'],
   },
   'the-killing-blade-arcade-1998': {
     howToPlay: ['Escolha dois lutadores para formar seu time no início da partida.', 'Use o botão de troca para sair de um personagem e entrar no outro.', 'Combine direções e botões para executar os golpes especiais da arma.', 'Encha a barra de super atacando ou apanhando e solte o golpe máximo.'],

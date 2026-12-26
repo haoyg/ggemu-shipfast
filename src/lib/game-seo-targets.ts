@@ -743,6 +743,8 @@ const reviewedChineseMetaDescriptions: Partial<Record<string, string>> = {
   'long-hu-bang-2-arcade-1996': '龙虎榜 2是鈊象 1996 年的中式街机投注游戏，走水果机加网格下注的路子。押龙、虎或各种图案，等灯号停下按赔率表结算。页面提供玩法步骤、版本说明和常见问题。',
   'warriors-of-fate-ii-arcade-1992': '在浏览器中游玩 Capcom 1992 年的街机清版动作游戏《吞食天地II 赤壁之战》。五名三国武将带着各自的兵器打穿九个关卡，从李典、夏侯惇一路打到吕布与曹操。页面提供版本说明，以及投币、开始、移动、攻击与跳跃的按键提示；打开播放器后可先核对标题画面与当前设备的输入支持。',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993': '在浏览器中游玩《吞食天地II 三剑圣》。这是中国街机厅对 Capcom 1992 年原作的未授权改版：宝箱掉落带红光的圣剑与草薙剑，普通攻击附带剑气，难度大幅降低。开始前请核对标题画面与游戏内表记，确认自己打开的是改版而不是原作。',
+  'tetris-dx-gb-1998': '在浏览器中游玩 GB《俄罗斯方块 DX》。旋转并左右移动落下的方块拼出整行，消行得分，速度会一轮比一轮快。开始前可先确认方向键与 A、B 键的设置。',
+  'pokemon-gold-gbc-1999': '在浏览器中游玩 GBC《宝可梦 金》。在城都地区捕捉宝可梦、收集八枚道馆徽章后挑战四天王。队伍要搭配不同属性，道馆和宝可梦中心可以免费治疗。',
 }
 
 const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>> = {
@@ -788,6 +790,8 @@ const reviewedTraditionalChineseMetaDescriptions: Partial<Record<string, string>
   'long-hu-bang-2-arcade-1996': '龍虎榜 2是鈊象 1996 年的中式街機投注遊戲，走水果機加網格下注的路子。押龍、虎或各種圖案，等燈號停下按賠率表結算。頁面提供玩法步驟、版本說明和常見問題。',
   'warriors-of-fate-ii-arcade-1992': '在瀏覽器玩 Capcom 1992 年的街機橫向卷軸清版格鬥《吞食天地II 赤壁之戰》。五名三國武將帶著各自的兵器打穿九個關卡，從李典、夏侯惇一路打到呂布與曹操。頁面提供版本說明，以及投幣、開始、移動、攻擊與跳躍的按鍵提示。',
   'warriors-of-fate-ii-sanjiansheng-arcade-1993': '在瀏覽器玩《吞食天地II 三劍聖》。這是中國街機廳對 Capcom 1992 年原作的未經授權改版：寶箱掉落帶紅光的聖劍與草薙劍，普通攻擊也帶劍氣，難度大幅降低。開始前請核對標題畫面與遊戲內表記，確認自己打開的是改版而不是原作。',
+  'tetris-dx-gb-1998': '在瀏覽器玩 GB《俄羅方塊 DX》。旋轉並左右移動落下的方塊拼出整列，消列得分，速度會一輪比一輪快。開玩前可先確認方向鍵與 A、B 鍵的設定。',
+  'pokemon-gold-gbc-1999': '在瀏覽器玩 GBC《寶可夢 金》。在城都地區捕捉寶可夢、收集八枚道館徽章後挑戰四天王。隊伍要搭配不同屬性，道館和寶可夢中心可以免費治療。',
 }
 
 const reviewedGameMetaDescriptions: Partial<Record<Locale, Partial<Record<string, string>>>> = {

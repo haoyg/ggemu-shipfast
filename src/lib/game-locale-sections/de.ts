@@ -795,6 +795,15 @@ export const de: Record<string, GameLocaleSection> = {
     ],
     tips: ['Tragen Sie genug Bälle bei, bevor Sie in die Höhle hinabsteigen.', 'Wechseln Sie im Kampf das Tier, bevor es fast am Ende ist.', 'Lassen Sie sich im Zentrum heilen, statt weiterzuhandeln.'],
   },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: ['Fangen Sie wilde Pokémon mit Poké Bällen.', 'Kämpfen Sie gegen andere Trainer, um ein Arena-Abzeichen zu gewinnen.', 'Heilen Sie Ihr Team in jedem Pokémon-Center kostenlos.', 'Setzen Sie Items und Bälle nur ein, wenn es nötig ist.'],
+    faq: [
+      { question: 'Wie viele Abzeichen braucht man für die Vier Ehrenen?', answer: 'Acht Abzeichen aus den acht Aren der Johto-Region, dann tritt Ihr Team gegen die Vier Ehrenen an.' },
+      { question: 'Bekomme ich meine Pokémon dort kostenlos geheilt?', answer: 'Ja, in jedem Aren und in jedem Pokémon-Center wird das Team kostenlos wiederhergestellt.' },
+      { question: 'Woran merke ich, welches Pokémon am besten zu meinem Team passt?', answer: 'An den Typen. Ein Team aus mehreren Typen kommt gegen mehr Gegner an als eine Reihe gleicher Pokémon.' },
+    ],
+    tips: ['Fangen Sie zuerst die Typen, die Ihrem Team noch fehlen.', 'Betreten Sie jedes Pokémon-Center, bevor Sie in eine Arena gehen.', 'Verbrauchen Sie Poké Bälle nicht an schwache Wilde in Höhlen und Tunneln.'],
+  },
   'pokemon-leafgreen-game-boy-advance-2004': {
     howToPlay: ['Starten Sie in Pallet Town und fangen Sie einen von drei Startern.', 'Werfen Sie auf den Routen Poké Bälle auf wilde Pokémon.', 'Bezwingen Sie die Arenleiter, um acht Abzeichen zu verdienen.', 'Trainieren Sie Ihr Team gleichmäßig und heilen Sie es mit Tränken.'],
     faq: [
@@ -1226,6 +1235,15 @@ export const de: Record<string, GameLocaleSection> = {
       { question: 'Welche Hilfsmittel gibt es?', answer: 'Shuriken, Rauchbomben und Heiltränke, dazu der Greifhaken für die Höhe.' },
     ],
     tips: ['Ein Haken genügt oft, um einen Gegner lautlos zu erledigen.', 'Wurfanker und Rauchbomben sind endlich.', 'Bleiben Sie in Deckung, Wächter hören Laufgeräusche.'],
+  },
+  'tetris-dx-gb-1998': {
+    howToPlay: ['Drehen Sie den fallenden Stein mit der Aktionstaste.', 'Schieben Sie den Stein mit dem Steuerkreuz nach links oder rechts.', 'Füllen Sie eine Reihe ganz, damit sie verschwindet und Punkte zählt.', 'Verhindern Sie, dass der Stapel bis zum oberen Rand wächst.'],
+    faq: [
+      { question: 'Kann man den Spielstand speichern?', answer: 'Ja, diese Fassung hat eine Speicherfunktion, der Fortschritt lässt sich also sichern und später fortsetzen.' },
+      { question: 'Kann man Tetris DX allein spielen?', answer: 'Ja, das Spiel läuft im Einzelspiel, ein zweiter Spieler ist nicht vorgesehen.' },
+      { question: 'Welche Modi gibt es im Tetris DX?', answer: 'Neben dem klassischen Stapeln gibt es weitere Modi, die andere Regeln und Ziele mitbringen.' },
+    ],
+    tips: ['Halten Sie den unteren Rand frei, sonst passt kein Stein mehr hinein.', 'Achten Sie auf die Höhe des Stapels, das Tempo steigt mit jedem Satz.', 'Speichern Sie nach jedem Lauf, denn die nächsten Stapel kommen schneller.'],
   },
   'the-killing-blade-arcade-1998': {
     howToPlay: ['Wählen Sie am Charakterbildschirm zwei Kämpfer für Ihr Team.', 'Greifen Sie mit Richtungseingaben und den Angriffs-Tasten an.', 'Wechseln Sie mit der Umschalttaste sofort zu Ihrem Partner.', 'Geben Sie den Super-Meter frei, wenn der Gegner einen Fehler macht.'],

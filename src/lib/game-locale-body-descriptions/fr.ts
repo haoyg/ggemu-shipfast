@@ -178,6 +178,8 @@ export const fr: Record<string, string> = {
     'Sur Game Boy Advance en 2004, Pokémon Emerald reprend la région Hoenn avec des couleurs plus vives que ses prédécesseurs. De nouvelles zones s’ajoutent au parcours, et l’aventure se prolonge par des épreuves de combat spécialisées.',
   'pokemon-firered-game-boy-advance-2004':
     'En 2004 sur Game Boy Advance, Pokémon FireRed refait la région Kanto du premier épisode avec une interface modernisée. Le parcours s’étoffe, des îles supplémentaires attendent après les badges, et l’adaptateur sans fil permet les échanges entre consoles.',
+  'pokemon-gold-gbc-1999':
+    'Pokémon Gold, vendu en français sous le nom Pokémon Or, paraît en 1999 sur Game Boy Color dans la région de Johto. Huit gymnases mènent à la Ligue, les types pèsent plus que les niveaux, les centres Pokémon soignent gratis et l’horloge suit l’heure réelle. Ho-Oh croise la route.',
   'pokemon-leafgreen-game-boy-advance-2004':
     'Sorti en 2004 sur Game Boy Advance, Pokémon LeafGreen modernise la région de Kanto : carte enrichie, objets supplémentaires et combats au tour par tour plus fluides. Vous repartez avec un Pokédex limité aux espèces de Kanto.',
   'pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005':
@@ -274,6 +276,8 @@ export const fr: Record<string, string> = {
     'Premier épisode de la série, ce combat 3D repose sur quatre touches d\'attaque et sur la gestion de l\'espace. Le tournoi du Roi du Poing de fer oppose des styles très contrastés, et un seul coup bien placé peut renverser un round.',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000':
     'Rikimaru et Ayame revisitent les missions d\'infiltration d\'Acquire dans un Japon féodal, une tuerie après l\'autre. La discrétion prime : grappin, shurikens et ombres découpent le succès de chaque assassinat.',
+  'tetris-dx-gb-1998':
+    'Sorti en 1998 sur Game Boy, Tetris DX fait tomber quatre formes de blocs à tourner et à décaler pour compléter des lignes. Une ligne pleine disparaît et rapporte des points, la cadence monte, et la pile trop haute arrête la partie. L’édition ajoute des modes et une sauvegarde.',
   'the-killing-blade-arcade-1998':
     'Dans The Killing Blade, vous ne dirigez qu’un des deux combattants de l’équipe, l’autre attend en réserve. Le bouton de changement permet de passer de l’un à l’autre sans rompre la pression. La jauge se remplit quand vous frappez.',
   'the-king-of-fighters-2002-arcade-2002':

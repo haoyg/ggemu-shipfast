@@ -796,6 +796,15 @@ export const es: Record<string, GameLocaleSection> = {
     ],
     tips: ['Captura de todo tipo: un equipo equilibrado supera a uno de un solo tipo.', 'Guarda la partida antes de entrar en cada cueva, por si hay que repetirla.', 'Sube de nivel a todo el equipo a la vez, porque los niveles desiguales fallan.'],
   },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: ['Explora la región de Johto y busca Pokémon salvajes.', 'Atrapa criaturas con las Poké Balls y entrénalas en combate.', 'Consigue las ocho insignias de gimnasio de la región.', 'Enfréntate a la Elite Four para proclamarte Campeón.'],
+    faq: [
+      { question: '¿Cuántas insignias hacen falta para el Alto Mando?', answer: 'Ocho, una por cada líder de gimnasio de Johto; después te espera la Elite Four.' },
+      { question: '¿Cuesta dinero curar a los Pokémon?', answer: 'No, en los centros Pokémon tu equipo vuelve a la vida de forma gratuita.' },
+      { question: '¿Qué efecto tiene el reloj del juego?', answer: 'Corre en tiempo real y alterna el día con la noche, lo que cambia lo que encuentras al recorrer las rutas.' },
+    ],
+    tips: ['Reparte los tipos en el equipo: un solo tipo no cubre los rivales.', 'El Team Rocket se cruza en el camino, ten a mano algún Pokémon de tipo Psíquico.', 'El reloj no se detiene: la noche cambia la escena aunque te quedes quieto.'],
+  },
   'pokemon-leafgreen-game-boy-advance-2004': {
     howToPlay: ['Elige a Pikachu como compañero inicial en el laboratorio.', 'Atrapa Pokémon salvajes con las Poké Balls en las rutas.', 'Gana las ocho insignias de gimnasio para abrir nuevas zonas.', 'En la Zona Safari cambia de Pokémon con la rueda.'],
     faq: [
@@ -1227,6 +1236,15 @@ export const es: Record<string, GameLocaleSection> = {
       { question: '¿Conviene pelear o esconderse?', answer: 'Puedes sacar la espada, pero el sistema de puntos premia el sigilo y castiga el ruido.' },
     ],
     tips: ['Mide tu ruido: correr y saltar delatan más que caminar agachado.', 'Lanza shurikens para distraer a un guardia y abrir paso.', 'Busca los objetos del escenario, rompen la línea de visión del enemigo.'],
+  },
+  'tetris-dx-gb-1998': {
+    howToPlay: ['Deja que la pieza caiga y gírala con el botón A.', 'Desliza la pieza a izquierda y derecha para encajarla.', 'Completa una línea entera para borrarla y sumar puntos.', 'Guarda la partida y retómala cuando quieras seguir.'],
+    faq: [
+      { question: '¿Qué cambia respecto a los Tetris anteriores?', answer: 'Añade modos de juego nuevos y una función de guardado para no perder la partida.' },
+      { question: '¿Cuándo se acaba la partida?', answer: 'Cuando la pila de bloques llega a lo alto del tablero y ya no cabe ninguna pieza.' },
+      { question: '¿Cómo se complica la partida?', answer: 'Las piezas descienden más rápido a medida que avanzas, así que el margen se estrecha.' },
+    ],
+    tips: ['Rota la pieza contra la pared para encajar mejor las más largas.', 'Deja siempre una columna libre en el centro del tablero.', 'Los modos nuevos sirven para practicar antes de una partida larga.'],
   },
   'the-killing-blade-arcade-1998': {
     howToPlay: ['Elige dos luchadores en el menú para formar tu equipo.', 'Dirige al luchador con el joystick y golpea con los botones.', 'Combina dirección y botón para sacar los ataques especiales.', 'Con el medidor lleno, lanza el super contra el rival.'],

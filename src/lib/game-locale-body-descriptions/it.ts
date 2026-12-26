@@ -178,6 +178,8 @@ export const it: Record<string, string> = {
     'Avventura di ruolo a Hoenn: il trainer sceglie il Pokémon iniziale dal prof. Birch e attraversa vulcani, grotte e acque aperte. Due organizzazioni criminali agiscono sulla regione, i macchinari nascosti aprono nuove strade e la Battle Frontier mette alla prova la squadra.',
   'pokemon-firered-game-boy-advance-2004':
     'Remake della prima generazione della serie Pokémon su Game Boy Advance, con Kanto riorganizzata e nuovi luoghi da esplorare. Fra città, grotte e dungeon i Pokémon selvatici si indeboliscono prima della cattura, mentre i Centro Pokémon restituiscono salute e mosse alla squadra.',
+  'pokemon-gold-gbc-1999':
+    'Pokémon Oro, il titolo italiano di Pokémon Gold, arriva nel 1999 su Game Boy Color nella regione di Johto. Otto palestre conducono alla Lega, i tipi decidono più dei livelli, i Centro Pokémon curano gratis. Ho-Oh compare sulla strada, con il Team Rocket in mezzo.',
   'pokemon-leafgreen-game-boy-advance-2004':
     'Sentieri tra boschi e cave attraversano Kanto nel remake del 2004 per Game Boy Advance, dove i Pokémon selvatici si avvicinano in libertà. Gli scontri sono a turni e il tipo scelto vale più della forza grezza.',
   'pokemon-mystery-dungeon-red-rescue-team-game-boy-advance-2005':
@@ -274,6 +276,8 @@ export const it: Record<string, string> = {
     'Primo capitolo 3D della serie di Namco, del 1995 per PlayStation, costruito attorno al torneo del pugno di ferro. La lotta avviene su un campo tridimensionale dove il lottatore può scivolare ai lati dell’avversario e colpire da posizioni improbabili.',
   'tenchu-2-birth-of-the-stealth-assassins-ps1-2000':
     'Prequel stealth di Acquire del 2000 per PlayStation, ambientato nel Giappone feudale con Rikimaru e Ayame. Un sistema di gradi premia le esecuzioni silenziose, e l’inventario limitato di shuriken, fumo e medicine impone di dosare ogni strumento.',
+  'tetris-dx-gb-1998':
+    'Pubblicato nel 1998 su Game Boy, Tetris DX fa cadere quattro blocchi da ruotare e spostare per completare righe. Una riga scompare e assegna punti, la velocità sale e la partita finisce quando la pila tocca il bordo. L’edizione aggiunge modalità nuove e il salvataggio.',
   'the-killing-blade-arcade-1998':
     'Due lottatori si affrontano in un duello 2D ambientato nell\'antica Cina, ciascuno con un\'arma diversa che detta il ritmo dello scontro. Il trucco sta nel cambio immediato da un personaggio all\'altro, utile per interrompere una combo o uscire dalla pressione.',
   'the-king-of-fighters-2002-arcade-2002':
