@@ -1,5 +1,25 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-28: Gave a hundred and fifty-one more English game pages a copy of
+  their own. The English pages of the catalogue still showed the description
+  of the upstream record on most of their pages, and the steps, the questions
+  and the tips came from the shared template of the site. The line that a
+  search result shows now stands on 190 English pages, up from 61, and the
+  paragraph of the overview, the steps, the questions and the tips stand on
+  192 of them, up from 41. The titles of the batch reach the platforms that
+  were still thin: the Atari Jaguar, the Nintendo DS, the PlayStation, the
+  Super Famicom, the WonderSwan Color, the arcade cabinets, the Java and the
+  Flash editions of the phones, the HTML5 projects of the browser and the
+  Chinese knock-off of an arcade fighter. Six titles were given the platform
+  the site names, the Nintendo DS, the Atari Jaguar, the PS1 and the
+  WonderSwan Color, because the upstream spells them differently. Every
+  paragraph was written for the game in front of the visitor, no sentence of
+  the English pages stands on two pages, and no paragraph repeats a sentence
+  of the upstream record it was written from. The test of the language now
+  reads the list of the English pages that carry a line of their own, so a page
+  that loses its copy is caught before it goes out. The index holds the same
+  one thousand four hundred and twenty-two pages and the sitemap is unchanged.
+
 - 2026-12-28: Gave the first English game pages a copy of their own. The
   English pages of the catalogue carried no reviewed text: 1,202 of the 1,415
   indexed English pages showed the description of the upstream record, which

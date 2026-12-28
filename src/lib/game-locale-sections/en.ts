@@ -4,6 +4,24 @@ import type { GameLocaleSection } from '../game-locale-sections'
 // page that carries these blocks shows its own guide, so the panels below the
 // overview never print the same sentences on every title of the catalogue.
 export const en: Record<string, GameLocaleSection> = {
+  '1945-iii-arcade-2000': {
+    howToPlay: [
+      'Hold the plane on one side of the screen and slide it through gaps in the incoming volleys.',
+      'Collect the P power-up as soon as it drops so the main gun reaches full strength.',
+      'Bank a sub-weapon from a destroyed enemy when the stage throws heavy fire at you.',
+      'Spend a bomb to clear the screen when bullets box you in and no escape route is left.',
+    ],
+    faq: [
+      { question: 'Do I aim the plane\'s shots?', answer: 'No. The main gun fires automatically, so all of your attention goes to dodging and to picking up power-ups.' },
+      { question: 'What does the P icon do?', answer: 'It raises the power level of your main gun, so the plane fires a wider and stronger stream as you collect it.' },
+      { question: 'Can I clear the screen when the bullets get thick?', answer: 'Yes. Bombs are limited, and one wipes the bullets away, which buys time in a crowded stage or against a boss.' },
+    ],
+    tips: [
+      'Stay high when bullets are rising, but pull back before you reach the top edge.',
+      'Keep a bomb in reserve for the boss, since a second-phase pattern often leaves no gap.',
+      'Collect the P icon early in a stage, because later waves punish a thin main gun.',
+    ],
+  },
   '24-jack-bauer-java-2006': {
     howToPlay: [
       'Guide Jack Bauer through the level, using crates and walls as cover from guard fire.',
@@ -57,6 +75,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Clear one ring at a time when the well is nearly full.',
     ],
   },
+  'amazing-spider-man-vs-kingpin-segacd-1993': {
+    howToPlay: [
+      'Swing on web lines to cross the gaps between buildings and land on the next ledge.',
+      'Shoot webbing from a distance to take out guards before they close in on you.',
+      'Read the spider-sense warning and move away from the attacker it flags.',
+      'Search each interior for the items the level requires, then go after the Kingpin.',
+    ],
+    faq: [
+      { question: 'Do you have to fight every guard?', answer: 'No. Webbing a guard from a distance, or slipping past him, is often cheaper than a melee exchange with the whole room.' },
+      { question: 'What does the spider-sense do?', answer: 'It flashes a warning when an enemy is about to strike, which gives you a moment to jump, swing or web away instead of taking the hit.' },
+      { question: 'Is the Kingpin the last stop?', answer: 'The Kingpin\'s plot is the thread the levels follow, so the confrontation with him is where the story of the game comes to a head.' },
+    ],
+    tips: [
+      'Swing high to keep rooftops between you and ranged guards for most of a room.',
+      'Use webbing on the tougher henchmen first, then close in on what is left.',
+      'Check the corners of an interior; items are rarely in the middle of the path.',
+    ],
+  },
+  'angry-birds-2-html5-2015': {
+    howToPlay: [
+      'Pull the sling band down to the left, aim across the structure, and let go to launch.',
+      'Tap in mid-flight to call up the bird\'s special move, such as a dash or a blast.',
+      'Choose your birds before the level starts and send the right one at each material.',
+      'Use a spell or the Mighty Eagle when the remaining pigs are out of reach.',
+    ],
+    faq: [
+      { question: 'What do the different birds do?', answer: 'Red charges in a straight line, Chuck gains speed to smash through wood, Bomb detonates on contact, and the Blues fan out into three.' },
+      { question: 'Can I get more birds in a level?', answer: 'Sometimes. Extra birds are awarded as the destructometer fills, but the main budget is the team you bring in, so saving a bird counts.' },
+      { question: 'Is the Mighty Eagle in every level?', answer: 'No. The Mighty Eagle is a one-use rescue that turns up in some levels when it is worth it, and it clears a path through the structure.' },
+    ],
+    tips: [
+      'Take out a wooden strut at the base so the whole upper floor drops at once.',
+      'Hold the Bomb bird back for a group of pigs, since one blast clears several at once.',
+      'On multi-room levels, clear the near room before the back one opens up.',
+    ],
+  },
   'angry-birds-html5-2009': {
     howToPlay: [
       'Drag the slingshot back to set the launch angle and the strength of the shot.',
@@ -73,6 +127,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Aim at the tallest column, because that is usually what holds the rest up.',
       'Save the black bird for a stack of stone rather than for glass.',
       'Watch the whole tower first, then pick the one support that matters.',
+    ],
+  },
+  'animal-crossing-wild-world-nds-2005': {
+    howToPlay: [
+      'Read the clock and the season on the lower screen before deciding where the day goes.',
+      'Dig in the soil, shake the trees and gather what the ground of the village gives up.',
+      'Empty a full pocket into the chest at home, since the bag only holds so much.',
+      'Order a piece of furniture from the catalogue instead of carrying one from the shop.',
+    ],
+    faq: [
+      { question: 'Does the village keep going when the console is switched off?', answer: 'Yes. The clock follows the real time of day, so the shops open and close and the days pass while the console is off, and a day that goes by is a day you cannot get back.' },
+      { question: 'How do I move things around in my house?', answer: 'Furniture can be picked up and placed with the touch screen, and the catalogue lets a new piece be ordered from home instead of carried back from the shop.' },
+      { question: 'Can I visit a friend in the browser version?', answer: 'The Nintendo DS release carried local wireless, so two systems close to each other could open the same village and walk around in it together.' },
+    ],
+    tips: [
+      'Buy a shovel early, since the fossils and the buried items are easy to miss without one.',
+      'Keep the pocket empty between trips, because a full bag stops you catching anything.',
+      'Set the clock in bed one day at a time, so a whole season does not slip past.',
+    ],
+  },
+  'asphalt-4-elite-racing-java-2008': {
+    howToPlay: [
+      'Steer with the left and right keys and keep the car off the barriers on tight city streets.',
+      'Hold the nitro key on the straights to pull away from the pack.',
+      'In a takedown event, drive into rivals to take them out and collect the bounty.',
+      'Spend the cash you earn between events on the car and on its upgrades.',
+    ],
+    faq: [
+      { question: 'What kinds of events are in Asphalt 4?', answer: 'A mix: races to the finish, cash-collection runs where you gather a target amount, and takedown events where wrecking a set number of rivals is the goal.' },
+      { question: 'Does the car handle like a simulator?', answer: 'No. The handling is arcade-simple, with sharp turns, wide slides, and collisions you can lean into rather than a physics model to learn.' },
+      { question: 'Which version runs in the browser?', answer: 'Gameloft\'s Java ME edition, the feature-phone build of the same game, and the browser page runs that version rather than a handset.' },
+    ],
+    tips: [
+      'Bank the nitro for the last straight instead of spending it in a crowded corner.',
+      'On cash runs, the money on the road is often worth a detour off the ideal line.',
+      'Upgrade the boost before the engine; more boost is worth more than raw speed.',
+    ],
+  },
+  'asphalt-6-adrenaline-java-2010': {
+    howToPlay: [
+      'Steer left and right through the city corners and hold the drift through the bends.',
+      'Take jumps clean to charge the boost meter, since a rough landing wastes it.',
+      'Pick up nitro cans on the road to push the boost bar toward full.',
+      'Spend your winnings on a new car and on engine, tyre and boost upgrades.',
+    ],
+    faq: [
+      { question: 'What does Adrenaline mode do?', answer: 'With the boost bar full, Adrenaline gives the car a surge of speed that lets you overtake the field and barrel through rivals.' },
+      { question: 'How do I earn boost?', answer: 'Two ways: drifting a corner and landing a clean jump both charge the meter, and nitro cans scattered on the track add to it.' },
+      { question: 'Are bikes in Asphalt 6?', answer: 'Yes. Bikes sit alongside licensed cars, and the choice of vehicle changes how a race feels before a single upgrade is bought.' },
+    ],
+    tips: [
+      'Hold the drift instead of straightening out, because that is where the boost comes from.',
+      'Save a full bar for the final straight and use it to close the gap.',
+      'Keep clear of traffic while boosting, since a crash costs more than the boost gains.',
+    ],
+  },
+  'assassins-creed-java-2007': {
+    howToPlay: [
+      'Run and jump across rooftops, then climb the walls that lead to the next level.',
+      'Approach a guard from behind to assassinate him before he raises the alarm.',
+      'Fight in the open when you must, and time the strike that breaks his guard.',
+      'Collect the blue memory orbs to recover health and sync at the right moments.',
+    ],
+    faq: [
+      { question: 'Is this a phone-sized version of the console game?', answer: 'No. It is Gameloft\'s Java ME adaptation, a 2D side-scrolling version built for feature phones rather than the full console release.' },
+      { question: 'What are the blue orbs for?', answer: 'They restore health as you collect them, and each one also marks a point where Altaïr synchronises with the city around him.' },
+      { question: 'Do I have to fight every guard?', answer: 'No. A quiet assassination from behind is the cheapest option, and haystacks and crowds give you cover when a patrol spots you.' },
+    ],
+    tips: [
+      'Take the rooftops between objectives, because the street is where the guards are.',
+      'A missed assassination turns into a loud fight, so plan the approach first.',
+      'Drop into a haystack before a search pattern catches you mid-street.',
     ],
   },
   'bad-piggies-hd-flash-2012': {
@@ -111,6 +237,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Deal with the tank closest to your base before the far ones.',
     ],
   },
+  'bleach-vs-naruto-3-01-flash-2007': {
+    howToPlay: [
+      'Pick a fighter from either series and learn the two or three moves they rely on.',
+      'Dash and jump around the arena to control the space in front of your opponent.',
+      'Land a light attack into a heavy one to open up a special move.',
+      'Hold the energy bar back for a special or an awakening in a tight exchange.',
+    ],
+    faq: [
+      { question: 'Is this an official game?', answer: 'No. It is a fan project by KoolArchive, released as a browser Flash game in 2007, and it holds no licence from either manga publisher.' },
+      { question: 'What does the energy gauge do?', answer: 'It fills as the fight goes on and pays for the special moves and the awakening state, which is where the biggest damage comes from.' },
+      { question: 'How many fighters can I choose from?', answer: 'Several from both series, each with a distinct moveset, so the roster is wide enough that the character choice changes the match.' },
+    ],
+    tips: [
+      'Memorise two or three moves per character rather than the whole moveset.',
+      'Keep moving, because a cornered fighter has no room to back off from a combo.',
+      'Save the awakening for when your opponent has already lost health.',
+    ],
+  },
   'bleach-vs-naruto-35b-flash-2015': {
     howToPlay: [
       'Choose a fighter and an assist character before the match starts.',
@@ -127,6 +271,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Block first, then answer, instead of pressing attack into an incoming string.',
       'Save energy for a punish rather than spending it on a guess.',
       'Learn the assist timing, because it cancels more than it looks.',
+    ],
+  },
+  'bloxorz-flash-2007': {
+    howToPlay: [
+      'Roll the block with the arrow keys and let it tip onto the next face.',
+      'Watch which face is down, since a block on its long side cannot fall into the hole.',
+      'Cross switches and bridges only once the tile beneath them has been tested.',
+      'Roll back onto solid ground before you reach the edge of a platform.',
+    ],
+    faq: [
+      { question: 'How do I win a level?', answer: 'The block has to stand upright on its smallest face directly over the square hole; anything else leaves the level unsolved.' },
+      { question: 'What are the fragile tiles for?', answer: 'They hold a route open for one crossing and crumble on the next, so a path that works going out may not work coming back.' },
+      { question: 'How many stages are there?', answer: 'Thirty-three, from a plain opening run to stages that combine switches, moving platforms and tiles that break under weight.' },
+    ],
+    tips: [
+      'Plan two rolls ahead, because a block on the wrong face blocks the next move.',
+      'A switch is only useful if you can still reach the bridge it opens.',
+      'On moving platforms, count the moves before the ground shifts again.',
+    ],
+  },
+  'bomberman-nes-1985': {
+    howToPlay: [
+      'Move through the maze with the D-pad and place a bomb with the action button.',
+      'Walk clear of the blast before the fuse reaches the bomb.',
+      'Break the soft blocks to find the power-ups and the exit.',
+      'Clear every enemy on the stage before the clock runs down.',
+    ],
+    faq: [
+      { question: 'How is a Bomberman stage cleared?', answer: 'Every enemy has to be gone and then you step through the exit, which sits under one of the soft blocks on the map.' },
+      { question: 'What do the power-ups change in Bomberman?', answer: 'They add bombs, extend the blast range and raise your walking speed, so a stage opens up once you find one.' },
+      { question: 'What happens when the timer runs out in Bomberman?', answer: 'The stage ends, you lose a life and the same stage starts again from the beginning.' },
+    ],
+    tips: [
+      'Open a route away from where you stand before you place the next bomb.',
+      'Take the extra bomb power-up early, since more bombs open the stage faster.',
+      'Do not leave the exit until the last, because the clock keeps running.',
     ],
   },
   'brotato-html5-2022': {
@@ -147,6 +327,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Spread your weapons out instead of stacking one type early.',
     ],
   },
+  'brothers-in-arms-symbian-2006': {
+    howToPlay: [
+      'Move the soldier with the direction keys or the numeric keypad.',
+      'Move into cover when enemy fire comes down the street.',
+      'Let your squad suppress the defenders while you take the objective.',
+      'Reload between engagements, since a magazine runs out fast in the open.',
+    ],
+    faq: [
+      { question: 'Is this the console Brothers In Arms game?', answer: 'No. It is the 2006 Gameloft phone adaptation, trimmed to a small screen and played through the browser page.' },
+      { question: 'How do I control the soldier in Brothers In Arms?', answer: 'The directional keys move and aim, and the numeric keypad carries the same commands on a layout that fits a handset.' },
+      { question: 'Does the game cover the whole campaign of the console release?', answer: 'It runs a set of self-contained missions across war-torn town and street maps rather than the full console campaign.' },
+    ],
+    tips: [
+      'Keep a wall between you and the street before you fire back.',
+      'Give the squad time to suppress before you move up a corner.',
+      'Reload as soon as the fire stops, not when the counter reaches zero.',
+    ],
+  },
   'cadillacs-and-dinosaurs-arcade-1993': {
     howToPlay: [
       'Choose one of the four fighters, each with its own punches, kicks and special move.',
@@ -163,6 +361,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn one character\'s combo and special move first, then stick to that fighter.',
       'Take the weapon pickup when the screen fills up, since bare hands lose to numbers.',
       'Bank the health-costing special attack for a boss rather than using it on every wave.',
+    ],
+  },
+  'call-of-duty-black-ops-nds-2010': {
+    howToPlay: [
+      'Move the soldier with the D-pad and fire with the L button.',
+      'Aim by sliding the stylus across the screen at the target.',
+      'Take cover when the fire gets heavy, since health recovers over time.',
+      'Pick up the intel items scattered on the stage to earn experience for the multiplayer loadouts.',
+    ],
+    faq: [
+      { question: 'How do the touch controls work in this version?', answer: 'Movement and actions sit on the buttons, while the stylus is what points the weapon and the L button sends the shot.' },
+      { question: 'Is the campaign the same as the console Black Ops?', answer: 'It is a shortened version built for the handheld, with its own short missions rather than the full console campaign.' },
+      { question: 'Can you play with other people locally?', answer: 'The Nintendo DS build carries a local multiplayer mode, so several players can share the handheld.' },
+    ],
+    tips: [
+      'Aim before you move, since the stylus follows the point you choose.',
+      'Let the health meter refill before you push into the next room.',
+      'Take the grenades to a corner, where the enemies gather together.',
+    ],
+  },
+  'captain-tsubasa-vol-ii-super-striker-nes-1990': {
+    howToPlay: [
+      'Move the players on the pitch with the D-pad and work the ball forward.',
+      'Choose between a pass, a shot and a special move from the command list.',
+      'Save the stamina for the special shots, since each one costs it.',
+      'Train the squad between fixtures to raise the stats of the players.',
+    ],
+    faq: [
+      { question: 'How is this different from an ordinary soccer game?', answer: 'The matches are played next to a role-playing layer, so training and player stats carry over from one fixture to the next.' },
+      { question: 'What do the special moves cost?', answer: 'They draw on the player\'s stamina, so using them often leaves him without the strength for the next shot or tackle.' },
+      { question: 'Can you train the team in Captain Tsubasa?', answer: 'Between fixtures you put training into the players, and the improvement shows in the matches that follow.' },
+    ],
+    tips: [
+      'Spread the training across the whole side rather than one striker.',
+      'Spend the stamina late in a match, when the goal is worth chasing.',
+      'Watch the defence too, since a goal conceded costs more than a shot missed.',
+    ],
+  },
+  'cat-mario-flash-2007': {
+    howToPlay: [
+      'Move the cat with the arrow keys and jump with the jump key.',
+      'Reach the flag at the end of the stage without touching a trap.',
+      'Test the floor before you trust it, since some of it gives way.',
+      'Learn the stage by meeting it, because the traps stay hidden.',
+    ],
+    faq: [
+      { question: 'Is Cat Mario an official Mario game?', answer: 'It is a Japanese fan-made parody released as a Flash game in 2007, and it borrows the stages of the original without Nintendo involvement.' },
+      { question: 'Why does the cat keep dying?', answer: 'The obstacles are designed to catch you out, so a stage often has to be repeated until every trap is known and every safe route is taken.' },
+      { question: 'Are the power-ups useful in Cat Mario?', answer: 'They are part of the parody, and several of them hurt the cat instead of helping it.' },
+    ],
+    tips: [
+      'Walk onto a suspicious platform first, before you jump onto it.',
+      'Take the longer way round the obvious route, since it is safer.',
+      'Note where a trap sits after every death, and avoid it next time.',
+    ],
+  },
+  'championship-lode-runner-nes-1985': {
+    howToPlay: [
+      'Move the thief with the D-pad and climb the ladders on the platforms.',
+      'Dig into the floor to drop a guard that comes too close.',
+      'Collect every bar of gold on the stage before the guards corner you.',
+      'Keep moving while a hole is open, because the floor closes over it.',
+    ],
+    faq: [
+      { question: 'How do you stop the guards in Lode Runner?', answer: 'You dig a hole in their path and let them fall in. The pit holds them only for a short while before the floor fills it back in.' },
+      { question: 'What happens if you dig a hole and fall into it?', answer: 'The thief stands in the pit until the ground closes over it, which costs the time you needed for the gold.' },
+      { question: 'Does the mine change as the levels go on?', answer: 'Later stages add more guards and place the gold further apart, so the route has to be planned further ahead.' },
+    ],
+    tips: [
+      'Dig ahead of a guard rather than behind him, so he walks into the pit.',
+      'Take the gold nearest to a fresh pit before the floor closes again.',
+      'Never stand still on a platform while a guard is still walking.',
     ],
   },
   'chaotix-knuckles-s-chaotix-32x-1995': {
@@ -183,6 +453,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Save the Chaos Rings for the side branches, since the main path skips most of them.',
     ],
   },
+  'circus-charlie-nes-1984': {
+    howToPlay: [
+      'Move Charlie with the D-pad and jump with the action button.',
+      'Time the jump over the rolling balls and the running lions.',
+      'Vault the galloping horses with the pole in the third act.',
+      'Ride the trapezes to the finish of the last act.',
+    ],
+    faq: [
+      { question: 'How many acts does Circus Charlie have?', answer: 'Five, each with its own obstacle pattern: bouncing balls, lions, horses with the pole, flaming hoops and the trapeze finish.' },
+      { question: 'Is the Famicom version the same as the arcade game?', answer: 'It plays the same five acts Konami showed on arcade hardware in 1984, so the routines are familiar to anyone who has seen the machine.' },
+      { question: 'What are the balloons for in Circus Charlie?', answer: 'They add to your score, and the score decides the prize you receive at the end of the act.' },
+    ],
+    tips: [
+      'Watch the pattern run through twice before you jump, since it repeats.',
+      'Grab the balloons on the way, since collecting them costs nothing extra.',
+      'Use the pole early on the horses, since the timing there is tight.',
+    ],
+  },
+  'coin-pusher-html5-2024': {
+    howToPlay: [
+      'Drop a coin onto the playfield and watch the pile shift forward.',
+      'Aim at the top of a prize cluster, since that is where the push travels.',
+      'Wait for the shelf to advance before you place the next coin.',
+      'Keep an eye on the prizes sitting closest to the edge.',
+    ],
+    faq: [
+      { question: 'How do you win in Coin Pusher?', answer: 'You shove prizes over the ledge of the shelf, and each one that tumbles into the tray adds to the score of the round.' },
+      { question: 'Does the shelf move on its own?', answer: 'The shelf advances by itself from time to time, which reshapes the pile and can move a prize closer to the edge.' },
+      { question: 'Where should I drop the coins?', answer: 'On top of a dense group of prizes near the top of the stack, since that is where the movement passes through most of the pile.' },
+    ],
+    tips: [
+      'Drop one coin at a time, so you can see what each push did.',
+      'Target the prizes closest to the edge once the pile is moving well.',
+      'Change your target when the shelf advances, since the pile rearranges.',
+    ],
+  },
+  'command-conquer-red-alert-dos-1996': {
+    howToPlay: [
+      'Raise a Construction Yard first, then add refineries, a power plant and a barracks.',
+      'Send infantry and vehicles out once the base produces them and the power is covered.',
+      'Guard the ore field, because losing the refineries stops the credits that build everything else.',
+      'Attack a defended base with tanks and infantry together, since lone units die.',
+    ],
+    faq: [
+      { question: 'What makes Red Alert different from the original Command & Conquer?', answer: 'The timeline is the difference. Here the Soviets and the Allies are the enemy of each other, and the campaign follows that split rather than a generic desert war.' },
+      { question: 'Do I need the ore field or the Tiberium to keep building?', answer: 'Both help. Ore pays for the early structures, while Tiberium brings in larger sums once a refinery is connected to a patch of it.' },
+      { question: 'Is this a single-player game or can I fight another person?', answer: 'The DOS release offers a solo campaign against computer opponents and matches against a second player on the same computer.' },
+    ],
+    tips: [
+      'Keep a second refinery working, since one of them stops the whole base when it falls.',
+      'Build the power plant before the defences, or the defences come up dead.',
+      'Send tanks to a defended base as a group rather than one at a time.',
+    ],
+  },
   'commandos-behind-enemy-lines-dos-1998': {
     howToPlay: [
       'Pick your squad members and drop them onto the map inside the enemy-held area.',
@@ -199,6 +523,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Save before every risky step, because a failed infiltration usually means starting the map again.',
       'Traps and the long rifle save more lives than another exchange of gunfire.',
       'Cut the power at a base first; a dark map changes how the guards move.',
+    ],
+  },
+  'contra-1987-arcade-1987': {
+    howToPlay: [
+      'Run and jump through the jungle and base stages, and dive forward over incoming fire.',
+      'Fire the rifle in eight directions, aiming diagonally while you jump.',
+      'Shoot the floating capsules to pick up the Spread Gun, the Laser or the Machine Gun.',
+      'Push through the perspective corridors and take out the Red Falcon guards inside.',
+    ],
+    faq: [
+      { question: 'How is the arcade Contra different from the NES version?', answer: 'The cabinet game adds the corridors drawn in forced perspective and puts the enemy in the hands of the Red Falcon group rather than an alien force.' },
+      { question: 'What does the Spread Gun do?', answer: 'It throws a wide fan of shots at once, which covers the space above and below you while you are moving through a corridor.' },
+      { question: 'Can two people play Contra in the browser?', answer: 'Yes, the arcade release supports two players on the same machine, and the second commando makes the crowded screens easier to clear.' },
+    ],
+    tips: [
+      'Dive forward to cross a stream of bullets, since the dive does not get you hit.',
+      'Take the Spread Gun early, as the wide shot clears screens the rifle struggles with.',
+      'Learn the pattern of the first corridor, because it repeats in the later bases.',
     ],
   },
   'contra-gender-swap-nes-1988': {
@@ -237,6 +579,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Do not stop moving, because most of the damage comes from standing on a bridge.',
     ],
   },
+  'cooking-mama-nds-2006': {
+    howToPlay: [
+      'Swipe the stylus across an ingredient to slice it, repeating until the pieces are even.',
+      'Stir the pan in circles and flip the food when the on-screen prompt turns up.',
+      'Watch Mama\'s hints, since one usually marks the exact moment a step wants.',
+      'Finish each dish with a good rating to earn medals and open the next recipe.',
+    ],
+    faq: [
+      { question: 'Do I need the stylus or can I play with buttons?', answer: 'The recipes are built for the touch screen, so the stylus does the chopping, the stirring and the flipping. A mouse works as a substitute.' },
+      { question: 'What do the medals at the end of a dish mean?', answer: 'They grade the cooking, from a poor result up to a perfect one, and they raise the score you collect for the restaurant.' },
+      { question: 'Is Cooking Mama a single-player game?', answer: 'It is built for one cook at a time, and the challenge comes from the mini-games rather than from anything a second player would add.' },
+    ],
+    tips: [
+      'Watch the rhythm of a step instead of the motion, since timing scores more than speed.',
+      'Read Mama\'s comment before the next step, since she points out what went wrong.',
+      'Keep the stylus on the screen while the pan heats, so the flip lands on time.',
+    ],
+  },
   'counter-strike-1-6-html5-1999': {
     howToPlay: [
       'Move with the keyboard, aim with the mouse and shoot with the primary fire button.',
@@ -273,6 +633,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the rival cars in view, since one collision can cost a whole lap.',
     ],
   },
+  'decor-life-home-design-game-html5': {
+    howToPlay: [
+      'Read the client\'s brief and note the items and the style the room has to follow.',
+      'Buy the required pieces first, since the happiness meter does not fill without them.',
+      'Drag each item into the room and rotate it so the layout looks deliberate.',
+      'Spend what is left on decoration, and watch the happiness meter and stars rise.',
+    ],
+    faq: [
+      { question: 'What fills the happiness meter in Decor Life?', answer: 'The pieces the client asked for, and how close the room sits to the style in the brief. Extra decoration helps but costs coins.' },
+      { question: 'What do the stars at the end of a room mean?', answer: 'They rate the finished room, and the total decides which commissions open up next.' },
+      { question: 'Can I rearrange the furniture after placing it?', answer: 'Yes, pieces can be picked up, moved and rotated at any point, so a layout can be corrected before the room is judged.' },
+    ],
+    tips: [
+      'Buy the required items before anything decorative, or the meter stays low.',
+      'Turn each piece before you drop it, since a sideways chair reads as a mistake.',
+      'Watch the coin count, because the prices in the catalog climb quickly.',
+    ],
+  },
   'detana-twinbee-pce-1992': {
     howToPlay: [
       'Fly upward through the stage, firing the rapid shot at the aircraft in your path.',
@@ -291,6 +669,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Bomb the ground targets early, before they fill the lower half of the screen.',
     ],
   },
+  'dj-max-emotional-sense-html5-2012': {
+    howToPlay: [
+      'Press the key for a lane as its note reaches the line near the bottom of the screen.',
+      'Watch the falling notes rather than the audio, since timing is what the score measures.',
+      'Play a track on an easy setting first, then repeat it at a harder level.',
+      'Hold the combo going by keeping every judgement steady instead of rushing the busy passages.',
+    ],
+    faq: [
+      { question: 'How do I score well in DJ Max Emotional Sense?', answer: 'Press each key as its note crosses the line. An early or late press lowers the judgement, and the multiplier depends on how steady you are.' },
+      { question: 'Can I play this on a phone?', answer: 'The page is built for a keyboard, so it suits a desktop. A touch screen has no lanes to press.' },
+      { question: 'What happens when I miss a lot of notes?', answer: 'The combo breaks and the multiplier drops, but the song keeps going, so you can still finish it and read the pattern.' },
+    ],
+    tips: [
+      'Learn the note pattern of a song before you try to chase a perfect judgement.',
+      'Keep the notes in sight and use the line as the only timing reference.',
+      'Do not mash the keys early, since a rushed press lands before the note arrives.',
+    ],
+  },
+  'doodle-shooter-html5-2020': {
+    howToPlay: [
+      'Move the ship with the mouse or a finger, and let the weapon fire on its own.',
+      'Find the gap in an enemy\'s bullet pattern and hold your line through it.',
+      'Collect the power-ups that widen your shot or speed up the firing rate.',
+      'Stay low and central when the screen fills, since the edges crowd with enemies.',
+    ],
+    faq: [
+      { question: 'How do you control the ship in Doodle Shooter?', answer: 'With the mouse or a finger on the screen. The craft moves to where you point, and the weapon fires by itself.' },
+      { question: 'What do the power-ups change?', answer: 'They widen the spread of your shots or increase the rate of fire, which is what lets you clear the denser waves.' },
+      { question: 'What ends a run in Doodle Shooter?', answer: 'The run ends when the ship is hit, because one collision costs a life and there are only a few of them.' },
+    ],
+    tips: [
+      'Sit low and central when the screen gets busy, since that buys reading time.',
+      'Take a power-up even in the middle of a wave, because the spread clears the cluster.',
+      'Ignore the enemies at the edges and watch the middle gap, which is the safe lane.',
+    ],
+  },
   'doom-jaguar-1994': {
     howToPlay: [
       'Push the directional pad to move through the corridors and the action buttons to fire.',
@@ -307,6 +721,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Explore the side passages before moving on, since keys and shells are rarely on the main path.',
       'The pistol is unlimited, so bleed weaker demons with it and keep the shotgun for trouble.',
       'Back off into a doorway when the screen fills with enemies, the corridors are narrow enough.',
+    ],
+  },
+  'double-dragon-advance-gba-2003': {
+    howToPlay: [
+      'Move along the scrolling street and line up a combo with repeated punches and kicks.',
+      'Fill the combo meter with consecutive hits to unlock the super move.',
+      'Pick up a whip, a knife or a barrel when you need more reach than your fists give.',
+      'Hold back on the first wave of thugs and save the super move for the boss.',
+    ],
+    faq: [
+      { question: 'Is Double Dragon Advance the same game as the arcade Double Dragon?', answer: 'It is a remake of the 1987 arcade game with redrawn graphics, new stages, extra moves and added modes, published by Atlus for the GBA.' },
+      { question: 'Can two people play Double Dragon Advance?', answer: 'Yes, a second player takes Jimmy Lee, and the two of you work through the stages together.' },
+      { question: 'What does the combo meter give you?', answer: 'It fills as you land hits without being hit, and at full it releases the super move, the strongest attack available.' },
+    ],
+    tips: [
+      'Throw an enemy into the others, since one throw clears a whole group.',
+      'Save the super move for a boss, because the meter takes a while to fill.',
+      'Step back when the screen fills up instead of trading hits in the middle.',
+    ],
+  },
+  'double-dragon-ii-the-revenge-arcade-1988': {
+    howToPlay: [
+      'Punch and kick the enemies that close in, and use the special move to break up a crowd.',
+      'Grab a thug at close range to knee him, throw him or fling him into the others.',
+      'Jump and spin to sweep several opponents at once when the street fills up.',
+      'Watch your footing on the platforming sections, since a mistimed jump is fatal.',
+    ],
+    faq: [
+      { question: 'What is the revenge in Double Dragon II about?', answer: 'Marian is killed by the Shadow Warriors, so Billy and Jimmy Lee go through the city looking for the men responsible.' },
+      { question: 'What can I pick up and use in Double Dragon II?', answer: 'Later stages place weapons such as knives and dynamite, which are far more dangerous than your fists.' },
+      { question: 'Is two-player co-op in Double Dragon II safe?', answer: 'Not entirely. The two players share the screen and can hit each other, so you have to keep out of your partner\'s reach.' },
+    ],
+    tips: [
+      'Throw a thug into the crowd rather than punching him, since it clears both.',
+      'Use the spinning jump kick when the screen is full, not on a single enemy.',
+      'Save the knives and dynamite for the stage that resists your fists.',
+    ],
+  },
+  'double-dragon-v-the-shadow-falls-jaguar-1994': {
+    howToPlay: [
+      'Walk forward and attack together to start a string that drains the opponent\'s health.',
+      'Throw your opponent to the floor, then follow with a kick while he is down.',
+      'Block the standing attacks and jump over the low ones, since they come from different heights.',
+      'Spend the meter on a special move once your opponent is already hurt.',
+    ],
+    faq: [
+      { question: 'How many opponents are there in the tournament?', answer: 'A run of named fighters, each with his own reach and speed, followed by the last opponent at the top of the ladder who the story is built around.' },
+      { question: 'How does this differ from the earlier Double Dragon games?', answer: 'The earlier games were side-scrolling street brawls. This one is a one-on-one tournament fighter with a story standing behind the ladder of opponents.' },
+      { question: 'How many buttons do I have on the Jaguar pad?', answer: 'Three action buttons, against the six of the old arcade cabinet, so the move list here is shorter than in the games the series began with.' },
+    ],
+    tips: [
+      'Watch the wind-up before a special move, since that attack cannot be blocked late.',
+      'Spend the meter on an opponent who is already hurt, not on one who is fresh.',
+      'Keep the distance even, because a string that starts too far away never lands.',
+    ],
+  },
+  'dragon-ball-gt-transformation-cn-gba-2005': {
+    howToPlay: [
+      'Pick the warrior whose reach and speed suit you, then walk into the first wave.',
+      'Punch, kick and jump through the groups of enemies that block the screen.',
+      'Hold the power meter until it fills, then release the ki attack on a tough target.',
+      'Change fighter between stages when a different set of attacks fits the enemy better.',
+    ],
+    faq: [
+      { question: 'Is this the Chinese release of the Game Boy Advance cartridge?', answer: 'Yes. The CN suffix in the catalogue name marks the Chinese release, and the rest of the game is the anime brawler Webfoot Technologies built for the handheld.' },
+      { question: 'What happens when the power meter fills?', answer: 'The meter pays for a ki attack. Keep it charged for a boss, and remember that health and energy drain on separate gauges, so a hit hurts even a well-fuelled fighter.' },
+      { question: 'Can you change character in the middle of a stage?', answer: 'Some stages let you swap to another warrior from the cast. Whoever is out decides the range and the strength of the moves you have available.' },
+    ],
+    tips: [
+      'Learn the enemy pattern before you spend the power meter on an early wave.',
+      'Hold the ki attack back for the boss instead of clearing early waves with it.',
+      'Watch the stage before you jump in, since the groups arrive in fixed places.',
     ],
   },
   'echochrome-psp-2008': {
@@ -345,6 +831,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Hold the healing magic back for the moment after a boss lands its first hit.',
     ],
   },
+  'final-fight-arcade-1989': {
+    howToPlay: [
+      'Choose Cody, Guy or Haggar before the stage starts, since each one fights differently.',
+      'Move up and down the street to keep the gang on one side and open a path.',
+      'Grab a pipe or a barrel from the ground when the screen empties and hit from range.',
+      'Pick up the food that appears between waves, because it restores lost health.',
+    ],
+    faq: [
+      { question: 'How do the three fighters in Final Fight differ?', answer: 'Cody and Guy move quickly, while Haggar hits harder, throws enemies further and swings a barrel, but he is the slowest of the three on foot.' },
+      { question: 'Can two people play Final Fight in the browser?', answer: 'The arcade cabinet was built for two, and the browser build carries a second player option, so a second fighter can join the brawl.' },
+      { question: 'What does Haggar\'s special attack cost him?', answer: 'His throw and his other special moves take a little of his own health, so they are an answer to a bad moment rather than something to use on every crowd.' },
+    ],
+    tips: [
+      'Throw enemies instead of hitting them when the screen fills up.',
+      'Take a weapon from the ground rather than trading punches with a full crowd.',
+      'Watch the wind-up of the boss before you commit to an attack.',
+    ],
+  },
+  'fleabag-vs-mutt-flash-2008': {
+    howToPlay: [
+      'Set the angle of the shot with the cursor, then hold the mouse button to build the power.',
+      'Read the wind gauge before releasing, since it pushes the throw left or right.',
+      'Save the double item and the extra-large throw for the moment the wind is strongest.',
+      'Take a health item when your own bar is low instead of going for another hit.',
+    ],
+    faq: [
+      { question: 'How do you play Fleabag vs. Mutt in the browser?', answer: 'One player controls Fleabag the cat and the other Mutt the dog, taking turns to throw objects over the fence until one of the two health bars empties.' },
+      { question: 'What do the special items do?', answer: 'Three items sit at the top of the screen: one throws two objects at once, one sends an oversized projectile across the yard, and one restores some of your own health.' },
+      { question: 'Why does my throw keep missing?', answer: 'The wind indicator shifts between turns and pushes the arc sideways, so the power that worked last round needs a small adjustment this time.' },
+    ],
+    tips: [
+      'Throw once with a plain object to measure the wind before committing a special item.',
+      'Aim slightly into the wind to counter a strong gust.',
+      'Watch where the opponent\'s last shot landed and use that spot as a reference.',
+    ],
+  },
   'flowline-an-endless-mountain-html5': {
     howToPlay: [
       'Steer down the slope and start each carve early, before the ground forces a sharp turn.',
@@ -361,6 +883,96 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep your eyes ahead down the slope and begin the turn before the hill narrows.',
       'Smooth, wide arcs hold speed, while sharp corrections cost more than they give.',
       'Start the descent at a moderate pace and let the speed build later on.',
+    ],
+  },
+  'from-tv-animation-slam-dunk-2-snes-1995': {
+    howToPlay: [
+      'Pick a school from the Inter-High field and take it through the tournament.',
+      'Move with the D-pad to get open, then pass to a team-mate nearer the basket.',
+      'Tap the steal button when you are close to the player who has the ball.',
+      'Use the turbo button for a short burst of speed, and save it for the break.',
+    ],
+    faq: [
+      { question: 'Which teams can I pick in Slam Dunk 2?', answer: 'The schools that take part in the Inter-High in the anime, and the run you build depends on which of them you take through the tournament.' },
+      { question: 'How do I win the ball back?', answer: 'Press the steal button when you are close to the player holding it. Taking the ball back is what creates the open shot on the other end of the court.' },
+      { question: 'What fills the power meter?', answer: 'It fills as your team plays, and a full meter pays for a special move by the character you have on the court at the time.' },
+    ],
+    tips: [
+      'Shoot from close to the basket when the lane is open, since long shots get blocked.',
+      'Steal on the pass rather than after it, because the receiver has no way to react.',
+      'Save the character special for the last minutes, when one play settles the score.',
+    ],
+  },
+  'geometry-dash-hd-html5-2013': {
+    howToPlay: [
+      'Press the spacebar or click to jump, since the square moves on its own.',
+      'Time the jump with the beat so the square clears the spike row on the downbeat.',
+      'Use the practice mode to drop a checkpoint before the hardest stretch of the level.',
+      'Collect the rings and the secret coins as you go, since they sit off the safe line.',
+    ],
+    faq: [
+      { question: 'How do you control the square in Geometry Dash HD?', answer: 'You do not steer it. The square runs forward at a fixed speed and the single jump input is the only control, so the level is read rather than driven.' },
+      { question: 'What do the jump pads and the portals change?', answer: 'A jump pad throws the square further than a normal jump allows, and a portal switches the form you are playing as, which changes how the jumps behave.' },
+      { question: 'Is there a way to practise a hard level?', answer: 'Yes, the practice mode places a checkpoint wherever you want it, so a hard stretch can be repeated until the timing comes naturally.' },
+    ],
+    tips: [
+      'Count the beats between obstacles instead of watching the square, and the timing comes easier.',
+      'Keep one jump ahead of the spike row rather than reacting to it.',
+      'Turn the music off for a while if it stops telling you where the obstacles are.',
+    ],
+  },
+  'giga-wing-arcade-1999': {
+    howToPlay: [
+      'Hold the primary fire to raise the Reflect Force and let it catch the incoming bullets.',
+      'Release the barrier as soon as it recharges, since the meter leaves you open while it is down.',
+      'Fire the standard shot to clear the small enemies and to keep the multiplier climbing.',
+      'Save a bomb for the wall of bullets that arrives just before the boss.',
+    ],
+    faq: [
+      { question: 'What does the Reflect Force in Giga Wing do?', answer: 'It is a barrier that absorbs incoming bullets and returns them as homing missiles. Each reflected bullet becomes a medal, so the barrier raises the score multiplier instead of only keeping you alive.' },
+      { question: 'How many aircraft can you choose from?', answer: 'Four of them, and each one has its own shot pattern, so the choice comes down to how you like to handle a busy screen.' },
+      { question: 'What happens after you use a bomb?', answer: 'The screen is cleared and the ship is briefly safe, but the supply of bombs is limited, so each one has to be worth the situation it was saved for.' },
+    ],
+    tips: [
+      'Keep the barrier up during the wide fan patterns, where there is no gap to fly through.',
+      'Let the reflected missiles do the work and stay out of the way while they home in.',
+      'Watch the recharge meter and leave a clear lane for the seconds it is down.',
+    ],
+  },
+  'golden-axe-arcade-1989': {
+    howToPlay: [
+      'Choose Ax Battler, Tyris Flare or Gilius Thunderhead before the first stage begins.',
+      'Work through the enemies with the weapon attack, and jump in to reach the ones on high ground.',
+      'Cast the magic spell when the screen is full of bodies rather than one at a time.',
+      'Take the blue potion the thief drops to fill the magic meter again.',
+    ],
+    faq: [
+      { question: 'Which of the three heroes in Golden Axe is the strongest?', answer: 'They trade places. Tyris Flare has the best magic and the weakest defence, Gilius Thunderhead is slow but hits hard with his axe, and Ax Battler sits between them with his sword.' },
+      { question: 'What are the mounts for?', answer: 'Certain stages put you on a chicken-leg beast or a dragon, and the mount carries you over gaps and attacks differently from the hero on foot.' },
+      { question: 'How is the last stage different from the rest?', answer: 'It is the duel with Death Adder at the end of the run, one fight against the ruler who took over the land, rather than a street of ordinary soldiers.' },
+    ],
+    tips: [
+      'Save the magic for the moment enemies arrive from both sides of the screen.',
+      'Ride the mount through the pits instead of trying to jump them on foot.',
+      'Pick up the blue potion as soon as a thief drops it, and the meter stays ready.',
+    ],
+  },
+  'good-night-mr-snoozleberg-ep1-flash-2000': {
+    howToPlay: [
+      'Click an object to change what it does while Snoozleberg is walking towards it.',
+      'Watch the direction he is facing before you move the thing in his path.',
+      'Set a platform up early, because it only helps if it is in place before he arrives.',
+      'Guide him onto the bed to clear the room and move to the next one.',
+    ],
+    faq: [
+      { question: 'How do you control Mr. Snoozleberg?', answer: 'You do not control him. He walks on his own and the puzzle is in the objects, which you click to alter the path he takes or to clear an obstacle out of it.' },
+      { question: 'What happens if he walks into a spike?', answer: 'The attempt ends and the room starts again. Nothing in the room can be undone, so the clicks have to come in the right order.' },
+      { question: 'Is this the whole game or the first part of it?', answer: 'It is the first episode, marked EP1 in the title. Each room ends with Snoozleberg reaching his bed, and the episodes that follow add more of the same idea.' },
+    ],
+    tips: [
+      'Plan the clicks in the order the room will happen, not the order they look useful.',
+      'Work out where Snoozleberg walks next before you touch anything.',
+      'Keep the object you need last in the chain away until he is close to it.',
     ],
   },
   'governor-of-poker-flash-2005': {
@@ -417,6 +1029,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Open the map screen to check which gang owes you the next job.',
     ],
   },
+  'grand-theft-auto-iii-html5-2001': {
+    howToPlay: [
+      'Take the job from the marker on the radar, and the route on the map tells you where to drive.',
+      'Steal a car when you need to cover ground, since the streets are long on foot.',
+      'Watch the wanted stars and use a respray shop or a hiding place to shake the police.',
+      'Save the game at a safehouse after a job, and keep some health and armour for the next one.',
+    ],
+    faq: [
+      { question: 'Is this the original Grand Theft Auto III or a remake?', answer: 'This is a browser build of Rockstar\'s 2001 game rather than a disc release, so the missions, the districts and the cars are the ones from the original.' },
+      { question: 'How do you lose the police in Grand Theft Auto III?', answer: 'The wanted level drops when you break line of sight and stay out of sight for a while, and a respray shop changes the colour of the car so the trail goes cold.' },
+      { question: 'Who gives the missions?', answer: 'The people who run the city do, and each job pays cash and opens the next piece of the story. Early deliveries and collections are a good way to build up money and weapons.' },
+    ],
+    tips: [
+      'Learn the layout of Portland first, because the early jobs are all short trips inside it.',
+      'Keep a weapon in the car for the ambush jobs, where you arrive already in a fight.',
+      'Collect the hidden packages on the way to a job, since they pay on top of the mission.',
+    ],
+  },
+  'grand-theft-auto-london-1969-ps1-1999': {
+    howToPlay: [
+      'Pick up work at a payphone, then drive to the marker that opens the mission.',
+      'Steal the vehicle the job names, or use the one already parked nearby.',
+      'Watch the wanted stars and change the car colour to lose the police.',
+      'Take the taxi and bus runs to earn money while the syndicate work is locked.',
+    ],
+    faq: [
+      { question: 'Is Grand Theft Auto: London 1969 the same game as the first Grand Theft Auto?', answer: 'No. It is the London setting that followed in 1999 and is listed here as an expansion, with its own map, its own jobs and its own vehicles.' },
+      { question: 'How do I get rid of the police in London 1969?', answer: 'Bribe icons are hidden around the city, and picking one up takes stars off the wanted level. Staying out of sight for long enough brings them down as well.' },
+      { question: 'Is the view the same as in the first Grand Theft Auto?', answer: 'Yes, it keeps the overhead camera the original used, so driving and shooting work the same way, and the London streets are simply a larger map of them.' },
+    ],
+    tips: [
+      'Learn the street layout on foot first, so a chase does not end at the river.',
+      'Take the simple syndicate jobs early, since they fund the better vehicles later.',
+      'Keep a note of where the bribe icons are, because the stars come back quickly.',
+    ],
+  },
+  'grand-theft-auto-ps1-1997': {
+    howToPlay: [
+      'Take a job from a payphone, then read the objectives before you start driving.',
+      'Steal the vehicle the mission asks for, or use the one you parked nearby.',
+      'Collect the weapons and cash lying in the streets between the syndicates\' requests.',
+      'Watch the wanted stars and respray the car to shake the police off your trail.',
+    ],
+    faq: [
+      { question: 'Which cities are in the original Grand Theft Auto?', answer: 'Three: Liberty City, Vice City and San Andreas. The story runs through them in that order, and each one has its own set of jobs and its own local gangs.' },
+      { question: 'How do I lose the police in the first Grand Theft Auto?', answer: 'The stars fall when you keep out of sight for long enough, and a respray garage both changes the colour of the car and clears the heat.' },
+      { question: 'Can you shoot people in the original Grand Theft Auto?', answer: 'Yes. Weapons are scattered around the streets, and several jobs need a target taken out rather than simply driven past.' },
+    ],
+    tips: [
+      'Keep the car you stole, since every job costs more time on foot than at the wheel.',
+      'Spend the cash on better weapons as soon as you can, because a job can turn ugly.',
+      'Lose the stars in the back streets, where the patrol cars have to slow down.',
+    ],
+  },
   'grand-theft-auto-v-html5-2013': {
     howToPlay: [
       'Move between the three protagonists from the pause menu and pick who suits the task.',
@@ -433,6 +1099,168 @@ export const en: Record<string, GameLocaleSection> = {
       'Give Michael the missions with heavy shooting, since he handles a firefight best.',
       'Franklin\'s slow driving turns a chase around in a single pull.',
       'Buy a car early, because walking across Los Santos wastes whole minutes.',
+    ],
+  },
+  'grow-cube-flash-2005': {
+    howToPlay: [
+      'Choose one element from the panel and watch where it settles on the cube.',
+      'Study the whole cube after an addition, since each new element changes the others.',
+      'If an element stalls, start again and try it earlier in the sequence.',
+      'Keep going until the cube is complete and every element is at full growth.',
+    ],
+    faq: [
+      { question: 'How do I win Grow Cube?', answer: 'By reaching the fully evolved cube. Every element has to reach its finished form, and that only happens when the order behind it was right.' },
+      { question: 'Is there a timer in Grow Cube?', answer: 'No. Nothing is timed, so you can place an element, sit with what it did to the shape and decide the next step carefully.' },
+      { question: 'What happens if I choose the wrong element?', answer: 'The cube grows badly. That element stays undeveloped, and the whole sequence around it has to be rebuilt on a different footing.' },
+    ],
+    tips: [
+      'Add one element at a time, because a chain of two mistakes is hard to unpick.',
+      'Watch the whole cube after a click, not just the spot you touched.',
+      'Restart often; a fresh cube teaches the order faster than forcing a bad chain.',
+    ],
+  },
+  'grow-island-flash-2004': {
+    howToPlay: [
+      'Pick an item from the panel and place it on the island where it can develop.',
+      'Give each placement time to grow through its stages before placing the next.',
+      'Note which items came out stunted, since those belong earlier in the order.',
+      'Start over when the island stops developing; the order is what has to change.',
+    ],
+    faq: [
+      { question: 'What is the robot in Grow Island for?', answer: 'It is the character who moves around the island and reacts to what you build. It guides the puzzle rather than fighting anything.' },
+      { question: 'Does an item that fails to develop come back later?', answer: 'Not on its own. A stunted item has to be placed again at the right moment, so a bad early choice can spoil the rest of the sequence.' },
+      { question: 'Is Grow Island a timed game?', answer: 'No. The island develops at its own pace and nothing is counted down, so a session can be as long or as short as you want it to be.' },
+    ],
+    tips: [
+      'Place the items the others depend on first, and the rest tend to follow.',
+      'Let an item settle before you place another, since the island reads the order.',
+      'Keep restarting rather than patching, because the order matters more than any single item.',
+    ],
+  },
+  'guardian-heroes-saturn-1996': {
+    howToPlay: [
+      'Choose a fighter, then learn the basic combo and the special move that goes with it.',
+      'Press up or down to change the depth you stand on and get behind an enemy.',
+      'Spend the experience points on strength or magic between stages.',
+      'Pick a branch when the route splits, because it decides the later stages and the ending.',
+    ],
+    faq: [
+      { question: 'How many characters can I use in Guardian Heroes?', answer: 'You start with one and a second joins the party later, and you can switch between the pair at any time during a stage.' },
+      { question: 'Does Guardian Heroes have more than one ending?', answer: 'Yes. The story forks at several points, and the branch you took earlier decides which of the endings you eventually meet.' },
+      { question: 'Is this the Saturn version or the later PlayStation release?', answer: 'The catalogue lists this as the 1996 Sega Saturn release by Treasure, so the browser build plays that version and its story as it stands.' },
+    ],
+    tips: [
+      'Save the super move for the boss, since it is the only attack that clears a crowd.',
+      'Level one character for a while instead of spreading the points across the pair.',
+      'Read the branching prompt properly, because it is easy to skip and hard to undo.',
+    ],
+  },
+  'hikaru-no-go-gba-2002': {
+    howToPlay: [
+      'Take a turn and place a stone on the board, choosing where it belongs.',
+      'Surround an opponent\'s stones completely to capture the group and add them to your count.',
+      'Give your own stones room to live, so they cannot be surrounded later.',
+      'Use the hints when a position is tight, and study the board between matches.',
+    ],
+    faq: [
+      { question: 'Do I need to know how to play go before I start?', answer: 'No. The early matches teach the rules as they go along, and the hints are there whenever a position runs past your understanding.' },
+      { question: 'What happens when I win a match?', answer: 'The story moves on to the next part, and the opponent after that is harder, so the board gets less forgiving as the series goes along.' },
+      { question: 'Is this the same story as the manga and the anime?', answer: 'Yes. The game adapts the same series by Konami, following the manga and the anime with the same cast of characters.' },
+    ],
+    tips: [
+      'Play out the whole board before you move, because go punishes a greedy early stone.',
+      'Capture only when a group is fully surrounded, or the counter-attack costs you more.',
+      'Keep the hints for the genuinely hard positions and read the rest yourself.',
+    ],
+  },
+  'hollow-knight-html5-2017': {
+    howToPlay: [
+      'Swing the nail in four directions and hold it down for a bounce off enemies.',
+      'Collect the Geo dropped by enemies and spend it on charms, maps and upgrades.',
+      'Rest on a bench to heal, save your progress and change your charms.',
+      'Learn a boss\'s pattern before you try to win, and keep the cloak ready to move.',
+    ],
+    faq: [
+      { question: 'What are Geo for in Hollow Knight?', answer: 'Geo is the currency of Hallownest. You pick it up from defeated enemies and spend it with the vendors on charms, map fragments and upgrades.' },
+      { question: 'How do I open the areas that are locked?', answer: 'With the abilities that lie inside them. The dash, the wall jump and the double jump each open routes that could not be reached before.' },
+      { question: 'Is this the official 2017 release?', answer: 'The catalogue files this entry under HTML5, so the browser plays a web build of Team Cherry\'s 2017 game rather than the console or the Steam edition.' },
+    ],
+    tips: [
+      'Buy the map from the vendor early, since the side rooms hold most of the items.',
+      'Hold focus to heal, but only while the soul meter is full.',
+      'Save before each boss, because the first attempt teaches the pattern for you.',
+    ],
+  },
+  'initial-d-ps1-1998': {
+    howToPlay: [
+      'Stay close to the rival ahead of you and match their line down the pass.',
+      'Brake and turn into the corner to start the slide, then hold it to the exit.',
+      'Use the boost on the straights rather than in the middle of a corner.',
+      'Watch the road for gravel and guardrails, because one touch of either ends the run.',
+    ],
+    faq: [
+      { question: 'Is this the arcade Initial D or the console game?', answer: 'The console one. The catalogue lists it as the 1999 Sega PlayStation release, and it follows the series with story scenes between the battles.' },
+      { question: 'How do I win a battle on a downhill pass?', answer: 'You do not have to have the fastest car. You have to arrive first, which usually means a faster drift through the corners than your rival manages.' },
+      { question: 'Which cars are in the game?', answer: 'The cars of the series are all here, including the Toyota AE86 hatchback the anime is built around, and each one handles a slide differently.' },
+    ],
+    tips: [
+      'Aim the drift early and let the car come back to you, instead of fighting the slide.',
+      'Do not straighten up before the apex, because that is where the speed goes.',
+      'Learn one pass properly before chasing the rival, since a clean lap beats a fast corner.',
+    ],
+  },
+  'international-superstar-soccer-pro-ps1-1997': {
+    howToPlay: [
+      'Run your player onto the ball with the directional pad, then choose where the pass should go.',
+      'Press the pass button for a short ground ball to a team-mate moving into space.',
+      'Aim the shot with the directional pad and fire it with the shoot button.',
+      'Set the formation on the team sheet before the whistle so the defence starts where you want it.',
+    ],
+    faq: [
+      { question: 'How do I control all eleven players?', answer: 'You never control them all at once. The player holding the ball is the one you steer, and the others hold the shape set on the team sheet before kickoff.' },
+      { question: 'How do I win the ball back when the other side has it?', answer: 'Close down the player with the ball and slide in to take it. The tackle leaves you on the ground for a moment, and a mistimed one gives away a foul in a dangerous place.' },
+      { question: 'What are set pieces worth in this game?', answer: 'Corners and free kicks are often the only way to break a packed defence, so the delivery into the box matters more than the shot from outside it.' },
+    ],
+    tips: [
+      'Sprint only with the ball, because a defender who runs off leaves the space behind him.',
+      'Deliver corners into the middle of the box rather than out to the edge of it.',
+      'Aim your shots for the corner of the goal, since the keeper covers the middle better.',
+    ],
+  },
+  'international-superstar-soccer-snes-1995': {
+    howToPlay: [
+      'Hold the D-pad to run your player toward the ball and pick a passing angle.',
+      'Tap the pass button for a short ground ball, or hold it to send a longer one.',
+      'Press shoot while running to drill the ball past the keeper.',
+      'Use the sliding tackle when a defender closes in, but you will be left lying down.',
+    ],
+    faq: [
+      { question: 'Is this a simulation of real football or an arcade game?', answer: 'It is an arcade football game with an eleven-a-side pitch and a running clock, though its quick passing and running play feel closer to a broadcast match than to a management sim.' },
+      { question: 'How do I control my whole team during a match?', answer: 'You steer a single player at a time. The others hold their positions and move when you pass, so control switches by sending the ball to a teammate.' },
+      { question: 'Does the roster cover real international teams?', answer: 'National sides from around the world appear, each with its own colours and a short list of players rather than full club squads.' },
+    ],
+    tips: [
+      'Keep the ball on the ground near the halfway line; long passes give the opposition a break.',
+      'Watch the mini-map for where the defenders sit before you commit to a run.',
+      'Attack down the wing rather than the middle, where the goalkeeper covers more ground.',
+    ],
+  },
+  'jackal-nes-1988': {
+    howToPlay: [
+      'Drive the jeep with the D-pad and hold the fire button to spray the machine gun forward.',
+      'Press the grenade button to lob a grenade at tanks, bunkers and vehicles ahead.',
+      'Run over a prisoner of war to pick them up, then drive back to the helicopter.',
+      'Keep the jeep moving; the gun only shoots in the direction the jeep faces.',
+    ],
+    faq: [
+      { question: 'How do I get the prisoners back?', answer: 'Drive over a prisoner to load it, then return to the helicopter waiting at the top or bottom of the screen so the rescue counts.' },
+      { question: 'What does the grenade button do?', answer: 'It throws a grenade forward in an arc, which is the quickest way to break a bunker or a parked tank before it starts shooting.' },
+      { question: 'Is this the same as the arcade Jackal?', answer: 'It is a Famicom conversion of Konami\'s 1988 arcade original, keeping the jeep, the POW rescues and the helicopter but simplifying the stage layout.' },
+    ],
+    tips: [
+      'Destroy bunkers with grenades first; the infantry around them keep the screen busy.',
+      'Carry rescues in one trip and head for the helicopter before the area scrolls.',
+      'Each prisoner you bring in raises the machine gun\'s firepower, so saves matter.',
     ],
   },
   'jian-xia-qing-yuan-wai-chuan-yue-ying-chuan-shuo-html5-2001': {
@@ -453,6 +1281,114 @@ export const en: Record<string, GameLocaleSection> = {
       'Talk to every villager in a town before leaving, since one of them usually holds the next quest.',
     ],
   },
+  'jojo-s-bizarre-adventure-ps1-1998': {
+    howToPlay: [
+      'Pick one of the manga fighters and confirm your selection before the round begins.',
+      'Press the Stand button to summon your Stand, and press again to dismiss it.',
+      'Use light and heavy attacks for pressure, then chain specials when the meter allows.',
+      'Watch the Stand gauge; it empties while the Stand is out and refills over time.',
+    ],
+    faq: [
+      { question: 'Which characters can I fight as in the PlayStation JoJo game?', answer: 'The roster comes from Part 3 of the manga, so the Stands and the fighting styles belong to the Stardust Crusaders rather than to the earlier parts.' },
+      { question: 'What happens when the Stand gauge runs out?', answer: 'Your Stand breaks and you are left fighting on your own until the gauge refills, which is the moment to block and start over.' },
+      { question: 'Is it the same as the arcade JoJo games?', answer: 'No. Capcom\'s PlayStation release is a standalone fighter built around the manga\'s Stand system with its own roster, not a conversion of the arcade titles.' },
+    ],
+    tips: [
+      'Dismiss the Stand between exchanges so it does not drain while you are blocking.',
+      'Learn one safe special per character before chasing the long combo routes.',
+      'Punish a whiffed opponent move instead of guessing at the start of a round.',
+    ],
+  },
+  'kaze-no-klonoa-moonlight-museum-ws-2000': {
+    howToPlay: [
+      'Move and jump with the buttons, and press the Wind Bullet to grapple the nearest enemy.',
+      'Hold the button after grabbing to lift the enemy over your head.',
+      'Throw the lifted enemy at another monster or at a switch to clear the way.',
+      'Double jump from the back of a thrown enemy to reach the higher platforms.',
+    ],
+    faq: [
+      { question: 'What is the Wind Bullet?', answer: 'It is Klonoa\'s grapple, a short-range pull that catches a nearby enemy so you can pick it up and throw it somewhere useful.' },
+      { question: 'How do the Dream Stones work?', answer: 'They sit along the route through each museum wing and are collected on the way, and the stage count is tied to the stones you find.' },
+      { question: 'Is this a port of the Saturn Klonoa game?', answer: 'It shares the name and the grab-and-throw idea, but the WonderSwan release is a separate handheld design with its own stages and layout.' },
+    ],
+    tips: [
+      'Throw an enemy downward to land on it and gain height for a high jump.',
+      'Keep a spare enemy in reserve; some puzzles need a second throw.',
+      'Collect the Dream Stones as you work through a wing, since they mark progress.',
+    ],
+  },
+  'king-of-fighters-10th-anniversary-2005-other-2005': {
+    howToPlay: [
+      'Choose three fighters for your team, then confirm the order they will enter in.',
+      'Learn light and heavy punch and kick strings before trying the Desperation Moves.',
+      'Block on the spot and roll backwards to escape when you are cornered.',
+      'Spend the Power Gauge on MAX mode when a round needs a decisive hit.',
+    ],
+    faq: [
+      { question: 'Is this an official SNK release?', answer: 'No. It is a fan-made modified version of The King of Fighters 2002, changed for the tenth anniversary and not sold by SNK PLAYMORE.' },
+      { question: 'How does the team system work?', answer: 'You pick three fighters and they fight one after another. Winning with the first two is safer, since a loss sends the next fighter in.' },
+      { question: 'What is MAX mode?', answer: 'It is a Power Gauge super that turns the next team member into a stronger version of themselves, dealing far more damage for a limited time.' },
+    ],
+    tips: [
+      'Poke with safe normals early to build the Power Gauge for a MAX combo.',
+      'Save a fighter for last, since the match is decided by the third one standing.',
+      'Roll through incoming pressure rather than blocking everything, which drains you.',
+    ],
+  },
+  'king-of-gladiator-arcade-2002': {
+    howToPlay: [
+      'Walk with the stick and use the light and heavy buttons to attack the nearest enemies.',
+      'Jump in to start a combo, then hit again as the enemies fall to cut down a group.',
+      'Press the special button to clear the screen or escape a corner, at the cost of health.',
+      'Pick up weapons and health items from the ground and keep them for the harder fights.',
+    ],
+    faq: [
+      { question: 'Is King of Gladiator a fighting game or a beat \'em up?', answer: 'It is a side-scrolling beat \'em up. You walk through stages and fight waves of enemies rather than duelling a single opponent.' },
+      { question: 'Why does the special move cost health?', answer: 'The move is treated as a technique you spend rather than a free action, so the game charges a small amount of health each time you use it.' },
+      { question: 'What are the dropped weapons for?', answer: 'They replace your punches with something that hits harder and reaches further, which matters against the larger enemies later in the stage.' },
+    ],
+    tips: [
+      'Let the screen clear before advancing, so you are not surrounded at the same time.',
+      'Take ranged enemies first; they are the ones that hurt while you are busy.',
+      'Keep a health item in reserve for the boss rather than spending it in the crowd.',
+    ],
+  },
+  'kirby-and-the-amazing-mirror-gba-2004': {
+    howToPlay: [
+      'Move and jump with the D-pad, and inhale enemies to copy their abilities.',
+      'Open the mobile phone on the lower screen to call another Kirby to your position.',
+      'Send a Kirby to stand on a switch while you climb somewhere else.',
+      'Enter warp mirrors to move between areas of the Mirror World.',
+    ],
+    faq: [
+      { question: 'How does the mobile phone work?', answer: 'It opens a menu on the lower screen where you can call one of the other three Kirbys to wherever you are standing.' },
+      { question: 'What are you looking for in the game?', answer: 'The shards of the shattered Amazing Mirror, scattered across a large map, with Dark Mind and Meta Knight both tied into the story.' },
+      { question: 'Can you copy enemy powers?', answer: 'Yes. Kirby inhales an enemy to copy its ability, and powers such as Sword, Fighter and Cupid open routes the plain pink Kirby cannot reach.' },
+    ],
+    tips: [
+      'Keep one Kirby free to run to a switch while the others hold a position.',
+      'Copy a fighter ability early; several blocked paths need someone who can hit.',
+      'Check the area map often to find secret rooms holding shards and food.',
+    ],
+  },
+  'kirby-squeak-squad-nds-2006': {
+    howToPlay: [
+      'Inhale an enemy to copy its ability, and check the lower screen to see what Kirby holds.',
+      'Drag an ability onto another one on the touch screen to combine them into a new attack.',
+      'Pull health food from the stomach when a boss starts to hurt.',
+      'Break blocks and barrels, since the Squeak Squad hides things inside them.',
+    ],
+    faq: [
+      { question: 'What is the touch screen for?', answer: 'It displays Kirby\'s stomach as a tray of swallowed abilities and items, and you drag between them to use, store or combine powers.' },
+      { question: 'Why does Kirby need to find food?', answer: 'Food restores health, and because abilities share the same stomach space, deciding what to keep and what to throw away matters in a fight.' },
+      { question: 'What is the goal of the story?', answer: 'The Squeak Squad has stolen Kirby\'s strawberry shortcake, so the stages lead through themed worlds to recover it and defeat the squad.' },
+    ],
+    tips: [
+      'Combine powers rather than carrying many separately, so the stomach stays roomy.',
+      'Keep one food item in the stomach at all times for a hard boss.',
+      'Explore the edges of each stage; secret rooms hold the best food.',
+    ],
+  },
   'knights-of-valour-plus-arcade-1999': {
     howToPlay: [
       'Choose one of the five warriors, then start the stage and walk through the enemy ranks.',
@@ -469,6 +1405,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Do not hold attack and jump for a special while the crowd is still far away; it costs health.',
       'Bank the super move for the boss instead of spending it on the last rank of soldiers.',
       'Keep the food for the moment before a boss instead of eating it at full health.',
+    ],
+  },
+  'kodingergoy-html5': {
+    howToPlay: [
+      'Drag a command block into the panel and place it where it belongs in the order.',
+      'Press play to send the character through the level and follow the sequence it runs.',
+      'Group repeated steps in a loop block when a path has to be taken more than once.',
+      'Cut the block count down until the route still works with as few commands as possible.',
+    ],
+    faq: [
+      { question: 'What commands can I use in Kodingergoy?', answer: 'The tray holds movement instructions such as move forward, turn left and jump. Later stages add a repeat block, which runs the commands inside it over and over.' },
+      { question: 'Does the character move while I am building the sequence?', answer: 'No. Nothing happens until you press play, so you can rearrange the blocks as often as you like before the run.' },
+      { question: 'Is reaching the end of a stage the only goal?', answer: 'Reaching the goal is what clears a stage, but the score rewards short command lists, so the cleanest solution uses the fewest blocks.' },
+    ],
+    tips: [
+      'Plan the whole route on the map before you move a single block.',
+      'Use one repeat block for a long straight run instead of copying the same command.',
+      'Look at the scenery for a mark that hints where the path turns.',
+    ],
+  },
+  'left-4-dead-flash-flash': {
+    howToPlay: [
+      'Move with the arrow keys or WASD and steer the survivor around the infected.',
+      'Aim with the mouse and click to fire at whatever is walking towards you.',
+      'Reload and switch weapons with the keyboard when the magazine runs dry.',
+      'Clear each area and reach the safe room or extraction point to continue.',
+    ],
+    faq: [
+      { question: 'Is this the real Left 4 Dead from Valve?', answer: 'No. It is a fan-made Flash game from 2011 that follows the zombie survival idea, so it carries no campaign, co-op or online play from the commercial releases.' },
+      { question: 'What does the health item do?', answer: 'It is a pickup that restores part of your health when you use it. They are scattered around, so pick one up before you take a bad hit.' },
+      { question: 'How do I finish an area?', answer: 'You clear the infected out of the space and then get to the safe room or the extraction point marked for that area, which opens the way onward.' },
+    ],
+    tips: [
+      'Keep an eye on the ammunition counter and reload between rooms, not during a swarm.',
+      'Back into a doorway when several infected close in, so they come at you one at a time.',
+      'Spend the health item only after a hit, since the drops are worth more on a bad run.',
+    ],
+  },
+  'life-force-nes-1988': {
+    howToPlay: [
+      'Keep the life force meter in mind at all times, since it drains the whole time you are inside.',
+      'Move through the side-on and top-down stages without assuming the screen scrolls the same way.',
+      'Shoot the capsules in the scenery to widen the ship\'s firepower before a boss.',
+      'Collect the option satellites, since they repeat every shot the ship fires.',
+    ],
+    faq: [
+      { question: 'What happens when the life force meter runs out?', answer: 'The run ends. The meter drains while you are inside the creature, so it has to be kept up by moving onward rather than by hiding in a quiet corner.' },
+      { question: 'Why is this game called Salamander in some places?', answer: 'Salamander is the Japanese name for the same game. Konami released the Famicom version in Japan first, and the western release carried the Life Force title.' },
+      { question: 'Is there an easier way through than memorising every pattern?', answer: 'There is no easy way, since the game is famous for being unforgiving. What helps is collecting the upgrades early, because a wider shot clears the tight formations.' },
+    ],
+    tips: [
+      'Collect the ripple laser early, since it reaches round the screen into places you cannot fly.',
+      'Do not stop to shoot a formation you have already passed; keep moving and fire ahead.',
+      'Take the option satellites even with a good gun, because the extra shots clear the bosses.',
+    ],
+  },
+  'lode-runner-nes-1984': {
+    howToPlay: [
+      'Run and climb the ladders with the D-pad, and collect every piece of gold on the screen.',
+      'Press the dig button to remove the brick to your left or right and open a trap.',
+      'Stand near a hole so a chasing guard falls in and is stuck for a few seconds.',
+      'Head for the escape ladder once the last gold is picked up, before the clock runs out.',
+    ],
+    faq: [
+      { question: 'How does digging help in Lode Runner?', answer: 'A dug brick leaves a hole in the floor. A guard that walks into it falls and is stuck there for a while, which gives you the time to get past.' },
+      { question: 'Do the holes stay open?', answer: 'No. The brick returns after a short delay, so a trap holds a guard for a few seconds only, and the floor is walkable again afterwards.' },
+      { question: 'What happens if a guard touches you?', answer: 'You are caught and lose a life, and the screen starts over. Not every guard hunts you, but the ones that turn are faster than you are.' },
+    ],
+    tips: [
+      'Dig the hole before the guard turns, not after it has started chasing you.',
+      'Pick up the gold in one sweep so that the timer never gets near the end.',
+      'Drop down a hole to reach a lower floor instead of walking the long way round.',
     ],
   },
   'mahjong-chao-ji-man-guan-2-arcade-2002': {
@@ -489,6 +1497,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Watch the discards before your own turn, not after, so you can hold a useful tile.',
     ],
   },
+  'maplestory-html5-2003': {
+    howToPlay: [
+      'Move with the arrow keys, jump with the space bar and swing with the attack key.',
+      'Talk to the people in town to pick up quests, then clear the monsters they name.',
+      'Advance your job at the right level and spend the skill points on attack and movement.',
+      'Keep potions in the inventory and replace your gear as better pieces drop.',
+    ],
+    faq: [
+      { question: 'What does a job advancement give me in MapleStory?', answer: 'Each job opens a different set of skills, so the character changes as you level. The first jobs are plain, and the later ones rely on skills you have to assign yourself.' },
+      { question: 'Do I need the potions?', answer: 'They restore health and mana after a fight, and the tougher monsters take more of both than you can refill by waiting. Carry a small stock with you.' },
+      { question: 'Can I play MapleStory with other people in the browser?', answer: 'The 2003 original was built around party play in a shared world. This entry is filed as an HTML5 build, so check what the player itself offers before planning around a group.' },
+    ],
+    tips: [
+      'Clear the low-level quests first, because they teach the movement and the attack timing.',
+      'Spend the skill points on one good skill at a time instead of spreading them thin.',
+      'Train in the map that matches your level, not in the one you want to reach.',
+    ],
+  },
+  'mario-clash-vb-1995': {
+    howToPlay: [
+      'Walk Mario around the spiral tower and find the enemies on the floor above you.',
+      'Pick up a Koopa shell after an enemy drops it, before anything else grabs it.',
+      'Throw the shell straight ahead to clear a group, or aim it upward at the next floor.',
+      'Clear every enemy on a floor so that the climb to the next one opens up.',
+    ],
+    faq: [
+      { question: 'How does the fighting work in Mario Clash?', answer: 'Enemies leave Koopa shells behind when they are knocked down. Pick the shell up and throw it, straight ahead along the floor or angled up at the level above.' },
+      { question: 'Can I throw a shell at the floor above me?', answer: 'Yes. A shell thrown upward strikes an enemy on the floor above, which is often the only way to reach something set out of the way up there.' },
+      { question: 'Why did the Virtual Boy version come out in 1995?', answer: 'The Virtual Boy was Nintendo\'s short-lived headset, and Mario Clash was one of the larger games made for it, with a 3D tower that the screen could show.' },
+    ],
+    tips: [
+      'Clear the floor below before climbing, since a clear floor is your safe ground.',
+      'Pick the shell up fast, because a shell left on the ground can be taken by an enemy.',
+      'Angle the throw upward rather than straight ahead when the target is above the rail.',
+    ],
+  },
+  'mario-kart-ds-nds-2005': {
+    howToPlay: [
+      'Steer with the D-pad and accelerate with the face buttons through the corners of the track.',
+      'Hold the drift button while turning to charge a mini-turbo, then release it for speed.',
+      'Take the item from a box and use it, whether it is a shell, a banana or a mushroom.',
+      'Keep a defensive item behind your kart so that the racer behind cannot use one.',
+    ],
+    faq: [
+      { question: 'How does the mini-turbo work in Mario Kart DS?', answer: 'Hold the drift button while you turn, and a charge builds on the kart. Release it at the right moment and the speed burst carries you down the straight.' },
+      { question: 'What do the item boxes give you?', answer: 'A random item each time, drawn from shells, bananas, mushrooms and other tricks. You cannot choose which one you get, so take what comes and save it.' },
+      { question: 'Can I race against another person?', answer: 'The DS release supports multiplayer on the hardware. A browser build depends on the player it uses, so check the menu for a second-player option before planning around one.' },
+    ],
+    tips: [
+      'Charge the mini-turbo on the long corners and release it where the road straightens.',
+      'Drop the banana early in the lap, since a late trap catches nobody behind you.',
+      'Save the strongest item for the last stretch, when the field is bunched together.',
+    ],
+  },
   'mario-teaches-typing-dos-1992': {
     howToPlay: [
       'Pick a lesson level and start typing the characters shown in the box at the top of the screen.',
@@ -507,6 +1569,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Do not chase the clock in the first week; the letter levels already teach the layout.',
     ],
   },
+  'max-payne-html5-2001': {
+    howToPlay: [
+      'Move with the directional controls and aim with the mouse before you fire.',
+      'Drop into Bullet Time to slow a burst of fire and pick the targets carefully.',
+      'Roll out of the way of a shooter and answer from a new angle.',
+      'Collect the painkillers in the levels, because the health bar does not refill itself.',
+    ],
+    faq: [
+      { question: 'What is Bullet Time in Max Payne?', answer: 'It is a slow-motion state you trigger yourself. The world slows while it lasts, which gives you time to move out of a line of fire and aim at whoever is shooting at you.' },
+      { question: 'How do I regain health?', answer: 'With the painkillers you find around the levels. They raise the health bar a step at a time, so the route you take through a building decides how well stocked you are.' },
+      { question: 'Is this the 2001 original running in the browser?', answer: 'The catalogue lists this entry as an HTML5 release of Remedy\'s 2001 game, so what runs on the page is a browser build of that original rather than a new title.' },
+    ],
+    tips: [
+      'Use Bullet Time to step out of the firing line, not to shoot faster than you need to.',
+      'Look for the painkillers before you clear a room, since a fight may cost a whole bar.',
+      'Keep moving between cover, because the camera swing gives the shooters a clear line.',
+    ],
+  },
   'metal-gear-solid-gbc-2000': {
     howToPlay: [
       'Move Snake with the D-pad through corridors, checking the radar before you turn a corner.',
@@ -523,6 +1603,114 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the patrol loop of one room at a time before you move on to the next.',
       'Knocking on a wall is safer than punching a guard when three others are nearby.',
       'Save rations for the stretches where you cannot reach a kitchen, not for convenience.',
+    ],
+  },
+  'metal-slug-1st-mission-ngpc-1999': {
+    howToPlay: [
+      'Move with the directional pad, jump over the incoming fire and shoot with the primary weapon.',
+      'Open the weapon crates for the heavy machine gun or the rocket launcher when one appears.',
+      'Cut the prisoners of war free and keep moving, since they pay at the end of the stage.',
+      'Reach the boss at the end of the stage and hold your own against its attacks.',
+    ],
+    faq: [
+      { question: 'Is this an arcade Metal Slug?', answer: 'No. It is the 1999 Neo Geo Pocket Color adaptation, so the stages and the weapons follow the arcade series, but the game is built for the handheld screen.' },
+      { question: 'Why do I need to rescue the prisoners?', answer: 'They are tied up along the stage, and each one you carry out pays a bonus at the end. Leaving them is the faster route and the cheaper score.' },
+      { question: 'Which weapon should I take?', answer: 'The heavy machine gun for a long stretch of soldiers, and the rocket launcher for armoured vehicles and the boss, since its shells cost you nothing but time.' },
+    ],
+    tips: [
+      'Take the weapon crate early, since the first half of a stage rarely needs it and the second half does.',
+      'Dodge the boss attack rather than trading hits, because the health bar does not refill.',
+      'Keep running while you shoot, because the soldiers are easier to hit from the side.',
+    ],
+  },
+  'metal-slug-2-arcade-1998': {
+    howToPlay: [
+      'Run and jump across the stage while the pistol fires in eight directions, including behind you.',
+      'Open the weapon crates and take the Heavy Machine Gun or the Rocket Launcher for the next fight.',
+      'Break open the prison cells to free the POWs and pick up the bonus item they leave behind.',
+      'Spend a grenade on a crowded screen instead of on the tank you only need to damage once.',
+    ],
+    faq: [
+      { question: 'How many characters can play Metal Slug 2 in the browser?', answer: 'Two. Marco and Tarma of the Peregrine Falcon Squad can share a credit, and both have the same moves and the same weapons.' },
+      { question: 'Do I need to insert a coin to start a game?', answer: 'No. The browser build runs the arcade original without the credit counter, so a session starts straight from the page.' },
+      { question: 'What does rescuing a prisoner of war give me?', answer: 'Each POW adds to your score, and some of them hand over a weapon that lasts for the rest of the stage.' },
+    ],
+    tips: [
+      'Jumping while you shoot keeps the fire off you and keeps the pressure on, which is the whole trick.',
+      'Save the Rocket Launcher for the boss waiting at the end of a mission.',
+      'Do not stand still when the screen fills with soldiers; keep moving and the pistol does the rest.',
+    ],
+  },
+  'metal-slug-3-arcade-2000': {
+    howToPlay: [
+      'Push to the right and jump the gaps while the pistol covers the direction you are facing.',
+      'Choose a route at the fork in the stage, since each branch holds different enemies and pickups.',
+      'Take the enemy machine and drive it, using the turning rather than the shooting to survive.',
+      'Open the POW cells as you pass them for score, extra lives and a heavier weapon.',
+    ],
+    faq: [
+      { question: 'What is different about Metal Slug 3 compared with the earlier games?', answer: 'Most stages split into two paths, so the route you choose changes the enemies, the pickups and the ending of the mission.' },
+      { question: 'Can more than two people play at once?', answer: 'Three players can share the machine, and Metal Slug 3 was the first of the series to allow it, with a third slot joining the run.' },
+      { question: 'Who are the playable characters?', answer: 'Ralf Jones and Clark Still, the soldiers from SNK\'s Ikari Warriors arcade series, take the lead here.' },
+    ],
+    tips: [
+      'Check both routes before committing, since a branch that looks empty often hides a heavy weapon.',
+      'In the vehicle sections the enemy fire is aimed at the front of the machine, so turn away from it.',
+      'Keep the grenades for the pairs of bosses rather than for the ranks of soldiers.',
+    ],
+  },
+  'metal-slug-7-nds-2008': {
+    howToPlay: [
+      'Pick a character on the touch screen and check which special weapon that character carries.',
+      'Move with the D-pad, jump over the debris and shoot with the other button while you advance.',
+      'Open the crates that hold the Heavy Machine Gun and the Rocket Launcher for tougher enemies.',
+      'Keep the special weapon back for the boss at the end of the mission.',
+    ],
+    faq: [
+      { question: 'What is the difference between the characters on Metal Slug 7?', answer: 'Each one has a different special weapon with a limited number of uses, so the choice is about which extra attack you want in a fight.' },
+      { question: 'How do I use the touch screen while playing?', answer: 'The screen handles the character and mission selection, while the D-pad and the buttons stay on the action, so both thumbs work.' },
+      { question: 'Do the prisoners of war still matter in this entry?', answer: 'They do. Freeing them adds points and gives you items, and they sit along the route in each stage.' },
+    ],
+    tips: [
+      'Learn the range of the character special early, because it covers more ground than the standard gun.',
+      'Rescue the POWs as you pass them; the reward is usually a weapon for the next stage.',
+      'On a small screen the enemies arrive early, so do not stop to fight at the edge of the view.',
+    ],
+  },
+  'metal-slug-advance-gba-2004': {
+    howToPlay: [
+      'Run right, jump the pits and shoot with the pistol, which fires in eight directions.',
+      'Take the Heavy Machine Gun or the Rocket Launcher from a crate and watch the ammunition counter.',
+      'Throw a grenade at a tank or at a dense group of soldiers before they close in.',
+      'Search the stage for the hidden cards, which open artwork and bonuses in the collection.',
+    ],
+    faq: [
+      { question: 'What do the cards do in Metal Slug Advance?', answer: 'They are collectibles hidden in the stages. Finding them opens artwork and bonuses in the card collection.' },
+      { question: 'Does the Game Boy Advance version keep the arcade weapons?', answer: 'It keeps the Heavy Machine Gun, the Rocket Launcher and the shotgun, and each one has a limited amount of ammunition.' },
+      { question: 'Can I shoot behind me?', answer: 'The standard pistol fires in eight directions, so a shot behind you is always available while you retreat.' },
+    ],
+    tips: [
+      'The pistol covers eight directions, so point down and behind when enemies swarm from two sides.',
+      'Save the shotgun for the armoured vehicle rather than for the infantry.',
+      'Check the top of the stages, since the card that hides hardest is usually off the main line.',
+    ],
+  },
+  'michael-jackson-s-moonwalker-sms-1990': {
+    howToPlay: [
+      'Move right through the stage and throw the energy blast at the soldiers blocking the way.',
+      'Collect the special items so the dance move is ready when the screen is crowded.',
+      'Reach the children in each level to score points and recover some of your health.',
+      'Jump the pits and the moving hazards on the way, because a fall costs you a life.',
+    ],
+    faq: [
+      { question: 'What does the dance move do?', answer: 'It is Michael Jackson\'s special attack: for a short moment it stops every enemy on the screen, which gives you room to move.' },
+      { question: 'Is this the arcade game or a separate console title?', answer: 'It is the Master System conversion of the 1990 arcade original, with the film and the music as the basis for both.' },
+      { question: 'What happens when I find the children?', answer: 'Each child you free adds to the score and gives some of your health back, so searching the stage is worth the detour.' },
+    ],
+    tips: [
+      'Save the dance for the moment the screen is full, because the pause buys more there than anywhere.',
+      'Look for the children before you move on, since they are often just off the main path.',
+      'The health you get back from a rescued child is worth more than a short detour to the next crate.',
     ],
   },
   'minecraft-26-html5-2026': {
@@ -561,6 +1749,690 @@ export const en: Record<string, GameLocaleSection> = {
       'Store food in chests so you are not carrying weight while you mine.',
     ],
   },
+  'mortal-kombat-ii-32x-1995': {
+    howToPlay: [
+      'Pick a fighter and learn the two special moves that come with the character.',
+      'Block low and high, and punish the recovery when an attack misses.',
+      'Spend the super meter on a combo that empties a full bar of health.',
+      'After the last round, type the Fatality sequence while the opponent is on the ground.',
+    ],
+    faq: [
+      { question: 'How do I perform a Fatality?', answer: 'Win the last round of the match and, while your opponent lies on the ground, type the button sequence that belongs to your character.' },
+      { question: 'Is the 32X version the same as the arcade game?', answer: 'It is a conversion of the 1994 arcade release, with the same roster, the same rounds and the same finishing sequences.' },
+      { question: 'Which fighters are in the game?', answer: 'Fourteen of them, including Liu Kang, Johnny Cage, Jax, Sub-Zero, Scorpion, Kitana, Mileena, Sonya Blade and Shang Tsung.' },
+    ],
+    tips: [
+      'Learn one reliable combo for the character you use most; it is worth more than a dozen random hits.',
+      'Keep the super meter in reserve, since a full bar decides the round in one sequence.',
+      'Do not throw out a special move at low health; blocking until the opening comes is safer.',
+    ],
+  },
+  'mother-2-deluxe-snes-1994': {
+    howToPlay: [
+      'Talk to the people in town and read the request before you take it on.',
+      'Choose Fight, PSI, Item or Run from the battle menu when the fight starts.',
+      'Hit the enemy before it reaches you, so the battle ends without a menu.',
+      'Save at a telephone before a dungeon, since the walk back is a long one.',
+    ],
+    faq: [
+      { question: 'What is PSI and what is it used for?', answer: 'It is the psychic magic the characters use. Each spell has to be learned first, and some of them heal while others do far more damage than an ordinary attack.' },
+      { question: 'Can I get out of a battle without fighting?', answer: 'You can try to run, and the odds are not always against you. A fight can also be won without the menu, by defeating the enemy with a standard attack before it reaches you.' },
+      { question: 'Where do I save my progress?', answer: 'At the pay telephones found in towns and on the road. The calls are the only save points, so one is worth using before a difficult stretch rather than after it.' },
+    ],
+    tips: [
+      'Learn the PSI spells as they come, since a menu without magic is a menu of punches.',
+      'Buy food before you leave town, because an empty shop turns a dungeon into a gamble.',
+      'Finish the enemies on the field when you can, since a battle won that way costs nothing.',
+    ],
+  },
+  'mu-online-html5-2001': {
+    howToPlay: [
+      'Create a character from the class list and start in Lorencia with the beginner gear.',
+      'Accept a quest from an NPC, then walk to the map it names and clear the monsters there.',
+      'Spend the earned zen on potions and equipment before the next hunting trip.',
+      'Set the skills you use most on the quick slots so they can be used without opening a menu.',
+    ],
+    faq: [
+      { question: 'Which class should a new character pick?', answer: 'The Dark Knight is the straightforward choice for close fights, the Dark Wizard stays at range, and the Elf moves quickly and brings support skills.' },
+      { question: 'Where do I start playing?', answer: 'You begin in Lorencia, the village for new characters, and the first quests there take you into the fields outside the village walls.' },
+      { question: 'What does the browser version include?', answer: 'The same world, quests and classes as the original game, running in a browser tab with no separate client to install.' },
+    ],
+    tips: [
+      'Keep a stack of health and mana potions, because running out in a dungeon costs more than the potions do.',
+      'Set the skills you use most on the quick bar, so a fight does not stop for a menu.',
+      'Repair your gear when you can, because a broken weapon changes how a hunt ends.',
+    ],
+  },
+  'mugen-html5-1999': {
+    howToPlay: [
+      'Pick a fighter from the character list and check which special moves that fighter has.',
+      'Move with the direction keys, block with the back button and attack with the strike buttons.',
+      'Build the super meter with hits and take the meter down with a super move when it is full.',
+      'Set the engine difficulty lower for a first run, since the default computer is quick.',
+    ],
+    faq: [
+      { question: 'Is MUGEN a game or an engine?', answer: 'It is an engine. The characters and stages are made by other people and loaded into it, so what you play depends on the files that come with the browser build.' },
+      { question: 'How do I perform a special move?', answer: 'Each fighter has its own inputs, usually a directional combination followed by an attack button, so read the move list for the character you picked.' },
+      { question: 'Why do the characters look different from the arcade originals?', answer: 'The artwork and the sprites come from the people who built the fighter file, so the look varies from file to file rather than matching one release.' },
+    ],
+    tips: [
+      'Read the move list of the fighter before the match, since the specials are the fast way to end one.',
+      'Learn one combo that works and use it, rather than throwing every button in the order.',
+      'Watch what the opponent does after a whiffed attack, because the recovery is where the free hits are.',
+    ],
+  },
+  'my-friend-pedro-flash-2014': {
+    howToPlay: [
+      'Move with the arrow keys and fire at the targets that Pedro points out.',
+      'Jump, then use the action key in mid-air to flip, which sprays shots in every direction.',
+      'Use the dive in the air for a slow-motion drop that shoots at whatever is below you.',
+      'Clear every target in the stage, since the next room only opens when the stage is empty.',
+    ],
+    faq: [
+      { question: 'Who is Pedro?', answer: 'Pedro is the talking banana who comments on your run and names the moves. You play the gunman he is coaching, and the stage moves on when you do what he asks.' },
+      { question: 'Is My Friend Pedro a Flash game?', answer: 'The 2014 original was built in Adobe Flash as a free browser release, and this page runs that browser build rather than a console version.' },
+      { question: 'How long does a session take?', answer: 'The stages are short and the whole game is compact, so a run takes a handful of minutes and still leaves room for another attempt at the same room.' },
+    ],
+    tips: [
+      'Answer Pedro straight away, because his orders set the pace of the whole stage.',
+      'Use the dive to cross hazards slowly instead of risking a fast jump.',
+      'Shoot the marked targets first, since the room opens only once they are gone.',
+    ],
+  },
+  'naruto-shippuden-ninja-council-4-nds-2009': {
+    howToPlay: [
+      'Move with the D-pad, jump with one button and attack with the other.',
+      'Swap characters mid-stage to bring in the fighter that suits the enemy in front of you.',
+      'Collect scrolls to raise the power of the characters you already have.',
+      'Break crates and vases to find items that restore health before the next room.',
+    ],
+    faq: [
+      { question: 'Who can you play as in Ninja Council 4?', answer: 'The roster covers Naruto and a group of allies and rivals from the series, including Sasuke and Sakura, and each fighter carries its own techniques.' },
+      { question: 'How do the other characters become available?', answer: 'They arrive as the story moves along, while the scrolls you pick up strengthen the characters you already control rather than adding new ones.' },
+      { question: 'Is this a fighting game?', answer: 'It is a side-scrolling action game. Fights are short exchanges inside a stage rather than separate rounds between two fighters.' },
+    ],
+    tips: [
+      'Learn the habits of the two characters you use most, then swap only when needed.',
+      'Save a jutsu for the boss, since the last stretch of a stage is where the damage counts.',
+      'Take the items from breakable scenery, because the next room rarely gives you time to stop.',
+    ],
+  },
+  'need-for-speed-most-wanted-nds-2005': {
+    howToPlay: [
+      'Pick a car, then race sprints, circuits and drags to earn cash and move up the Blacklist.',
+      'Spend the cash on performance parts before spending it on looks.',
+      'Trigger the nitrous on the straights and save it for the last corner.',
+      'Break the line of sight and duck into a hiding spot to drop the police heat level.',
+    ],
+    faq: [
+      { question: 'How do you climb the Blacklist?', answer: 'You race the rivals on the list and each win moves you up, so the field gets faster and the police get less forgiving as you climb.' },
+      { question: 'Can the police catch you?', answer: 'Yes. If a pursuit ends with them on you, the run is over, so breaking their line of sight and cooling the heat level is part of every race.' },
+      { question: 'Does the DS version differ from the console game?', answer: 'It is a smaller handheld game with its own short structure and simpler handling, built on the same street-racing idea as the 2005 console release.' },
+    ],
+    tips: [
+      'Learn each circuit before chasing a rival, since a clean lap beats a reckless one.',
+      'Trigger nitrous on the straight rather than mid-corner, where it only slows the car.',
+      'Use the speed breakers and hiding spots as soon as the heat bar fills.',
+    ],
+  },
+  'need-for-speed-prostreet-nds-2007': {
+    howToPlay: [
+      'Enter a grip, drag or speed event and pick the car that suits the course.',
+      'Steer with the D-pad and use the face buttons for the accelerator and the brake.',
+      'Spend the money from a win on the parts that matter for that event type.',
+      'Stay close behind a rival on a straight to slip into the slipstream and gain speed.',
+    ],
+    faq: [
+      { question: 'Is there police in ProStreet?', answer: 'None. The DS version runs sanctioned events rather than illegal street races, so the pressure comes from the course and from the other drivers.' },
+      { question: 'How do drag races work?', answer: 'You line the car up and hold the accelerator, and shifting at the right moment keeps the launch clean, so timing matters more than steering.' },
+      { question: 'Does tuning change the handling much?', answer: 'It does, and the parts pull in different directions, so grip, drag and speed events each want a different setup.' },
+    ],
+    tips: [
+      'Buy the parts for one event type before chasing a car that suits all three.',
+      'Brake earlier than feels right, since grip courses reward a tidy entry.',
+      'Time the nitrous for the straight, because the course does not wait for you.',
+    ],
+  },
+  'nekketsu-kakutou-densetsu-nes-1992': {
+    howToPlay: [
+      'Choose a fighter and learn the reach of their light strike, jump attack and special move.',
+      'Charge the special move by holding the button, then release it at the right distance.',
+      'Block and step back after a blocked hit, since a counter often decides the bout.',
+      'Watch how the opponent walks before committing to an approach.',
+    ],
+    faq: [
+      { question: 'Is this the Kunio-kun game about getting home?', answer: 'Not that one. The series also has a beat-em-up about making it home after a beating, and this Famicom title is the separate one-on-one fighter with the same cast.' },
+      { question: 'How long is a bout?', answer: 'Short. A clean hit takes a noticeable piece of the health bar, so a match is settled in a few exchanges rather than a long trading of blows.' },
+      { question: 'What does the special move do?', answer: 'It is a charged attack that hits far harder than the normal strikes, which is why the timing of the charge decides a great many bouts.' },
+    ],
+    tips: [
+      'Pick one character and learn that matchup first, since the styles do not transfer.',
+      'Do not walk into a punch you can already see, the gap closes faster than it looks.',
+      'Save the special move for an opening, because it is easy to waste on a block.',
+    ],
+  },
+  'nettou-the-king-of-fighters-96-gb-1997': {
+    howToPlay: [
+      'Pick a team of three, since the match continues until one side has no fighter left.',
+      'Press the action buttons for a light strike and hold one for the heavy attack.',
+      'Hold away from the opponent to block, and use the dodge to slip a blow that gets through.',
+      'Charge the power gauge and spend it on a Desperation Move when a bout turns.',
+    ],
+    faq: [
+      { question: 'Is this the arcade King of Fighters?', answer: 'It is the 1997 Game Boy version of the 1996 game, and the layout differs: the team of three fights in sequence rather than all three sharing the screen.' },
+      { question: 'What is a Desperation Move?', answer: 'It is the strongest attack in the game and it costs the whole power gauge, so it can only be used once in a bout until the gauge refills.' },
+      { question: 'How many buttons are there?', answer: 'Two. They cover the light and heavy attacks, the D-pad handles moving and blocking, and holding both buttons together charges the power gauge.' },
+    ],
+    tips: [
+      'Block by holding away, and dodge the throws that a block will not stop.',
+      'Save the Desperation Move for the moment the health bar is low.',
+      'Pick three fighters with different speeds, since a slow fighter covers the gap a fast one leaves.',
+    ],
+  },
+  'new-super-mario-bros-nds-2006': {
+    howToPlay: [
+      'Run and jump through the level, stomping the enemies that stand in your way.',
+      'Keep a spare mushroom in the slot on the lower screen and take it when a hit is likely.',
+      'Shrink with the Mini Mushroom to squeeze into a pipe the big Mario cannot use.',
+      'Look for the secret exit at the end of a level, since it skips a stretch of the route.',
+    ],
+    faq: [
+      { question: 'What does the touch screen do in New Super Mario Bros.?', answer: 'It holds the reserve power-up, so you can carry a mushroom through a level and use it only at the moment the extra size is worth having.' },
+      { question: 'How does the second player join in?', answer: 'On one DS the other player takes a character who can be picked up and thrown, and the wireless connection also allows play between nearby systems.' },
+      { question: 'How are the levels organised?', answer: 'They are numbered on a map between the worlds, so the route through each world is a set of levels you clear one after another rather than a single long stage.' },
+    ],
+    tips: [
+      'Shrink before the pipe rather than afterwards, since only the small Mario fits inside.',
+      'Keep the reserve mushroom for the second half of a level, when the enemies are heavier.',
+      'Try the secret exit at the end of a level, because it often skips the hardest stretch.',
+    ],
+  },
+  'ninja-ryuuken-den-pce-1990': {
+    howToPlay: [
+      'Move with the directional pad and jump to clear the pits and the crates in the way.',
+      'Strike with the sword button and time the hits so the enemy is not recovering yet.',
+      'Fill the power meter to use a ninja art on a group of soldiers at once.',
+      'Pick up the health items as you go, since the bar does not refill between stages.',
+    ],
+    faq: [
+      { question: 'Is this the arcade Ninja Gaiden?', answer: 'Not the arcade release. It is the PC Engine version of the NES game, published by Hudson Soft, and it plays the console stages.' },
+      { question: 'What does the power meter do?', answer: 'It fills as you fight and lets you use ninja arts, which clear a screen of enemies or turn an incoming attack away.' },
+      { question: 'Does the health bar refill between stages?', answer: 'It does not. Health carries over from one stage to the next, so the items you pick up decide how much punishment you can take later on.' },
+    ],
+    tips: [
+      'Take the health items early, because a stage that starts at half health becomes a fight.',
+      'Use a ninja art on a group of soldiers rather than on one you can already hit.',
+      'Push on instead of clearing every soldier, since the path forward is the real objective.',
+    ],
+  },
+  'nintendogs-labrador-friends-nds-2005': {
+    howToPlay: [
+      'Brush, feed and wash the puppy on the touch screen, since his condition drops when you skip the routine.',
+      'Say his name and a spoken command into the microphone until he answers to it.',
+      'Practise sit and stay before a competition, because the trials score what he has learned.',
+      'Take him to the park for a walk and use the disc to hold his attention during the agility test.',
+    ],
+    faq: [
+      { question: 'Does the browser version need a microphone?', answer: 'Voice training belongs to the original DS software, so it depends on whether the page and your device pass microphone input. The touch-screen care actions work with a mouse or a finger.' },
+      { question: 'What does the Labrador have that other breeds do not?', answer: 'Each breed is a separate puppy with its own look and its own leaning, so the Labrador is a choice of dog rather than a different set of rules.' },
+      { question: 'Do the competitions matter?', answer: 'They do. The obedience and agility trials are where the training shows, and the prize money is what buys better food and the new places to walk.' },
+    ],
+    tips: [
+      'Pet him with the stylus in long strokes, since his reaction to being touched is visible.',
+      'Train a little every day, because the obedience trial rewards consistency.',
+      'Bring the disc to the park, as the agility events give more chances to earn money.',
+    ],
+  },
+  'out-zone-arcade-1990': {
+    howToPlay: [
+      'Walk the scrolling floor and shoot every soldier and craft that comes at you.',
+      'Break the generator units to push the draining energy meter back up.',
+      'Collect the colored capsules to turn the pistol into a spread gun, a laser or missiles.',
+      'Set off the bomb when the floor fills up and dodging is no longer possible.',
+    ],
+    faq: [
+      { question: 'Why does the energy meter keep dropping in Out Zone?', answer: 'It falls steadily during every stage, and it doubles as a timer. Shoot the generators placed around the stages to fill it back up before it empties.' },
+      { question: 'What weapons can you pick up in Out Zone?', answer: 'Colored capsules upgrade the starting single shot into a spread gun, a laser or homing missiles, and the choice changes how crowded a room you can clear.' },
+      { question: 'Can two people play Out Zone in the browser?', answer: 'Yes, the cabinet build supports two players, so one person can take the soldier and the other can cover the opposite side of the screen.' },
+    ],
+    tips: [
+      'Break generators early in a stage, because the meter never stops draining.',
+      'Save the bomb for the rooms where enemies arrive from two directions.',
+      'Keep moving along the screen, standing still hands the meter to the game.',
+    ],
+  },
+  'parasite-eve-ps1-1998': {
+    howToPlay: [
+      'Walk the streets and interiors on foot, and talk to people for the items the case needs.',
+      'Back away while the targeting reticle charges, so the shot lands from a safer distance.',
+      'Watch the Parasite Energy gauge and spend it on healing or a buff once it fills.',
+      'Upgrade the weapon at a terminal before a long stretch, since the starting stock is thin.',
+    ],
+    faq: [
+      { question: 'What is a Combustible?', answer: 'A person who has caught the condition and can burst into flames at any moment. It spreads through the city, and most of the story is about finding where it began.' },
+      { question: 'How do the fights work in Parasite Eve?', answer: 'The fight is fought on an open floor. You move freely and you can dodge, and the reticle has to charge before a shot, so backing away costs you the attack.' },
+      { question: 'How often should I save?', answer: 'Save whenever the game offers it, because the city is long and a stretch of hard fights is worth keeping. The points are scattered through the streets and the interiors.' },
+    ],
+    tips: [
+      'Dodge around a creature instead of trading hits, since the floor is open and health does not refill.',
+      'Keep the healing items for a boss, because the city is long enough to find more before the end.',
+      'Upgrade at a terminal while you are in the area, since the next one may be a long way off.',
+    ],
+  },
+  'patapon-psp-2007': {
+    howToPlay: [
+      'Press the four face buttons in the order of the chant to send the tribe forward.',
+      'Match the on-screen beat indicator so a command lands while the music plays.',
+      'Use the defensive pattern when an enemy closes in and the tribe is exposed.',
+      'Keep a clean streak going to hold Fever mode through the harder stages.',
+    ],
+    faq: [
+      { question: 'What do the face buttons do in PATAPON?', answer: 'Each one stands for a command: attack, defend, advance and charge. The game reads the order you play them in, so a sequence that matches the music produces the effect.' },
+      { question: 'How do you enter Fever mode?', answer: 'Play commands in time with the beat without making a mistake. A full Fever meter makes your tribe hit harder and push back more effectively.' },
+      { question: 'What is the goal of a PATAPON run?', answer: 'To lead the tribe from one end of the land to the other and reach Earthend, and the last stretch of every run is a boss that the rhythm decides.' },
+    ],
+    tips: [
+      'Watch the beat marker rather than the enemy, since the enemy moves to the same music.',
+      'Do not panic when a command slips, the tribe waits for the next correct chant.',
+      'Spend Fever on a boss rather than on ordinary soldiers.',
+    ],
+  },
+  'pepsiman-ps1-1999': {
+    howToPlay: [
+      'Steer with the directional pad, since the stage scrolls forward without your input.',
+      'Jump over cars, barriers and gaps before they reach the mascot.',
+      'Collect the Pepsi cans on the street, they return a life you lost.',
+      'Learn the obstacle order of a short stage, then run it again from the start.',
+    ],
+    faq: [
+      { question: 'Do you control the scrolling in Pepsiman?', answer: 'No. The street moves at a set speed and the mascot can only steer and jump, so a stage is a chain of timed obstacles rather than a route you plan.' },
+      { question: 'What do the Pepsi cans give you?', answer: 'An extra life. They are scattered along the road, and collecting one is what turns a mistake into another attempt.' },
+      { question: 'Can you attack the obstacles in Pepsiman?', answer: 'There is no attack. Cars and barriers can only be avoided or jumped over, so a stage that ends badly usually ends on a collision.' },
+    ],
+    tips: [
+      'Look at the top of the screen for the next obstacle, the street hides little.',
+      'Jump early on long gaps, a late jump lands on the far edge.',
+      'Do not chase the cans while a truck is close, the life is not worth it.',
+    ],
+  },
+  'pinball-fds-1983': {
+    howToPlay: [
+      'Pull the plunger to send the ball up the table and start the rally.',
+      'Flip with the left or right button to keep the ball from falling into the drain.',
+      'Aim for the lit targets above the bumpers, they pay more than the bumpers.',
+      'Keep the ball in the middle of the table, where both flippers can reach it.',
+    ],
+    faq: [
+      { question: 'Is this the arcade Pinball or the Famicom version?', answer: 'It is the Famicom Disk System release of 1983, so the table is smaller and the ball falls faster than on a full-size machine.' },
+      { question: 'How do you lose a ball in Pinball?', answer: 'When it passes between the two flippers and drops out at the bottom. A drained ball costs one of your lives.' },
+      { question: 'What scores points on this table?', answer: 'The bumpers and the targets above them. The lit targets pay the larger amount, so the score comes from aiming rather than from keeping the ball alive.' },
+    ],
+    tips: [
+      'Set the ball up with the flippers before it reaches the bottom drain.',
+      'Hit the same lit target repeatedly, the table keeps it lit for a while.',
+      'A gentle nudge beats a hard flip when the ball is nearly over the flipper.',
+    ],
+  },
+  'pokemon-gold-gbc-1999': {
+    howToPlay: [
+      'Pick a starter and catch creatures in the grass to fill the six slots of your party.',
+      'Earn the eight badges from the Gym Leaders in order, and the Elite Four opens after them.',
+      'Visit a Pokemon Center between battles, the healing there is free.',
+      'Use the type chart before a Gym fight and bring a creature that resists it.',
+    ],
+    faq: [
+      { question: 'How many badges does Pokemon Gold ask for?', answer: 'Eight, one from each Gym in Johto, and the Elite Four and the Champion come after the eighth one.' },
+      { question: 'What does the clock in Pokemon Gold change?', answer: 'The hour of the real day follows the cartridge, and wild creatures appear on a route at different times, so the same patch of grass is not the same all day.' },
+      { question: 'Is there a legendary Pokemon to find in Pokemon Gold?', answer: 'Yes. Ho-Oh belongs to the region, and the games hide it behind a scripted encounter that most players meet late in a run.' },
+    ],
+    tips: [
+      'Keep a type spread in the party, six of the same idea loses to one Gym Leader.',
+      'Heal at the Center rather than carrying a stack of Potions for the whole route.',
+      'Check the hour before you pick a route, some creatures only appear at night.',
+    ],
+  },
+  'pokemon-unbound-gba-2020': {
+    howToPlay: [
+      'Choose a starter and raise a party of six from the wild creatures along the routes.',
+      'Take the badges from the Gym Leaders in order and prepare a type spread before each.',
+      'Use the difficulty setting to soften the early gyms if the fights are too sharp.',
+      'Follow the story in Borrius, since the curse behind Darkrai explains the region.',
+    ],
+    faq: [
+      { question: 'Is Pokemon Unbound an official Nintendo game?', answer: 'No, it is a fan-made project by SKELI, built for the Game Boy Advance and released by nobody official. The page plays that fan version.' },
+      { question: 'What is the Darkrai curse in Pokemon Unbound?', answer: 'It is the thread through the Borrius story, a darkness that spread over the region, and the game keeps it running past the point where a standard adventure would end.' },
+      { question: 'How long does Pokemon Unbound take to finish?', answer: 'Longer than the official entries, since Borrius is a full region with its own gyms and a story that continues past the league.' },
+    ],
+    tips: [
+      'Lower the difficulty before the first gym, the region punishes a rushed party.',
+      'Keep two types in the party, the Borrius leaders are built to punish a specialist.',
+      'Explore the side routes for items, the extra paths carry the useful things.',
+    ],
+  },
+  'pokemon-white-2-nds-2012': {
+    howToPlay: [
+      'Take a starter at the start and fill the party from the wild creatures on the new routes.',
+      'Collect the badges in order, the League waits behind the eighth one.',
+      'Switch creatures in battle and use their types, one good matchup beats three bad ones.',
+      'Open the world map to travel, the second screen shows what is near the marker.',
+    ],
+    faq: [
+      { question: 'Do I need to have played Pokemon Black and White first?', answer: 'No. The sequel carries its own story and repeats the starter choice, so it works as a first Unova game even though it continues the first one.' },
+      { question: 'What is new in Pokemon White 2?', answer: 'New areas to the south of Unova, new gym leaders and trainers in them, a wider move set, and a story that deals with what Team Plasma left behind.' },
+      { question: 'How many Pokemon can you carry?', answer: 'Six, as in the earlier games, and you can switch any of them into a battle to take on the type being used against you.' },
+    ],
+    tips: [
+      'Cover two types in the party, Unova gyms are built around a single weakness.',
+      'Use the world map to move between towns, it saves the long walks.',
+      'Try the seasonal routes, the weather changes which creatures are out.',
+    ],
+  },
+  'poker-battle-html5': {
+    howToPlay: [
+      'Draw cards at the start of the turn and pick the ones that form a hand.',
+      'Confirm the selection and the combination resolves as an attack or a block.',
+      'Hold on to a strong hand for a later turn if the opponent is not close.',
+      'Watch the opponent\'s remaining health, a block is often worth more than a hit.',
+    ],
+    faq: [
+      { question: 'How does a poker hand become an attack?', answer: 'The combination you confirm is ranked the usual way and the rank sets the damage it deals, so a stronger hand hits much harder than a pair.' },
+      { question: 'Can you block instead of attacking?', answer: 'Yes, a hand can be played as a defence, which absorbs the incoming attack instead of dealing damage of its own.' },
+      { question: 'What happens when I run out of cards?', answer: 'You draw again from the deck and rebuild your hand, so the round keeps moving until one side\'s health is gone.' },
+    ],
+    tips: [
+      'Play small pairs early, they chip away without spending your best cards.',
+      'Keep a straight or a flush in reserve for the turn the health is low.',
+      'Do not build a hand out of cards that will not complete it, throw those away.',
+    ],
+  },
+  'pool-battle-html5': {
+    howToPlay: [
+      'Drag the cue to line the shot up, then pull back to set the strength of the strike.',
+      'Pocket every ball of your own group before you touch the black eight ball.',
+      'Use the cushions to plan a bank shot when the direct line to a pot is blocked.',
+      'Check where the cue ball stops, because a scratch hands the table to your opponent.',
+    ],
+    faq: [
+      { question: 'Does Pool Battle use the standard eight-ball rules?', answer: 'Yes. Each player is given a group of balls, the eight ball is pocketed last, and a round ends when the black ball goes down in the right order.' },
+      { question: 'How do I take a shot in Pool Battle?', answer: 'You drag the cue to aim, set the power of the stroke and release to hit the white ball, and the shot is played out on the table from there.' },
+      { question: 'Can I play Pool Battle with a mouse alone?', answer: 'The table is played with pointer drags, so aiming, powering and striking all work with a mouse on a desktop without any keyboard input.' },
+    ],
+    tips: [
+      'Look at the line of the cue ball before you strike, since a scratch gives the table away.',
+      'Bank off a cushion when the pot is blocked, rather than forcing a thin cut.',
+      'Take the easy balls first and leave the cue ball in the middle of the table.',
+    ],
+  },
+  'prince-of-persia-the-two-thrones-java-2005': {
+    howToPlay: [
+      'Run, jump, climb the walls and swing from the poles to cross each stage.',
+      'Fight with the sword, block the strikes that land on you and time your own attacks.',
+      'Use the Dagger of Time to rewind a mistake before the enemy finishes you.',
+      'Collect sand vessels so the change into the Dark Prince can be held long enough.',
+    ],
+    faq: [
+      { question: 'Is this the same as the console version of The Two Thrones?', answer: 'Not exactly. This is the 2005 Gameloft mobile adaptation, a two-dimensional side-scrolling version of the console game rather than the release itself.' },
+      { question: 'What does the Dark Prince change?', answer: 'He moves faster and hits harder, but the change is limited by the sand vessels you pick up, and it drains away while it lasts.' },
+      { question: 'How does the Dagger of Time help?', answer: 'It rewinds the last few seconds, so a missed jump or a bad encounter can be replayed from the same point instead of from the stage.' },
+    ],
+    tips: [
+      'Keep the sand vessels for the bosses, since the change matters most there.',
+      'Rewind early rather than late, because the window for the rewind does not last.',
+      'Learn the wall climb and the pole swing, since the gaps get wider later on.',
+    ],
+  },
+  'raiden-arcade-1990': {
+    howToPlay: [
+      'Move the jet in eight directions and hold the Vulcan cannon down for a steady stream.',
+      'Charge the laser for the heavier shots and release it when a boss is in front of you.',
+      'Destroy the enemy carriers to release the power-up icons into the scroll.',
+      'Spend the Mega Bomb to clear the screen of bullets when the pattern closes in.',
+    ],
+    faq: [
+      { question: 'What weapons does the Raiden fighter carry?', answer: 'A rapid Vulcan cannon that fires while the button is held, and a laser that has to be charged up before it fires at all.' },
+      { question: 'What do the drones that follow the jet do?', answer: 'They are the Option power-ups. Each one flies beside the ship and repeats your shots at the same rate, which doubles the fire you have.' },
+      { question: 'How do I reach the stronger weapon levels?', answer: 'Pick up the same power-up icon several times and that weapon steps up in power, so what you take in the early waves decides how the later ones go.' },
+    ],
+    tips: [
+      'Take the power-up from the carrier first, since the extra weapon pays for the stage.',
+      'Save the Mega Bomb for a bullet pattern you cannot weave through.',
+      'Keep moving near the top of the screen, where the enemies arrive fastest.',
+    ],
+  },
+  'rainbow-six-rogue-spear-gba-2002': {
+    howToPlay: [
+      'Select a squad member and send him through the door you have chosen.',
+      'Mark positions on the map so the team moves in cover rather than in a line.',
+      'Work the objective first, whether that is a hostage or a bomb to disarm.',
+      'Hold the corridor when an ambush starts, and let the team fire from cover.',
+    ],
+    faq: [
+      { question: 'Is this the PC Rainbow Six or the handheld release?', answer: 'It is the Game Boy Advance release by SAFFIRE, built in 2002. It keeps the squad command and the counter-terrorism missions, compressed into a screen a handheld can hold.' },
+      { question: 'What can the squad do that a single soldier cannot?', answer: 'Each operative has a skill of his own, and the team can hold a room while one of them works on the objective. Splitting the job is the point of the thing.' },
+      { question: 'How do the enemies behave?', answer: 'They patrol and react to noise and to open sight lines, so a careless step or a lucky ambush for them can end the mission rather than just the guard.' },
+    ],
+    tips: [
+      'Send one member forward and keep the others at the door behind him.',
+      'Quiet a guard before you open the next room, since the noise spreads.',
+      'Read the patrol pattern on the map before you commit a whole squad.',
+    ],
+  },
+  'rayman-jaguar-1995': {
+    howToPlay: [
+      'Run and jump through the side-scrolling stages of the Glade and the zones beyond it.',
+      'Throw your hands at an enemy to knock it out, and let the hands fly back to you.',
+      'Use the Helicopter Hair to float over gaps that are too wide to jump.',
+      'Search the stage for the Electoons you have not found yet, and defeat the boss at the end.',
+    ],
+    faq: [
+      { question: 'Who is Rayman and what happened to his arms and legs?', answer: 'He is Ubisoft\'s limbless hero. His hands and feet are detached pieces that he throws ahead of himself and pulls back in, and the same motion is how he attacks.' },
+      { question: 'What are the Electoons?', answer: 'They are the small creatures Mr. Dark has taken, and finding them is the reason for exploring the stage rather than only running through it.' },
+      { question: 'Does the Jaguar version of Rayman match the other releases?', answer: 'It is the 1995 Atari Jaguar release, which keeps the thrown-hand combat and the collected creatures but is its own conversion rather than a port of the SNES game.' },
+    ],
+    tips: [
+      'Throw your hands at enemies from a distance rather than walking into them.',
+      'Look high and behind the scenery, because the Electoons are rarely in plain sight.',
+      'Keep the Helicopter Hair for the drops, since falling costs a life.',
+    ],
+  },
+  'resident-evil-3-nemesis-ps1-1999': {
+    howToPlay: [
+      'Explore the streets and the shops of Raccoon City and pick up the keys that open the way.',
+      'Dodge with the dodge button when a zombie closes in, rather than letting it swing first.',
+      'Fire the grenade launcher at the Nemesis, since a handgun will not slow it down.',
+      'Save at a typewriter with an ink ribbon, and carry a ribbon to every one you find.',
+    ],
+    faq: [
+      { question: 'What makes Resident Evil 3 different from the first Resident Evil?', answer: 'The camera follows Jill from behind instead of showing fixed rooms, and the story is a race out of the city rather than a search inside a mansion.' },
+      { question: 'Can I escape the Nemesis?', answer: 'Only for a while. The rocket launcher and the grenade launcher can bring it down, but it comes back and it hunts you through the streets.' },
+      { question: 'What do the typewriters do?', answer: 'They save the game, and every save costs an ink ribbon. Ribbons are limited, so saving has to be a decision rather than something automatic.' },
+    ],
+    tips: [
+      'Save at every typewriter you pass, since an unwinnable chase means the whole run again.',
+      'Keep the shells for the shotgun, because the handgun alone will not clear a crowd.',
+      'Dodge around a zombie instead of shooting it, and save the rounds for the Nemesis.',
+    ],
+  },
+  'rhythm-heaven-nds-2008': {
+    howToPlay: [
+      'Read the spoken instruction at the start of each scene, since it names the action wanted.',
+      'Tap the screen on the beat of the music, in time with the character on the display.',
+      'Hold or slide the stylus when the scene calls for it, and release on the last beat.',
+      'Play a scene a second time after a miss, since the pulse of that scene is what changes.',
+    ],
+    faq: [
+      { question: 'How is Rhythm Heaven related to Rhythm Tengoku Gold?', answer: 'It is the western release of the same 2008 Japanese handheld game, with the same scenes and the same rating system under the new name.' },
+      { question: 'What do the ratings after a scene mean?', answer: 'Each scene ends with a mark from the lowest one up to Superb, decided by how close your taps fell to the beat of the track.' },
+      { question: 'Do I need the stylus for every scene?', answer: 'No. Some scenes ask for button presses, and the page maps the keyboard and the touch input for the ones that need a tap or a hold.' },
+    ],
+    tips: [
+      'Listen to the music before you look at the screen, since the beat is the real prompt.',
+      'Do not tap early out of nervousness, because a late tap costs less than a rushed one.',
+      'Replay the scene that caught you out, since each one has its own steady pulse.',
+    ],
+  },
+  'rhythm-tengoku-gold-nds-2008': {
+    howToPlay: [
+      'Let each scene show what it wants, then answer with a tap, a hold or a slide of the stylus.',
+      'Follow the beat of the track rather than the movement of the figure on screen.',
+      'Press the face buttons when a scene asks for a button, since some tasks are not touch ones.',
+      'Keep the score bar in mind, because a Superb mark needs the timing of every note.',
+    ],
+    faq: [
+      { question: 'Is this the same game as Rhythm Heaven?', answer: 'Yes, this is the Japanese release that came out in 2008, and the western release a year later was published under the name Rhythm Heaven.' },
+      { question: 'What do the scenes look like?', answer: 'They are short comic situations, such as a training routine for a wrestler or a choir that needs conducting, and each one arrives with its own track.' },
+      { question: 'How is the score judged?', answer: 'The bar at the side of the screen fills with the notes you hit, and the rank at the end runs from a poor mark up to Superb.' },
+    ],
+    tips: [
+      'Watch the beat in the music rather than the character, since the figure often moves early.',
+      'A missed note is better than an extra note, so do not tap to fill a silence.',
+      'Work through the harder scenes after the first few, when your ear has settled.',
+    ],
+  },
+  'rhythm-tengoku-japan-gba-2006': {
+    howToPlay: [
+      'Press the A button on the beat when a scene asks for a tap.',
+      'Hold the A button for the length of the note when a scene asks for a hold.',
+      'Wait for the sound cue, since the music gives the timing before the screen does.',
+      'Keep a steady tap for a long run of notes instead of hitting one note at a time.',
+    ],
+    faq: [
+      { question: 'Which buttons do the scenes of the GBA Rhythm Tengoku use?', answer: 'The A button for the taps and holds that most scenes ask for, with the d-pad and the other buttons taking part in a few of them.' },
+      { question: 'Is this the first game of the series?', answer: 'It is the 2006 Game Boy Advance entry, which came after the Game Boy version and well before the Nintendo DS one.' },
+      { question: 'Why is the title marked as a Japanese release?', answer: 'The Game Boy Advance game came out in Japan first, and the western releases of the series carried different names, so check the title screen before you start.' },
+    ],
+    tips: [
+      'Nod your head with the beat, since the scenes run on the music more than on the screen.',
+      'Hold the button for the whole note, because letting go early breaks the chain.',
+      'Learn the sound that opens each scene, it is your warning before the first tap.',
+    ],
+  },
+  'richman-4-java-2005': {
+    howToPlay: [
+      'Roll the dice with the action button to move your piece around the board.',
+      'Buy the land you land on and add houses to raise what the others pay.',
+      'Pay rent when you stop on a property that belongs to another player.',
+      'Play a card from your hand to turn a rival around before it costs you.',
+    ],
+    faq: [
+      { question: 'How does a round of Richman 4 end?', answer: 'When every opponent has been driven into bankruptcy. The player who still holds cash and property at that point is the one left standing.' },
+      { question: 'What do the cards in Richman 4 do?', answer: 'They interrupt a turn rather than move you. A Stop card holds a rival in place, a Robbery card takes cash from him, and others alter what happens on the board.' },
+      { question: 'Are the Fortune God and Misfortune God part of the rules?', answer: 'They are random events rather than a fixed rule, so they can appear on a turn and swing the balance of the game in either direction without warning.' },
+    ],
+    tips: [
+      'Do not buy every square you land on, because the cash is what builds houses.',
+      'Save the Stop card for the turn when a rival stands next to your best land.',
+      'Keep a large bankroll, since the Misfortune God can take a lot out of it.',
+    ],
+  },
+  'ride-tales-html5-2026': {
+    howToPlay: [
+      'Choose a motorcycle or a vehicle, then pick the track you want to learn first.',
+      'Hold the throttle to build speed and brake before the tighter corners of the course.',
+      'Spend a boost on the straight sections, where the extra speed carries you further.',
+      'Use the shortcuts once you know the layout, they cut whole sections off the lap.',
+    ],
+    faq: [
+      { question: 'Do I need to install anything to play Ride Tales?', answer: 'No. It is an HTML5 release, so the game runs inside the browser page with keyboard or touch controls and no download at all.' },
+      { question: 'What is the difference between the motorcycles and the other vehicles in Ride Tales?', answer: 'The motorcycles lean and turn sharply, which suits tight corners, while the heavier vehicles hold their line better and carry more speed along the straights.' },
+      { question: 'How do I beat the other riders in Ride Tales?', answer: 'Position matters more than raw pace. Save the boosts for the straights and take the shortcuts when they are open, because the rival riders lose more time in traffic than you do.' },
+    ],
+    tips: [
+      'Learn one track before chasing a rival, the corners catch you out early on.',
+      'Spend boosts on the straights and save braking for the bends that follow.',
+      'Take a shortcut at the cost of a wide line, it is often the shorter route.',
+    ],
+  },
+  'roadster-rush-html5-2020': {
+    howToPlay: [
+      'Steer with the left and right arrow keys, or with a swipe on a touch screen.',
+      'Keep the car in a lane with clear space ahead, not in the gap beside you.',
+      'Collect the bonuses that sit along the road before the traffic covers them.',
+      'Watch for cars that change lanes, a gap that looks open can close in a second.',
+    ],
+    faq: [
+      { question: 'How do I score in Roadster Rush?', answer: 'The score counts the distance you survive and the rewards you pick up on the way, so staying alive longer and collecting the bonuses are the two things that matter.' },
+      { question: 'Can I play Roadster Rush on a phone?', answer: 'Yes. The page offers simple touch controls, so a swipe moves the car between lanes and the game needs no keyboard at all.' },
+      { question: 'What ends a run in Roadster Rush?', answer: 'A crash. The traffic keeps arriving and the road keeps tightening, so the run continues until a vehicle you could not get around hits you.' },
+    ],
+    tips: [
+      'Look further up the road than you think you need to, the cars move late.',
+      'Take the wider gap rather than the near miss, near misses end the run.',
+      'Keep a steady speed, sudden bursts of speed carry you into the traffic.',
+    ],
+  },
+  'rusty-lake-roots-flash-2016': {
+    howToPlay: [
+      'Pick a portrait on the Vanderboom family tree to open the life of that character.',
+      'Click on people, objects and the corners of the room to search for items.',
+      'Drag an item from the inventory onto the element it belongs to in the scene.',
+      'Read the numbers and symbols in the background, they connect one chapter to the next.',
+    ],
+    faq: [
+      { question: 'Is Rusty Lake: ROOTS the first game of the series?', answer: 'It is the opening chapter of the Rusty Lake series, and it introduces the seed, the family and the point-and-click puzzles that the later games carry on with.' },
+      { question: 'How do I solve the puzzles in Rusty Lake: ROOTS?', answer: 'Search the scene for items, read the numbers and symbols in the background, and try dragging each item onto the people and objects of the room until something happens.' },
+      { question: 'Do I have to play the chapters in order?', answer: 'The tree lets you open any portrait, but the chapters make more sense in order, since an object found in one life explains what happens in the next.' },
+    ],
+    tips: [
+      'Click on everything, including the parts of the room that look like background.',
+      'Read the symbols on the wall before you move anything, they are the hints.',
+      'Try one item on one object at a time, that way you see which pair worked.',
+    ],
+  },
+  'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003': {
+    howToPlay: [
+      'Pick one of the Bronze Saints before the stage starts and learn his moves.',
+      'Fight through the waves of lesser enemies to build the Cosmo meter.',
+      'Spend the Cosmo on the signature technique when a tougher enemy appears.',
+      'Jump between the platforms and dodge whatever the enemy at the end throws.',
+    ],
+    faq: [
+      { question: 'What does the Cosmo meter do?', answer: 'It fills as you fight and pays for the special techniques. A technique that needs a full meter stays out of reach until the lesser enemies have been beaten.' },
+      { question: 'Which Saints can I play as?', answer: 'The roster is drawn from the Bronze Saints of the anime, and each of them fights a little differently in speed and in the reach of his attacks.' },
+      { question: 'What happens at the end of a stage?', answer: 'A named enemy waits there with a pattern of attacks, so the fight comes down to dodging what you have already seen and striking in the gaps.' },
+    ],
+    tips: [
+      'Let the meter fill on the smaller enemies rather than pressing a special early.',
+      'Stay close when a boss swings, since the heavy attacks have a long reach.',
+      'Learn the move set of one Saint before you try a second one.',
+    ],
+  },
+  'saiyuuki-world-nes-1991': {
+    howToPlay: [
+      'Walk Goku to the right through the themed stages, jumping the gaps and the pits.',
+      'Swing the extendable staff to hit the demons, including the ones above you.',
+      'Pick up the magic items, including the cloud that lets Goku fly for a while.',
+      'Reach the end of each stage and defeat the boss that waits there.',
+    ],
+    faq: [
+      { question: 'What does the staff do in Saiyuuki World?', answer: 'It is Goku\'s weapon and it extends as he swings, so a hit reaches above his head and across the ledge in front of him, which many of the enemies need.' },
+      { question: 'Is this the same game as the NES Journey to the West?', answer: 'It is Jaleco\'s 1991 Famicom release, based on the novel, and the browser build plays that cartridge version, so the title screen and the button labels are worth checking.' },
+      { question: 'How do I rescue the princess in Saiyuuki World?', answer: 'The story sends Goku through the stages to defeat the demons that hold her, and each stage boss has to be beaten before the chapter moves on.' },
+    ],
+    tips: [
+      'Learn the enemy patterns in the first stages, the later ones reuse them faster.',
+      'Keep the cloud for the stage with the widest gaps, it saves a life.',
+      'Hit a boss when it recovers from a swing, that is the open moment.',
+    ],
+  },
+  'samurai-shodown-ii-arcade': {
+    howToPlay: [
+      'Insert a coin and press start, then pick the fighter you want to use.',
+      'Attack at the right distance, since the weapons of Samurai Shodown II reach further than most fighters.',
+      'Block and step back when the opponent presses, then punish the recovery of their swing.',
+      'Spend the Super Special Move once the rage gauge is full and the opponent is open.',
+    ],
+    faq: [
+      { question: 'What is the rage gauge in Samurai Shodown II?', answer: 'It fills as you take damage, and when it is full the Super Special Move becomes available, which deals enough damage to end a round in a single hit.' },
+      { question: 'Why does Samurai Shodown II feel slower than most arcade fighters?', answer: 'Because the weapons hit hard and reach far. Both fighters keep their distance and wait for an opening, so the pressure comes from the decision to attack rather than from speed.' },
+      { question: 'Can two people play Samurai Shodown II in the browser?', answer: 'The arcade original was built for two players, with a second set of controls, and the browser build keeps that same two-player setup.' },
+    ],
+    tips: [
+      'Learn the reach of your weapon first, it decides where you can safely stand.',
+      'Watch the opponent recover from a swing, that pause is the only safe opening.',
+      'Hold the Super Special for the last round, it decides rounds rather than damage.',
+    ],
+  },
   'san-andreas-html5-2004': {
     howToPlay: [
       'Use the map and the coloured marker to find the mission the story asks for next.',
@@ -577,6 +2449,96 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the weapon skill high at the gym, because the higher levels steady your aim.',
       'Buy a good car early, since the map is large and crossing it on foot takes hours.',
       'Save before a mission starts, so a restart costs you the street and not the whole session.',
+    ],
+  },
+  'sims-2-gba-2005': {
+    howToPlay: [
+      'Move your Sim across the grid to the object that meets the need you want to fill.',
+      'Eat at the refrigerator, sleep in the bed and use the shower before the mood drops.',
+      'Complete the wants in the Aspiration panel to earn points and spend them on rewards.',
+      'Take a job later on and use the Simoleons you earn to furnish the house.',
+    ],
+    faq: [
+      { question: 'How do the Aspiration points work in The Sims 2 on Game Boy Advance?', answer: 'Each want has its own meter. Fill the want and the meter rises, and once it is full the points can be exchanged for a reward that changes how the Sim lives.' },
+      { question: 'What happens if I ignore the needs of my Sim?', answer: 'Moodlets turn negative and the Sim starts to suffer, so the daily routine of eating, washing and sleeping has to be fitted in around the clock.' },
+      { question: 'Is this the same game as the PC version of The Sims 2?', answer: 'It is the 2005 Game Boy Advance release by Griptonite Games, so the map is much smaller and the systems are trimmed to what fits on a handheld.' },
+    ],
+    tips: [
+      'Set a routine for eating and sleeping, that keeps the moodlets off you.',
+      'Watch the clock in the corner, the day moves on while you plan.',
+      'Fill one want at a time, the meter only moves when the want is met.',
+    ],
+  },
+  'ski-safari-flash-2012': {
+    howToPlay: [
+      'Click or tap to jump the rocks, the cabins and the other obstacles on the slope.',
+      'Hold the click while you are in the air to throw a backflip and gain speed.',
+      'Click quickly after a crash, so Sven gets up before the avalanche reaches him.',
+      'Take a ride on a penguin, a yeti or a snowmobile whenever one appears.',
+    ],
+    faq: [
+      { question: 'How do I get Sven back up after a crash in Ski Safari?', answer: 'Keep clicking or tapping as fast as you can. The animation of getting back on his feet is short, and the avalanche catches you if it runs out first.' },
+      { question: 'What do the animals do in Ski Safari?', answer: 'A penguin glides, a yeti smashes through obstacles, an eagle carries Sven through the air and a snowmobile gives the most speed, so each ride suits a different part of the slope.' },
+      { question: 'Is Ski Safari a fixed level game or an endless one?', answer: 'It is endless. There is no finish line, the score counts how far you got and what you collected, and the run ends when the avalanche does.' },
+    ],
+    tips: [
+      'Land a flip cleanly, a broken one costs you the speed it should give.',
+      'Save the animals for the rough sections, they are faster than skiing.',
+      'Take the coin routes while a ride is active, the multiplier runs then.',
+    ],
+  },
+  'slay-the-spire-html5-2017': {
+    howToPlay: [
+      'Choose a character and then pick a route on the map, since the path sets the run up.',
+      'Play cards from your hand by spending Energy, and keep some back for the turn after.',
+      'Take a card after each fight, but only the ones that fit the deck you are building.',
+      'Heal or upgrade at a rest site, and cut a useless card at a merchant.',
+    ],
+    faq: [
+      { question: 'Why does Block not carry over between turns in Slay the Spire?', answer: 'It is reset at the start of every turn, so block has to be rebuilt each time. That is why a turn often needs a card for defence as well as one for damage.' },
+      { question: 'Should I take every card reward in Slay the Spire?', answer: 'Leave them out when they do not fit. A reward that does not suit the deck makes the fights harder, because the cards you want to draw get buried.' },
+      { question: 'What do the relics do in Slay the Spire?', answer: 'They are passive bonuses found in chests and from elite fights, and they change how the deck works, such as making a card stronger or giving energy back every turn.' },
+    ],
+    tips: [
+      'Keep the deck lean, every weak card you hold is one you can be dealt.',
+      'Save the potions for the fight where the plan has broken down.',
+      'Upgrade a card you already play, that improves every fight to come.',
+    ],
+  },
+  'snow-bros-arcade-1990': {
+    howToPlay: [
+      'Throw snow at one enemy at a time until it is wrapped into a ball on the floor.',
+      'Kick the ball along the ground so it rolls into the rest of the enemies.',
+      'Pick up a potion when it drops, since it raises your speed or your throwing range.',
+      'Keep moving along the lane, since a ball left on the ground can be kicked back at you.',
+    ],
+    faq: [
+      { question: 'How do you defeat the enemies in Snow Bros?', answer: 'Snow cannot kill anything on its own. An enemy has to be hit with snow until it becomes a ball, and a kick is what sends that ball into the others.' },
+      { question: 'Can two people play Snow Bros at once?', answer: 'It can. The cabinet has two players, Nick and Tom, and in a two-player game each snowman can throw snow and kick the balls.' },
+      { question: 'What do the potions do?', answer: 'They are temporary upgrades. One potion speeds up your walking, and another sends your snow further across the screen before it lands.' },
+    ],
+    tips: [
+      'Save a ball for a crowded group instead of kicking it at the first enemy in the way.',
+      'A kicked ball keeps going, so aim at the line of enemies rather than the nearest one.',
+      'Let a ball sit on the ground a moment, since the enemy you aimed at has usually walked past it by then.',
+    ],
+  },
+  'sonic-blast-gg-1996': {
+    howToPlay: [
+      'Run through each zone and gather rings, because a hundred of them adds a life.',
+      'Slide under the low barriers and jump the pits that split the platforms apart.',
+      'Break a monitor for a shield or a spell of invincibility before the zone boss appears.',
+      'Learn the layout of the first zone, since later zones reuse the same jumps in harder arrangements.',
+    ],
+    faq: [
+      { question: 'Is Sonic Blast the last Sonic game for the Game Gear?', answer: 'Yes, it is the final Sonic release on the handheld. Aspect Co. developed it for Sega in 1996, and no other Sonic game was made for the Game Gear.' },
+      { question: 'How does Sonic Blast differ from the older Game Gear games?', answer: 'The graphics were made in a pre-rendered 3D style, so the stages look like painted backgrounds with sprites on them rather than flat pixel art.' },
+      { question: 'Do rings matter in Sonic Blast?', answer: 'They decide how long you last. A hit taken while you hold no rings costs a life, and collecting a hundred rings gives an extra one.' },
+    ],
+    tips: [
+      'Take rings on the way past rather than doubling back, since the counter is what keeps you alive.',
+      'Save a monitor for the boss and let the shield take the hit a missed jump would have cost.',
+      'Try Knuckles on stages you have already cleared, since the two characters handle obstacles differently.',
     ],
   },
   'sonic-the-hedgehog-sms-1991': {
@@ -615,6 +2577,150 @@ export const en: Record<string, GameLocaleSection> = {
       'Watch the boss pattern before you rush in, because both endings need a clean jump.',
     ],
   },
+  'spider-man-2-nds-2004': {
+    howToPlay: [
+      'Hook a web line and swing between the buildings to cross Manhattan quickly.',
+      'Use the touch screen for the web shots and the prompts during a fight.',
+      'Run down the small crimes that light up on the city map as you travel.',
+      'Follow the story marker on the map, since the missions follow the film.',
+    ],
+    faq: [
+      { question: 'Is Spider-Man 2 on the DS the same as the film?', answer: 'It is built on the 2004 movie, and the story missions follow the plot and the cast of the film, though the free-roaming city is the game\'s own addition.' },
+      { question: 'What does the crime system do?', answer: 'Small street crimes appear around the map, and stopping them keeps the hero reputation up and brings a reward for the detour.' },
+      { question: 'Do I need the touch screen to swing?', answer: 'No. Swinging works with the buttons, while the touch screen is used for the web shots and for the quick-time prompts that come up during a boss encounter.' },
+    ],
+    tips: [
+      'Drop to the street before a boss, since the rooftops leave you nowhere to dodge.',
+      'Clear the crimes on your way to the marker rather than detouring later.',
+      'Answer the prompt as soon as it appears, because the fight does not wait.',
+    ],
+  },
+  'spin-master-arcade-1993': {
+    howToPlay: [
+      'Walk Joe forward and swing the yo-yo to clear the enemies in the room.',
+      'Jump while you swing to add the spin attack to the hit.',
+      'Hold the attack button to throw Poochy at a target out of reach.',
+      'Collect the strength items before the boss at the end of the world.',
+    ],
+    faq: [
+      { question: 'How does the yo-yo attack work?', answer: 'It sweeps a full circle around Joe, so it reaches enemies beside and behind him. A jump turned into a spin gives the swing more force.' },
+      { question: 'What is Poochy for?', answer: 'The dog follows Joe and can be thrown at an enemy that is too far away for the yo-yo. He returns afterwards, so he is not thrown for nothing.' },
+      { question: 'Is Spin Master an arcade game or a console conversion?', answer: 'It is the 1993 Data East arcade platformer, and the browser build plays that machine version rather than a home conversion of it.' },
+    ],
+    tips: [
+      'Throw Poochy at the enemy on the far ledge instead of walking over to him.',
+      'Swing the yo-yo while jumping when a group closes in around you.',
+      'Read the boss wind-up before you swing, since the pattern repeats.',
+    ],
+  },
+  'starcraft-brood-war-html5-1998': {
+    howToPlay: [
+      'Send your workers to mine minerals first, since nothing else can be built before the income starts.',
+      'Raise supply structures ahead of production, or a large army will stop at the population limit.',
+      'Scout the opponent\'s base early with a cheap unit, since the map decides the opening.',
+      'Bind your army to control groups, so you can move it and check the map in one motion.',
+    ],
+    faq: [
+      { question: 'Is StarCraft: Brood War a separate game from StarCraft?', answer: 'It is the expansion. It adds campaigns for the three races, new units and new maps, and it is the version that made the series a competitive standard.' },
+      { question: 'Do the three races play differently in Brood War?', answer: 'They do. Terran, Zerg and Protoss each start from a different base building and build their units and their defences in their own way, so the opening differs by race.' },
+      { question: 'What does the browser version of Brood War run?', answer: 'The page runs an HTML5 adaptation of the DOS release, so the campaigns and the unit rosters are the ones from the 1998 expansion rather than a modern remake.' },
+    ],
+    tips: [
+      'Start mining vespene gas as soon as the geyser is finished, since it pays for the next tier.',
+      'Watch the production tab rather than the base, because a unit you never queued is a mistake.',
+      'Do not attack before your supply and your tech are ready, since a timing push without them ends the game.',
+    ],
+  },
+  'street-fight-iii-new-generation-arcade-1997': {
+    howToPlay: [
+      'Learn one special for your fighter and use it to space the opponent, since the inputs are short.',
+      'Block low and high as the hits come, then punish the recovery of a whiffed special.',
+      'Throw when your opponent is in a corner and blocking, because a throw beats a block.',
+      'Watch the super meter and spend it on a combo that has already landed two hits.',
+    ],
+    faq: [
+      { question: 'What separates New Generation from Street Fighter II?', answer: 'The inputs are simplified and the roster is much wider. The four bosses can be picked from the start and Akuma joins the cast, and every special comes from a short motion plus one button.' },
+      { question: 'Can the bosses be played in New Generation?', answer: 'Balrog, Vega, Sagat and M. Bison stood at the end of the earlier tournament as bosses, and here they are ordinary fighters with their own strengths and their own movesets.' },
+      { question: 'Which version does this page run?', answer: 'The arcade release of 1997, the cabinet version the series was built around, so the matches behave as they did on the arcade board.' },
+    ],
+    tips: [
+      'Link a light hit into a special, since the game counts the follow-up as part of the same combo.',
+      'Push your opponent towards a corner early, because the wall takes away the room they need to escape.',
+      'Spend the super meter on a long combo rather than a single hit, since it does not come back quickly.',
+    ],
+  },
+  'street-fighter-arcade-1987': {
+    howToPlay: [
+      'Throw a Hadouken with a quarter circle forward and punch, to keep a rushing opponent away.',
+      'Use the Shoryuken when your opponent jumps towards you, since it lifts them out of the jump.',
+      'Hold back to block, and step away from the corner when the round clock gets low.',
+      'Watch the health bar rather than the opponent, since a punch does not reach far enough to trade freely.',
+    ],
+    faq: [
+      { question: 'How many characters are in the first Street Fighter?', answer: 'Only two, Ryu and Ken, and they fight with identical moves. The game puts them through the same series of opponents and then turns the pair against each other.' },
+      { question: 'What buttons does the arcade Street Fighter have?', answer: 'A joystick and a pair of action buttons. Every special in the game comes from a joystick motion combined with one of those buttons.' },
+      { question: 'Can the original Street Fighter still be played?', answer: 'Yes, this page runs the 1987 arcade release in the browser, with its two-character roster and its motion inputs unchanged.' },
+    ],
+    tips: [
+      'Learn the Hadouken motion until it comes out without thinking, since it controls the whole screen.',
+      'Save the Shoryuken for a jumping opponent, because it hits harder than an ordinary punch.',
+      'Keep the distance and wait for the mistake, because Ryu cannot win a close trade.',
+    ],
+  },
+  'street-fighter-ii-champion-edition-arcade-1992': {
+    howToPlay: [
+      'Pick a fighter and learn its quarter-circle specials, since the projectiles decide the first half of a round.',
+      'Block by holding away from the opponent, and use the guard to start a counter.',
+      'Walk your opponent into a corner, where there is no room left for a jump-in.',
+      'Study your own character in a mirror match, because you will fight its habits as well as its moves.',
+    ],
+    faq: [
+      { question: 'Which fighters can you choose in Champion Edition?', answer: 'Ryu, Ken, Chun-Li and Zangief, plus the four Grand Masters Balrog, Vega, Sagat and M. Bison, who became selectable instead of acting only as the final boss.' },
+      { question: 'What is a mirror match?', answer: 'It is a fight against the same character you picked, so you know its reach and its weaknesses in advance. It is a good way to find the holes in your own game.' },
+      { question: 'How does Champion Edition differ from the original Street Fighter II?', answer: 'The four bosses became playable, Zangief joined the list, mirror matches were added, and the characters were given new colour schemes.' },
+    ],
+    tips: [
+      'Learn one projectile and one anti-air special for your fighter, and you can handle most of the roster.',
+      'Save a super for the end of the round, since the meter fills slowly enough to waste.',
+      'Block low and high separately, because a sweep is the usual way a round opens.',
+    ],
+  },
+  'street-fighter-ii-the-world-warrior-other-1991': {
+    howToPlay: [
+      'Throw a projectile with a quarter circle forward, so your opponent has to walk into it.',
+      'Hold back to charge a special, then press forward to release it on your opponent.',
+      'Use the Flash Kick against a jump, since it covers the ground the jump leaves open.',
+      'Watch the corner, because a blocked jump there has nowhere left to land.',
+    ],
+    faq: [
+      { question: 'Who is new in The World Warrior?', answer: 'Guile, E. Honda, Dhalsim and Blanka join Ryu, Ken and Chun-Li, and each of the newcomers has a fighting style of his own.' },
+      { question: 'What is a charge move?', answer: 'It is a special that needs a direction held for a few seconds and then the opposite direction pressed, such as Guile\'s Sonic Boom. It takes time to set up, so it is easy to lose.' },
+      { question: 'How does this differ from the later Champion Edition?', answer: 'Champion Edition replaced part of this roster with the four bosses, added Zangief and brought in the mirror match, so the two boards hold different fighters.' },
+    ],
+    tips: [
+      'Pick one charge move and learn it before you learn anything else, since it beats a plain approach.',
+      'Block with the low guard as well as the high one, because the sweep is the usual opener.',
+      'Use the corner to your advantage, because the jump-in that works in the middle fails there.',
+    ],
+  },
+  'streets-of-rage-genesis-1991': {
+    howToPlay: [
+      'Walk to the right and clear every enemy on the screen before the stage moves on.',
+      'Grab a thug and throw him into the group, so one throw handles several at once.',
+      'Pick up a pipe or a knife from the floor and swing it at the crowd.',
+      'Save a food item for the boss, because the health bar does not refill on its own.',
+    ],
+    faq: [
+      { question: 'Who can you play as in Streets of Rage?', answer: 'Axel and Blaze, and they share the same three stages and the same enemies. Axel hits harder, Blaze moves faster, and the route through the city is the same for both.' },
+      { question: 'How do the special attacks work?', answer: 'Each character has one special that costs a small amount of your own health. It is meant for a crowded screen, where a normal punch cannot reach every enemy at once.' },
+      { question: 'Are there weapons in Streets of Rage?', answer: 'Yes. Pipes and knives lie around the stages and can be picked up and swung or thrown, though a weapon only lasts for a while before it is spent.' },
+    ],
+    tips: [
+      'Throw a thug into the others instead of punching him, since the crowd is the real problem.',
+      'Pick up the weapon whenever one appears, because a bare fist is a slow way to clear a screen.',
+      'Save the special for the moment the screen is full, since it costs health to use.',
+    ],
+  },
   'subway-surf-web-html5-2012': {
     howToPlay: [
       'Change between the three lanes with the arrow keys, or with a swipe on a touch screen.',
@@ -631,6 +2737,150 @@ export const en: Record<string, GameLocaleSection> = {
       'Stay in the middle lane when a train arrives, since it gives you time to read both sides.',
       'Bank the coins early, because a full total buys the upgrades that make the later pace easier.',
       'Slide rather than jump at a low barrier, since a jump lands you on the train behind it.',
+    ],
+  },
+  'suma-flash-2006': {
+    howToPlay: [
+      'Aim the launcher with the mouse so it points at the part of the chain you want to hit.',
+      'Click to fire the loaded ball into the chain and match three of the same colour.',
+      'Watch the ball waiting in the launcher, since the next shot is decided by its colour.',
+      'Use the slowing, reversing and exploding balls when the chain bunches near the end.',
+    ],
+    faq: [
+      { question: 'Is Suma the same game as Zuma?', answer: 'No. Suma is a 2006 Flash puzzle game inspired by Zuma, with its own stages and its own launcher handling, rather than a port of the arcade original.' },
+      { question: 'What do the special balls do?', answer: 'One slows the chain down, one reverses its direction, and one explodes and clears the marbles around it, so a group of the same colour can be taken in one go.' },
+      { question: 'How do I lose a stage in Suma?', answer: 'The chain keeps moving towards the danger zone at the end of the track, and once marbles reach that zone the stage is over.' },
+    ],
+    tips: [
+      'Fire into the middle of a group of three, because the pull-back can set off a second match.',
+      'Save the slowing ball for the moment when the chain is close to the danger zone.',
+      'Shoot the pair of same-coloured marbles at the head of the chain to thin it out.',
+    ],
+  },
+  'super-contra-nes-1988': {
+    howToPlay: [
+      'Move with the D-pad, jump to clear gaps, and shoot in the direction you are facing.',
+      'Open the floating capsules to pick up the Spread Gun and the Laser.',
+      'Push up the screen in the pseudo-3D stages and dodge what fires from the foreground.',
+      'Reach the end of each of the eight stages and take down the boss waiting there.',
+    ],
+    faq: [
+      { question: 'How is Super Contra different from Contra?', answer: 'Contra was built from side-scrolling and vertical scrolling stages. Super Contra adds pseudo-3D sections where you move into the screen, and it also brings in more enemy types.' },
+      { question: 'What is the difference between the Spread Gun and the Laser?', answer: 'The Spread Gun fires in five directions at once and covers a crowd. The Laser is a narrow beam that hits harder along one line, which suits a corridor or a boss.' },
+      { question: 'Is this the arcade Super Contra or the Famicom version?', answer: 'It is the Famicom release of the 1988 game, the one sold in Japan as Super C, with a stage layout of its own rather than a straight copy of the arcade board.' },
+    ],
+    tips: [
+      'Keep jumping as you shoot, since many soldiers fire along the floor of the walkway.',
+      'Take the Spread Gun early, because the groups of soldiers grow as the stages go on.',
+      'Watch the boss pattern for a full round before you commit a life to it.',
+    ],
+  },
+  'super-double-dragon-snes-1992': {
+    howToPlay: [
+      'Choose Billy or Jimmy Lee, and take the fight from left to right through each street.',
+      'Hold the L or R button to block an attack instead of losing health.',
+      'Chain punches and kicks, and add a jump attack to knock a crowd down.',
+      'Pick up the knives and the bats that fall from the gang members you defeat.',
+    ],
+    faq: [
+      { question: 'What does the block button do?', answer: 'It stops a blow that would otherwise land, so you can block a combination and answer with a counter once the enemy has finished it.' },
+      { question: 'Which two brothers do you pick?', answer: 'Billy and Jimmy Lee, the two brothers from the series. They have their own strengths and their own special moves.' },
+      { question: 'Can two people play Super Double Dragon?', answer: 'Yes, two players can share the screen, each taking one brother and working through the same stages at the same time.' },
+    ],
+    tips: [
+      'Block the first hit of a combination, then counter while the enemy is still recovering.',
+      'Save the super move for a crowded stage rather than for a single enemy.',
+      'Use the knife when you are surrounded, since it reaches further than a punch.',
+    ],
+  },
+  'super-mario-3d-world-64-n64-2017': {
+    howToPlay: [
+      'Choose a character on the file select or act select screen with the D-pad.',
+      'Use that character\'s own jump and special move to reach the stars in each course.',
+      'Jump into the paintings inside the castle to open the course you want to play.',
+      'Switch characters when a course resists you, since each one reaches differently.',
+    ],
+    faq: [
+      { question: 'Is Super Mario 3D World 64 an official Nintendo game?', answer: 'No. It is a modification of Super Mario 64 built by Kaze Emanuar in 2017, so the browser build runs a community hack rather than a retail release.' },
+      { question: 'How many characters can I play?', answer: 'Five, and each one has its own skills and its own voice, so the same course plays differently depending on who is selected.' },
+      { question: 'What does each character bring?', answer: 'Mario spins through the air, Luigi jumps higher than the rest but is slippery, Toad is quick but weak at vertical leaps, and Peach floats briefly.' },
+    ],
+    tips: [
+      'Try a second character on the first course, because their reach differs a lot.',
+      'Read the voice lines, since the cast talks to each other during a course.',
+      'Use the spin jump on the wide gaps and the float for the narrow ledges.',
+    ],
+  },
+  'super-mario-64-n64-1996': {
+    howToPlay: [
+      'Move Mario around the castle grounds and step into a painting to enter a course.',
+      'Finish the task in each course, such as beating a boss or winning a race.',
+      'Bring the Power Stars back to the castle, since the count opens the next door.',
+      'Learn the long jump and the wall jump, because both open routes to hidden stars.',
+    ],
+    faq: [
+      { question: 'How do I open the locked doors in the castle?', answer: 'Each door asks for a certain number of Power Stars, and some also require a specific star to be found first, so the courses have to be cleared in a rough order.' },
+      { question: 'What do the stars in each course ask for?', answer: 'They differ from course to course: some are a boss fight, some a race against a clock, some a timed coin hunt, and some a hidden spot that has to be found.' },
+      { question: 'Where does Bowser appear in Super Mario 64?', answer: 'He waits at the top of the castle, and the path to him opens only after enough Power Stars have been collected across the whole castle.' },
+    ],
+    tips: [
+      'Collect the stars in the easier courses first, because the count is what unlocks the rest.',
+      'Look for the ground pound and the wall jump, since many stars sit above a ledge.',
+      'Check the paintings in the halls, since a course can be missed for a long time.',
+    ],
+  },
+  'super-mario-advance-gba-2001': {
+    howToPlay: [
+      'Pick Mario, Luigi, Toad or Princess Peach before the stage starts.',
+      'Pull a vegetable or an object out of the ground to pick it up.',
+      'Throw what you are carrying at an enemy, since most of them cannot be stomped.',
+      'Use the turnip or the fire flower on the boss at the end of the stage.',
+    ],
+    faq: [
+      { question: 'Which Super Mario game is this a remake of?', answer: 'It is the Game Boy Advance remake of Super Mario Bros. 2, the NES game where Mario pulls things out of the ground and throws them instead of jumping on enemies.' },
+      { question: 'Do the four characters play the same stages differently?', answer: 'Yes, in the sense that each of them can lift a different set of objects, so what a level expects you to carry depends on who you chose.' },
+      { question: 'What can you throw at the enemies?', answer: 'Vegetables and other objects found in the ground, among them turnips, fire flowers and berries, and some of them do more than a plain hit.' },
+    ],
+    tips: [
+      'Try the turnip on a group of enemies, because it falls on them from above.',
+      'Pick up a mushroom early, since it makes your character large enough to carry more.',
+      'Lose a life on purpose when you are stuck, so the stage restarts with full health.',
+    ],
+  },
+  'super-mario-bros-3-nes-1988': {
+    howToPlay: [
+      'Move Mario with the D-pad, run with the button held down, and jump over the enemies.',
+      'Break the blocks for coins and for the power-ups that are hidden inside them.',
+      'Use the Super Leaf to fly over the parts of a stage that cannot be walked.',
+      'Beat the Koopaling in the fortress or the airship at the end of each world.',
+    ],
+    faq: [
+      { question: 'How many worlds are in Super Mario Bros 3?', answer: 'Eight, and the last of them is where Bowser holds the princess. Each of the others closes with a Koopaling waiting in a fortress or an airship.' },
+      { question: 'What does the Super Leaf do?', answer: 'It turns Mario into a raccoon with a tail, which lets him fly and reach the secret areas that a plain jump cannot.' },
+      { question: 'What are the Toad Houses for?', answer: 'They are the mushroom shops that sit between the stages, and they sell the item that the stage you have just finished did not give you.' },
+    ],
+    tips: [
+      'Spend the coins on extra lives before you reach the later worlds.',
+      'Carry the Super Leaf into a stage, since flight opens the high routes.',
+      'Look for the Frog Suit in the water stages, where jumps alone are not enough.',
+    ],
+  },
+  'super-mario-bros-crossover-flash-2010': {
+    howToPlay: [
+      'Choose a hero from the roster at the start of a level and again after losing a life.',
+      'Run and jump through the stages with the movement of the character you picked.',
+      'Use the hero\'s own weapon, such as Link\'s sword or Samus\'s arm cannon.',
+      'Reach the flagpole at the end of the level to finish the stage.',
+    ],
+    faq: [
+      { question: 'Is this an official Nintendo game?', answer: 'No. It is a fan-made crossover built in 2010 with Adobe Flash, so the roster, the stages and the music are a community production rather than a Nintendo release.' },
+      { question: 'Which characters can I play?', answer: 'Mario, Link, Mega Man, Samus, Simon Belmont and Bill Rizer, each with the abilities and the physics of his own NES game.' },
+      { question: 'Do the levels follow the original Super Mario Bros.?', answer: 'They are a recreation of the original stages, which means the layout stays familiar even when the hero running through it is not.' },
+    ],
+    tips: [
+      'Learn the jumps of the hero you pick, since the physics are not the same for all.',
+      'Use the character ability for the wide gaps, because a plain jump is short.',
+      'Swap heroes after a life is lost, when a stage is not going your way.',
     ],
   },
   'super-mario-bros-nes-1985': {
@@ -651,6 +2901,114 @@ export const en: Record<string, GameLocaleSection> = {
       'Look for the hidden block near the start of a level, since the coins there pay for a bigger Mario.',
     ],
   },
+  'super-mario-world-snes-1990': {
+    howToPlay: [
+      'Pick Mario or Luigi, then start from the map and choose a level of Dinosaur Land.',
+      'Jump on Goombas and Koopa Troopas, and let Yoshi eat the enemies you reach first.',
+      'Hold the run button and glide with the cape feather to reach the high ledges.',
+      'Look for keyholes and secret exits, since they open the stages you cannot reach normally.',
+    ],
+    faq: [
+      { question: 'What does Yoshi do that Mario cannot?', answer: 'Yoshi swallows enemies whole, and a coloured shell he eats gives him a special move of its own, such as breathing fire or kicking the shell forward.' },
+      { question: 'What is the cape feather for?', answer: 'It lets you glide across wide gaps and spin through enemies, and several of the hidden rooms in the game can only be entered that way.' },
+      { question: 'How do you reach Star Road?', answer: 'Collect the hidden key coins in the levels and carry them to the keyholes, which open the door to the secret world of tougher stages.' },
+    ],
+    tips: [
+      'Ride Yoshi over a group of enemies instead of jumping on them one by one.',
+      'Check the map for the stages you have not cleared, because Star Road hides behind them.',
+      'Hold on to the mushroom for the castle stages, where the floors are full of spikes.',
+    ],
+  },
+  'sword-and-sandals-2-flash-2002': {
+    howToPlay: [
+      'Create a gladiator and put your points into strength, accuracy and agility before the first fight.',
+      'On your turn, choose a plain attack, a special move or a guard, and watch the energy bar.',
+      'Spend the gold you win on weapons and armour in the shop between opponents.',
+      'Keep some energy in reserve, since a fighter with an empty bar has nothing left to defend with.',
+    ],
+    faq: [
+      { question: 'Is Sword and Sandals 2 a browser game?', answer: 'That is right. Oliver Joyce wrote it in Flash for the browser, so the version on this site runs without a cartridge, a console or an install.' },
+      { question: 'How do the attributes change the fights?', answer: 'Strength raises the damage you deal, accuracy changes how often you hit, and agility changes how often the opponent misses you.' },
+      { question: 'What is the energy bar for?', answer: 'The special moves cost energy, so a fighter that spends it on every attack has nothing left to defend with when the opponent answers back.' },
+    ],
+    tips: [
+      'Spread the first points across all three attributes instead of pouring them into strength.',
+      'Guard on the turn after a heavy hit, since a special move costs more energy than a plain swing.',
+      'Buy the weapon before the armour when the gold is short, because it changes the damage most.',
+    ],
+  },
+  'tamaweb-html5-2026': {
+    howToPlay: [
+      'Feed your pet the food it asks for, then check what it wants next.',
+      'Use the bath and the toilet options to keep the care rating up through the day.',
+      'Play the mini-games and cook a meal with the camera to raise its happiness.',
+      'Visit the hub to meet other players\' pets and collect likes for your own.',
+    ],
+    faq: [
+      { question: 'Is Tamaweb based on the Tamagotchi?', answer: 'It is inspired by the modern Tamagotchi devices and keeps the same idea of a small creature whose wants have to be answered, but it runs in a browser.' },
+      { question: 'How many characters can the pet become?', answer: 'More than 300 are in the game, and the stage your pet grows into depends on how it is fed, cleaned and played with over the days.' },
+      { question: 'Does Tamaweb need a connection to play?', answer: 'The care part works on its own. The hubchi hub, where you meet other players\' pets and go on dates, is the part that needs the network.' },
+    ],
+    tips: [
+      'Answer the specific wants first, since a fulfilled want is what the care rating counts.',
+      'Cook a meal with the camera early in the day, while the light is good enough for it.',
+      'Look at the room at night, since the lighting and the weather change as the cycle turns.',
+    ],
+  },
+  'teenage-mutant-ninja-turtles-tournament-fighters-nes-1993': {
+    howToPlay: [
+      'Pick Leonardo, Raphael, Michelangelo or Donatello, and learn the specials of that one first.',
+      'Read the movement of the opponent and block the attacks you cannot answer.',
+      'Spend the super meter on a finishing move when the opponent is one hit from losing.',
+      'Keep the opponent away from the corner, since a cornered fighter has nowhere to retreat to.',
+    ],
+    faq: [
+      { question: 'What is different from the earlier Konami TMNT arcade games?', answer: 'Those let you change into another turtle as you lost health. Here the fighter stays as it was picked, and the game is a straight fight.' },
+      { question: 'Who is on the roster?', answer: 'The four turtles fight Shredder and the Foot Clan, and allies such as April O\'Neil and Casey Jones are playable on their own terms.' },
+      { question: 'How long does a round last?', answer: 'Each round runs against a clock, so when the time is up the fighter with more health wins, and the round count decides the match.' },
+    ],
+    tips: [
+      'Pick a turtle whose reach suits you and stay with it rather than trying all four.',
+      'Block the low sweeps rather than trying to jump over them.',
+      'Save the super for the last round of the match, when the damage is needed most.',
+    ],
+  },
+  'tekken-3-ps1-1997': {
+    howToPlay: [
+      'Walk the opponent to the wall, where a jump-in is hard to defend against.',
+      'Sidestep away from a punch, then counter while they are still recovering.',
+      'Use a launcher to send them into the air and follow it with a combo.',
+      'Throw from close range when the guard is holding, since a throw beats a block.',
+    ],
+    faq: [
+      { question: 'What is new in Tekken 3?', answer: 'Sidestepping. Every character can slip sideways out of an attack, and that movement is what creates the openings a combo needs.' },
+      { question: 'How do you beat a blocking opponent?', answer: 'Break the guard with a throw or a low kick, then take the free hits while the opponent is still blocking.' },
+      { question: 'Does Tekken 3 have a super meter?', answer: 'Not one meter for everyone. Some fighters get stronger as their health drops, and others have no meter at all, so the movelist is worth reading.' },
+    ],
+    tips: [
+      'Sidestep the low kick, since it is harder to block than it looks.',
+      'Learn one launcher and one follow-up for each character you use.',
+      'Throw at the corner, where the opponent has no room to back off.',
+    ],
+  },
+  'the-king-of-fighters-95-arcade-1995': {
+    howToPlay: [
+      'Choose three fighters and set the order they will enter in before the match starts.',
+      'Guard a standing strike by holding the stick back, and roll under a projectile.',
+      'Cancel a normal attack into a special to build the combo and fill the gauge.',
+      'Hold the Desperation Move for a round that is going against you.',
+    ],
+    faq: [
+      { question: 'Which characters are new in The King of Fighters \'95?', answer: 'Iori Yagami, who uses purple flame, and Hwoarang, who fights from a taegeuk stance that switches the way his attacks come out.' },
+      { question: 'How does the team fight work?', answer: 'Three fighters from each side, one at a time. A fighter who loses is out of the match, so the third one inherits whatever the first two left behind.' },
+      { question: 'What does the power gauge do?', answer: 'It fills as hits land on either side and pays for the super moves, including the Desperation Move that clears the screen.' },
+    ],
+    tips: [
+      'Set the team order on the select screen, since it decides who inherits the pressure.',
+      'Roll under the fireballs, because a standing guard will not stop them.',
+      'Save the Desperation Move for the last fighter of the team.',
+    ],
+  },
   'the-king-of-fighters-97-plus-arcade-1997': {
     howToPlay: [
       'Pick a team of three, and try the unlocked Orochi fighters, whose specials hit harder.',
@@ -667,6 +3025,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Practise the roll, since it answers the fireballs that a standing guard does not stop.',
       'Poke with the long normal attack before you commit to a special move.',
       'Keep gauge for a super, because a round rarely turns without one.',
+    ],
+  },
+  'the-king-of-fighters-99-arcade-1999': {
+    howToPlay: [
+      'Pick three main fighters and a striker, then set the order they will appear in.',
+      'Call the striker for a quick attack when a combo needs to be extended.',
+      'Call the striker when you are being pressured, since it can push the opponent away.',
+      'Guard the low attacks by holding down and back, and use the gauge for a super.',
+    ],
+    faq: [
+      { question: 'What is a striker?', answer: 'A fourth character on the team screen who does not fight one on one. You call it in for a single attack, or to interrupt an opponent who is pressuring your fighter.' },
+      { question: 'Who is K\'?', answer: 'The new fighter introduced in \'99, standing at the front of the NESTS story and built for fast movement rather than for staying put.' },
+      { question: 'How many characters are in a match?', answer: 'Each side sends in three fighters who meet one opponent at a time. The striker only steps in for a moment and never takes a turn of its own.' },
+    ],
+    tips: [
+      'Call the striker to extend a combo, since it lands while the opponent is still falling.',
+      'Keep the striker for defence when the opponent starts a long string of hits.',
+      'Watch who the striker belongs to, since a defeated fighter takes the helper down as well.',
+    ],
+  },
+  'the-king-of-fighters-kyo-ps1-1998': {
+    howToPlay: [
+      'Walk the world map and talk to the fighters, since the answers you give decide who joins you.',
+      'Enter a battle and pick a command, then choose the special move that answers the enemy\'s plan.',
+      'Fill the power gauge during the fight and spend it on a desperation move when health is low.',
+      'Watch the health of all three team members, because a bad round carries into the next.',
+    ],
+    faq: [
+      { question: 'Is this a fighting game?', answer: 'Not in the usual sense. The battles are turn-based and grid-based, with commands chosen one after another, while the rest of the game is an adventure.' },
+      { question: 'How do you recruit the team?', answer: 'Through the conversations on the map. The choices you make in those talks influence who agrees to fight beside Kyo in the tournament.' },
+      { question: 'What is the power gauge for?', answer: 'It fills as the rounds go by and pays for the desperation moves, which are the strongest attacks the characters have.' },
+    ],
+    tips: [
+      'Talk to everyone on the map before the tournament, since the team decides the later rounds.',
+      'Choose the move that answers the enemy\'s plan rather than the one that looks strongest.',
+      'Watch the whole team\'s health, not only Kyo\'s, before you spend the gauge.',
+    ],
+  },
+  'the-legend-of-the-condor-heroes-ps1-2000': {
+    howToPlay: [
+      'Read the opponent\'s stance and pick the attack family that counters it, since that decides the damage.',
+      'Gather internal energy during a fight and spend it on the stronger techniques you have learned.',
+      'Talk to the people in each town, because masters, items and the next chapter of the story are found there.',
+      'Carry remedies into the harder encounters, since a lost battle can empty your stock of healing items.',
+    ],
+    faq: [
+      { question: 'How do the battles work in The Legend of the Condor Heroes?', answer: 'They are fought in turns, and every technique belongs to a family that counters another. Reading the stance the enemy has taken and choosing the right attack is worth more than striking at random.' },
+      { question: 'Can Guo Jing learn new martial arts along the way?', answer: 'He can. Masters met in the towns and on the road teach further techniques, and the stronger ones draw on your internal energy when you use them.' },
+      { question: 'Does the browser version need an install?', answer: 'Nothing has to be installed. The page runs the 2000 PlayStation release in an embedded player, so the game opens in the page itself without a download.' },
+    ],
+    tips: [
+      'Watch the opponent\'s stance before you commit, because the counter is worth more than the extra damage.',
+      'Hold your internal energy for a boss rather than spending it on the first opponents of the fight.',
+      'Take a technique from every master you meet, since the story keeps the useful ones for the later duels.',
     ],
   },
   'the-legend-of-zelda-breath-of-the-wild-switch-2017': {
@@ -687,6 +3099,114 @@ export const en: Record<string, GameLocaleSection> = {
       'Save before a Divine Beast fight, since a boss you cannot retry means a long walk back.',
     ],
   },
+  'the-legend-of-zelda-ocarina-of-time-n64-1998': {
+    howToPlay: [
+      'Explore the fields and the villages, and talk to the people who point you towards the next goal.',
+      'Find the item hidden in each dungeon, since the puzzle and the boss both answer to it.',
+      'Play the songs on the ocarina to open doors, raise the sun or cross the water.',
+      'Grow Link from a child into an adult, because the second half opens only after the sword is set.',
+    ],
+    faq: [
+      { question: 'How does the change in Link\'s age affect the game?', answer: 'The story is played as a child and then as an adult. The Master Sword is what carries you from one to the other, and the map and the enemies change along with it.' },
+      { question: 'What are the ocarina songs used for?', answer: 'They solve things the sword cannot, such as opening a locked door, waking the sun for a gate or carrying a Deku Baba across a gap of water.' },
+      { question: 'Is the Nintendo 64 version playable in a browser?', answer: 'The page runs the 1998 Nintendo 64 release in an embedded player, so it opens inside the page and needs no install on your own machine.' },
+    ],
+    tips: [
+      'Learn Saria\'s Song early, since it opens the way through the forest and the meadow.',
+      'Lock on with the targeting button, which makes the sword land where you expect it to.',
+      'Look at the map on every floor of a dungeon, because the stairs are easy to walk past.',
+    ],
+  },
+  'the-legend-of-zelda-the-minish-cap-gba-2004': {
+    howToPlay: [
+      'Put on the Minish Cap when a path is too small for Link, and take the routes only the tiny size opens.',
+      'Collect the elemental blades and carry them to the Picori Blade as you find them.',
+      'Search each region for Kinstones and hand them to the characters who ask for them.',
+      'Use the tool found in each dungeon on its puzzle and then on the boss waiting at the end.',
+    ],
+    faq: [
+      { question: 'What does the Minish Cap change about the game?', answer: 'It shrinks Link to the size of the Picori, which opens passages under roots and lets him speak to the tiny people who live in Hyrule.' },
+      { question: 'What are Kinstones used for?', answer: 'They are hidden stones you carry to characters. In exchange for the right one, a character opens a secret, hands over an item or passes on news of what has happened.' },
+      { question: 'Which tools matter most in the dungeons?', answer: 'The Gust Jar empties sand and the Cane of Pacci puts out flames, and each dungeon adds a tool of its own for a puzzle the boss is built around.' },
+    ],
+    tips: [
+      'Look down in every town, because the small paths hide Kinstones and other secrets.',
+      'Come back to a character with a Kinstone whenever one asks, since the reward is often a shortcut.',
+      'Keep the item you found in a dungeon, because the boss usually answers to that tool.',
+    ],
+  },
+  'tiny-toon-adventures-busters-hidden-treasure-genesis-1993': {
+    howToPlay: [
+      'Run before you jump, since the speed turns into a higher leap over the gaps.',
+      'Slide down a slope to knock out the enemies standing in the way.',
+      'Gather carrots as you go, because a full basket calls in a helper for the stage.',
+      'Search the scenery of each area, because the secrets hide behind it.',
+    ],
+    faq: [
+      { question: 'Can I play as Babs as well as Buster?', answer: 'Both of them are playable. Babs Bunny moves differently from Buster, so each of the stages can be cleared with either of the two characters.' },
+      { question: 'What does a full basket of carrots do?', answer: 'At fifty carrots you can call in a helper such as Gogo Dodo, who clears the enemies off the screen for a moment.' },
+      { question: 'Who are the bosses in this game?', answer: 'They are friends of the toons who have been turned around, so each one has a pattern of moves you can watch and then punish.' },
+    ],
+    tips: [
+      'Build up speed before a long jump, otherwise you land short of the ledge.',
+      'Slide down a slope into a group of enemies rather than jumping on them one at a time.',
+      'Search the walls of each stage, since that is where the secrets are put.',
+    ],
+  },
+  'tom-and-jerry-in-house-trap-ps1-2000': {
+    howToPlay: [
+      'Run Jerry across the floor and climb the furniture to reach the high cheese.',
+      'Collect the cheese and the other items the room asks for before you leave.',
+      'Set a trap when Tom closes in, so the cat is held while you work.',
+      'Switch to Nibbles or Tuffy when the stage needs a different way through.',
+    ],
+    faq: [
+      { question: 'Who can I play as in House Trap?', answer: 'Jerry the mouse is the main character, and Nibbles and Tuffy are playable too. Each of them has abilities that fit a different part of a stage.' },
+      { question: 'How do the traps work against Tom?', answer: 'A trap holds the cat for a short time once he runs into it, and that pause is what gives you the chance to gather what the room needs.' },
+      { question: 'What do I collect in each level?', answer: 'Cheese pieces are the main pickup, and a stage asks for other items as well, so a room often has to be searched rather than crossed quickly.' },
+    ],
+    tips: [
+      'Set the trap before Tom notices you, since he only runs into it once.',
+      'Look for the cheese on the shelves, since the floor holds only part of it.',
+      'Keep one trap in reserve, because the room usually needs a second one later.',
+    ],
+  },
+  'tom-and-jerry-in-refriger-raiders-flash-2006': {
+    howToPlay: [
+      'Choose Jerry to raid the shelves, or Tom to stop the mice and throw the water balloons.',
+      'Move Jerry along the shelf and drop the food into the basket that Nibbles carries below.',
+      'Move Tom across the top of the screen and aim the balloons at the mice.',
+      'Keep the deliveries coming, because a missed basket or a stray hit will end the round.',
+    ],
+    faq: [
+      { question: 'Can I play as Tom as well as Jerry?', answer: 'Both sides are open to you. The game opens with a choice, and the two play differently, with Jerry collecting and delivering and Tom throwing water balloons from the top.' },
+      { question: 'How does Jerry get the food down to Nibbles?', answer: 'He carries it to the edge of the shelf and drops it, and the food only counts when it lands inside the basket Nibbles is holding.' },
+      { question: 'What brings a run to an end?', answer: 'Too many hits end it. On the mice\'s side that means missing the basket or being caught by what Tom throws, and the score counts what was delivered.' },
+    ],
+    tips: [
+      'Watch the basket before you drop, since the food only counts when it lands inside.',
+      'Throw the balloons early, because the pace of the round increases as it goes on.',
+      'Take the food from the far end of the shelf while the mice are busy below.',
+    ],
+  },
+  'tomodachi-collection-nds-2009': {
+    howToPlay: [
+      'Name the island and make your own Mii, then design the Miis who move into the apartments.',
+      'Answer the problems the Miis bring you, such as hunger, illness, quarrels or a want for clothes.',
+      'Fill a happiness bar to level a Mii up and give a reward of a song, a gift, an interior or a catchphrase.',
+      'Edit the profiles in city hall, since a name, a birthday or a colour can be changed there.',
+    ],
+    faq: [
+      { question: 'Is Tomodachi Collection available outside Japan?', answer: 'The game was released for the Nintendo DS in Japan only, and this catalogue entry plays that version inside the browser.' },
+      { question: 'How does a Mii reach the next level?', answer: 'Solving their problems raises the happiness bar. When it is full the Mii levels up and you choose a reward, and each kind of reward can only be given once.' },
+      { question: 'Can I bring in a Mii made on a Wii?', answer: 'That is possible. The game can take a Mii across the wireless link from the Mii Channel on a Wii, and it also has a smaller maker of its own for new characters.' },
+    ],
+    tips: [
+      'Give a hungry Mii food they love rather than food they only like, since the two pay differently.',
+      'Sing a Mii a song and edit the lyrics yourself, because the text of the song is yours to write.',
+      'Answer even the small questions a Mii asks, since a refused request turns the happiness down.',
+    ],
+  },
   'tower-bloxx-flash': {
     howToPlay: [
       'Slide the crane left and right to line the incoming block up over the top of the tower.',
@@ -703,6 +3223,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Release the block on the beat of the crane\'s sway rather than the moment it looks aligned.',
       'Fix the lower floors before chasing height, since a bad base undermines everything above it.',
       'Let a block fall slightly higher when wind is pushing it and counter the drift with the crane.',
+    ],
+  },
+  'towerbloxx-mycity-java-2006': {
+    howToPlay: [
+      'Let the crane swing and release the floor when it hangs over the middle of the tower.',
+      'Watch the base, because the lowest floors carry the weight of everything built above them.',
+      'Open the next district as you finish the current one and keep its building types in mind.',
+      'Allow for wind in the later districts, since a gust moves the floor while it falls.',
+    ],
+    faq: [
+      { question: 'What is different about TowerBloxx MyCity?', answer: 'The city spreads over several districts with their own buildings and colours, where the earlier game asked you to raise one tower at a time.' },
+      { question: 'How does a bad placement show up?', answer: 'The floor hangs over the edge and the section underneath turns unstable, and the tower then loses the storeys that were resting on it.' },
+      { question: 'Does the Java edition need an install?', answer: 'There is nothing to install. This is the mobile edition of the game, and the page runs it in an embedded player that opens inside the browser.' },
+    ],
+    tips: [
+      'Count the swing of the crane rather than watching the block, since the fall has to begin from above the tower.',
+      'Settle the bottom of a tower before adding more floors, because everything above rests on it.',
+      'Start the drop a little earlier in a windy district, so the gust has less time to push the floor.',
+    ],
+  },
+  'trombone-champ-switch-2022': {
+    howToPlay: [
+      'Move the slide to the position the incoming note asks for before you press to sound it.',
+      'Hold a note for its full length, because a note cut short breaks the combo.',
+      'Watch the meter, since filling it is what a long clean run is for.',
+      'Use the honk button between the phrases, where it will not disturb the notes you need.',
+    ],
+    faq: [
+      { question: 'Which controls does Trombone Champ use?', answer: 'The slide moves with the mouse, a gamepad stick or a swipe on a touch screen, and the note is sounded with a click, a button or a tap.' },
+      { question: 'What does the honk button do?', answer: 'It adds a braying note on top of the music. It can be used at any time, so it suits the gaps between the phrases of a track.' },
+      { question: 'How is the rank at the end of a song worked out?', answer: 'The score and the combo decide it, and holding the combo together through the whole track is what puts the best rank within reach.' },
+    ],
+    tips: [
+      'Move the slide early, because a late correction breaks the note you are aiming at.',
+      'Keep the slide steady on a long note, since a held tone is worth more than a quick tap.',
+      'Practise the opening bars of a track, because the tempo changes later catch you out.',
+    ],
+  },
+  'tsukihime-html5-2000': {
+    howToPlay: [
+      'Click to advance the dialogue and read the scene that follows your last choice.',
+      'Watch for the timer that appears in some sections and pick an option before it runs out.',
+      'Pick a choice when the text asks you to, since each answer opens or closes a route.',
+      'Replay the first chapter after an ending to reach the character paths you did not see.',
+    ],
+    faq: [
+      { question: 'Is Tsukihime a game or a novel?', answer: 'It is a visual novel from TYPE-MOON, released in 2000, so a session is reading text, watching scenes and making choices rather than steering a character around a map.' },
+      { question: 'How many endings does Tsukihime have?', answer: 'Several. Which one you get depends on the choices you make, and some routes only open on a second run after you have already seen one ending.' },
+      { question: 'Does the browser version need a download?', answer: 'The page runs in the browser itself, so there is nothing to install and no disc image to mount before you start reading.' },
+    ],
+    tips: [
+      'Read the whole scene before choosing; many options depend on details from earlier lines.',
+      'Save at chapter breaks so a wrong early decision does not cost a long run.',
+      'Keep an eye on the clock, since a few choices in Tsukihime are only fair if you read fast.',
+    ],
+  },
+  'ultraman-messenger-of-the-land-of-light-wsc-2000': {
+    howToPlay: [
+      'Run along the stage and jump the gaps, using the elevated ground to reach the next monster.',
+      'Punch and kick the smaller enemies until they drop, keeping your distance from the bigger ones.',
+      'Spend your special attack on tough monsters and let the energy bar refill between fights.',
+      'Clear each room before the stage moves on; the boss waits at the end of the run.',
+    ],
+    faq: [
+      { question: 'Which platform was this Ultraman game made for?', answer: 'The game was released for the WonderSwan Color in 2001, Bandai\'s colour handheld, and this page runs that version in the browser.' },
+      { question: 'Do you fight as Ultraman or as the monsters?', answer: 'You control Ultraman. The objective is to clear each stage by defeating the monsters in it and reaching the end of the run.' },
+      { question: 'Is the action side-scrolling?', answer: 'Yes. The stages scroll sideways as you advance, with platforming sections placed between the fights.' },
+    ],
+    tips: [
+      'Punch first and save the special attack for the enemy that survives light hits.',
+      'Watch the enemy sprite before it strikes, since the bigger monsters telegraph their swing.',
+      'Keep moving while a monster winds up, because the hit arrives with the animation.',
     ],
   },
   'vice-city-html5-2002': {
@@ -723,6 +3315,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Save from the pause menu after each mission so a browser crash does not cost the whole run.',
     ],
   },
+  'vs-mahjong-otome-ryouran-arcade-1998': {
+    howToPlay: [
+      'Take your drawn tile and discard from the hand you want to keep, watching the pond as you go.',
+      'Call chi, pon or kan when a discard completes a set for you, unless you want a closed hand.',
+      'Declare riichi when your hand is one tile from a win and the bonus is worth it.',
+      'Win with ron on an opponent\'s discard or tsumo on your own completed hand.',
+    ],
+    faq: [
+      { question: 'Does VS Mahjong Otome Ryouran use riichi rules?', answer: 'It does. The table follows Japanese riichi mahjong, so a hand is four sets and a pair, and riichi, chi, pon and kan all apply.' },
+      { question: 'What is the difference between ron and tsumo?', answer: 'Ron completes your hand with a tile another player discarded, while tsumo completes it with a tile you drew yourself.' },
+      { question: 'How do I know what my opponent is waiting on?', answer: 'You read the pond in front of her. The tiles she keeps discarding tell you which shapes she is close to finishing.' },
+    ],
+    tips: [
+      'A closed hand scores higher, so call tiles only when the set really is missing.',
+      'Read the pond before you discard; a safe tile is worth more than a fast one.',
+      'Declare riichi early with a good hand; the extra value is not worth a late call.',
+    ],
+  },
+  'warriors-of-fate-ii-arcade-1992': {
+    howToPlay: [
+      'Choose one of the five generals and learn the basic string of attacks.',
+      'Jump into a group and grab a soldier so you can throw him into the others.',
+      'Spend a special move when the crowd closes, since it costs a little health.',
+      'Pick up the food and the weapons that lie on the road to the next area.',
+    ],
+    faq: [
+      { question: 'How many players can play Warriors of Fate II?', answer: 'Two. The cabinet has a second player option, and the pair can combine their attacks into a move that neither of them has on their own.' },
+      { question: 'Why does my health drop when I use a special?', answer: 'The special moves are paid for with a slice of your own health. They are meant for a crowded screen rather than for every exchange.' },
+      { question: 'What do the weapons found in the stages do?', answer: 'A weapon picked up along the way adds reach and damage while it lasts, and food lying on the ground puts back the health you have lost.' },
+    ],
+    tips: [
+      'Throw a soldier into the group rather than hitting him one at a time.',
+      'Keep a full health bar for the boss, since the specials cost health.',
+      'Move up and down the road, because enemies arrive from both sides.',
+    ],
+  },
+  'warriors-of-fate-ii-sanjiansheng-arcade-1993': {
+    howToPlay: [
+      'Pick a general and walk into the first group of soldiers on the street.',
+      'Swing the glowing sword, since every hit leaves a light aura behind.',
+      'Bring out a special when the soldiers close in from either side of the road.',
+      'Take the food on the ground to put back the health a special move costs.',
+    ],
+    faq: [
+      { question: 'What is different about this version?', answer: 'Every sword blow now leaves a light aura on the screen, and the soldiers give up much faster than they do in the original Capcom board.' },
+      { question: 'Is it the same game as Capcom\'s Warriors of Fate II?', answer: 'It is a modification of that board rather than a separate Capcom release, and it keeps the five generals and the warlord stages of the original.' },
+      { question: 'Does it need an arcade cabinet?', answer: 'Nothing is needed beyond a browser. The stages, the fighters and the light effects all play without any arcade hardware.' },
+    ],
+    tips: [
+      'Press on with the crowds, since the soldiers here fall in a couple of hits.',
+      'Do not hoard the special moves, because the cost in health is small here.',
+      'Walk to the right early, because enemies come from both directions.',
+    ],
+  },
+  'watch-out-your-behind-hunter-flash': {
+    howToPlay: [
+      'Aim with the mouse or the keyboard and fire at the enemy that is closing on you.',
+      'Turn often to check the sides, since the threats arrive from more than one direction.',
+      'Clear the closest enemy first, because it is the one that reaches you fastest.',
+      'Watch the ammunition count and pick your shots carefully before the next wave starts.',
+    ],
+    faq: [
+      { question: 'What do you actually do in Watch Out Your Behind Hunter?', answer: 'You aim and shoot at enemies that approach from different sides, trying to clear each wave before too many of them arrive at once.' },
+      { question: 'Is ammunition limited?', answer: 'It is. Shots are not free, so wasting one on a distant target leaves you short later in the wave.' },
+      { question: 'Is it a browser game?', answer: 'The play page runs it in the browser window, so there is nothing to download before you start a run.' },
+    ],
+    tips: [
+      'Turn to check behind you on a timer, since threats from the back are the whole point.',
+      'Spend accurate shots on the nearest enemy and let the distant ones come to you.',
+      'Keep a steady rate of fire rather than bursts, since waves arrive in groups.',
+    ],
+  },
   'wow-new-fantasia-arcade-2002': {
     howToPlay: [
       'Draw a block of colour inside the silhouette to uncover more of the hidden picture.',
@@ -739,6 +3403,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Plan the shape of your next block before committing, since a rushed square loses more than a small one.',
       'Fill wide areas in a single move, that pulls the pointer back faster than several small blocks.',
       'Never let a block overlap an enemy, the whole shape disappears and the clock keeps running.',
+    ],
+  },
+  'xiangqi-traveler-html5-2026': {
+    howToPlay: [
+      'Roll the die to move your traveller across the seasonal map and choose which fork to take.',
+      'Pick up strategies, pouches and treasure as you go, and sell what no longer fits your build.',
+      'Play xiangqi on the full board, where every stratagem you hold changes the rules of the game.',
+      'Beat a boss in the match and then solve the endgame puzzle it sets you.',
+    ],
+    faq: [
+      { question: 'Is this a full game or a demo?', answer: 'It is the trial build of XiangQi Traveler, so the roguelike run and the smaller modes are playable, but the release is not finished.' },
+      { question: 'Do I need to know xiangqi to play?', answer: 'It helps. The run uses the real board and the real rules, and a tutorial plus five levels of computer opponent let you learn as you go.' },
+      { question: 'Does it need an internet connection?', answer: 'There is no need for one. It is a single player title that runs offline, with no ads and no in-app purchases of any kind.' },
+    ],
+    tips: [
+      'Order your stratagems carefully, since they settle from left to right when you move.',
+      'Spend energy on fights and routes only, because a lost position costs a whole run.',
+      'Save undo pills for the boss endgame puzzles, which are harder than the fight before them.',
+    ],
+  },
+  'yeti-sport-pingu-throw-flash-2004': {
+    howToPlay: [
+      'Wait for the penguin to reach the yeti, then click to swing the club at the right moment.',
+      'Read the bird\'s pace, since a faster walk gives a different window for the swing.',
+      'Watch the landing distance at the end of the flight to judge how close your timing was.',
+      'Try again straight away and adjust the timing of your click by a fraction of a second.',
+    ],
+    faq: [
+      { question: 'What do I control in Yeti Sport - Pingu Throw?', answer: 'Only the timing of one click. The strength of the swing follows from it, and everything after the launch is the penguin\'s flight.' },
+      { question: 'Why does the penguin land so short?', answer: 'The swing was released at the wrong moment, so the club met the bird late or missed it entirely. Watch the walk cycle and click as it reaches the yeti.' },
+      { question: 'Can I do better than a single throw?', answer: 'Every attempt is scored on distance, and the game keeps a record of the longest flight so you can chase it.' },
+    ],
+    tips: [
+      'Use the same click timing every attempt, since changing it each time makes the arc unreadable.',
+      'Judge the bird\'s stride, because the window shifts with how fast it walks.',
+      'Ignore the first throw of a session and use it to find the swing rhythm.',
+    ],
+  },
+  'yie-ar-kung-fu-nes-1985': {
+    howToPlay: [
+      'Move left and right to line up your fighter, and jump over or crouch under the incoming attack.',
+      'Chain punches and kicks into a combo, and time the jump-in to land as the master steps back.',
+      'Read the opponent\'s rhythm first, since every master in the tournament fights differently.',
+      'Keep your distance after a blocked move and attack the opening it leaves.',
+    ],
+    faq: [
+      { question: 'How many opponents are in Yie Ar Kung-Fu?', answer: 'Eleven masters, fought in order on a single screen each. The tournament is over when the last of them falls.' },
+      { question: 'What is the fighting system like?', answer: 'Left and right movement, jumps, crouching, punches and kicks. A landed hit opens a short chain, so one clean approach can take most of a health bar.' },
+      { question: 'Is it based on a manga?', answer: 'Konami based the fighters on Hokuto no Ken, the Fist of the North Star manga, and the tournament is that series\' martial arts contest.' },
+    ],
+    tips: [
+      'Learn the first master properly, because his timing sets the rhythm for the rest.',
+      'Use the jump-in after a block rather than walking into a punch.',
+      'Save a full combo for when the opponent is already off balance.',
     ],
   },
 }
