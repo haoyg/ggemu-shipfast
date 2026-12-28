@@ -9,6 +9,10 @@ const UPSTREAM_BLOG_LIST_URL = 'https://ggemu.com/api/blog-posts'
 const UPSTREAM_PAGE_SIZE = 50
 const MAX_UPSTREAM_PAGES = 5
 const UPSTREAM_TIMEOUT_MS = 4_000
+// The sitemap is the file the search engines read most, so it must not wait
+// long on a third party. The local list keeps it complete while the upstream
+// is slow, and the live list joins the next call through the cache.
+const UPSTREAM_WAIT_MS = 3_000
 const CACHE_TTL_MS = 1000 * 60 * 5
 const STALE_TTL_MS = 1000 * 60 * 60 * 24
 const CACHE_KEY = 'upstream-blog-posts'
@@ -28,13 +32,32 @@ const blogPostCache = new TimedAsyncCache(1)
  * complete while the upstream does not answer.
  */
 export async function getUpstreamBlogPostMetaList(): Promise<Array<UpstreamBlogPostMeta>> {
-  const posts = await loadUpstreamBlogPosts().catch(() => null)
+  const posts = await waitForUpstreamBlogPosts()
 
   if (!posts || posts.length === 0) {
     return upstreamBlogPostMeta
   }
 
   return posts
+}
+
+/**
+ * Reads the upstream feed without making the caller wait for it. When the
+ * upstream is slow the local list answers at once, and the request that is
+ * still running fills the cache for the next call.
+ */
+async function waitForUpstreamBlogPosts() {
+  let timer: ReturnType<typeof setTimeout> | undefined
+
+  const deadline = new Promise<null>((resolve) => {
+    timer = setTimeout(() => resolve(null), UPSTREAM_WAIT_MS)
+  })
+
+  try {
+    return await Promise.race([loadUpstreamBlogPosts().catch(() => null), deadline])
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
 async function loadUpstreamBlogPosts() {

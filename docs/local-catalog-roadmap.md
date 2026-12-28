@@ -11,6 +11,18 @@
   StarCraft 64, stay in the index, and the local catalog entries and count
   are unchanged. The sitemap loses one English URL.
 
+- 2026-12-28: Stopped the sitemap from waiting on the upstream feed. The
+  sitemap reads the articles of the upstream feed live, so an article that the
+  upstream publishes later joins the sitemap without waiting for a deploy. The
+  read waited for the upstream to answer, and a slow upstream answer held the
+  sitemap back: the file was measured at 19 and 51 seconds while the upstream
+  was slow, against 0.6 to 2.4 seconds when it answered. The file that the
+  search engines read most should not wait on a third party, so the sitemap
+  now waits three seconds for the live list and takes the local list when the
+  upstream does not answer in that time. The live list still fills the cache
+  in the background and joins the next call, and the entries of the local
+  catalog, the count and the sitemap are unchanged.
+
 - 2026-12-26: Pointed the guides of the site at pages that are in the index.
   The audit over the game links of the ten guides found that the Flash, the
   Nintendo DS, the Sega Genesis and the Game Boy guide recommended titles
