@@ -1,5 +1,6 @@
 import type { Locale } from './ggemu'
 import { de } from './game-locale-sections/de'
+import { en } from './game-locale-sections/en'
 import { es } from './game-locale-sections/es'
 import { fr } from './game-locale-sections/fr'
 import { it } from './game-locale-sections/it'
@@ -23,6 +24,7 @@ export type GameLocaleSection = {
 
 const sections: Partial<Record<Locale, Record<string, GameLocaleSection>>> = {
   de,
+  en,
   es,
   fr,
   it,

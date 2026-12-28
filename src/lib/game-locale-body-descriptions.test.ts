@@ -7,6 +7,7 @@ import {
   getGameLocaleBodyDescription,
   getGameLocaleBodyDescriptionRouteIds,
 } from './game-locale-body-descriptions'
+import { getGameLocaleSectionRouteIds } from './game-locale-sections'
 import { simplifiedCharacters } from './simplified-chinese-characters'
 
 const chineseGameLocales: ReadonlyArray<Locale> = ['zh-CN', 'zh-TW']
@@ -546,6 +547,65 @@ describe('game locale body descriptions', () => {
 
     for (const routeId of getGameLocaleBodyDescriptionRouteIds('it')) {
       const description = getGameLocaleBodyDescription(routeId, 'it') ?? ''
+
+      if (paragraphs.has(description)) repeated.push(routeId)
+      paragraphs.set(description, routeId)
+
+      for (const sentence of description.split(/(?<=[.!?])\s+/).map((item) => item.trim())) {
+        if (sentence.length < 25) continue
+        const owner = sentences.get(sentence)
+        if (owner) repeated.push(`${owner}:${routeId}`)
+        sentences.set(sentence, routeId)
+      }
+    }
+
+    expect(repeated).toEqual([])
+  })
+
+  it('gives every English page with sections its own body paragraph', () => {
+    const missing: string[] = []
+
+    for (const routeId of getGameLocaleSectionRouteIds('en')) {
+      if (!getGameLocaleBodyDescription(routeId, 'en')) missing.push(routeId)
+    }
+
+    expect(missing).toEqual([])
+  })
+
+  it('keeps the English body copy in English', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('en')) {
+      const description = getGameLocaleBodyDescription(routeId, 'en') ?? ''
+
+      if (/[　-鿿぀-ゟ゠-ヿ가-힯Ѐ-ӿ]/.test(description)) wrong.push(routeId)
+      if ((description.match(/[A-Za-z]/g) ?? []).length < 100) wrong.push(`${routeId}:latin`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('keeps every English body paragraph long enough to read as a page body', () => {
+    const wrong: string[] = []
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('en')) {
+      const description = getGameLocaleBodyDescription(routeId, 'en') ?? ''
+      const words = description.trim().split(/\s+/).length
+
+      if (words < 90) wrong.push(`${routeId}:short`)
+      if (words > 150) wrong.push(`${routeId}:long`)
+    }
+
+    expect(wrong).toEqual([])
+  })
+
+  it('never repeats a paragraph or a sentence inside the English pages', () => {
+    const repeated: string[] = []
+    const paragraphs = new Map<string, string>()
+    const sentences = new Map<string, string>()
+
+    for (const routeId of getGameLocaleBodyDescriptionRouteIds('en')) {
+      const description = getGameLocaleBodyDescription(routeId, 'en') ?? ''
 
       if (paragraphs.has(description)) repeated.push(routeId)
       paragraphs.set(description, routeId)

@@ -372,7 +372,9 @@ export function getGameSidebarContent(game: PublicGame, locale: Locale, editoria
     backgroundTitle: 'Game Background',
     background: getGameBackgroundText(game, locale),
     tipsTitle: 'Play Tips',
-    tips: [
+    // The tips written for the page of a game replace the shared list, so the
+    // sidebar of an English page reads like the page it belongs to.
+    tips: section?.tips ?? [
       browserNative
         ? `Before starting ${name}, check the controls inside the game and adjust the key mapping for your keyboard or controller.`
         : `Before starting ${name}, review the emulator controls and adjust the key mapping for your keyboard or controller.`,

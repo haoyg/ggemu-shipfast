@@ -1,5 +1,22 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-28: Gave the first English game pages a copy of their own. The
+  English pages of the catalogue carried no reviewed text: 1,202 of the 1,415
+  indexed English pages showed the description of the upstream record, which
+  every mirror site of the same catalogue shows as well, and the steps, the
+  questions and the tips came from the shared template of the site. Forty-one
+  pages now carry a line of their own as the description a search result
+  shows, a paragraph of their own as the overview, three or four steps of
+  their own, two or three questions with their answers and three tips. The
+  titles were picked to cover the rare platforms as well as the popular ones:
+  the Master System, the PC Engine, the Game Gear, the 32X, the Virtual Boy,
+  the Atari Jaguar, the Sega Saturn, the WonderSwan Color, the Game Boy
+  Color, the Nintendo DS, the PSP, the Switch, DOS, Java, Flash, HTML5 and the
+  arcade cabinets. Three titles of the sample already carried a reviewed copy
+  of their own, so their pages were left alone. The index, the number of the
+  pages and the sitemap are unchanged; the pages only carry text that the
+  site wrote itself.
+
 - 2026-12-28: Took the dead StarCraft page out of the index. The upstream no
   longer holds the HTML5 StarCraft record, so the detail API answers "Game not
   found" for `starcraft-html5-1998` and the page of that slug had nothing left
