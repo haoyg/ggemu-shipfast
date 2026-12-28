@@ -1,5 +1,16 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-28: Took the dead StarCraft page out of the index. The upstream no
+  longer holds the HTML5 StarCraft record, so the detail API answers "Game not
+  found" for `starcraft-html5-1998` and the page of that slug had nothing left
+  to show: it answered 404 with a noindex tag. The slug was still listed in the
+  catalog index, and the sitemap therefore asked the search engines to fetch a
+  page that could only fail, which leaves a 404 in the crawl report of the
+  site. The slug is removed from the catalog index and the page leaves the
+  sitemap. The two sibling StarCraft titles, StarCraft: Brood War and
+  StarCraft 64, stay in the index, and the local catalog entries and count
+  are unchanged. The sitemap loses one English URL.
+
 - 2026-12-26: Pointed the guides of the site at pages that are in the index.
   The audit over the game links of the ten guides found that the Flash, the
   Nintendo DS, the Sega Genesis and the Game Boy guide recommended titles

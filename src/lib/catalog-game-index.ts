@@ -936,7 +936,6 @@ const catalogGameRouteIds: ReadonlyArray<string> = [
   'star-wars-the-new-droid-army-gba-2002',
   'starcraft-64-n64-2000',
   'starcraft-brood-war-html5-1998',
-  'starcraft-html5-1998',
   'stardew-valley-html5-2016',
   'starshot-space-circus-fever-n64-1999',
   'steppenwolf-chapter-1-episode-1-flash-2008',
