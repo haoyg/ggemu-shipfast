@@ -20,6 +20,24 @@
   that loses its copy is caught before it goes out. The index holds the same
   one thousand four hundred and twenty-two pages and the sitemap is unchanged.
 
+- 2026-12-28: Put the Nekketsu page back in line with the record of the
+  upstream. The upstream record of `nekketsu-kakutou-densetsu-nes-1992` is a
+  Famicom fighting game of 1992, in which the characters of the Kunio-kun
+  series fight one against one, but the site described it as a ninja game in
+  nine languages, with a village of ninjas, throwing stars and a boss at the
+  end of every level, and the Chinese copy of the page described the other
+  title of the series, the beat-em-up in which a delinquent leaves the ninja
+  village for a national tournament and throws stones, bricks and iron at his
+  enemies. The nine lines of the classic titles were rewritten, the Chinese
+  paragraph and the Chinese steps, questions and tips were rewritten, and the
+  French, German and Italian leftovers that named throwing stars, side-scrolling
+  stages and a mode for two players were corrected as well. The English page
+  of the title was already right and was left alone. The upstream does not say
+  whether the original cartridge offers a mode for two players, so the answers
+  that touched the question now say that the browser version depends on the
+  player, which is what the site says about the other titles of the
+  catalogue. The index and the sitemap are unchanged.
+
 - 2026-12-28: Gave the first English game pages a copy of their own. The
   English pages of the catalogue carried no reviewed text: 1,202 of the 1,415
   indexed English pages showed the description of the upstream record, which

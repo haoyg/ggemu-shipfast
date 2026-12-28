@@ -159,7 +159,7 @@ export const it: Record<string, string> = {
   'neighbours-from-hell-flash-2003':
     'Neighbours From Hell affida a un ragazzo burlone il compito di rovinare la giornata del signor Rottweiler, il vicino brontolone, mentre una troupe riprende. Ogni livello è una sequenza di scherzi da mettere in scena in poco tempo.',
   'nekketsu-kakutou-densetsu-nes-1992':
-    'Nekketsu Kakutou Densetsu è il piccolo picchiatore di TECHNOS JAPAN per Famicom, costruito attorno a duelli uno contro uno. Ogni personaggio ha un temperamento diverso: azzeri la barra di vita dell\'avversario a pugni, calci e mosse speciali.',
+    'Nekketsu Kakutou Densetsu è il gioco di lotta di TECHNOS JAPAN per Famicom del 1992, costruito attorno ai duelli della serie Kunio. Ogni personaggio ha un temperamento diverso: azzeri la barra di vita dell\'avversario a pugni, calci e mosse speciali.',
   'new-super-mario-bros-nds-2006':
     'New Super Mario Bros. è il platform a scorrimento laterale di Nintendo per Nintendo DS, con otto mondi da attraversare fino a liberare la principessa. I livelli alternano fasi bidimensionali a passaggi tridimensionali, e ogni mondo nasconde uscite segrete.',
   'onet-master-html5':

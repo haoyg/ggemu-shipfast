@@ -707,11 +707,11 @@ export const fr: Record<string, GameLocaleSection> = {
     tips: ['Observez un tour complet de sa ronde avant d’agir.', 'Placez l’objet le plus risqué en dernier, juste avant son passage.', 'Chaque objet mal placé peut déclencher sa réaction trop tôt.'],
   },
   'nekketsu-kakutou-densetsu-nes-1992': {
-    howToPlay: ['Frappez avec le bouton d’attaque et sautez pour esquiver les coups.', 'Bloquez en arrière pour amortir une attaque adverse.', 'Déclenchez un shuriken quand l’adversaire reste immobile.', 'Repérez le tempo du boss avant de lancer votre combo.'],
+    howToPlay: ['Frappez avec le bouton d’attaque et sautez pour esquiver les coups.', 'Bloquez en arrière pour amortir une attaque adverse.', 'Déclenchez l’attaque spéciale quand l’adversaire reste immobile.', 'Repérez le tempo du rival le plus coriace avant votre combo.'],
     faq: [
       { question: 'Nekketsu Kakutou Densetsu est-il le premier jeu de la série ?', answer: 'Oui, c’est l’épisode fondateur de 1992 sur Famicom, qui pose les codes du combat un contre un.' },
       { question: 'Comment obtenir un coup spécial ?', answer: 'Il faut enchaîner les touches de direction puis frapper au bon moment, à la manière des jeux de combat de l’époque.' },
-      { question: 'Peut-on jouer à deux en local ?', answer: 'Oui, l’original sur Famicom dispose d’un mode à deux joueurs sur la même console.' },
+      { question: 'Chaque personnage a-t-il les mêmes coups ?', answer: 'Non. Chacun a son propre jeu de coups et sa propre portée, et un personnage qui vous va mal peut très bien être remplacé par un autre.' },
     ],
     tips: ['Alternez coups rapides et saut pour briser la garde adverse.', 'Gardez une attaque spéciale pour la fin d’un combat.', 'Chaque adversaire a sa façon de charger : regardez ses pieds avant d’agir.'],
   },

@@ -159,7 +159,7 @@ export const fr: Record<string, string> = {
   'neighbours-from-hell-flash-2003':
     'Neighbours From Hell met en scène un gamin qui sabote la vie de son voisin grincheux pour le compte d’une émission de télévision. Chaque niveau est un puzzle chronométré : on dispose des pièges, on les déclenche au bon moment, puis on file avant le retour du propriétaire.',
   'nekketsu-kakutou-densetsu-nes-1992':
-    'Sur Famicom, ce jeu de combat de 1992 met en scène des écoliers querelleurs dans des duels un contre un. Chaque affrontement se joue sur un écran fixe, avec coups de poing, saut et shurikens à placer au bon moment. La victoire tient au tempo, pas à la force brute.',
+    'Sur Famicom, ce jeu de combat de 1992 met en scène des écoliers querelleurs dans des duels un contre un. Chaque affrontement se joue sur un écran fixe, avec coups de poing, saut et coups de pied à placer au bon moment. La victoire tient au tempo, pas à la force brute.',
   'new-super-mario-bros-nds-2006':
     'Sur Nintendo DS, ce platformer fait courir Mario à travers plusieurs mondes, avec un écran du bas qui sert de réserve à bonus. Les transformations, du champignon géant au tout petit, ouvrent des passages différents selon la taille. Les niveaux demandent des sauts précis.',
   'onet-master-html5':

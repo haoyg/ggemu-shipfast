@@ -709,11 +709,11 @@ export const it: Record<string, GameLocaleSection> = {
   'nekketsu-kakutou-densetsu-nes-1992': {
     howToPlay: ['Scegli il personaggio e la direzione con le frecce.', 'Premi il tasto di pugno per una sequenza veloce.', 'Il tasto speciale rilascia la mossa unica del personaggio.', 'Premi su per saltare sopra l\'attacco basso.'],
     faq: [
-      { question: 'È un picchiatore a due giocatori?', answer: 'Il titolo nasce per un solo giocatore: gli avversari sono guidati dal computer e non c\'è modalità versus.' },
+      { question: 'Si può giocare in due sullo stesso schermo?', answer: 'Dipende dal player che usi nel browser: il titolo resta un duello uno contro uno, e le opzioni per più persone le dà il tuo emulatore.' },
       { question: 'Ogni personaggio ha le stesse mosse?', answer: 'No, ognuno ha il proprio set di mosse: alcuni colpiscono più forte, altri sono più veloci nei movimenti.' },
       { question: 'La vittoria si decide con la fortuna o con la tecnica?', answer: 'No, è un gioco di abilità: la vittoria si costruisce scegliendo il momento giusto per attaccare e coprirsi.' },
     ],
-    tips: ['Le mosse speciali vanno dosate, non spaparate a caso.', 'Resta vicino per colpire prima che l\'altro si allontani.', 'Cambia personaggio fra un round e l\'altro per non farti leggere.'],
+    tips: ['Le mosse speciali vanno dosate, non spaparate a caso.', 'Resta vicino per colpire prima che l\'altro si allontani.', 'Cambia approccio fra un round e l\'altro per non farti leggere.'],
   },
   'new-super-mario-bros-nds-2006': {
     howToPlay: ['Tieni premuto il tasto a schermo per correre più in fretta.', 'Premi B mentre corri per fare il salto a rotazione.', 'Tocca il touch screen per accantonare un oggetto speciale.', 'Premi Start per aprire la mappa del mondo corrente.'],

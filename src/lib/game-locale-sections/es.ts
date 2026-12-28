@@ -711,9 +711,9 @@ export const es: Record<string, GameLocaleSection> = {
     faq: [
       { question: '¿Cuántos peléan en cada ronda?', answer: 'Es de uno contra uno y por rondas: cada pelea acaba cuando alguien cae y pasa el turno.' },
       { question: '¿Hay tipos de golpe distintos?', answer: 'Sí, cada luchador tiene su juego de puños, patadas y un especial que solo funciona a corta distancia.' },
-      { question: '¿Los rivales se vuelven más duros?', answer: 'Sí, cada zona trae oponentes más fuertes y termina con un jefe que aguanta más golpes.' },
+      { question: '¿Los rivales se vuelven más duros?', answer: 'Sí, cada ronda trae un oponente más fuerte, y el último aguanta más golpes que los anteriores.' },
     ],
-    tips: ['No lances el especial al aire: úsalo cuando el rival quede sin espacio.', 'Alterna puños y patadas; si el rival espera tu puño, la patada lo sorprende.', 'Reserva el ataque especial para el jefe, que aguanta lo que tumba a un soldado.'],
+    tips: ['No lances el especial al aire: úsalo cuando el rival quede sin espacio.', 'Alterna puños y patadas; si el rival espera tu puño, la patada lo sorprende.', 'Reserva el ataque especial para el rival más fuerte, que aguanta lo que tumba a los demás.'],
   },
   'new-super-mario-bros-nds-2006': {
     howToPlay: ['Corre con el joystick y salta sobre los huecos.', 'Pisa a los enemigos con la cabeza para saltarlos.', 'Recoge monedas y banderas de estrella para sumar puntos.', 'El hongo gigante rompe los ladrillos que cierran el paso.'],

@@ -159,7 +159,7 @@ export const de: Record<string, string> = {
   'neighbours-from-hell-flash-2003':
     'Ein zeitgesteuertes Comedy-Puzzlespiel: Ein Junge schleicht um das Haus seines grantigen Nachbarn und bereitet Streiche für eine Fernsehsendung vor. Jedes Rätsel verlangt das passende Objekt am passenden Ort im passenden Moment, sonst schlägt der Plan fehl.',
   'nekketsu-kakutou-densetsu-nes-1992':
-    'Ein actionorientiertes Famicom-Spiel von TECHNOS JAPAN aus dem Jahr 1992 mit dem unverwechselbaren Ton der Kunio-Reihe. Sie schlagen sich von Rival zu Rival, wehren Attacken ab und stellen am Ende jeder Etappe den härtesten Gegner. Jede Partie beginnt mit einem neuen Charakter.',
+    'Ein Famicom-Kampfspiel von TECHNOS JAPAN aus dem Jahr 1992, in dem die Figuren der Kunio-Reihe einander im Duell gegenüberstehen. Schnelle Jabbs unterbrechen den Gegner, die Spezialtechnik lohnt sich erst, wenn er eine Lücke offen lässt. Mit jeder Runde wird der Gegner stärker.',
   'new-super-mario-bros-nds-2006':
     'Ein Plattformspiel von Nintendo für den DS, das Marios klassische Gangstruktur in acht Welten aufgreift. Sie rennen und springen durch Level, zerschlagen Blöcke und besiegen Gegner von oben. Am Ende jeder Welt steht ein Kampf gegen Bowser, dazwischen warten Abkürzungen.',
   'onet-master-html5':

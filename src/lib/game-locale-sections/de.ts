@@ -707,11 +707,11 @@ export const de: Record<string, GameLocaleSection> = {
     tips: ['Verstecken Sie sich in Schränken, wenn er in Ihrer Nähe steht.', 'Kombinieren Sie zwei Gegenstände, das bringt mehr Punkte als einer.', 'Starten Sie den Streich erst, wenn er umgedreht ist.'],
   },
   'nekketsu-kakutou-densetsu-nes-1992': {
-    howToPlay: ['Greifen Sie mit der Angriffstaste an, sobald ein Gegner nahe ist.', 'Springen Sie über Angriffe und nutzen Sie die Sprungtaste für Tricks.', 'Nutzen Sie die Abwehr, um einen Schlag zu parieren und zu kontern.', 'Sparen Sie die Spezialtechnik für den Endgegner jeder Etappe.'],
+    howToPlay: ['Greifen Sie mit der Angriffstaste an, sobald ein Gegner nahe ist.', 'Springen Sie über Angriffe und nutzen Sie die Sprungtaste für Tricks.', 'Nutzen Sie die Abwehr, um einen Schlag zu parieren und zu kontern.', 'Sparen Sie die Spezialtechnik für eine Lücke, die sich öffnet.'],
     faq: [
-      { question: 'Ist das ein reines Kampfspiel?', answer: 'Es kombiniert Seitwärtslaufen mit Nahkampf, Wände und Engstellen gehören genauso zum Ablauf wie die Duelle.' },
-      { question: 'Wie viele Gegner stehen in einem Kampf?', answer: 'In den Duellen meist nur einer zur Zeit, dazwischen treten kleine Gruppen auf.' },
-      { question: 'Wie viel Gesundung steht zur Verfügung?', answer: 'Die Leiste füllt sich wieder auf, ein unbedacht getroffener Angriff kostet sie deutlich schneller.' },
+      { question: 'Ist das ein reines Kampfspiel?', answer: 'Ja, das Spiel besteht aus Einzelduellen: keine Seitwärtsstrecken, keine Engstellen, nur der Ring und der Gegner gegenüber.' },
+      { question: 'Wie viele Gegner stehen in einem Kampf?', answer: 'In einem Duell steht nur einer zur Zeit, und mit jeder Runde kommt ein stärkerer Gegner.' },
+      { question: 'Wie viel Gesundung steht zur Verfügung?', answer: 'Die Leiste wird von jedem sauberen Treffer abgezogen, und wer sie zuerst leert, verliert den Kampf.' },
     ],
     tips: ['Lernen Sie die Spezialbewegung jedes Charakters, sie bricht die Deckung.', 'Wechseln Sie im Kampf die Angriffsrichtung, damit Sie nicht vorhersehbar bleiben.', 'Greifen Sie an, sobald der Gegner sich dreht, nicht währenddessen.'],
   },
