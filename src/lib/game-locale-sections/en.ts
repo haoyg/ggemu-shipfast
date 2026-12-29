@@ -237,6 +237,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Drop into a haystack before a search pattern catches you mid-street.',
     ],
   },
+  'atari-karts-jaguar-1995': {
+    howToPlay: [
+      'Choose a character and their vehicle on the start screen, then pick a cup to enter.',
+      'Hold accelerate on the straights and tap brake before a tight corner to set up a drift.',
+      'Drift through hairpins to carry speed out of the bend instead of straightening the kart.',
+      'Collect item boxes for boosts and protection, then spend them on the rival ahead.',
+    ],
+    faq: [
+      { question: 'Do the racers have individual handling?', answer: 'Yes. Each character drives a different kart with its own balance on corners, so a vehicle that feels loose can still win once you learn its rhythm.' },
+      { question: 'Can I race against a friend?', answer: 'Racing is single-player cup racing against computer opponents. Two-player support is not listed in the catalogue record for this Jaguar release.' },
+      { question: 'How long does a race take?', answer: 'Most tracks are short enough to finish in a couple of minutes, which makes the cup format a quick stop rather than a long session.' },
+    ],
+    tips: [
+      'Learn one track inside out before chasing a cup; shortcuts are easier to use once you know where they open.',
+      'Drift early on a corner. The kart keeps most of its speed and you pull ahead on the exit.',
+      'Save a defensive item until someone is right behind you, not when they are far back.',
+    ],
+  },
   'bad-piggies-hd-flash-2012': {
     howToPlay: [
       'Drag parts from the bin onto the frame to build a vehicle for the pig.',
@@ -255,6 +273,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Retries are quick, so try a different build rather than patching one.',
     ],
   },
+  'baseball-stars-color-ngpc-1999': {
+    howToPlay: [
+      'Pick your lineup and take the field, then read the pitcher\'s motion before you swing.',
+      'Tap the swing button as the ball reaches the plate, and aim with the directional pad.',
+      'On defence, select the pitch type and location, then take control of a fielder.',
+      'Watch the pitch count and keep your pitcher fresh for the later innings.',
+    ],
+    faq: [
+      { question: 'How does batting work?', answer: 'The swing is a timing check rather than a button mash. Hit the button at the right moment and the pad decides where the ball goes, from a single to a long drive.' },
+      { question: 'Is there team management between games?', answer: 'You can change who bats and fields. The catalogue record highlights team management as part of the game, so your roster decisions affect results.' },
+      { question: 'Can two players share a game?', answer: 'The Neo Geo Pocket Color is a single handheld and the record does not list a two-player mode, so the game is designed for one player at a time.' },
+    ],
+    tips: [
+      'Mix your pitch locations early so the hitter has no rhythm to settle into.',
+      'Aim bunts and soft contact toward the open side of the field to steal a base.',
+      'Swap in a fresh reliever before the ninth if your starter is running out of steam.',
+    ],
+  },
   'battle-city-nes-1985': {
     howToPlay: [
       'Drive the tank with the D-pad and fire with the action button.',
@@ -271,6 +307,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Shoot the red tanks first, since they carry the useful power-ups.',
       'Keep a brick wall between you and the lane your base sits in.',
       'Deal with the tank closest to your base before the far ones.',
+    ],
+  },
+  'big-bang-pro-wrestling-ngpc-1999': {
+    howToPlay: [
+      'Choose a wrestler from the roster, then step into the ring to start the match.',
+      'Land punches and kicks to drain your opponent\'s health and build your spirit gauge.',
+      'Grapple when your opponent is close to open a hold or set up a throw.',
+      'Spend a full spirit gauge on a special move once their health is low.',
+    ],
+    faq: [
+      { question: 'How do I win a match?', answer: 'You win by pinning the opponent for a three count or making them submit. Both options need their health drained first, so damage comes before the finish.' },
+      { question: 'What is the spirit gauge for?', answer: 'It fills as you land attacks and represents your momentum. When it is full you can unleash a special move, usually the fastest way to break a stalemate.' },
+      { question: 'How many wrestlers are in the roster?', answer: 'The catalogue record highlights a roster of colourful wrestlers without giving a number, so treat the count as a bonus to discover rather than a fact.' },
+    ],
+    tips: [
+      'Keep the combo short and clean; the spirit gauge is worth more than extra damage.',
+      'Move toward the ropes before a throw so you can use the rebound on your next attack.',
+      'Save a reversal for the moment your opponent winds up a big move.',
     ],
   },
   'bleach-vs-naruto-3-01-flash-2007': {
@@ -381,6 +435,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Reload as soon as the fire stops, not when the counter reaches zero.',
     ],
   },
+  'bubsy-in-fractured-furry-tales-jaguar-1995': {
+    howToPlay: [
+      'Run along the floor and press jump to clear gaps, aiming for the higher platforms.',
+      'Collect yarn balls as you go, since the counter tracks how many you have found.',
+      'Pounce onto an enemy to defeat it and keep your momentum going.',
+      'Read the stage before you jump; the traps usually sit where the path looks obvious.',
+    ],
+    faq: [
+      { question: 'Do I need the yarn to finish a stage?', answer: 'The yarn balls are the collectibles the stage is built around, so gathering them is the main task rather than an optional extra.' },
+      { question: 'Is there a jump button and an attack button?', answer: 'Both exist. The jump handles movement and the pounce doubles as the attack, which keeps the button count small on a console pad.' },
+      { question: 'How hard is it for a new player?', answer: 'It is forgiving at the start and tightens later on. Stages reward patience, since rushing into a pounce often lands you on a spike.' },
+    ],
+    tips: [
+      'Hold jump a little longer for the big leaps; a tap only clears the short gaps.',
+      'Collect the yarn on the way back, not on the way in, to keep the pace steady.',
+      'Attack from above rather than side-on; the pounce bounces off most enemies.',
+    ],
+  },
+  'bust-a-move-pocket-ngpc-1999': {
+    howToPlay: [
+      'Aim the launcher with the directional pad and check the angle before you fire.',
+      'Fire a bubble to connect with two of the same colour and make a match of three.',
+      'Watch for hanging groups; when they lose their support, they drop for free.',
+      'Keep the pile low on one side so you have room to shoot from there.',
+    ],
+    faq: [
+      { question: 'What happens when a shot does not match?', answer: 'The bubble sticks to the board and the ceiling moves closer to the launcher. Fill the space down to the danger line and the run ends.' },
+      { question: 'Are there power-ups?', answer: 'The portable release adds some helpful items, but the core loop stays the same: aim, match three, and let the rest of the pile collapse.' },
+      { question: 'How do I get better at aiming?', answer: 'Look at the empty spaces rather than the colours. A bubble fired into a gap that supports a large group can clear a whole column in one go.' },
+    ],
+    tips: [
+      'Aim for the sides of the board, where a clean break opens a big hole.',
+      'Fire a spare bubble under a group that is already unsupported to trigger a chain.',
+      'Count the rows you have filled before you take a shot; it stops panic aiming.',
+    ],
+  },
   'cadillacs-and-dinosaurs-arcade-1993': {
     howToPlay: [
       'Choose one of the four fighters, each with its own punches, kicks and special move.',
@@ -415,6 +505,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Aim before you move, since the stylus follows the point you choose.',
       'Let the health meter refill before you push into the next room.',
       'Take the grenades to a corner, where the enemies gather together.',
+    ],
+  },
+  'cannon-fodder-jaguar-1995': {
+    howToPlay: [
+      'Select a soldier with the cursor, then click a spot on the map to send him running.',
+      'Hold the fire command so the soldier shoots enemies that come into his range.',
+      'Use the terrain: place troops behind hills and trees to block incoming fire.',
+      'Take out enemy emplacements from a distance before you send the squad close.',
+    ],
+    faq: [
+      { question: 'Is this an arcade shooter or a strategy game?', answer: 'It is both, and the strategy side dominates. You issue orders and reposition soldiers rather than aiming a crosshair, so planning matters more than reflexes.' },
+      { question: 'Can I recover a lost soldier?', answer: 'A soldier killed in action stays out for the rest of the mission, so it is worth pulling him back before he gets into trouble.' },
+      { question: 'How does the Jaguar version compare to the computer original?', answer: 'The Jaguar release comes from the same Sensible Software series and keeps the squad command structure, so it plays like the campaign games rather than an arcade variant.' },
+    ],
+    tips: [
+      'Send two soldiers at a time, never one; a lone soldier cannot cover both sides.',
+      'Walk to the crest of a hill before firing, since open ground exposes your whole squad.',
+      'Save smart bombs for the moment a squad of enemies bunches around a building.',
     ],
   },
   'captain-tsubasa-vol-ii-super-striker-nes-1990': {
@@ -669,6 +777,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the stylus on the screen while the pan heats, so the flip lands on time.',
     ],
   },
+  'cool-cool-jam-ngpc-1999': {
+    howToPlay: [
+      'Watch the notes scroll and learn the shape of the track before you press anything.',
+      'Tap the matching button as the note crosses the target line on the screen.',
+      'Keep the chain alive; every connected hit feeds the score multiplier.',
+      'Start on an easier difficulty to learn the pattern, then move up a level.',
+    ],
+    faq: [
+      { question: 'Do I need a special accessory?', answer: 'The game is played with the handheld\'s own buttons, and the notes in the lane tell you which to press and when.' },
+      { question: 'What happens if I miss a note?', answer: 'The song carries on, but your chain breaks and the multiplier resets, so a few late taps can cost you more than they look like they will.' },
+      { question: 'Is it hard for someone with no rhythm?', answer: 'Most tracks are slow at the easier setting, which gives you time to spot the pattern, and every song becomes noticeably easier the second time through.' },
+    ],
+    tips: [
+      'Use the easier setting for a new song; speed is easier to add than to remove later.',
+      'Watch the note icons rather than the target line, so you can prepare early.',
+      'Play with the sound on; the beat tells you the timing better than the screen does.',
+    ],
+  },
   'counter-strike-1-6-html5-1999': {
     howToPlay: [
       'Move with the keyboard, aim with the mouse and shoot with the primary fire button.',
@@ -685,6 +811,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Walk with the walk key when you want a quieter step and steadier aim at range.',
       'Buy a pistol in the early rounds so you are never left running with only a knife.',
       'Hold the crosshair at head height, since most of the damage in a round comes from chest shots.',
+    ],
+  },
+  'crush-roller-ngpc-1999': {
+    howToPlay: [
+      'Guide the roller with the directional pad through the maze corridors.',
+      'Roll over the floor to paint it, tracking how much of the maze is covered.',
+      'Keep an escape route open so a patrolling enemy cannot corner you.',
+      'Grab the power-ups that appear in the corridors and use them when blocked.',
+    ],
+    faq: [
+      { question: 'How much of the maze do I need to paint?', answer: 'The target is around eighty percent of the floor, so a complete lap is rarely enough and you need to plan for the patches you skipped.' },
+      { question: 'Do the enemies follow a fixed path?', answer: 'They patrol set routes through the corridors, which means you can learn where they come from and plan a path that avoids them.' },
+      { question: 'Is this more puzzle or more action?', answer: 'It leans towards puzzle. The pressure from the enemies is real, but the thinking comes first from working out a route that covers the floor.' },
+    ],
+    tips: [
+      'Paint the big open areas first; they fill your coverage far faster than the corridors.',
+      'Corner an enemy against a wall if you can, then take the other path while it turns.',
+      'Do not follow the same loop twice in a row; leave gaps to come back to later.',
+    ],
+  },
+  'cybermorph-jaguar-1994': {
+    howToPlay: [
+      'Fly with the stick and morph between the fast shape and the hovering one as needed.',
+      'Drop low over the terrain to find and rescue the stranded pilots.',
+      'Fire your lasers at incoming ships and at turrets on the ground below.',
+      'Collect power-ups as you fly to keep your shields and weapons working.',
+    ],
+    faq: [
+      { question: 'What does the morph actually change?', answer: 'It changes how your craft handles: one form is built for speed over open ground, the other for hugging terrain and squeezing into tight spaces.' },
+      { question: 'Do I have to rescue the pilots?', answer: 'Rescuing them is tied to your standing in the mission, so they are worth the detour even though the ground route is slower.' },
+      { question: 'Is it hard to control?', answer: 'The controls take a little getting used to, mostly because you are constantly switching between two very different handling modes.' },
+    ],
+    tips: [
+      'Morph before you reach the terrain, not after, so you arrive already steady.',
+      'Fly low over the canyons; the good pickups sit down where the fast shape misses.',
+      'Take the shields first when you find a power-up, then the weapon upgrade.',
+    ],
+  },
+  'dark-arms-beast-buster-1999-ngpc-1999': {
+    howToPlay: [
+      'Move your character with the directional pad and engage monsters in real time.',
+      'Collect the souls dropped by defeated enemies as you walk over them.',
+      'Feed those souls to the Dark Arms to change its form and unlock new attacks.',
+      'Explore the edges of each area, where hidden items and upgrades tend to sit.',
+    ],
+    faq: [
+      { question: 'How does the weapon system work?', answer: 'You feed it souls taken from the monsters you defeat, and each combination shifts the weapon toward a different form with its own set of attacks.' },
+      { question: 'Can I choose which form to end up with?', answer: 'The souls you collect decide it, so fighting the same group of monsters in a different order gives a different result.' },
+      { question: 'Is there a story?', answer: 'The record mentions uncovering what caused the outbreak of monsters, so there is a narrative thread running under the dungeon crawling.' },
+    ],
+    tips: [
+      'Check the weapon menu after every boss; a form change can open a much faster route.',
+      'Feed souls in small batches early so you can see how each one shifts the form.',
+      'Sweep the edges of a room before moving on; upgrades hide off the main path.',
     ],
   },
   'daytona-usa-saturn-1995': {
@@ -739,6 +919,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Pick up every canister you pass, since there is no shop below.',
       'Save air for the stairs, because running out mid-journey ends the attempt.',
       'Learn one safe loop per floor before pushing towards the next exit.',
+    ],
+  },
+  'defender-2000-jaguar-1996': {
+    howToPlay: [
+      'Move your ship left and right with the stick and fire with the button.',
+      'Fly under a falling humanoid and catch it before it reaches the ground.',
+      'Watch the scanner along the top to see what is approaching from either side.',
+      'Use a smart bomb when several enemies converge and you are out of options.',
+    ],
+    faq: [
+      { question: 'Are the humanoids worth the effort of catching them?', answer: 'Missing them is allowed but costly. A rescued one gives you an extra life, so the population is worth more to you than the points are.' },
+      { question: 'What changes between the modes?', answer: 'The record lists Classic, Jaguar and Rogue variants. Classic keeps the original rules, while the others alter the enemies and the pressure on you.' },
+      { question: 'How do the smart bombs work?', answer: 'They clear a crowded screen at once, which saves you when attackers arrive from both sides and you cannot shoot them all down.' },
+    ],
+    tips: [
+      'Catch a humanoid the moment it starts to fall; it gives you room to breathe.',
+      'Read the scanner before you commit to a direction rather than after.',
+      'Save a bomb for a genuine pile-up, not for a single stray ship.',
     ],
   },
   'detana-twinbee-pce-1992': {
@@ -921,6 +1119,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Watch the stage before you jump in, since the groups arrive in fixed places.',
     ],
   },
+  'dragon-the-bruce-lee-story-jaguar-1995': {
+    howToPlay: [
+      'Use the directional pad to move and the attack button to punch and kick.',
+      'Press a direction together with the attack button to trigger a special move.',
+      'Jump over enemies and obstacles, and time the landing to stay on the platform.',
+      'Move along the edges of a group so they cannot surround you on both sides.',
+    ],
+    faq: [
+      { question: 'Is it based on the film?', answer: 'Yes, it is tied to the 1993 Bruce Lee film and is a licensed game rather than an unrelated martial arts title.' },
+      { question: 'Do I need to memorize special moves?', answer: 'Only lightly. The specials come from combining a direction with the attack button, so learning a few of them covers most situations.' },
+      { question: 'Is it hard?', answer: 'It is a proper arcade brawler and it gets busy fast, but the controls are simple and the enemies follow predictable patterns.' },
+    ],
+    tips: [
+      'Learn the direction-plus-attack combos early; they break a group faster than basics.',
+      'Keep the jump in reserve to escape a surround instead of punching your way out.',
+      'Watch the whole stage first, since later groups arrive fast and from both sides.',
+    ],
+  },
   'earthworm-jim-segacd-1994': {
     howToPlay: [
       'Run and jump through the stage, firing in eight directions as you go.',
@@ -957,6 +1173,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Solve a stage from the goal backwards, because the last stretch is usually the hard part.',
     ],
   },
+  'evolution-eternal-dungeons-ngpc-1999': {
+    howToPlay: [
+      'Choose your class from the roster screen, then pick a dungeon entry and start descending.',
+      'Move one tile per turn with the direction pad, and open doors and chests where they sit.',
+      'In battle, pick attack, skill or item with the buttons and watch the turn order resolve.',
+      'Spend gold on gear in town before re-entering, since floors get harder every level.',
+    ],
+    faq: [
+      { question: 'Is Evolution: Eternal Dungeons a port of another game?', answer: 'It is an original SNK release for the Neo Geo Pocket Color from 1999, not a port of an arcade or console title, and it was made for the handheld first.' },
+      { question: 'Do the dungeons stay the same between playthroughs?', answer: 'The floors are generated, so the layout, treasure and enemy mix change from run to run, though the rules that govern them stay fixed.' },
+      { question: 'Can I save in the middle of a dungeon?', answer: 'Progress is tied to the character you carry back between runs, so a failed dive usually costs you the items you brought in rather than a saved file.' },
+    ],
+    tips: [
+      'Map a floor before you fight anything; knowing where the stairs sit saves turns and hits.',
+      'Keep one escape item in your bag for the floor where the traps start stacking.',
+      'Spend early levels on a single strong weapon rather than spreading points across every stat.',
+    ],
+  },
+  'fantastic-night-dreams-cotton-ngpc-2000': {
+    howToPlay: [
+      'Hold the shot button to fire while you steer Cotton left and right across the screen.',
+      'Press the bomb button to clear a crowded screen when your health is low.',
+      'Collect the coloured crystals dropped by enemies to upgrade your shot type.',
+      'Watch the pattern of a wave before moving in, since bullets fill the open lanes.',
+    ],
+    faq: [
+      { question: 'Who developed Fantastic Night Dreams Cotton?', answer: 'Success, the Japanese studio behind the Cotton series, developed the Neo Geo Pocket Color version released in 2000.' },
+      { question: 'Is the shooting hard to control on a handheld?', answer: 'Not really. One button fires and another drops a bomb, so the game stays readable even though the enemy formations get busier later on.' },
+      { question: 'Can more than one player play this?', answer: 'The record does not list a multiplayer mode, so treat it as a solo game unless you find otherwise in the build you are playing.' },
+    ],
+    tips: [
+      'Keep flying in the upper half where fewer ground shots can reach you.',
+      'Bank the bomb for the end of a stage rather than spending it on small waves.',
+      'Hold down the fire button and weave between bullets instead of tapping.',
+    ],
+  },
+  'faselei-ngpc-2000': {
+    howToPlay: [
+      'Open the battle map and select a mech, then spend action points from its pool.',
+      'Queue up every unit\'s orders, then confirm and let both sides resolve together.',
+      'Check weapon range on the status screen before you commit a point to an attack.',
+      'Swap parts in the garage between missions to match each mech\'s job.',
+    ],
+    faq: [
+      { question: 'What is the action point system in Faselei!?', answer: 'Each mech has a small budget of points per turn. Moving, shooting and using abilities all draw from it, so you cannot do everything at once.' },
+      { question: 'Is Faselei! a strategy RPG or an arcade shooter?', answer: 'It is a tactical role-playing game with mech combat. The shooting is grid based and turn based rather than a real time shooter.' },
+      { question: 'Does the game have multiple player support?', answer: 'The catalogue record lists no multiplayer mode for this title, so it is best treated as a solo experience.' },
+    ],
+    tips: [
+      'Damage one high value target instead of chipping away at a whole enemy line.',
+      'Spend points on movement early so the range advantage comes for free.',
+      'Give each mech a distinct job rather than building four identical machines.',
+    ],
+  },
+  'fatal-fury-ngpc-1999': {
+    howToPlay: [
+      'Pick a fighter from the roster, then confirm and enter the first round.',
+      'Learn one special move per character and use a direction plus an attack button.',
+      'Hold back on the heavy button until your opponent commits to an approach.',
+      'Win two rounds before your opponent does to take the whole match.',
+    ],
+    faq: [
+      { question: 'How many buttons does Fatal Fury use on the Neo Geo Pocket Color?', answer: 'Two attack buttons plus a special button, with the D-pad feeding the directional inputs. That is the whole layout, so the moves stay learnable.' },
+      { question: 'Is this the same as the arcade Fatal Fury?', answer: 'No. The 1999 Neo Geo Pocket Color release by SNK is a standalone handheld entry that borrows the series characters and simplifies the control scheme.' },
+      { question: 'Does it support two players?', answer: 'The record does not mention a multiplayer mode, so whether a second player can join depends on the build you are playing rather than the game itself.' },
+    ],
+    tips: [
+      'Learn the reach of your normal attacks before trying to land anything fancy.',
+      'Use the evasion button to end a block string instead of eating a combo.',
+      'Do not throw out your special on wake up; wait for the gap.',
+    ],
+  },
   'final-fantasy-iv-wsc-2002': {
     howToPlay: [
       'Move Cecil and the party across the world map, then enter the towns and dungeons on foot.',
@@ -991,6 +1279,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Throw enemies instead of hitting them when the screen fills up.',
       'Take a weapon from the ground rather than trading punches with a full crowd.',
       'Watch the wind-up of the boss before you commit to an attack.',
+    ],
+  },
+  'flashback-the-quest-for-identity-jaguar-1995': {
+    howToPlay: [
+      'Move Conrad left and right and jump with the action button across platform gaps.',
+      'Fire the phaser at mutants and robots, but save rounds when a puzzle guards the path.',
+      'Press the roll button to duck under fire and cover ground quickly.',
+      'Search each area for terminals and objects that unlock the next section.',
+    ],
+    faq: [
+      { question: 'Why is Flashback so well known?', answer: 'Its backgrounds were drawn by hand and animated over filmed live action, a technique called rotoscoping, which gave 1995 players something that looked unlike other sprites.' },
+      { question: 'Is the Jaguar version of Flashback a port?', answer: 'Yes. The adventure began on the Amiga and Atari ST and was later brought to the Jaguar, so the Jaguar release arrives with the finished look of the original.' },
+      { question: 'Does the game have two player support?', answer: 'The record does not list a multiplayer mode, so this is a single player story that you work through on your own.' },
+    ],
+    tips: [
+      'Watch the background animation before jumping; panels often reveal a safe route.',
+      'Roll instead of walking when a corridor is lined with enemies.',
+      'Explore every side passage, since items and ammunition sit off the main path.',
     ],
   },
   'fleabag-vs-mutt-flash-2008': {
@@ -1515,6 +1821,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Attack down the wing rather than the middle, where the goalkeeper covers more ground.',
     ],
   },
+  'iron-soldier-2-jaguar-1996': {
+    howToPlay: [
+      'Turn the torso with the aim controls and walk with the movement keys.',
+      'Press the jump jet button to clear ridges and reposition above ground targets.',
+      'Lock the reticle on a marked target and fire before your energy pool empties.',
+      'Use buildings and hills as cover instead of standing out in the open.',
+    ],
+    faq: [
+      { question: 'Is Iron Soldier 2 a first-person game?', answer: 'Yes, you see the world from the cockpit of the mech, with a targeting reticle and your own weapons drawn around the view.' },
+      { question: 'How is it different from the first Iron Soldier?', answer: 'Rebellion took over development for this 1995 sequel and built it around mission objectives and jump jet movement over larger terrain.' },
+      { question: 'Can two players share the mech?', answer: 'The catalogue entry lists no cooperative or versus mode, so it is a single pilot experience.' },
+    ],
+    tips: [
+      'Keep the reticle on distant threats while you walk toward better cover.',
+      'Save your heaviest gun for armour rather than spraying it at infantry.',
+      'Use the jump jets as your escape button when aircraft start circling.',
+    ],
+  },
+  'iron-soldier-jaguar-1994': {
+    howToPlay: [
+      'Use the keypad to walk and strafe, and a separate command to rotate the torso.',
+      'Line the reticle up on a target and fire, watching the energy gauge as you go.',
+      'Save the heavy gun for a large target lined up squarely in front of you.',
+      'Break line of sight behind wreckage when your armour takes a hit.',
+    ],
+    faq: [
+      { question: 'What controls does Iron Soldier use on the Jaguar?', answer: 'The Jaguar keypad handles walking and strafing, and a separate button rotates the torso independently so you can aim without turning the machine.' },
+      { question: 'Is Iron Soldier a mission game or an arcade shooter?', answer: 'It is structured as mission based assignments on open battlefields, so objectives matter more than score chasing.' },
+      { question: 'Does it have two player support?', answer: 'No multiplayer mode is listed in the record, so it is a single player pilot simulation.' },
+    ],
+    tips: [
+      'Keep walking sideways while your torso stays trained on the target.',
+      'Approach from cover, since the machine\'s armour does not last under fire.',
+      'Let the energy gauge refill before you face the next wave.',
+    ],
+  },
   'jackal-nes-1988': {
     howToPlay: [
       'Drive the jeep with the D-pad and hold the fire button to spray the machine gun forward.',
@@ -1603,6 +1945,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Poke with safe normals early to build the Power Gauge for a MAX combo.',
       'Save a fighter for last, since the match is decided by the third one standing.',
       'Roll through incoming pressure rather than blocking everything, which drains you.',
+    ],
+  },
+  'king-of-fighters-r2-ngpc-1999': {
+    howToPlay: [
+      'Pick your fighter and confirm on the character select screen before the first round.',
+      'Block with the back button and punish the recovery frames after a whiffed attack.',
+      'Build the meter with safe hits, then cash it in with a super when you land first.',
+      'Learn one anti air special so jumps do not become free damage for your opponent.',
+    ],
+    faq: [
+      { question: 'How does King of Fighters R2 differ from the arcade games?', answer: 'The 1999 handheld release by SNK trims the command list and the roster down to what fits on a portable screen and a limited button set.' },
+      { question: 'Does the R2 have team battles?', answer: 'The record does not spell out the match format, so treat the roster and the round structure as the safe description rather than promising a specific team setup.' },
+      { question: 'Is two player support available?', answer: 'The catalogue entry mentions no multiplayer option, so whether a second player can join depends on the build you load.' },
+    ],
+    tips: [
+      'Block low and high separately, because guarding one height is not enough.',
+      'Spend meter on a combo starter, not on a flashy finish you will miss.',
+      'Jump only when you know your opponent cannot punish it.',
     ],
   },
   'king-of-gladiator-arcade-2002': {
@@ -1711,6 +2071,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Move your hero last, once the enemy line has shown where it wants to go.',
       'Use the terrain, because a narrow road can hold a crowd that a plain cannot.',
       'Save before the branching points, because routes diverge on the same map.',
+    ],
+  },
+  'last-blade-beyond-destiny-ngpc-2000': {
+    howToPlay: [
+      'Choose Speed or Power style before a match and learn how that stance feels.',
+      'Tap the deflect input as an attack lands to parry it and start a counter.',
+      'Fill the power gauge with hits and save it for a Super Special Move.',
+      'Start combos from a low hit or a jump in to get the most damage.',
+    ],
+    faq: [
+      { question: 'What does the Deflect do in Last Blade: Beyond Destiny?', answer: 'It is a timed parry: catching an incoming strike at the right moment staggers the attacker and leaves them open for your counter.' },
+      { question: 'Is Speed style or Power style better?', answer: 'Neither wins outright. Speed gives mobility and quick chains, Power breaks guards, and the better choice depends on the character you pick.' },
+      { question: 'Does this version support two players?', answer: 'The record does not list a two player mode, so plan for a solo match and check your own build for extras.' },
+    ],
+    tips: [
+      'Practise the parry window on the easiest character first.',
+      'Do not hold guard forever, because guard crush punishes passivity.',
+      'Bank the full gauge rather than spending it on extra strength specials.',
     ],
   },
   'left-4-dead-flash-flash': {
@@ -2001,6 +2379,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Do not stand still when the screen fills with soldiers; keep moving and the pistol does the rest.',
     ],
   },
+  'metal-slug-2nd-mission-ngpc-1999': {
+    howToPlay: [
+      'Hold the fire button to keep shooting while you jump over incoming fire.',
+      'Touch a weapon crate to swap to a heavier gun for the section ahead.',
+      'Rescue tied prisoners for extra lives and a bigger score.',
+      'Get into the Slug tank when one appears and use it on the boss.',
+    ],
+    faq: [
+      { question: 'Is Metal Slug - 2nd Mission a port of the arcade game?', answer: 'It is a separate handheld entry by SNK for the Neo Geo Pocket Color, released in 1999, built for the portable screen rather than a straight arcade conversion.' },
+      { question: 'Is a second player able to join in?', answer: 'The catalogue entry mentions cooperative play for the series, but it does not spell out modes, so check the build you load before assuming co op.' },
+      { question: 'Why do I keep losing my special weapons?', answer: 'Heavy weapons run on limited ammunition and many are lost when you take a hit, so treat them as spending money on a tough moment.' },
+    ],
+    tips: [
+      'Never stop moving, because standing still is what gets you killed.',
+      'Bank the tank for boss stages instead of clearing trash with it.',
+      'Rescue prisoners early to build a cushion of extra lives.',
+    ],
+  },
   'metal-slug-3-arcade-2000': {
     howToPlay: [
       'Push to the right and jump the gaps while the pistol covers the direction you are facing.',
@@ -2107,6 +2503,24 @@ export const en: Record<string, GameLocaleSection> = {
       'The first ten minutes decide the run: wood, then a pickaxe, then a roof.',
       'Torches cost little and keep mobs from spawning right next to your door.',
       'Store food in chests so you are not carrying weight while you mine.',
+    ],
+  },
+  'missile-command-3d-jaguar-1995': {
+    howToPlay: [
+      'Slide the crosshair with the joystick and fire to launch an interceptor.',
+      'Aim above the incoming trail, since your missile takes time to reach it.',
+      'Destroy satellites early, since they break into extra warheads on impact.',
+      'Spend your last rounds on the trails closest to your surviving cities.',
+    ],
+    faq: [
+      { question: 'Is Missile Command 3D the same as the arcade original?', answer: 'It is a 1995 remake by Atari Corporation for the Jaguar that keeps the city defence formula while presenting the battlefield with depth.' },
+      { question: 'How many cities do you defend?', answer: 'Six, lined up across the bottom of the screen, and the game ends when the last one is hit.' },
+      { question: 'Can two players play Missile Command 3D?', answer: 'The record does not mention multiplayer, so treat it as a solo game.' },
+    ],
+    tips: [
+      'Lead your shots, because interceptors always arrive after the target.',
+      'Clear the satellites before they start splitting.',
+      'Save a couple of rounds for the last seconds of a wave.',
     ],
   },
   'mortal-kombat-ii-32x-1995': {
@@ -2235,6 +2649,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Spend a little time on the roster screen; knowing each fighter\'s best string pays off fast.',
     ],
   },
+  'nba-jam-tournament-edition-jaguar-1995': {
+    howToPlay: [
+      'Tap pass to send the ball to your teammate cutting toward the basket.',
+      'Hold the shoot button to charge a dunk, then release for the slam.',
+      'Press turbo to sprint on offense or on defense when a steal looks possible.',
+      'Bank consecutive scores to ignite a fire rating and boost your shooting.',
+    ],
+    faq: [
+      { question: 'Is NBA Jam Tournament Edition the same as the arcade original?', answer: 'No. This is the Atari Jaguar version from 1995, built by Iguana Entertainment, and it carries a larger set of teams and players than the Midway arcade board.' },
+      { question: 'How many players do I control on the court?', answer: 'Two, one per side, and you switch between them freely so that one of them is always near the ball and the other is somewhere useful.' },
+      { question: 'Is it a basketball simulation?', answer: 'Not at all. It is an arcade game with exaggerated physics, oversized players and no foul system, so expect spectacular dunks rather than set plays.' },
+    ],
+    tips: [
+      'Charge the dunk fully for the big finish, but release early when a defender is in the way.',
+      'Let the fire state run its course instead of forcing another shot and losing the rhythm.',
+      'Block at the rim on defense, since a stop is worth more than a risky three at the other end.',
+    ],
+  },
   'need-for-speed-most-wanted-nds-2005': {
     howToPlay: [
       'Pick a car, then race sprints, circuits and drags to earn cash and move up the Blacklist.',
@@ -2287,6 +2719,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Pick one character and learn that matchup first, since the styles do not transfer.',
       'Do not walk into a punch you can already see, the gap closes faster than it looks.',
       'Save the special move for an opening, because it is easy to waste on a block.',
+    ],
+  },
+  'neo-turf-masters-ngpc-1999': {
+    howToPlay: [
+      'Choose a golfer and a club, then aim the line against the on-screen wind.',
+      'Press once for power, again for the curve, then a third time to lock accuracy.',
+      'Watch the meter needle and release each press on the marked value.',
+      'Read the slope of the green before putting so the ball breaks toward the hole.',
+    ],
+    faq: [
+      { question: 'Is Neo Turf Masters a full golf simulation?', answer: 'It borrows golf\'s club and hole structure but plays on arcade timing meters, so a round is quick rather than a slow study of a real course.' },
+      { question: 'How many golfers can I pick?', answer: 'Several international golfers are available, and they differ in attributes, so each one plays a little differently on the same course.' },
+      { question: 'Does the wind affect the ball?', answer: 'Yes. Wind is shown before you swing and pushes the flight of the ball, so you have to adjust both your aim and your chosen club to compensate.' },
+    ],
+    tips: [
+      'Play the opening shots short and safe, then attack the green once your position is good.',
+      'Practise the three-press swing until you can stop the meter without watching it closely.',
+      'Try a second golfer before settling, since the stronger ones suit the tighter layouts.',
     ],
   },
   'nettou-the-king-of-fighters-96-gb-1997': {
@@ -2523,6 +2973,42 @@ export const en: Record<string, GameLocaleSection> = {
       'A gentle nudge beats a hard flip when the ball is nearly over the flipper.',
     ],
   },
+  'pitfall-the-mayan-adventure-jaguar-1994': {
+    howToPlay: [
+      'Run with the joystick and jump gaps by tapping the jump button at the right moment.',
+      'Grab a vine or rope overhead to climb or swing across a wide chasm.',
+      'Crack the whip toward nearby enemies and swap to a spear for distant ones.',
+      'Collect gold bars and gems for points and extra lives before pressing on.',
+    ],
+    faq: [
+      { question: 'Who is Pitfall Harry Jr.?', answer: 'He is the son of the original Pitfall Harry, and this 1994 Jaguar release from Activision follows him into Mayan ruins to find his father.' },
+      { question: 'What weapons can I use?', answer: 'A whip is the standard weapon, and boomerangs and spears are available for enemies that stand further away from you than the whip reaches.' },
+      { question: 'Are the levels hard?', answer: 'They can be. Falling ledges, swinging traps and enemies that hit back demand careful timing, and the number of lives you hold is limited.' },
+    ],
+    tips: [
+      'Study a trap\'s rhythm before you cross it, since most of them repeat on a cycle.',
+      'Use the boomerang when a swarm blocks a corridor, and save the whip for close work.',
+      'Check the ceiling before you jump, because some ledges crumble the moment you land.',
+    ],
+  },
+  'pocket-tennis-color-ngpc-1999': {
+    howToPlay: [
+      'Slide with the stick to reach the ball early and stay balanced behind your shots.',
+      'Press A for a firm drive and B for a softer lob or slice.',
+      'Aim for the open side of the court when your opponent is out of position.',
+      'Win games by keeping your errors low, because the set is decided on points.',
+    ],
+    faq: [
+      { question: 'How do the shot buttons work?', answer: 'A and B give you two different strokes, a harder drive and a softer one, and both can be aimed at different parts of the court.' },
+      { question: 'Can two people play on it?', answer: 'The catalogue record does not state a two player mode, so local multiplayer support is uncertain and it may well be single player only.' },
+      { question: 'How long is a match?', answer: 'Sets are short and sized for a handheld session, with points counted in the usual tennis fashion until one side wins the set.' },
+    ],
+    tips: [
+      'Recover to the centre after every shot, since that covers both sides of the court.',
+      'Slice the ball when your opponent is standing deep, and lob when they crowd the net.',
+      'Read the first two games of a set to learn the tempo before you try a risky winner.',
+    ],
+  },
   'pokemon-gold-gbc-1999': {
     howToPlay: [
       'Pick a starter and catch creatures in the grass to fill the six slots of your party.',
@@ -2631,6 +3117,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Take the easy balls first and leave the cue ball in the middle of the table.',
     ],
   },
+  'power-drive-rally-jaguar-1995': {
+    howToPlay: [
+      'Steer with the stick and hold accelerate to keep momentum through long straights.',
+      'Tap the handbrake before a tight corner to rotate the car and hold the slide.',
+      'Collect the upgrade pickups lying along the track to raise speed, tyres or armour.',
+      'Watch the position indicator to judge whether a pass is worth the risk on ice.',
+    ],
+    faq: [
+      { question: 'Is there split-screen play?', answer: 'Yes. The game supports two players on one screen, so you can line up against a friend on the same stage instead of the computer.' },
+      { question: 'How do the upgrades work?', answer: 'Pickups placed around the track add to your speed, tyres or armour as you drive over them, and the improvement holds for the rest of the race.' },
+      { question: 'Do the different surfaces drive differently?', answer: 'Yes, and that is the point of the game. Snow, desert and forest each ask for a different balance of speed, braking and slide.' },
+    ],
+    tips: [
+      'Brake before the apex of a hairpin and power out of it rather than coasting through.',
+      'On snow, use short taps of the handbrake to keep the car pointed where you want.',
+      'Take a wide line around obstacles, since a detour often beats a damaged car.',
+    ],
+  },
   'prince-of-persia-the-two-thrones-java-2005': {
     howToPlay: [
       'Run, jump, climb the walls and swing from the poles to cross each stage.',
@@ -2683,6 +3187,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Save your strongest holds for when the opponent\'s stamina meter is already running low.',
       'Grabbing a fighter who is mid-move gives you the cleanest throw in the ring.',
       'Referees penalise cowardly conduct, so fighting outside the ropes can lose you points.',
+    ],
+  },
+  'protector-special-edition-jaguar-2020': {
+    howToPlay: [
+      'Hold the fire button to pour shots into the nearest wave of incoming craft.',
+      'Slide sideways and up to thread through the denser enemy fire patterns.',
+      'Grab power-ups between waves to upgrade the gun and your shielding.',
+      'Save a special attack for the boss, where the screen fills fastest.',
+    ],
+    faq: [
+      { question: 'Is Special Edition the same as the original Protector?', answer: 'It is the revised version of Rebellion\'s Jaguar shoot \'em up, keeping the same core defending gameplay and adding extra content on top of it.' },
+      { question: 'What happens if the enemies get through?', answer: 'They move down toward the ground, and enough of them arriving ends the run, so the pressure to clear every wave stays high.' },
+      { question: 'Does this one have power-ups?', answer: 'Yes. They appear as you clear waves and they upgrade your main weapon or hand you stronger attacks for the tougher stretches.' },
+    ],
+    tips: [
+      'Circle constantly rather than flying straight, since straight lines cross bullet paths.',
+      'Clear the ships that shoot first, because their projectiles fill the screen fastest.',
+      'Bank the power-ups early, as a stronger gun makes the later waves far calmer.',
+    ],
+  },
+  'puzzle-link-2-ngpc-2000': {
+    howToPlay: [
+      'Move the cursor to a marble and swap it with the neighbour above, below or beside.',
+      'Line up three or more of one colour to clear them and let the stack fall.',
+      'Aim your swaps near the bottom of the board so the drop triggers bigger chains.',
+      'Check the target counter or the timer so you never run out of legal moves.',
+    ],
+    faq: [
+      { question: 'How do you clear the marbles?', answer: 'Swap two neighbouring marbles so that three or more of the same colour line up, and they disappear while the pieces above fall down.' },
+      { question: 'How is this different from the first Puzzle Link?', answer: 'The sequel uses a swap-based board of marbles with longer chains and extra stages, while the first game used gems that you moved into empty spaces.' },
+      { question: 'Do you have to clear the whole board?', answer: 'Not always. Some stages set a goal such as a number of marbles or a score to reach inside the time limit.' },
+    ],
+    tips: [
+      'Clear from the bottom upward, because the drop from above creates matches for free.',
+      'Set up the second match before you make the first, and the pair pays out twice.',
+      'When the timer runs low, take the biggest chain you can see instead of a safe small one.',
+    ],
+  },
+  'puzzle-link-ngpc-1999': {
+    howToPlay: [
+      'Move the cursor to a gem, pick it up and slide it into an empty adjacent square.',
+      'Match two gems of the same colour to make them link up and disappear.',
+      'Watch the gems above drop, since a falling piece can complete a fresh link.',
+      'Work from the bottom of the grid upward, where drops trigger the longest chains.',
+    ],
+    faq: [
+      { question: 'How does linking work in this one?', answer: 'You move a gem into a free square beside a gem of the same colour, and the pair links up and disappears from the board.' },
+      { question: 'Can the board fill up completely?', answer: 'Yes, and that is where the pressure comes from. A crowded board offers fewer empty squares, so a careless placement can leave you without a legal link.' },
+      { question: 'Do the stages change the conditions?', answer: 'They introduce new colours and layouts as you progress, and each one asks for a different way of arranging the pieces to build a chain.' },
+    ],
+    tips: [
+      'Keep two empty squares side by side, since a single gap rarely gives you a link.',
+      'Work one colour at a time and let the gravity after each clear set up the next.',
+      'Read the fall before you commit, because a drop can open or close a spot entirely.',
     ],
   },
   'q-jiang-shui-hu-ta-fang-wu-shuang-hd-java-2012': {
@@ -2919,6 +3477,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep a steady speed, sudden bursts of speed carry you into the traffic.',
     ],
   },
+  'rockman-battle-fighters-ngpc-1999': {
+    howToPlay: [
+      'Fire the arm cannon with the attack button while you hold your distance.',
+      'Jump over ground-hugging projectiles and back off before the overhead attacks.',
+      'Watch for the boss\'s tell, then move in and hit during the recovery.',
+      'Take one boss at a time, since every one of them has a distinct pattern.',
+    ],
+    faq: [
+      { question: 'Which Mega Man games are represented?', answer: 'The record points to the first six Mega Man titles for the Game Boy, and their Robot Masters make up the list of opponents.' },
+      { question: 'Is there a story mode?', answer: 'Not really. It is a versus format built around boss battles, so the appeal is pattern recognition rather than a narrative.' },
+      { question: 'How hard is it?', answer: 'It asks for patience. The bosses hit hard, but their patterns are consistent, so learning them one by one is enough to move onward.' },
+    ],
+    tips: [
+      'Learn the pause before anything else, since that pause is your only safe window to hit.',
+      'Keep your jumps short, because a long leap often lands you inside a projectile.',
+      'Do not trade hits, since most bosses out-damage a plain shot from the arm cannon.',
+    ],
+  },
   'rockman-exe-ws-wsc-2003': {
     howToPlay: [
       'Pick the chip that solves the current problem, since a spread shot crowds enemies out of the field.',
@@ -3117,6 +3693,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Hold the Super Special for the last round, it decides rounds rather than damage.',
     ],
   },
+  'samurai-showdown-2-ngpc-2000': {
+    howToPlay: [
+      'Pick a fighter, then learn how far their weapon reaches before you trade blows.',
+      'Step in with a normal attack and back out again before the counter arrives.',
+      'Watch the Rage Gauge fill from damage and release the special at the right moment.',
+      'Disarm your opponent when you can, because that opening lasts only a moment.',
+    ],
+    faq: [
+      { question: 'Is this the arcade Samurai Shodown?', answer: 'It is the handheld version of the SNK series, adapted for the Neo Geo Pocket Color rather than the arcade and Neo Geo boards.' },
+      { question: 'What does the Rage Gauge do?', answer: 'It builds as you take damage and stores a special attack, so a bad stretch can be turned around with one well-timed release.' },
+      { question: 'Can weapons be taken away?', answer: 'Yes. Disarming an opponent is part of the combat, and a fighter left without a weapon is vulnerable for a moment.' },
+    ],
+    tips: [
+      'Learn the reach of your own weapon, then stop throwing it from further out.',
+      'Hold the Rage move for when you are being cornered rather than for the opening.',
+      'Jump over a slow swing and step back afterwards instead of chasing forward.',
+    ],
+  },
   'san-andreas-html5-2004': {
     howToPlay: [
       'Use the map and the coloured marker to find the mission the story asks for next.',
@@ -3279,6 +3873,78 @@ export const en: Record<string, GameLocaleSection> = {
       'Upgrade a card you already play, that improves every fight to come.',
     ],
   },
+  'snk-gals-s-fighters-ngpc-2000': {
+    howToPlay: [
+      'Choose a fighter and note her speed, since the roster moves at different paces.',
+      'Use the two attack buttons for quick strikes and for heavier hits.',
+      'Hold the directional stick while pressing a button to trigger a special move.',
+      'Block and watch the meter, then spend the super when an opening appears.',
+    ],
+    faq: [
+      { question: 'How many buttons does it take to play?', answer: 'Four, with two attacks and two specials, plus the stick for movement and the directional inputs that unlock the larger moves.' },
+      { question: 'Is this an SNK crossover?', answer: 'Yes. The roster is drawn from female characters in several SNK series, which is where the title of the game comes from.' },
+      { question: 'Does it have deep combo systems?', answer: 'No. The mechanics are deliberately simple, and the depth comes from learning the roster and the spacing rather than from long move lists.' },
+    ],
+    tips: [
+      'Learn your character\'s fastest attack, since it is the safest way to open a fight.',
+      'Keep the super meter in reserve until the opponent is low on health.',
+      'Block first and counter afterwards instead of starting every exchange with a heavy hit.',
+    ],
+  },
+  'snk-vs-capcom-card-fighters-2-expand-edtion-ngpc-2001': {
+    howToPlay: [
+      'Draw a hand at the start of each turn and spend SP to place character cards onto your side of the grid.',
+      'Line fighters up so their attack paths reach an opposing card or the rival\'s health bar.',
+      'Hold action cards for healing or boosts until a battle turns against you.',
+      'Reduce the opponent\'s health to zero before they empty yours.',
+    ],
+    faq: [
+      { question: 'Is this the same card game as the 1999 Card Fighters release?', answer: 'The 2001 Expand Edition is the larger revision, adding characters, cards and a bigger board to the first Neo Geo Pocket Color version.' },
+      { question: 'Do I need an original cartridge to try it?', answer: 'No. The page runs an emulated build in the browser, so the game can be played without the handheld or a physical copy.' },
+      { question: 'How do I win a match?', answer: 'Cut the other player\'s health down to nothing with attacks from your own cards, while blocking and removing their fighters buys you time.' },
+    ],
+    tips: [
+      'Keep a couple of low-cost characters in reserve so you always have something playable.',
+      'Group fighters that boost each other in the same line to raise their damage.',
+      'Save a counter card for the moment your opponent commits a big unit.',
+    ],
+  },
+  'snk-vs-capcom-card-fighters-ngpc-1999': {
+    howToPlay: [
+      'Begin a match with a starting hand and a fixed number of energy points to spend.',
+      'Spend energy to place character cards on your field, then choose a target to attack.',
+      'Use action cards to defend, heal or apply a special effect when the board turns.',
+      'Win by driving the opposing player\'s life total down to zero.',
+    ],
+    faq: [
+      { question: 'How does this differ from the Expand Edition of Card Fighters?', answer: 'This 1999 release is the earlier, leaner design, and the 2001 Expand Edition adds characters, cards and a larger field on top of it.' },
+      { question: 'Is there any wager or chance element involved?', answer: 'None at all. The result comes from deck building and the cards you choose to play, so a loss is always down to the plan.' },
+      { question: 'Does it need two players?', answer: 'It is built around two-player matches, so you will want someone to test your deck against rather than playing it alone.' },
+    ],
+    tips: [
+      'Mix cheap early fighters with a few costly finishers in the same deck.',
+      'Save energy instead of spending it all in the first two turns.',
+      'Clear the opponent\'s small fighters before they build a board.',
+    ],
+  },
+  'snk-vs-capcom-match-the-millennium-ngpc-1999': {
+    howToPlay: [
+      'Pick a fighter from the roster of SNK and Capcom characters.',
+      'Use the two punch and two kick buttons for your normal attacks.',
+      'Combine a direction with an attack button to fire a special move.',
+      'Empty your opponent\'s health bar before the round timer runs out.',
+    ],
+    faq: [
+      { question: 'How many buttons do I need to play?', answer: 'Four attack buttons cover the basics, and the specials come from pressing a direction together with one of those attack buttons.' },
+      { question: 'Is it a full arcade fighter or a simplified handheld one?', answer: 'It is a simplified pocket fighter. Real specials and supers are there, but the moveset is trimmed to suit the small control pad.' },
+      { question: 'Can one person test it?', answer: 'The challenge comes from facing another player who knows your patterns, so it is worth learning the button commands before you compete.' },
+    ],
+    tips: [
+      'Learn two specials per character instead of trying to master the whole moveset.',
+      'Use jabs at range to find out how your opponent reacts.',
+      'Save the super move until the opponent\'s health is low.',
+    ],
+  },
   'snow-bros-arcade-1990': {
     howToPlay: [
       'Throw snow at one enemy at a time until it is wrapped into a ball on the floor.',
@@ -3313,6 +3979,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Take rings on the way past rather than doubling back, since the counter is what keeps you alive.',
       'Save a monitor for the boss and let the shield take the hit a missed jump would have cost.',
       'Try Knuckles on stages you have already cleared, since the two characters handle obstacles differently.',
+    ],
+  },
+  'sonic-the-hedgehog-pocket-adventure-ngpc-1999': {
+    howToPlay: [
+      'Hold the action button to run and press it again to jump over gaps and enemies.',
+      'Collect rings as you go, since taking a hit with none costs a life.',
+      'Use the spin attack to clear badniks that stand in your path.',
+      'Reach the goal marker at the end of each stage to finish it.',
+    ],
+    faq: [
+      { question: 'Is this the same Sonic game as the console versions?', answer: 'It is a separate handheld title with its own stage design, built around short loops rather than the longer zones of the home console.' },
+      { question: 'What happens if I get hit with no rings?', answer: 'You lose a life, so the rings you gather along the way are what keep you in the stage and alive.' },
+      { question: 'Are there special stages?', answer: 'There are extra routes and secrets to find in the stages, and clearing them can lead to bonus areas rather than simply more of the same.' },
+    ],
+    tips: [
+      'Keep a ring in reserve before you enter a section full of spikes and enemies.',
+      'Hold the run button to build speed and clear wider gaps.',
+      'Explore each stage twice, since secrets rarely sit on the main path.',
     ],
   },
   'sonic-the-hedgehog-sms-1991': {
@@ -3529,6 +4213,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Fire into the middle of a group of three, because the pull-back can set off a second match.',
       'Save the slowing ball for the moment when the chain is close to the danger zone.',
       'Shoot the pair of same-coloured marbles at the head of the chain to thin it out.',
+    ],
+  },
+  'super-burnout-jaguar-1994': {
+    howToPlay: [
+      'Hold the accelerate button from the start to keep the throttle open down the straight.',
+      'Lean into corners with the direction control to hold your line through the bend.',
+      'Save turbo for the stretches where the road opens up.',
+      'Cross the finish line ahead of the other riders to take the race.',
+    ],
+    faq: [
+      { question: 'Is there any wager or random element in the races?', answer: 'No. Every result comes from your own throttle work, your line through the corners and the moments you choose to spend the turbo.' },
+      { question: 'How many tracks are there?', answer: 'There are several tracks to race through, and the catalogue record does not spell out an exact count for them.' },
+      { question: 'How does the turbo work?', answer: 'It gives you a short burst of extra speed, and the charge is limited, so spending it early leaves you slow later in the race.' },
+    ],
+    tips: [
+      'Set the bike up straight before a corner so you can lean early.',
+      'Do not tap the turbo on every straight, save it for one long pass.',
+      'Brake slightly before tight bends instead of carrying full speed in.',
     ],
   },
   'super-contra-nes-1988': {
@@ -3835,6 +4537,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Sidestep the low kick, since it is harder to block than it looks.',
       'Learn one launcher and one follow-up for each character you use.',
       'Throw at the corner, where the opponent has no room to back off.',
+    ],
+  },
+  'tempest-2000-jaguar-1994': {
+    howToPlay: [
+      'Move the Blaster along the rim of the web with the stick.',
+      'Fire down the lanes to destroy enemies crawling toward you.',
+      'Save the Superzapper jump for enemies you cannot shoot down.',
+      'Grab power-ups as they appear to gain rapid fire or a screen bomb.',
+    ],
+    faq: [
+      { question: 'Is this an arcade original or a remake?', answer: 'It is Llamasoft\'s 1994 remake of the 1981 arcade tube shooter, rebuilt with new visuals and sound for the Jaguar.' },
+      { question: 'What does the Superzapper do?', answer: 'It makes your Blaster jump over an enemy in the lane, which is the answer to foes that survive ordinary shots.' },
+      { question: 'How do I get past the tougher enemies?', answer: 'Some of them take several hits, so keep firing until they break, or use the jump or a bomb power-up instead.' },
+    ],
+    tips: [
+      'Work the rim methodically so that no lane is left unshot.',
+      'Save the bomb power-up for a wave that is going badly.',
+      'Watch the spawn points and pre-aim at the next lane.',
     ],
   },
   'the-king-of-fighters-95-arcade-1995': {
@@ -4179,6 +4899,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep an eye on the clock, since a few choices in Tsukihime are only fair if you read fast.',
     ],
   },
+  'ultra-vortek-jaguar-1995': {
+    howToPlay: [
+      'Choose one fighter from the roster before the match starts.',
+      'Move around the plane with the stick and attack with the buttons.',
+      'Input a direction plus an attack button to trigger a special move.',
+      'Reduce the opponent\'s health bar to zero before they reduce yours.',
+    ],
+    faq: [
+      { question: 'Is Ultra Vortek a street fighter style game?', answer: 'It is a one-on-one fighter, but it does not use a standard roster or the familiar cast of rival series.' },
+      { question: 'Does it have finishers?', answer: 'Each fighter comes with its own special moves and fatalities, so expect a violent ending once a match has been decided.' },
+      { question: 'How long does a match last?', answer: 'Rounds are brief, and a whole match can be over inside a few minutes once both fighters know each other.' },
+    ],
+    tips: [
+      'Learn one character\'s normal attacks before you try to memorise the roster.',
+      'Block instead of mashing when the opponent starts a combo.',
+      'Watch the meter bar and build it deliberately rather than rushing.',
+    ],
+  },
   'ultraman-messenger-of-the-land-of-light-wsc-2000': {
     howToPlay: [
       'Run along the stage and jump the gaps, using the elevated ground to reach the next monster.',
@@ -4195,6 +4933,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Punch first and save the special attack for the enemy that survives light hits.',
       'Watch the enemy sprite before it strikes, since the bigger monsters telegraph their swing.',
       'Keep moving while a monster winds up, because the hit arrives with the animation.',
+    ],
+  },
+  'val-d-is-re-skiing-and-snowboarding-jaguar-1994': {
+    howToPlay: [
+      'Pick a ski or snowboard event and start from the top of the course.',
+      'Hold accelerate to build speed, then lean to steer through the gates.',
+      'Brake before tight turns so you keep control instead of crashing.',
+      'Reach the finish with the shortest combined time including gate penalties.',
+    ],
+    faq: [
+      { question: 'Is this an arcade racer or a simulation?', answer: 'It sits in between: the record lists sports and simulation, and the play is a timed descent rather than an arcade chase.' },
+      { question: 'What happens if I miss a gate?', answer: 'A missed gate adds a time penalty, so a tidy line beats a fast one that cuts corners badly.' },
+      { question: 'Can I ski and snowboard in the same game?', answer: 'Both appear in the title, so the events cover skiing and snowboarding rather than a single discipline.' },
+    ],
+    tips: [
+      'Run the course once at low speed to learn where the gates sit.',
+      'Straighten the board before a turn, then carve through it.',
+      'Compare times on the same course to see where you lose seconds.',
     ],
   },
   'vice-city-html5-2002': {
@@ -4303,6 +5059,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Turn to check behind you on a timer, since threats from the back are the whole point.',
       'Spend accurate shots on the nearest enemy and let the distant ones come to you.',
       'Keep a steady rate of fire rather than bursts, since waves arrive in groups.',
+    ],
+  },
+  'wolfenstein-3d-jaguar-1994': {
+    howToPlay: [
+      'Move with the controls and find coloured keys that unlock the matching doors.',
+      'Take door keys from officers and keep them for the locked exits.',
+      'Swap from knife to pistol to machine gun as your ammunition allows.',
+      'Search the walls for secret pushwalls that hide treasure and weapons.',
+    ],
+    faq: [
+      { question: 'Is the Jaguar version the same as the 1991 DOS original?', answer: 'It is id Software\'s own conversion of the original shooter, keeping the same rooms, keys and enemies for the console.' },
+      { question: 'What am I trying to do in each level?', answer: 'Collect the key for the level, find the lift or the exit, and reach it alive while clearing the guards in the way.' },
+      { question: 'Does the difficulty change as you advance?', answer: 'It does, with tougher and more aggressive opposition further into the game, plus hidden rooms that hold the better weapons.' },
+    ],
+    tips: [
+      'Take the knife out for a lone dog you would rather not shoot.',
+      'Check the wall texture of every corridor for a secret panel.',
+      'Sweep a room from a corner so that nothing sits behind you.',
+    ],
+  },
+  'worms-jaguar-1995': {
+    howToPlay: [
+      'Select one of your worms at the start of the turn, then move it if you need to.',
+      'Set the firing angle and power with the aim controls before you release.',
+      'Watch the wind gauge, since it pushes every shot off its line.',
+      'Destroy every enemy worm to win, or push them into the water.',
+    ],
+    faq: [
+      { question: 'Is there a random element in the aim?', answer: 'The wind changes from turn to turn and the terrain is generated, but your angle and power are what actually decide where a shot lands.' },
+      { question: 'How do you win a round?', answer: 'By removing the opposing worms, either with damage or by knocking them off the edge into the water.' },
+      { question: 'Can two players play on one console?', answer: 'The game is a turn-based contest between two squads, so it works best with two people taking turns.' },
+    ],
+    tips: [
+      'Fire high and let the arc fall, since a flat shot barely travels.',
+      'Dig a ditch on the high ground and make your opponents climb it.',
+      'Save the heavy weapons for a shot that can end the round.',
     ],
   },
   'wow-new-fantasia-arcade-2002': {
@@ -4429,6 +5221,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Tap the throw button for a quick egg and hold it for a longer arc.',
       'Search the background of each small stage; the hidden eggs sit off the main path.',
       'Do not rush past a hazard; a hit costs the whole stage, not one life.',
+    ],
+  },
+  'zool-2-jaguar-1995': {
+    howToPlay: [
+      'Run and jump through the side-scrolling stages, landing on the platforms.',
+      'Press the attack button to spin and knock enemies out of the way.',
+      'Shoot an energy projectile at enemies that sit beyond your reach.',
+      'Collect the power-ups along the route to strengthen your attacks.',
+    ],
+    faq: [
+      { question: 'Is ZOOL 2 a sequel to Zool on the Amiga?', answer: 'It continues the Gremlin platformer series, keeping Zool as the ninja hero and Krool as the enemy he is after.' },
+      { question: 'How do I fight enemies?', answer: 'Zool spins to knock them back and can throw an energy projectile at targets that he cannot reach with a spin.' },
+      { question: 'Is it a hard game?', answer: 'The jumps are tight and the boss patterns need learning, but nothing in it is punishing once you know the routes.' },
+    ],
+    tips: [
+      'Learn the boss pattern before you dash in, waiting is cheaper than a life.',
+      'Collect every power-up on the first pass through a stage.',
+      'Keep your jumps short until you know exactly where the platforms sit.',
     ],
   },
 }

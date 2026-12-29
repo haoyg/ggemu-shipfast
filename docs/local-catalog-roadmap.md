@@ -1,5 +1,31 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-29: Gave forty-five more English game pages a copy of their own,
+  and kept the shared paragraph of the upstream out of the page. The batch
+  reaches the two shelves that were still bare: the Neo Geo Pocket Color
+  with its two card games, its two puzzle links and its parade of small
+  fighters, and the Atari Jaguar with its shooters, its sports games and the
+  conversions of the Wolfenstein and the Tempest. The line that a search
+  result shows now stands on 289 English pages, up from 244, and the
+  paragraph of the overview, the steps, the questions and the tips stand on
+  291 of them, up from 246. The copy keeps the facts of the record as the
+  record states them, so the pages of the two sequels of a series say what
+  each of them changed, and the pages that the upstream dates differently
+  from their own history, such as the Bruce Lee brawler and the Tempest,
+  name both years instead of picking one. The pages that describe a fighter
+  or a sports game say that the result rests on what the player does, and
+  the pages where the record says nothing about a mode for two players say
+  that it depends on the player in use. Every paragraph was written for the
+  game in front of the visitor, no sentence of the English pages stands on
+  two pages, no two of the new pages share even a phrase of six words, and
+  no paragraph repeats a sentence of the upstream record it was written
+  from. The upstream closes many records with the same paragraph about
+  identifying what the game asks of the player; it never reached the
+  visible page, but it still travelled with the record of the game and with
+  the records of the related titles in the page, so it is dropped there now
+  as well. The index holds the same one thousand four hundred and twenty-two
+  pages and the sitemap is unchanged.
+
 - 2026-12-29: Gave thirty-eight more English game pages a copy of their own,
   and corrected the count of what was left. The count of the pages that show
   the description of the upstream record was wrong: a page that carries the
