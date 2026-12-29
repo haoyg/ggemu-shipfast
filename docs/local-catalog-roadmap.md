@@ -1,5 +1,32 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-29: Gave thirty-eight more English game pages a copy of their own,
+  and corrected the count of what was left. The count of the pages that show
+  the description of the upstream record was wrong: a page that carries the
+  reviewed copy of the editorial table does not need a paragraph of its own,
+  so the true remainder was nine hundred and ninety-four pages, not the
+  twelve hundred and fourteen the earlier count reported. The batch of
+  thirty-eight reaches the shelves that were still empty: the WonderSwan
+  Color with its robot war games, its dice dungeon and its two small
+  fighters, the Sega Saturn with the two Sakura Wars campaigns, the three
+  Shining Force III scenarios and the columns spin-off, the phone editions
+  of the courtroom, the stealth and the farm games, the Master System, the
+  Game Gear, the Nintendo DS and two of the arcade cabinets of the early
+  eighties. The line that a search result shows now stands on 244 English
+  pages, up from 206, and the paragraph of the overview, the steps, the
+  questions and the tips stand on 246 of them, up from 208. Where the copy
+  could not be checked, it says so instead of pretending: the phone
+  editions are called phone editions, the Chinese tower defence is called a
+  Chinese release built on a public-domain novel rather than a game of a
+  game company, and the wrestling page says that the outcome rests on what
+  the player does, that there is no wager and that no money changes hands.
+  Every paragraph was written for the game in front of the visitor, no
+  sentence of the English pages stands on two pages, no two of the new
+  pages share even a phrase of six words, and no paragraph repeats a
+  sentence of the upstream record it was written from. The index holds the
+  same one thousand four hundred and twenty-two pages and the sitemap is
+  unchanged.
+
 - 2026-12-29: Gave sixteen more English game pages a copy of their own, on
   the platforms the catalogue had barely touched. The line that a search
   result shows now stands on 206 English pages, up from 190, and the

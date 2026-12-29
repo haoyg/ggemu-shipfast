@@ -47,6 +47,8 @@ export const en: Record<string, string> = {
     'Nintendo DS "Call of Duty: Black Ops" can be played in the browser. n-Space\'s 2010 handheld take on the shooter, with a condensed campaign on the Nintendo DS. Aim with the stylus, move with the D-pad and clear each objective before the ambush closes in. Stay in cover and let the health meter refill between fights.',
   'captain-tsubasa-vol-ii-super-striker-nes-1990':
     'NES "Captain Tsubasa Vol. II - Super Striker" can be played in the browser. Tecmo\'s 1990 soccer role-playing game for the Famicom, where a fixture is played alongside the growth of the squad. Choose a pass, a shot or a special move on the pitch. Spend stamina carefully and train between matches before the tougher teams arrive.',
+  'castle-of-magic-java-2008':
+    'Java "Castle of Magic" can be played in the browser. A storybook quest where a boy runs, jumps and climbs through a bright magical world to bring a friend home.',
   'cat-mario-flash-2007':
     'Flash "Cat Mario" can be played in the browser. A 2007 Japanese platform game that copies Super Mario Bros. and turns the usual helpers into traps. Run, jump and reach the flagpole on stages where the floors and the items lie to you. Take the cautious route and learn where each trap sits.',
   'championship-lode-runner-nes-1985':
@@ -77,8 +79,14 @@ export const en: Record<string, string> = {
     'Sega Saturn "Daytona USA" can be played in the browser. Sega AM2\'s 1995 arcade racer, ported to the Saturn, puts you behind the wheel of the Hornet stock car. Three laps of a twisting track, one accelerator button, one brake, and a drift that has to be earned by hand.',
   'decor-life-home-design-game-html5':
     'HTML5 "Decor Life - Home Design Game" can be played in the browser. CrazyGames\' 2020 decorating game gives you an empty room, a client\'s brief and a budget, and the job is to furnish it. Buy the listed pieces, drag them into place, and fill the happiness meter to earn stars.',
+  'deep-fear-saturn-1998':
+    'Sega Saturn "Deep Fear" can be played in the browser. A drowned research station where every corridor is short on air and long on things that hunt.',
   'detana-twinbee-pce-1992':
     'PC Engine "Detana!! TwinBee" can be played in the browser. Konami\'s 1992 vertical shooter has you flying a small ship that drops bombs on ground targets and shoots bells out of the clouds for power-ups. Each bell colour gives a different upgrade, so the route matters as much as the shooting.',
+  'dicing-knight-wsc-1999':
+    'WonderSwan Color "Dicing Knight" can be played in the browser. An action role-playing crawl where a knight dives through dungeons and lets a handful of dice decide the damage.',
+  'dig-dug-other-1982':
+    'Arcade "Dig Dug" can be played in the browser. A digging game where the tunnels you cut are both your weapon and the only road you have left.',
   'dj-max-emotional-sense-html5-2012':
     'HTML5 "DJ Max Emotional Sense" can be played in the browser. This early 2010s browser rhythm game drops notes toward a line over electronic tracks, and the job is to hit the right keys on time. Learn a song on an easy setting before you push for a clean run.',
   'doodle-shooter-html5-2020':
@@ -105,6 +113,8 @@ export const en: Record<string, string> = {
     'Flash "Fleabag vs. Mutt" can be played in the browser. This 2008 Playforce artillery game is a turn-based duel across a backyard fence, with a cat and a dog on opposite sides. Set the angle, hold to build the power, and read the wind before the throw. The special items along the top of the screen change the round, so they are worth saving for the gaps in the other side\'s defence.',
   'flowline-an-endless-mountain-html5':
     'HTML5 "FLOWLINE — an endless mountain" can be played in the browser. This 2026 browser game is a quiet downhill run down a slope that never ends, and the score follows the quality of your line rather than the distance covered. Ride in long carves, keep the rhythm unbroken and see how far the mountain lets you go.',
+  'from-tv-animation-one-piece-grand-battle-swan-colosseum-wsc-2002':
+    'WonderSwan Color "From TV Animation One Piece - Grand Battle Swan Colosseum" can be played in the browser. A 2D fighter built on a large pirate anime roster, where character choice and one clean combo decide a bout.',
   'from-tv-animation-slam-dunk-2-snes-1995':
     'SNES "From TV Animation Slam Dunk 2 - IH Yosen Kanzen Ban!!" can be played in the browser. This 1995 Super Famicom basketball game follows the anime and puts you in charge of a high school team in the Inter-High tournament. Move with the D-pad, pass and shoot, steal the ball and use the turbo button for short sprints, and take your shots close to the basket.',
   'geometry-dash-hd-html5-2013':
@@ -129,16 +139,28 @@ export const en: Record<string, string> = {
     'PS1 "Grand Theft Auto" can be played in the browser. DMA Design\'s 1997 original, seen from above across three cities. Take a job from a payphone, steal the car or the target it names, and watch the wanted stars while the whole street stays open around you.',
   'grand-theft-auto-v-html5-2013':
     'HTML5 "Grand Theft Auto V" can be played in the browser. Rockstar North\'s 2013 open-world crime epic runs in the browser with Michael, Franklin and Trevor, and each one has a special ability that changes how a chase or a firefight goes. Los Santos and the hills of Blaine County wait.',
+  'green-farm-3-java-2013':
+    'Java "Green Farm 3" can be played in the browser. A slow, hands-on holding where fields, animals and repairs grow only as fast as you manage them.',
   'grow-cube-flash-2005':
     'Flash "Grow Cube" can be played in the browser. A 2004 puzzle from Okeydokey in which you add elements to a cube in the right order and watch it turn into a finished world. Water, trees and people each depend on what came before them, so one early mistake stunts everything after it.',
   'grow-island-flash-2004':
     'Flash "Grow Island" can be played in the browser. An Eyezmaze puzzle from 2009 in which a small robot and a bare island are developed one choice at a time. Place what the land can carry, let each item grow through its stages, and find the order that turns sand into a working ecosystem.',
   'guardian-heroes-saturn-1996':
     'Sega Saturn "Guardian Heroes" can be played in the browser. Treasure\'s 1996 action role-playing fighter, in which the route through the game branches and the ending depends on the decisions you make. Pick a fighter, swap between your two characters and work through the streets of a city that never quite repeats itself.',
+  'guilty-gear-petit-2-wsc-2001':
+    'WonderSwan Color "Guilty Gear Petit 2" can be played in the browser. A chibi-styled action adventure where the fighters of a hard-hitting series are redrawn small and sent on a campaign.',
+  'guilty-gear-petit-wsc-2000':
+    'WonderSwan Color "Guilty Gear Petit" can be played in the browser. A small-styled fighter where a heavy-hitting roster is redrawn into round, head-heavy characters for one-on-one duels.',
+  'harvest-moon-ds-grand-bazaar-nds-2008':
+    'Nintendo DS "Harvest Moon DS: Grand Bazaar" can be played in the browser. A market chapter where the puzzle is pricing, stock, and reading what the regulars actually want.',
   'hikaru-no-go-gba-2002':
     'GBA "Hikaru no Go" can be played in the browser. This 2002 Game Boy Advance game follows Hikaru Shindo, who finds a go board in his school and studies it under Fujiwara. Read the board, study the recorded games and work through the graded matches one by one.',
+  'hitman-blood-money-episode-1-vegas-java-2007':
+    'Java "Hitman: Blood Money Episode 1: Vegas" can be played in the browser. A patient stealth contract where observation, planning and timing decide how the job ends.',
   'hollow-knight-html5-2017':
     'HTML5 "Hollow Knight" can be played in the browser. The catalogue files this as an HTML5 release of Team Cherry\'s 2017 metroidvania, so the whole of Hallownest runs in a page. The Knight swings a nail, spends soul on magic, and collects charms that change how every fight feels.',
+  'indiana-jones-and-the-kingdom-of-the-crystal-skull-java-2008':
+    'Java "Indiana Crystal Skull" can be played in the browser. A chase after a legendary relic, led by an archaeologist through temples, ruins and ambushes.',
   'initial-d-ps1-1998':
     'PS1 "Initial D" can be played in the browser. Sega\'s 1999 take on the manga and anime racing series, with downhill battles on mountain passes where the drift is the whole technique. Catch the rival ahead of you, hold the slide through the corners and do not lift too early.',
   'international-superstar-soccer-pro-ps1-1997':
@@ -165,6 +187,8 @@ export const en: Record<string, string> = {
     'Arcade "Knights of Valour Plus" can be played in the browser. IGS\'s 1999 beat \'em up puts one of five Three Kingdoms warriors against ranks of soldiers and a boss. Combos, screen-clearing specials and a full super meter decide each stage of the campaign.',
   'kodingergoy-html5':
     'HTML5 "Kodingergoy" can be played in the browser. A 2015 puzzle title listed under Kongregate, about lining up command blocks so a small character carries out the right instructions. Drag the movement commands into a panel, press play and watch the sequence run. Fewer commands on the panel makes for a better solution.',
+  'langrisser-iii-saturn-1996':
+    'Sega Saturn "Langrisser III" can be played in the browser. A war game where the pieces never stop moving and the blade you carry decides the fight on the field.',
   'left-4-dead-flash-flash':
     'Flash "Left 4 Dead: Flash" can be played in the browser. A fan-made browser shooter from 2011 that borrows the zombie survival setup of the Left 4 Dead series rather than being part of it. You work through infected-filled areas with a mouse and keyboard, aiming and firing as you push toward a safe room. Ammunition runs short, so a shot you do not need is a shot you miss later.',
   'life-force-nes-1988':
@@ -173,6 +197,8 @@ export const en: Record<string, string> = {
     'PlayStation Portable "LocoRoco" can be played in the browser. A puzzle platformer where you tilt the whole screen, rolling singing creatures across soft, candy-coloured landscapes.',
   'lode-runner-nes-1984':
     'NES "Lode Runner" can be played in the browser. Hudson Soft\'s 1984 puzzle platformer, where the runner must empty every screen of gold while guards walk the floor. The trick is digging: take a brick out of the ground and a pursuing guard falls in. The clock is short, so a route that gathers all the gold and keeps you free is the one that counts.',
+  'lunar-eternal-blue-saturn-1995':
+    'Sega Saturn "Lunar: Eternal Blue" can be played in the browser. A wider sequel with three-dimensional towns, voiced scenes and magic that depends on who casts it.',
   'mahjong-chao-ji-man-guan-2-arcade-2002':
     'HTML5 "Mahjong Chaoji Manguan 2" can be played in the browser. The catalog entry carries the Chinese title of Super Daman 2, so confirm the title screen before you treat it as the arcade original. Draw and discard the tiles, build a legal hand and check the scoring rules on the table.',
   'maplestory-html5-2003':
@@ -249,6 +275,8 @@ export const en: Record<string, string> = {
     'PlayStation Portable "PATAPON" can be played in the browser. The 2007 rhythm strategy game from Japan Studio and Pyramid hands you a tribe of small one-eyed soldiers and asks you to lead them with drums. Every command is a sequence of the four face buttons played on the beat, and a long clean streak fills Fever mode, which turns the same commands into a much stronger army.',
   'pepsiman-ps1-1999':
     'PS1 "Pepsiman" can be played in the browser. The 1999 KID action game sends the Pepsi mascot running through a city that scrolls by itself. You steer left and right, jump the traffic and the construction barriers, and the cans of Pepsi you pick up along the street add a life when a run ends early.',
+  'phoenix-wright-ace-attorney-case-1-java-2007':
+    'Java "Phoenix Wright Ace Attorney Case 1" can be played in the browser. A courtroom contest of memory and nerve, where one wrong word in a testimony undoes the case.',
   'pinball-fds-1983':
     'Famicom Disk System "Pinball" can be played in the browser. Nintendo\'s 1983 disk release puts a small pinball table on the Famicom, with two flippers, a plunger and a set of bumpers and scoring targets. The ball has to be kept alive at the bottom of the screen, and the score climbs every time a bumper or a target is hit.',
   'pokemon-gold-gbc-1999':
@@ -265,12 +293,20 @@ export const en: Record<string, string> = {
     'HTML5 "Pool Battle" can be played in the browser. This 2026 billiards game from GGEMU STUDIO puts a cue and a green table in a browser tab and follows the eight-ball structure, where each side is given a group of balls and the black ball goes last. Aim, set the strength of the shot and release to strike. Leave the cue ball in the open when you pocket a ball.',
   'prince-of-persia-the-two-thrones-java-2005':
     'Java "Prince of Persia: The Two Thrones" can be played in the browser. This 2005 Gameloft mobile adaptation of Ubisoft\'s console sequel turns it into a two-dimensional side-scrolling adventure with the Prince and the Dark Prince. Run, jump, climb and fight your way through the stages. Collect sand vessels to hold the transformation when the pressure rises.',
+  'princess-crown-saturn-1997':
+    'Sega Saturn "Princess Crown" can be played in the browser. A storybook side-scroller where a heroine on a quest fights with a menu of clever commands and quiet choices.',
+  'pro-wrestling-sms-1986':
+    'Master System "Pro Wrestling" can be played in the browser. A bout decided entirely by the buttons you press, where a grapple you mistime can hand over the whole match.',
+  'q-jiang-shui-hu-ta-fang-wu-shuang-hd-java-2012':
+    'Java "Water Margin Tower Defense HD" can be played in the browser. A chibi tower defence set on the classical novel, where famous heroes stand in for towers along the road.',
   'raiden-arcade-1990':
     'Arcade "Raiden" can be played in the browser. Seibu Kaihatsu\'s 1990 vertical shooter sends the Raiden fighter jet through waves of aircraft, tanks and bosses. The Vulcan cannon and the charged laser cover different ranges. Take the power-ups from the carriers you destroy and keep the Mega Bomb for the tight moments.',
   'rainbow-six-rogue-spear-gba-2002':
     'GBA "Rogue Spear" can be played in the browser. This Game Boy Advance adaptation of the Rainbow Six tactical shooter turns the missions into turn-based operations. Plan the entry, move your squad through the building and clear the objectives one by one.',
   'rambo-first-blood-part-ii-sms-1986':
     'Master System "Rambo - First Blood Part II" can be played in the browser. A jungle-based action game where a lone soldier fights through an enemy camp to reach prisoners held behind enemy lines.',
+  'rambo-iii-sms-1989':
+    'Master System "Rambo III" can be played in the browser. A wartime runner where ammunition is scarce, and every mission mixes open ground with quiet corners.',
   'rayman-jaguar-1995':
     'Atari Jaguar "Rayman" can be played in the browser. Ubisoft\'s 1995 release of its limbless hero puts a side-scrolling platformer on the Jaguar cartridge. Run, jump and throw your hands at the enemies while you search the stages for the Electoons. The Helicopter Hair opens the high routes once you have found it.',
   'resident-evil-3-nemesis-ps1-1999':
@@ -287,16 +323,40 @@ export const en: Record<string, string> = {
     'HTML5 "Ride Tales" can be played in the browser. This 2026 release by lumaris works puts a motorcycle or a heavier vehicle on tracks that wind through changing scenery. Pick a machine, hold the throttle through the bends and spend your boosts on the straights. The shortcuts cut whole sections off the lap once you know where they sit.',
   'roadster-rush-html5-2020':
     'HTML5 "Roadster Rush" can be played in the browser. This arcade driving game puts classic roadsters in heavy traffic. Steer between the cars, dodge the obstacles and collect the bonuses before the road ends.',
+  'rockman-exe-ws-wsc-2003':
+    'WonderSwan Color "Rockman EXE WS" can be played in the browser. A digital adventure where collected chips and a nine-square field decide who wins each battle.',
+  'rockman-forte-challenger-from-the-future-wsc-1999':
+    'WonderSwan Color "Rockman & Forte: Challenger from the Future" can be played in the browser. A side-scrolling action game where two robot fighters of different sizes share stages and can be swapped mid-run.',
+  'rolling-thunder-other-1986':
+    'Arcade "Rolling Thunder" can be played in the browser. A rescue mission up through hostage-taking gunmen\'s territory, where ammunition runs out before the job does.',
   'rusty-lake-roots-flash-2016':
     'Flash "Rusty Lake : ROOTS" can be played in the browser. This 2016 point and click adventure from Rusty Lake asks you to plant a seed and then watch what a family does with it. Pick a portrait on the family tree, look for objects, and drag what you find onto the right thing. Numbers and symbols scattered through the scenes tell you when you are on the right track.',
   'saint-seiya-ougon-densetsu-hen-perfect-edition-wsc-2003':
     'WonderSwan Color "Saint Seiya: Ougon Densetsu Hen - Perfect Edition" can be played in the browser. This 2003 WonderSwan Color action game is based on the Saint Seiya anime and sends the Bronze Saints through side-scrolling stages against the Gold Saints. Every fighter has a life bar and a Cosmo meter, so build the meter on the lesser enemies and spend it on the special moves in the boss fights.',
+  'saiyuki-journey-west-ps1-1999':
+    'PS1 "Saiyuki - Journey West" can be played in the browser. A tactical pilgrimage RPG where a monk and three unruly companions travel west under a morale system.',
   'saiyuuki-world-nes-1991':
     'NES "Saiyuuki World" can be played in the browser. This side-scrolling action adventure is based on Journey to the West and follows the journey of the monkey king. The catalog year and the translated title differ between releases, so check the title screen first and then confirm the movement, attack and jump buttons.',
+  'sakura-wars-2-thou-shalt-not-die-saturn-1998':
+    'Sega Saturn "Sakura Wars 2: Thou Shalt Not Die" can be played in the browser. A longer wartime chapter where one company covers several conflicts and the roster keeps turning over.',
+  'sakura-wars-hanagumi-taisen-columns-saturn-1997':
+    'Sega Saturn "Sakura Wars: Hanagumi Taisen Columns" can be played in the browser. A falling-block puzzle spin-off where clearing rows of gems also drives the battles you fight.',
+  'sakura-wars-saturn-1996':
+    'Sega Saturn "Sakura Wars" can be played in the browser. A theatre-and-mecha hybrid where daytime stagecraft shapes how well your night-time robot battles go.',
   'samurai-shodown-ii-arcade':
     'Arcade "Samurai Shodown II" can be played in the browser. This 1994 SNK fighter runs in the cabinet style of the original arcade game, with coin and start buttons on the page. Swords and specials hit hard, so a match is a series of measured exchanges rather than a rush. Watch the rage gauge, because a full gauge opens the Super Special Move.',
   'san-andreas-html5-2004':
     'HTML5 "GTA: San Andreas" can be played in the browser. This 2004 open-world action-adventure by Rockstar North follows Carl \'CJ\' Johnson back to Los Santos, where a family feud pulls him into gang warfare and a police conspiracy. Drive, swim, fight for territory and work through the story missions across three cities.',
+  'shining-force-iii-saturn-1998':
+    'Sega Saturn "Shining Force III" can be played in the browser. The first of three campaigns, each with its own cast, sharing one grid-based war and one long conspiracy.',
+  'shining-force-iii-scenario-2-target-child-of-god-saturn-1998':
+    'Sega Saturn "Shining Force III Scenario 2: Target: Child of God" can be played in the browser. A branching instalment built around a cleric of the ancient clan and the road your choices open.',
+  'shining-force-iii-scenario-3-bulzome-rising-saturn-1998':
+    'Sega Saturn "Shining Force III Scenario 3: Bulzome Rising" can be played in the browser. The closing scenario pits a last band of fighters against a cult that wants the whole continent to kneel.',
+  'shinobi-ii-silent-fury-gg-1992':
+    'Game Gear "Shinobi II Silent Fury" can be played in the browser. One long stage that never ends, where speed and patience are the only things keeping you alive.',
+  'shinobi-legions-saturn-1995':
+    'Sega Saturn "Shinobi Legions" can be played in the browser. A fast side-scrolling brawl with several ninjas, forked paths and a habit of throwing enemies at each other.',
   'sims-2-gba-2005':
     'GBA "Sims 2" can be played in the browser. This 2005 handheld life simulation from Griptonite Games puts you in charge of one Sim living on a small map. Feed it, wash it, put it to bed, and fill its wants to earn Aspiration points. The day runs on a clock, so a routine that works in the morning can fail by nightfall.',
   'ski-safari-flash-2012':
@@ -349,8 +409,14 @@ export const en: Record<string, string> = {
     'Flash "Super Mario Bros Crossover" can be played in the browser. This 2010 fan game rebuilds the levels of the original Super Mario Bros. and lets Mario, Link, Mega Man, Samus, Simon Belmont or Bill Rizer run them. Each hero keeps the weapons and the physics of the NES game he came from. It is a community project, so the roster is not Nintendo\'s.',
   'super-mario-world-snes-1990':
     'SNES "Super Mario World" can be played in the browser. Nintendo\'s 1990 platformer is the first Mario game for the Super Famicom, and it adds Yoshi, a cape and a map of Dinosaur Land. Ride Yoshi over the enemies, glide into hidden rooms and look for the keyholes that open Star Road.',
+  'super-robot-taisen-compact-2-wsc-2000':
+    'WonderSwan Color "Super Robot Taisen Compact 2" can be played in the browser. A turn-based robot battler where pilots, mecha and terrain decide every exchange on a battlefield grid.',
+  'super-robot-taisen-compact-3-wsc-2001':
+    'WonderSwan Color "Super Robot Taisen Compact 3" can be played in the browser. A deeper entry in the same robot-battler line, pairing story-heavy campaigns with a busier tactical map.',
   'sword-and-sandals-2-flash-2002':
     'Flash "Sword and Sandals 2" can be played in the browser. Oliver Joyce\'s browser gladiator game puts you in charge of a fighter: you spread points between strength, accuracy and agility, win gold in the arena and spend it on better gear. Each turn you can attack, guard or spend energy on a special move.',
+  'tails-adventures-gg-1995':
+    'Game Gear "Tails Adventures" can be played in the browser. An island raid in which a flying fox cub climbs, spins, and scrabbles through mechanical strongholds.',
   'tamaweb-html5-2026':
     'HTML5 "Tamaweb" can be played in the browser. SamanDev\'s virtual pet is a Tamagotchi-style companion with more than 300 characters, a day and night cycle, changing seasons and weather over the room it lives in. Feed it, bathe it, play the mini-games and take it to the online hub.',
   'teenage-mutant-ninja-turtles-tournament-fighters-nes-1993':
@@ -373,18 +439,24 @@ export const en: Record<string, string> = {
     'N64 "The Legend of Zelda: Ocarina of Time" can be played in the browser. Nintendo EAD\'s 1998 adventure sends Link through Hyrule as a child and then as an adult, gathering the Spiritual Stones and the medallions that open the way to the Triforce. Learn the songs on the ocarina, work through the dungeons and face the boss of each one.',
   'the-legend-of-zelda-the-minish-cap-gba-2004':
     'GBA "The Legend of Zelda: The Minish Cap" can be played in the browser. Capcom and Flagship built this 2004 adventure around a shrinking cap and the tiny people who live under the grass. Gather the elemental blades, search four regions for Kinstones and use the tool each dungeon gives you on its puzzle and its boss.',
+  'the-lucky-dime-caper-starring-donald-duck-sms-1991':
+    'Master System "The Lucky Dime Caper Starring Donald Duck" can be played in the browser. A globe-trotting chase in which a coin stolen from a rich uncle starts a pursuit across foreign lands.',
   'tiny-toon-adventures-busters-hidden-treasure-genesis-1993':
     'Sega Genesis "Tiny Toon Adventures - Buster\'s Hidden Treasure" can be played in the browser. Konami\'s 1993 platformer sends Buster Bunny and Babs Bunny after the treasure Montana Max has taken. Run, jump and slide through the cartoon stages, gather carrots and look for the hiding places that hold the secrets.',
   'tom-and-jerry-in-house-trap-ps1-2000':
     'PS1 "Tom and Jerry in House Trap" can be played in the browser. This 2000 PlayStation platformer puts you inside the house as Jerry the mouse. Collect the cheese, climb the furniture and set traps that hold Tom up for a moment while you gather what the room needs. Nibbles and Tuffy come with the game, and each of them opens a different way through a stage.',
   'tom-and-jerry-in-refriger-raiders-flash-2006':
     'Flash "Tom and Jerry in Refriger Raiders" can be played in the browser. Cartoon Network\'s 2006 kitchen game lets you play Jerry and Nibbles raiding the fridge, or Tom throwing water balloons to stop them. Carry the food down to the basket, and time the throw before the mice empty the shelves.',
+  'tom-clancy-s-rainbow-six-vegas-java-2006':
+    'Java "Tom Clancy\'s Rainbow Six: Vegas" can be played in the browser. A tense squad raid where planning the entry and holding cover matter more than fast shooting.',
   'tomodachi-collection-nds-2009':
     'Nintendo DS "Tomodachi Collection" can be played in the browser. Nintendo\'s 2009 life simulation, released for the Nintendo DS in Japan only, gathers Mii characters on an island you look after. Answer the problems they bring, fill their happiness and hand out rewards as they level up.',
   'tower-bloxx-flash':
     'Flash "Tower Bloxx" can be played in the browser. Digital Chocolate\'s 2006 casual puzzler asks you to drop floors onto a growing tower and keep the whole thing standing. A crane swings blocks overhead and every one has to land square. Centre the early floors and the skyline climbs fast.',
   'towerbloxx-mycity-java-2006':
     'Java "TowerBloxx MyCity" can be played in the browser. Digital Chocolate\'s 2006 casual puzzler asks you to drop floors from a swinging crane and keep the stack standing while the city spreads around you. Open the districts, watch the wind and keep the base straight.',
+  'toy-story-2-buzz-lightyear-ps1-1996':
+    'PS1 "Toy Story 2 Buzz Lightyear" can be played in the browser. A 3D adventure starring a plastic space ranger who breaks into a toy shop to bring a friend home.',
   'trombone-champ-switch-2022':
     'HTML5 "Trombone Champ" can be played in the browser. Holy Wow Studios\' 2022 rhythm game asks you to work a virtual trombone through a scrolling line of notes. Move the slide, blow at the right moment and hold the long notes to fill the meter.',
   'tsukihime-html5-2000':
@@ -407,10 +479,14 @@ export const en: Record<string, string> = {
     'Arcade "WOW New Fantasia" can be played in the browser. This Qix-style arcade puzzler from Comad asks you to fill in 80 percent of a hidden silhouette before the clock runs out. A meter above the field slides toward the second portrait when you hesitate, and finishing there forces a replay.',
   'wwf-wrestlemania-32x-1995':
     'Sega 32X "WWF WrestleMania" can be played in the browser. A side-view wrestling match where punches, kicks and grapples wear down your rival before you pin them for the count.',
+  'x-men-mojo-world-gg-1996':
+    'Game Gear "X Men Mojo World" can be played in the browser. A brawler set in a dimension of mutant rebels, where every fight starts with a punch and a choice.',
   'xiangqi-traveler-html5-2026':
     'HTML5 "XiangQi Traveler" can be played in the browser. This 2026 GGEMU STUDIO trial build mixes Chinese chess with a roguelike run: dice over a seasonal map, 36 passive strategies and rules bent by every pick. Single player, offline, no ads, no purchases.',
   'yeti-sport-pingu-throw-flash-2004':
     'Flash "Yeti Sport - Pingu Throw" can be played in the browser. The 2004 casual sports classic from Editions Limited has you timing a yeti\'s club swing to fling a penguin as far as possible. Click at the right moment; a mistimed swing drops the bird at your feet.',
   'yie-ar-kung-fu-nes-1985':
     'NES "Yie Ar Kung-Fu" can be played in the browser. Konami\'s 1985 fighter puts you through eleven martial arts masters in a row, based on the Hokuto no Ken manga. Punch, kick and jump in, then read each opponent before you commit to an attack.',
+  'yoshi-s-island-ds-nds-2006':
+    'Nintendo DS "Yoshi’s Island DS" can be played in the browser. A baby-carrier platformer where the platform itself swallows what it throws and the eggs are the prize.',
 }

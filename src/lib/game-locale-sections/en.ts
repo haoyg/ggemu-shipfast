@@ -435,6 +435,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Watch the defence too, since a goal conceded costs more than a shot missed.',
     ],
   },
+  'castle-of-magic-java-2008': {
+    howToPlay: [
+      'Walk and jump through side-view stages, using slopes and ledges to reach the far edge.',
+      'Collect scattered objects and coins so blocked routes open and progress continues.',
+      'Time your jumps around patrolling enemies instead of running straight through them.',
+      'Find the exits that carry the boy further into the magical world and toward the rescue.',
+    ],
+    faq: [
+      { question: 'How is the rescue of the missing friend handled in this quest?', answer: 'The journey is broken into connected stages. Each one ends at an exit that carries the boy further into the realm, and the final stretch of the route leads to the place where his friend is held.' },
+      { question: 'Does this page carry the smaller-screen edition of the game?', answer: 'Yes. A phone edition of a larger platform game, trimmed to a handful of stages, so one run can be finished in a single sitting instead of spread over many sessions.' },
+      { question: 'What makes the jumping difficult in later levels?', answer: 'Later stages widen the gaps between ledges, hide enemies in blind spots and add moving scenery. The jumps also have to be timed against patrol routes instead of taken at a steady pace.' },
+    ],
+    tips: [
+      'Save a jump for the moment an enemy turns away; timing beats raw speed.',
+      'Collect every loose item on a stage, since some gates only open when the set is full.',
+      'Backtrack when a route looks unclear, because hidden ledges sit behind the scenery.',
+    ],
+  },
   'cat-mario-flash-2007': {
     howToPlay: [
       'Move the cat with the arrow keys and jump with the jump key.',
@@ -705,6 +723,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Watch the coin count, because the prices in the catalog climb quickly.',
     ],
   },
+  'deep-fear-saturn-1998': {
+    howToPlay: [
+      'Search each room for a canister of air before you commit to the next corridor.',
+      'Use the harpoon at range and the blade up close, since neither wastes much noise.',
+      'Seal doors behind you when a creature gets in, even if it costs time.',
+      'Follow the station layout you learn, because backtracking without air is fatal.',
+    ],
+    faq: [
+      { question: 'What is the main challenge?', answer: 'Air. The supply is finite and the station is long, so knowing where the next canister is matters more than how hard you fight.' },
+      { question: 'Is it a first-person game?', answer: 'Mostly, with the camera close behind the character, which keeps the corridors claustrophobic and the creatures uncomfortably near.' },
+      { question: 'Is it hard?', answer: 'Yes, and that is the design. It is a slow, punishing survival horror game where mistakes cost you the run.' },
+    ],
+    tips: [
+      'Pick up every canister you pass, since there is no shop below.',
+      'Save air for the stairs, because running out mid-journey ends the attempt.',
+      'Learn one safe loop per floor before pushing towards the next exit.',
+    ],
+  },
   'detana-twinbee-pce-1992': {
     howToPlay: [
       'Fly upward through the stage, firing the rapid shot at the aircraft in your path.',
@@ -721,6 +757,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Shoot a bell once to set its colour and then grab it, rather than catching it as it appears.',
       'Save the green shield for the stage where the bullet patterns get tight.',
       'Bomb the ground targets early, before they fill the lower half of the screen.',
+    ],
+  },
+  'dicing-knight-wsc-1999': {
+    howToPlay: [
+      'Pick your dice combination in battle, since the throw decides the damage and the odds of a hit.',
+      'Search every side room in a dungeon, because the better equipment rarely sits on the main path.',
+      'Spend money in town on gear that improves your numbers before the next dungeon run.',
+      'Keep a healing item in reserve, since a bad throw early in a fight can leave you short of options.',
+    ],
+    faq: [
+      { question: 'How does the dice system work?', answer: 'Each action is tied to dice, and the result of the roll decides the strength of a hit or whether a blow connects at all, so the numbers on your character matter a lot.' },
+      { question: 'Is the dungeon crawled in real time?', answer: 'Exploration moves through a map of connected rooms you clear of enemies, and combat resolves inside those rooms before you can move on to the next one.' },
+      { question: 'Can you buy better gear?', answer: 'Towns along the route have shops, and the equipment you find in chests can be replaced by stronger pieces once you can afford them.' },
+    ],
+    tips: [
+      'Roll for damage only when the target is nearly beaten, so a bad throw wastes nothing.',
+      'Explore the side rooms, because they hold the items that make the deeper floors survivable.',
+      'Rest and refill in town before a long descent rather than pushing on with low health.',
+    ],
+  },
+  'dig-dug-other-1982': {
+    howToPlay: [
+      'Move through the soil and start carving a tunnel toward the nearest enemy.',
+      'Pump an enemy twice to inflate it and burst it before it reaches you.',
+      'Drop a rock from a pocket in the ground onto enemies that get close.',
+      'Clear every enemy on the board before the round clock runs out.',
+    ],
+    faq: [
+      { question: 'How do I defeat the enemies?', answer: 'You pump them with air until they swell up and burst, and a second pump finishes most of them off.' },
+      { question: 'Can I block them instead?', answer: 'You can dig yourself into a pocket of soil and stay there, but that only buys a moment before they break through.' },
+      { question: 'Do I have limited air?', answer: 'The pump needs refilling between shots, so you cannot keep a target inflated forever and must pick your moment.' },
+    ],
+    tips: [
+      'Dig beside an enemy rather than in front of it, so its path closes off.',
+      'Save pump shots for the moment a creature is right beside you.',
+      'A rock dropped on a target spares you a pump shot entirely.',
     ],
   },
   'dj-max-emotional-sense-html5-2012': {
@@ -957,6 +1029,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Start the descent at a moderate pace and let the speed build later on.',
     ],
   },
+  'from-tv-animation-one-piece-grand-battle-swan-colosseum-wsc-2002': {
+    howToPlay: [
+      'Pick a fighter and learn the combination that ends in their special move.',
+      'Grab the opponent after a long attack, when they have no time to block it.',
+      'Vary the starting distance, because a fight won in the corner is harder to escape.',
+      'Learn the stage layouts so a sudden change of background does not cost you a hit.',
+    ],
+    faq: [
+      { question: 'How large is the roster?', answer: 'It covers a long list of characters from the anime, and the variety runs from sword fighters to grapplers, so two players can end up with very different fights.' },
+      { question: 'Is there a story route to follow?', answer: 'A story route runs through a series of matches and scenes, while the arcade style ladder remains available for players who just want to fight.' },
+      { question: 'What decides a round?', answer: 'Health bars drain as the two exchange hits, throws and specials, and a round ends when one side is emptied out or the timer runs down.' },
+    ],
+    tips: [
+      'Learn one reliable combo per character instead of half of each roster.',
+      'Throw the opponent into a corner to stop them running away from it.',
+      'Match the character to the opponent rather than playing your favourite every time.',
+    ],
+  },
   'from-tv-animation-slam-dunk-2-snes-1995': {
     howToPlay: [
       'Pick a school from the Inter-High field and take it through the tournament.',
@@ -1173,6 +1263,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Buy a car early, because walking across Los Santos wastes whole minutes.',
     ],
   },
+  'green-farm-3-java-2013': {
+    howToPlay: [
+      'Walk the estate to find plots, buildings and animals that still need attention.',
+      'Sow fields and plant saplings, then water and tend them as they mature.',
+      'Build fences and shelters so livestock can be kept, fed and harvested.',
+      'Sell produce, reinvest the money in repairs, and expand the holding room by room.',
+    ],
+    faq: [
+      { question: 'What does the farming run involve?', answer: 'The goal is to restore the inherited manor and its surroundings to a working state by farming, raising animals and funding repairs as the money allows.' },
+      { question: 'How does the estate grow over time?', answer: 'Every improvement is bought and built by the player. Nothing is handed over by a random event that suddenly gives you a better field or a new animal.' },
+      { question: 'Do I have to tend the holding every day?', answer: 'Progress runs on the in-game clock, so crops mature and animals produce on their own schedules and you can return when there is something to collect.' },
+    ],
+    tips: [
+      'Plant in bulk early so that a whole season of harvest arrives at the same time.',
+      'Repair the manor before buying animals, since space and storage limit what you keep.',
+      'Keep animals fed on schedule, because produce stops accumulating when they are neglected.',
+    ],
+  },
   'grow-cube-flash-2005': {
     howToPlay: [
       'Choose one element from the panel and watch where it settles on the cube.',
@@ -1227,6 +1335,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Read the branching prompt properly, because it is easy to skip and hard to undo.',
     ],
   },
+  'guilty-gear-petit-2-wsc-2001': {
+    howToPlay: [
+      'Move through each stage on foot, jumping obstacles and sliding under attacks as you go.',
+      'Chain a light attack into a heavy one to break through a group of enemies quickly.',
+      'Save your special move for the named opponent of a stage, since it deals far more damage.',
+      'Watch the short scenes between stages for the next objective, because they carry the story forward.',
+    ],
+    faq: [
+      { question: 'Is this the same kind of match as a tournament fighter?', answer: 'Not quite. It is a side-scrolling adventure with a story, though the fights between the cast still use light, heavy and special attacks.' },
+      { question: 'How many fighters can you pick from?', answer: 'The roster is drawn from the wider series, and each character has its own strengths, so the one you start with is not the only one worth learning.' },
+      { question: 'Do I have to fight through a long ladder of opponents?', answer: 'Progress runs through stages and story scenes instead of a straight tournament ladder, though tougher opponents still guard the later stretches.' },
+    ],
+    tips: [
+      'Use the heavy attack sparingly, because it leaves you open when several enemies close in.',
+      'Learn the jumps in the first room of a stage before the pattern of attacks gets faster.',
+      'Keep attacking until the screen clears, since stray enemies often drop behind you while you move on.',
+    ],
+  },
+  'guilty-gear-petit-wsc-2000': {
+    howToPlay: [
+      'Pick a fighter and learn one combo before worrying about the rest of the roster.',
+      'Walk forward and block low, then punish the gap when the opponent swings through.',
+      'Save your super for a moment when the opponent has used a long string of attacks.',
+      'Use the dash to close the gap and the jump to keep your head above a low hit.',
+    ],
+    faq: [
+      { question: 'How does a match work?', answer: 'Two fighters face each other on one stage and the contest is normally a best of three rounds. The first player to take the required number of rounds wins.' },
+      { question: 'Do the characters play normally?', answer: 'They fight with a standard set of controls, but they have been redrawn small and cute, which gives the whole thing a lighter look than the main series.' },
+      { question: 'Does it include a story route?', answer: 'The focus is on the fights rather than a campaign, so the time goes into learning the roster and getting better with a character you enjoy.' },
+    ],
+    tips: [
+      'Learn the full-screen super of one fighter before moving to the next.',
+      'Save your super for the moment after the opponent has spent a long string of attacks.',
+      'Keep to the corner when you are winning, because it limits the opponent\'s escape options.',
+    ],
+  },
+  'harvest-moon-ds-grand-bazaar-nds-2008': {
+    howToPlay: [
+      'Buy stock at the start of the week and set a price on every item.',
+      'Watch which goods sell fast and which sit on the shelf all round.',
+      'Adjust prices as regulars show what they want instead of guessing.',
+      'Compare your takings against the rival traders and cut where it matters.',
+    ],
+    faq: [
+      { question: 'Is this a farming game?', answer: 'Not in the main. The emphasis is on the market, buying goods and pricing them, with the farm left in the background.' },
+      { question: 'Is there any luck involved in my earnings?', answer: 'No. Sales follow from the prices you set and what your customers have learned to like, so steady management beats guesswork.' },
+      { question: 'What do I do with the money I earn?', answer: 'It stays in your working capital, letting you buy better stock or hold out for a higher margin next round.' },
+    ],
+    tips: [
+      'Mark up slow sellers early; fresh stock on an empty shelf earns nothing.',
+      'Watch what regulars ask for and stock more of it next week.',
+      'Do not undercut rivals on every item, or you will drain your capital.',
+    ],
+  },
   'hikaru-no-go-gba-2002': {
     howToPlay: [
       'Take a turn and place a stone on the board, choosing where it belongs.',
@@ -1245,6 +1407,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the hints for the genuinely hard positions and read the rest yourself.',
     ],
   },
+  'hitman-blood-money-episode-1-vegas-java-2007': {
+    howToPlay: [
+      'Survey the map and mark guards, doors and objects before making any move.',
+      'Move through cover and doorways so patrols cannot see your approach.',
+      'Set up the room the way you need it arranged before the target arrives.',
+      'Complete the contract as quietly as the plan allows, then take the next job.',
+    ],
+    faq: [
+      { question: 'How are confrontations decided in this stealth game?', answer: 'Outcomes come from preparation: weapon choice, position, cover and distraction all change what happens, so there is no random element in a fight.' },
+      { question: 'Does this cover the same ground as the larger stealth campaign?', answer: 'A phone edition with an angled camera and shorter contracts, not the full campaign with its many locations and long missions.' },
+      { question: 'What do you do between contracts?', answer: 'Each finished job unlocks the next area and keeps the equipment and unlocks you have earned, so progress comes from working through the list of targets.' },
+    ],
+    tips: [
+      'Tag guards and study their patrol loops before setting off along a route.',
+      'Use doors and objects to shape sightlines instead of crossing open ground.',
+      'Pick one method per target, since mixing methods tends to make a noisy mess.',
+    ],
+  },
   'hollow-knight-html5-2017': {
     howToPlay: [
       'Swing the nail in four directions and hold it down for a bounce off enemies.',
@@ -1261,6 +1441,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Buy the map from the vendor early, since the side rooms hold most of the items.',
       'Hold focus to heal, but only while the soul meter is full.',
       'Save before each boss, because the first attempt teaches the pattern for you.',
+    ],
+  },
+  'indiana-jones-and-the-kingdom-of-the-crystal-skull-java-2008': {
+    howToPlay: [
+      'Explore each location, checking corners and paths for the next stretch of the trail.',
+      'Collect the artefacts and tools scattered along the route, because some open shortcuts.',
+      'Dodge traps and ambushes, then use cover when the scenery turns hostile.',
+      'Follow the trail of clues toward the carved relic the whole journey points at.',
+    ],
+    faq: [
+      { question: 'Is this page the movie adaptation or a new story?', answer: 'It follows the 2008 film, borrowing its plot beats and characters, and it adds no original campaign of its own on top of that material.' },
+      { question: 'What is the treasure hunt about?', answer: 'The goal is to track down a legendary carved relic by travelling through temple, desert and forest locations that the story passes through.' },
+      { question: 'How does the action work on a small screen?', answer: 'Movement and attacks are handled with simple directional inputs, so positioning against an enemy matters more than quick reflexes.' },
+    ],
+    tips: [
+      'Move the camera before you move the character, because many paths open from a new angle.',
+      'Save your progress between chambers so that a trap does not undo a long climb.',
+      'Deal with guards from cover, since a straight fight rarely ends well here.',
     ],
   },
   'initial-d-ps1-1998': {
@@ -1497,6 +1695,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Look at the scenery for a mark that hints where the path turns.',
     ],
   },
+  'langrisser-iii-saturn-1996': {
+    howToPlay: [
+      'Issue orders while the field is moving, because waiting costs you ground and turns.',
+      'Rush weak units forward to hold the enemy while your strongest stay back.',
+      'Check the enemy order before committing, then pick a flank instead of the centre.',
+      'Add recruits as the campaign opens up and keep the hero within reach of the line.',
+    ],
+    faq: [
+      { question: 'What makes this different from the earlier entries?', answer: 'The battles run in real time. Units move continuously and you command them during the action rather than from a turn-based pause.' },
+      { question: 'Who is the main character?', answer: 'A swordsman called Diehärte, a mercenary whose past catches up with him as the campaign moves through old artefacts.' },
+      { question: 'Are there different story routes?', answer: 'There are, and they open up as you progress. Who fights alongside you changes which branch of the tale you end on.' },
+    ],
+    tips: [
+      'Move your hero last, once the enemy line has shown where it wants to go.',
+      'Use the terrain, because a narrow road can hold a crowd that a plain cannot.',
+      'Save before the branching points, because routes diverge on the same map.',
+    ],
+  },
   'left-4-dead-flash-flash': {
     howToPlay: [
       'Move with the arrow keys or WASD and steer the survivor around the infected.',
@@ -1567,6 +1783,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Dig the hole before the guard turns, not after it has started chasing you.',
       'Pick up the gold in one sweep so that the timer never gets near the end.',
       'Drop down a hole to reach a lower floor instead of walking the long way round.',
+    ],
+  },
+  'lunar-eternal-blue-saturn-1995': {
+    howToPlay: [
+      'Travel the three-dimensional overworld on foot and talk to people in every town.',
+      'Check each caster\'s element before choosing a spell, since elements must match.',
+      'Fight on a grid, using the character whose affinity the enemy is weak to.',
+      'Keep your party together and settle disagreements early to avoid losing a member.',
+    ],
+    faq: [
+      { question: 'What changed most from the first game?', answer: 'The world moved from painted screens to full three-dimensional towns, and cutscenes gained voice acting, so the story lands harder.' },
+      { question: 'How does magic work?', answer: 'Elements matter. A spell answers to the affinity of the character casting it, and the pairing has to suit the enemy you are facing.' },
+      { question: 'Can companions leave your party?', answer: 'Yes, and they can stay gone. Relationships shift as you travel, so neglect a character for long enough and the roster shrinks.' },
+    ],
+    tips: [
+      'Rotate your lead character often, since every element covers a different weakness.',
+      'Backtrack through earlier towns, because some items are hidden behind late story beats.',
+      'Save before the finale, since one choice can take a companion out of the party.',
     ],
   },
   'mahjong-chao-ji-man-guan-2-arcade-2002': {
@@ -2253,6 +2487,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Do not chase the cans while a truck is close, the life is not worth it.',
     ],
   },
+  'phoenix-wright-ace-attorney-case-1-java-2007': {
+    howToPlay: [
+      'Read each witness statement closely and note anything that cannot be true.',
+      'Select evidence from the court record that proves the statement is wrong.',
+      'Press the contradiction hard, then choose the objection that fits the moment.',
+      'Keep the defence\'s credibility up, since a wrong guess weakens your standing.',
+    ],
+    faq: [
+      { question: 'How do you win a case in this courtroom contest?', answer: 'You win by exposing a contradiction in the testimony: present evidence that makes one statement impossible, then press the point until the witness has to admit it.' },
+      { question: 'What happens if you accuse a witness wrongly?', answer: 'The defence loses credibility for that exchange, and the attorney in the story becomes less convincing to the panel, which makes the rest of the case harder to argue.' },
+      { question: 'Is this the complete courtroom adventure or a shorter edition?', answer: 'The phone build of a much longer courtroom series, condensed so that one case takes a single sitting rather than a whole campaign.' },
+    ],
+    tips: [
+      'Collect proof before you accuse, since an unsupported press rarely moves the panel.',
+      'Read the witness\'s nervous habits, because flustered testimony often contradicts itself.',
+      'Keep a note of every date and time mentioned; contradictions hide in the details.',
+    ],
+  },
   'pinball-fds-1983': {
     howToPlay: [
       'Pull the plunger to send the ball up the table and start the rally.',
@@ -2397,6 +2649,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the wall climb and the pole swing, since the gaps get wider later on.',
     ],
   },
+  'princess-crown-saturn-1997': {
+    howToPlay: [
+      'Walk the side-scrolling stages and talk to villagers who point you at the next errand.',
+      'Open the command menu when a fight starts and pick attack, magic or defence.',
+      'Keep an eye on the heroine\'s condition, since losing a duel can cost progress.',
+      'Make your picks deliberately, since the ending follows the company you keep.',
+    ],
+    faq: [
+      { question: 'Can I name the princess?', answer: 'Yes, and it is part of the charm. The game lets you choose her name and treats it as hers for the whole journey.' },
+      { question: 'How does the combat work?', answer: 'It is real-time action with a pause. When an enemy appears the game stops and offers you a menu of commands.' },
+      { question: 'Is there more than one ending?', answer: 'There are several, and which one you reach depends on the people you spent the story with.' },
+    ],
+    tips: [
+      'Use the command menu instead of mashing, since each option has its own recovery.',
+      'Explore the edges of each stage, because a side road often holds a useful item.',
+      'Give presents to the people you like early, since endings remember who you favoured.',
+    ],
+  },
+  'pro-wrestling-sms-1986': {
+    howToPlay: [
+      'Choose one of the four wrestlers and spend a moment learning which moves they do best.',
+      'Watch the stamina bar and keep your wrestler out of the ropes when it runs low.',
+      'Time a grapple so your opponent is caught flat-footed instead of countering it.',
+      'Keep the action inside the ring, since the judges penalise a wrestler who bails out.',
+    ],
+    faq: [
+      { question: 'Does the winner depend on luck?', answer: 'No. The match is decided by the moves you choose and the timing of your inputs, so one mistimed grab costs you the bout.' },
+      { question: 'Is there any money or betting involved?', answer: 'None at all. No stake is placed, no currency changes hands, and the site takes nothing from the play.' },
+      { question: 'How do I beat a tougher wrestler?', answer: 'Watch what they do in the first exchange, then block the move that beat you and punish the recovery right after.' },
+    ],
+    tips: [
+      'Save your strongest holds for when the opponent\'s stamina meter is already running low.',
+      'Grabbing a fighter who is mid-move gives you the cleanest throw in the ring.',
+      'Referees penalise cowardly conduct, so fighting outside the ropes can lose you points.',
+    ],
+  },
+  'q-jiang-shui-hu-ta-fang-wu-shuang-hd-java-2012': {
+    howToPlay: [
+      'Study the fixed road the attackers will walk and mark where they slow down.',
+      'Place fighters on the bends so that their range covers the longest stretch.',
+      'Spend the gold earned each wave on upgrades instead of crowding one point.',
+      'Hold every lane that the wave reaches, since a single leak can cost the run.',
+    ],
+    faq: [
+      { question: 'Is this an official game release?', answer: 'No. It is a Chinese release that adapts a public-domain classical novel, and it is not an official game from a game company.' },
+      { question: 'What kind of characters stand on the field?', answer: 'The defenders are rounded, big-headed chibi figures taken from the story, and each one holds a lane with its own small advantage.' },
+      { question: 'What decides whether a wave is held?', answer: 'Placement and upgrades decide it. Fighters cover the road you cover, so a lane with a gap costs gold and can lose the run.' },
+    ],
+    tips: [
+      'Spread fighters across the route so that one leak does not end the wave.',
+      'Upgrade a strong position before adding a second one on the same bend.',
+      'Watch for groups that split, because a corner handles them better than a straight.',
+    ],
+  },
   'raiden-arcade-1990': {
     howToPlay: [
       'Move the jet in eight directions and hold the Vulcan cannon down for a steady stream.',
@@ -2449,6 +2755,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Stay in the grass and move only when the patrol passes; the quiet route costs less health.',
       'Save the rifle for enemies you cannot reach on foot, because the noise brings company.',
       'Take the food on the way out rather than the way back, since the return trip is the harder one.',
+    ],
+  },
+  'rambo-iii-sms-1989': {
+    howToPlay: [
+      'Move with the scrolling screen and duck into cover whenever a soldier opens fire.',
+      'Use thrown grenades on groups of enemies rather than spending rifle rounds one at a time.',
+      'Grab ammunition and health packs as soon as they appear, since supplies stay scarce.',
+      'Hold your fire during the vehicle sections until the road ahead is clear of hazards.',
+    ],
+    faq: [
+      { question: 'How do I deal with so many enemies at once?', answer: 'Clustered soldiers are best handled with a thrown grenade, which clears a whole group in one shot and saves ammunition.' },
+      { question: 'Is each mission a straight corridor?', answer: 'Not quite. Every area mixes open stretches with shelter, and the vehicle segments change the rhythm of the run.' },
+      { question: 'Can I win by running past everyone?', answer: 'No. A stage only ends when you reach the far side, and reaching it with health to spare is the real goal.' },
+    ],
+    tips: [
+      'Collect every ammunition box you can see; a dry rifle turns a fair fight into a retreat.',
+      'Save grenades for soldiers bunched near a wall, where the blast has nowhere to spread.',
+      'Approach doors with a grenade instead of bullets, since shells will not open them.',
     ],
   },
   'rayman-jaguar-1995': {
@@ -2595,6 +2919,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep a steady speed, sudden bursts of speed carry you into the traffic.',
     ],
   },
+  'rockman-exe-ws-wsc-2003': {
+    howToPlay: [
+      'Pick the chip that solves the current problem, since a spread shot crowds enemies out of the field.',
+      'Dash to the square you want before you fire, because position decides who gets the first hit.',
+      'Block with a placed chip when a strong enemy is closing in on your field.',
+      'Collect new chips after each victory, because the deck you carry decides how the later fights feel.',
+    ],
+    faq: [
+      { question: 'How does combat work?', answer: 'Battles happen on a small square grid. You move and attack in quick succession, and the chip you choose fires from your deck while the enemy works the same board.' },
+      { question: 'Do I manage my own deck?', answer: 'Chips are found during the adventure and you carry a limited set into each battle, so collecting the right ones matters more than the number of them.' },
+      { question: 'Are there helpers in the battles?', answer: 'Partners from the network appear alongside you, and some of them can be told to step in during a fight, which changes how a crowded board plays out.' },
+    ],
+    tips: [
+      'Keep one chip in reserve for the moment a fight turns against you.',
+      'Walk into the corner of the grid to give yourself room to dodge.',
+      'Upgrade a chip you rely on rather than spreading upgrades across everything you own.',
+    ],
+  },
+  'rockman-forte-challenger-from-the-future-wsc-1999': {
+    howToPlay: [
+      'Pick the smaller fighter for tight corridors with quick enemies in them.',
+      'Switch to the bigger fighter when a stage opens up and heavy shots pay off.',
+      'Watch for armoured enemies that shrug off plain shots, because charge shots break them faster.',
+      'Take the high route when you can, since many gaps below lead to damage rather than progress.',
+    ],
+    faq: [
+      { question: 'Can I change character during a stage?', answer: 'Both fighters are available at once, and swapping between them at any point lets you match the body to whatever the stage demands.' },
+      { question: 'How do the two fighters differ?', answer: 'One is quick and light on its feet, the other trades mobility for heavier attacks and a different jump. Neither wins every kind of room.' },
+      { question: 'Do the stages carry a story between them?', answer: 'Short scenes carry the plot forward, and they explain why the two are running these futuristic areas together rather than apart.' },
+    ],
+    tips: [
+      'Choose the fighter that suits the room before you commit to a stage.',
+      'Charge shots take time to set up, so fire them when the enemy has nowhere to go.',
+      'Remember which body you were last using, because switching by accident costs a moment.',
+    ],
+  },
+  'rolling-thunder-other-1986': {
+    howToPlay: [
+      'Advance carefully, checking doorways and ledges before you step into them.',
+      'Punch enemies you cannot shoot cleanly, especially at close range.',
+      'Collect ammunition and the hostages held in the rooms along the route.',
+      'Keep climbing, since every cleared section leads further up into the building.',
+    ],
+    faq: [
+      { question: 'Is there enough ammunition to win?', answer: 'Not always. Bullets are limited and scattered around, so punching is a genuine alternative to firing at every soldier.' },
+      { question: 'Who am I rescuing?', answer: 'A captured colleague, plus other people being held by the gang. Freeing them opens shortcuts and clears out guards.' },
+      { question: 'Does the mission change over the course of a run?', answer: 'Yes. Later sections scroll faster and mix in tougher soldiers, so the quiet scouting of the opening no longer works.' },
+    ],
+    tips: [
+      'Punch rather than shoot when an enemy closes the distance; bullets are scarce.',
+      'Free the people you pass, since a released hostage removes a guard.',
+      'Check the ground for dropped bullets before moving into the next corridor.',
+    ],
+  },
   'rusty-lake-roots-flash-2016': {
     howToPlay: [
       'Pick a portrait on the Vanderboom family tree to open the life of that character.',
@@ -2631,6 +3009,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the move set of one Saint before you try a second one.',
     ],
   },
+  'saiyuki-journey-west-ps1-1999': {
+    howToPlay: [
+      'Watch the morale gauge before you commit to an attack, because a discouraged character fights badly.',
+      'Use a group technique when the enemies are bunched together, since it hits several at once.',
+      'Choose your route on the travel map, because the road decides which episodes you meet.',
+      'Keep the party together when a boss appears, since split characters are easier to pick off.',
+    ],
+    faq: [
+      { question: 'What does the morale system change?', answer: 'A battlefield read on how the characters feel. When it is high someone can unleash a stronger technique, and when it is low even simple orders go badly.' },
+      { question: 'Is this a straight retelling of the novel?', answer: 'It borrows the pilgrimage and the companions, but the chapters are new episodes, and the story spends much of its time on the party arguing and separating.' },
+      { question: 'How are the battles fought?', answer: 'On a field of positions where each character acts on your order, and the outcome depends on their stats, the terrain and the state of the party.' },
+    ],
+    tips: [
+      'Raise morale in a dialogue choice rather than waiting for it to recover on its own.',
+      'Keep a healer at the back of the formation, because the front line will not survive without it.',
+      'Fights you can walk around often cost more than the ones you choose to take.',
+    ],
+  },
   'saiyuuki-world-nes-1991': {
     howToPlay: [
       'Walk Goku to the right through the themed stages, jumping the gaps and the pits.',
@@ -2647,6 +3043,60 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the enemy patterns in the first stages, the later ones reuse them faster.',
       'Keep the cloud for the stage with the widest gaps, it saves a life.',
       'Hit a boss when it recovers from a swing, that is the open moment.',
+    ],
+  },
+  'sakura-wars-2-thou-shalt-not-die-saturn-1998': {
+    howToPlay: [
+      'Move through the year one chapter at a time, choosing how to spend your days off.',
+      'Cover performances and take side jobs to raise funds for gear and repairs.',
+      'Recruit from two units and keep an eye on who your performers actually trust.',
+      'Fight the night battles with whoever has the morale to handle a machine.',
+    ],
+    faq: [
+      { question: 'What does this chapter add to the first one?', answer: 'It covers a longer history, splits the action between two units, and adds a year-by-year structure where the cast and the map both change.' },
+      { question: 'Do I lose characters permanently?', answer: 'In places, yes. Members can be discharged, fall in battle or drift away, so the roster you finish with is shaped by the earlier chapters.' },
+      { question: 'Are the battles the same as before?', answer: 'The squad tactics are familiar, but the units and the stage change constantly, so the same orders produce different results in later years.' },
+    ],
+    tips: [
+      'Save your strongest morale for the final chapter, since the later raids punish mistakes.',
+      'Keep an eye on affection early, because it decides who is still with you years later.',
+      'Spend surplus money on the whole company\'s needs rather than on one hero\'s kit.',
+    ],
+  },
+  'sakura-wars-hanagumi-taisen-columns-saturn-1997': {
+    howToPlay: [
+      'Rotate and drop pieces so three or more of a colour line up and clear.',
+      'Chase the combo counter, because longer chains deal more damage in the fight.',
+      'Use cleared rows to shrink the enemy turn and end the stage sooner.',
+      'Answer the character scenes between stages to build the group you want with you.',
+    ],
+    faq: [
+      { question: 'Is the puzzle the whole game?', answer: 'Not quite. The blocks are how you fight, but the story scenes between stages decide who stands with you later.' },
+      { question: 'What kind of blocks do I use?', answer: 'Coloured pieces fall in threes and clear in groups, the familiar matching rule that gives the series its name in the title.' },
+      { question: 'Do the romance scenes change the gameplay?', answer: 'They do affect it. The conversations set up who appears in later stages, so the cast you finish with is the one you talked to.' },
+    ],
+    tips: [
+      'Set up a bigger chain instead of clearing one row at a time.',
+      'Look at the enemy panel before you drop, since the board is your only attack.',
+      'Read the scenes, because they decide which partners show up later.',
+    ],
+  },
+  'sakura-wars-saturn-1996': {
+    howToPlay: [
+      'Spend the daylight phase running rehearsals and picking plays that suit the performers you like.',
+      'Walk the streets for money, items and favours before each night raid begins.',
+      'Talk to your troupe during free time, since affection raises morale and therefore combat stats.',
+      'Assign your strongest morale to the mecha squad and clear the incursions before the month ends.',
+    ],
+    faq: [
+      { question: 'Do conversations actually change the battles?', answer: 'They do. Kind words raise a performer\'s morale, and morale is what drives her numbers in the mecha fights, so the social side is not decoration.' },
+      { question: 'Is this a tactics game or a romance game?', answer: 'Both halves work. Daylight is theatre management and romance, night is squad combat, and neither one plays well on its own.' },
+      { question: 'What does the city look like?', answer: 'An alternate Taisho capital full of steam-driven machinery, wooden theatres, and a shadow that moves through the streets after dark.' },
+    ],
+    tips: [
+      'Check morale before every raid, because a sulking performer takes her unit in weaker.',
+      'Bank coin in the daytime, since repairs and replacements cost more than you expect.',
+      'Rehearse the same play twice when morale is low; it is the cheapest way to recover.',
     ],
   },
   'samurai-shodown-ii-arcade': {
@@ -2683,6 +3133,96 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the weapon skill high at the gym, because the higher levels steady your aim.',
       'Buy a good car early, since the map is large and crossing it on foot takes hours.',
       'Save before a mission starts, so a restart costs you the street and not the whole session.',
+    ],
+  },
+  'shining-force-iii-saturn-1998': {
+    howToPlay: [
+      'Walk the world map and enter towns to shop, recruit and hear what the rumours say.',
+      'Line your fighters up on the grid and use height to gain the attack advantage.',
+      'Speak to soldiers after each battle, since many will offer to join your party.',
+      'Manage gold between campaigns, because better steel makes the late fights survivable.',
+    ],
+    faq: [
+      { question: 'Do I need to play the other two scenarios?', answer: 'No. Each one carries its own cast and its own story, so this campaign makes sense as a complete game on its own.' },
+      { question: 'What makes the battles interesting?', answer: 'Zones of movement, height differences and spells that cost magic points, all of which turn positioning into the deciding factor.' },
+      { question: 'Is this the hardest of the three?', answer: 'Difficulty is a known trap here. The series is demanding, so expect lost units and slow progress until you learn the spacing rules.' },
+    ],
+    tips: [
+      'Move a scout ahead and check for ambushes before you commit the main force.',
+      'Recruit healers early, because attrition decides more battles than raw damage does.',
+      'Save before every big map, since a wiped party means replaying the chapter.',
+    ],
+  },
+  'shining-force-iii-scenario-2-target-child-of-god-saturn-1998': {
+    howToPlay: [
+      'Explore the towers and villages of the ancient clan and read what people say about it.',
+      'Talk to everyone you can, since the route of the campaign changes with the answers.',
+      'Fight on the grid with spells that cost magic points, and keep a healer nearby.',
+      'Decide early who to trust, because the same question returns later with worse stakes.',
+    ],
+    faq: [
+      { question: 'How does the branching work?', answer: 'Choices in conversations open separate paths. The story, the companions and the final stretch all differ depending on what you decide.' },
+      { question: 'Who do you command in this chapter?', answer: 'A young cleric of the ancient clan, notable because he fights without sight and relies on what he has been taught.' },
+      { question: 'Is the battle system the same as in the other two?', answer: 'Broadly, yes. Tiles, zones and magic points, with the difference lying in who you are commanding and how the story routes you.' },
+    ],
+    tips: [
+      'Save before every dialogue that offers a choice, since one line can close a path.',
+      'Ask the same question in different towns to compare what people tell you.',
+      'Keep magic points for the enemy that matters, not for the first scout you meet.',
+    ],
+  },
+  'shining-force-iii-scenario-3-bulzome-rising-saturn-1998': {
+    howToPlay: [
+      'Push north through towns that have changed hands and recruit what you find on the way.',
+      'Hold a defensive line while the cult pushes back, using zones to slow the advance.',
+      'Bring more than one front-line fighter, since the last maps expect repeated losses.',
+      'Read the optional conversations, which explain what the cult actually wants.',
+    ],
+    faq: [
+      { question: 'Is this the end of the series?', answer: 'It closes the trilogy\'s main conflict, and it does so on a larger scale than the two campaigns that came before it.' },
+      { question: 'Why is it harder than the others?', answer: 'The final maps are wide and the enemy arrives in numbers, so a party that worked in the earlier scenarios can still be worn down.' },
+      { question: 'Do I need the first two campaigns?', answer: 'You can read it alone, though knowing who the surviving characters are makes the last battles easier to follow.' },
+    ],
+    tips: [
+      'Recruit from the villages you pass, because the roster thins fast near the end.',
+      'Do not push a single unit forward, because the cult punishes lone attackers hard.',
+      'Save before the siege maps, where one lost battle can undo an hour.',
+    ],
+  },
+  'shinobi-ii-silent-fury-gg-1992': {
+    howToPlay: [
+      'Keep moving forward, since the stage scrolls on without waiting for you.',
+      'Use the sword on close enemies and thrown stars on the ones further away.',
+      'Climb trees and walls to slip past a crowd instead of fighting through it.',
+      'Hold the attack button to charge the energy release and wipe out what is chasing you.',
+    ],
+    faq: [
+      { question: 'Does this one have multiple stages?', answer: 'There is a single long stage split into themed sections, and it loops with the enemies getting tougher each time through.' },
+      { question: 'How do I deal with enemies from behind?', answer: 'Turn around quickly and use the sword in a wide arc, or charge the energy release to clear the space behind you.' },
+      { question: 'What happens when I get hit?', answer: 'You lose a life and restart the run from the beginning, so the progress you had made is gone.' },
+    ],
+    tips: [
+      'Never stop walking; standing still lets the enemies at both edges close in on you.',
+      'Charge the special attack early so it is ready when a crowd surrounds you.',
+      'Use climbing to skip a whole group rather than clearing it one enemy at a time.',
+    ],
+  },
+  'shinobi-legions-saturn-1995': {
+    howToPlay: [
+      'Pick a ninja before each stage, since each one moves and attacks differently.',
+      'Choose your route at every fork, as each path leads to different enemies.',
+      'Throw one enemy into another to chain hits and build a big bonus.',
+      'Use the special attack to break groups open instead of mashing the normal strike.',
+    ],
+    faq: [
+      { question: 'How many ninjas can I play?', answer: 'Several, and they differ in speed, reach and their special move, so the roster rewards being retried in different hands.' },
+      { question: 'What is the chain system?', answer: 'You can pick up one enemy and throw it into others. Each extra collision adds to the chain and to your score.' },
+      { question: 'Do the levels change between playthroughs?', answer: 'They branch. A choice at each fork sends you down different routes with different encounters, so no two runs look the same.' },
+    ],
+    tips: [
+      'Learn one ninja properly before switching, since each has its own range.',
+      'Save your special move for crowds rather than for the last enemy of a stage.',
+      'Read the end-of-stage totals, because they show which route pays better.',
     ],
   },
   'sims-2-gba-2005': {
@@ -3171,6 +3711,42 @@ export const en: Record<string, GameLocaleSection> = {
       'Hold on to the mushroom for the castle stages, where the floors are full of spikes.',
     ],
   },
+  'super-robot-taisen-compact-2-wsc-2000': {
+    howToPlay: [
+      'Open a battle by checking which enemy units sit on high ground and how their range reaches you.',
+      'Spend your turn moving a mecha into firing position instead of trading hits from where it started.',
+      'Use terrain and unit support: a protected square and a covering ally both cut incoming damage.',
+      'After the fight, spend the rewards on the machine you plan to field rather than spreading them thin.',
+    ],
+    faq: [
+      { question: 'How are the battles decided?', answer: 'Every exchange is turn-based. You order a unit to attack, move or defend, and the game resolves the numbers from both sides\' stats and the ground the units stand on.' },
+      { question: 'Can you swap mecha as the campaign goes on?', answer: 'The roster changes as the story advances, and your pilots carry different machines with different strengths, so the best unit in one arc may be wrong in the next.' },
+      { question: 'Do the battles come with a story?', answer: 'Short scenes between battles push the plot along and introduce pilots and rival machines that later appear on the battlefield.' },
+    ],
+    tips: [
+      'Check enemy range before you commit, because some mecha hit across half the map.',
+      'Bank experience for one machine rather than spreading it across the whole roster.',
+      'Attack into cover when a rival unit is blocked in, since the terrain bonus decides ties.',
+    ],
+  },
+  'super-robot-taisen-compact-3-wsc-2001': {
+    howToPlay: [
+      'Read the map before committing, since the range of enemy units decides which squares are safe to occupy.',
+      'Bring a unit that can survive the first exchange, then improve its armour before chasing damage.',
+      'Use the story conversations to pick up new pilots, because a fresh machine can unlock a different battle plan.',
+      'Turn a losing position by attacking from high ground, where the terrain bonus favours your machine.',
+    ],
+    faq: [
+      { question: 'How is this different from the earlier robot-battler entry?', answer: 'The roster is larger, the campaign runs longer, and the story between battles plays a bigger part in deciding which pilots join your side.' },
+      { question: 'Do the fights happen in real time?', answer: 'Combat is turn-based on a grid, so you can think through your orders before anything moves and there is no penalty for pausing.' },
+      { question: 'What happens after a battle is won?', answer: 'You return to the story, take part in conversations, and are given the chance to develop the machines and pilots you picked up along the way.' },
+    ],
+    tips: [
+      'Give a new pilot one good machine before splitting resources across the whole roster.',
+      'Check elevation and cover before you move, because the ground bonus can flip a close match.',
+      'Save a strong unit for the closing battles, since later enemies arrive in tougher combinations.',
+    ],
+  },
   'sword-and-sandals-2-flash-2002': {
     howToPlay: [
       'Create a gladiator and put your points into strength, accuracy and agility before the first fight.',
@@ -3187,6 +3763,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Spread the first points across all three attributes instead of pouring them into strength.',
       'Guard on the turn after a heavy hit, since a special move costs more energy than a plain swing.',
       'Buy the weapon before the armour when the gold is short, because it changes the damage most.',
+    ],
+  },
+  'tails-adventures-gg-1995': {
+    howToPlay: [
+      'Fly over wide gaps and long drops, since the ground under you is not always safe.',
+      'Spin your tails into an enemy to break it quickly without spending anything.',
+      'Sweep through each area for items that open up new moves and shortcuts.',
+      'Save a good hit for the machine that waits at the end of the area.',
+    ],
+    faq: [
+      { question: 'What can the fox protagonist do that others cannot?', answer: 'He is the only one who can fly, and he attacks by spinning his two tails into enemies instead of throwing punches.' },
+      { question: 'Are the areas long?', answer: 'Somewhat. A marker partway through each area saves your progress, so a hard section does not cost you the whole run.' },
+      { question: 'Is there a story about the island?', answer: 'Yes. An armed force of mechanical birds has taken over the island, and each area ends with one of their machines.' },
+    ],
+    tips: [
+      'Air jumps are free; use them to skip whole stretches of ground enemies.',
+      'Take the flight route over the walk route whenever a gap looks manageable.',
+      'Keep moving between the marker and the end, since the enemy mix grows.',
     ],
   },
   'tamaweb-html5-2026': {
@@ -3387,6 +3981,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep the item you found in a dungeon, because the boss usually answers to that tool.',
     ],
   },
+  'the-lucky-dime-caper-starring-donald-duck-sms-1991': {
+    howToPlay: [
+      'Run right, jump over pits and low obstacles, and keep your momentum going.',
+      'Grab coins, gems, and goods as you sweep through each stretch of the route.',
+      'Watch the ground for traps and holes that cost you a life if you land wrong.',
+      'Push on to the end of the route, since there is no checkpoint to restart from.',
+    ],
+    faq: [
+      { question: 'What is the object of the chase?', answer: 'A famous coin belonging to a rich old duck has been stolen by masked thieves, and the player has to track it down.' },
+      { question: 'Do I get to keep what I collect along the way?', answer: 'Yes. Coins, gems and other goods are picked up along the route and count toward the final score at the end of a run.' },
+      { question: 'Is the route random?', answer: 'No. Every stretch of the journey is fixed, so once you know where the traps and gaps sit you can master them.' },
+    ],
+    tips: [
+      'Collect a full row of coins before the clock counts down, since a clear row pays more.',
+      'Watch where the ground changes colour; holes tend to sit right after a colour shift.',
+      'Keep the jump arc short in crowded areas, or you will land on an enemy.',
+    ],
+  },
   'tiny-toon-adventures-busters-hidden-treasure-genesis-1993': {
     howToPlay: [
       'Run before you jump, since the speed turns into a higher leap over the gaps.',
@@ -3441,6 +4053,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Take the food from the far end of the shelf while the mice are busy below.',
     ],
   },
+  'tom-clancy-s-rainbow-six-vegas-java-2006': {
+    howToPlay: [
+      'Look over the room from the planning view and mark enemies, doors and cover.',
+      'Position the team so that every operator has a clear sightline into the space.',
+      'Open one door at a time and move in behind the point squad.',
+      'Clear the room before pushing on, and keep the team out of open ground.',
+    ],
+    faq: [
+      { question: 'How do I approach a room in this tactical shooter?', answer: 'You look over it first, mark what is inside, then send the team through one entrance with every operator already in position behind it.' },
+      { question: 'Can I win by shooting my way through every mission?', answer: 'Not easily. Bodies block sightlines and a dead guard is poor cover, so a careful entry survives longer than a loud one.' },
+      { question: 'How long is a mission?', answer: 'Missions are deliberately short, often only a handful of rooms, so the whole set of them can be cleared in a few minutes.' },
+    ],
+    tips: [
+      'Advance one doorway at a time, because two open doors mean crossfire you cannot answer.',
+      'Use corners and crates rather than the middle of a room.',
+      'Watch each operator\'s health, since a wounded member covers less of the space.',
+    ],
+  },
   'tomodachi-collection-nds-2009': {
     howToPlay: [
       'Name the island and make your own Mii, then design the Miis who move into the apartments.',
@@ -3493,6 +4123,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Count the swing of the crane rather than watching the block, since the fall has to begin from above the tower.',
       'Settle the bottom of a tower before adding more floors, because everything above rests on it.',
       'Start the drop a little earlier in a windy district, so the gust has less time to push the floor.',
+    ],
+  },
+  'toy-story-2-buzz-lightyear-ps1-1996': {
+    howToPlay: [
+      'Move with the analogue stick and jump with the button, since the controls stay simple throughout.',
+      'Search each area for the small pickups hidden off the main path.',
+      'Use cover when a guard spots you, because a chase is harder to win than a fight.',
+      'Push forward through the themed areas until you reach the rooms where the story happens.',
+    ],
+    faq: [
+      { question: 'What is the player trying to do?', answer: 'The main goal is a rescue. A friend has been sold to a collector, and Buzz has to work his way through the store to get to him.' },
+      { question: 'Is the action platforming or role-playing?', answer: 'It sits between the two. Buzz moves freely through 3D areas, collects items and meets characters, while the story advances scene by scene.' },
+      { question: 'Are there fights to win?', answer: 'There are encounters with enemies and guards, but they are usually better handled by running and hiding than by standing and trading blows.' },
+    ],
+    tips: [
+      'Look behind shop displays, because the pickups are rarely on the straight path.',
+      'Save a jump for the gaps you cannot walk across, and check the floor first.',
+      'Follow the story markers when you get lost in a larger room.',
     ],
   },
   'trombone-champ-switch-2022': {
@@ -3693,6 +4341,24 @@ export const en: Record<string, GameLocaleSection> = {
       'When the health bar is nearly empty, stop trading blows and go for the pin instead.',
     ],
   },
+  'x-men-mojo-world-gg-1996': {
+    howToPlay: [
+      'Pick a fighter and spend a moment on his special attack before the first wave.',
+      'Chain light punches on one enemy instead of spreading them across the whole crowd.',
+      'Save charged energy for the bigger opponents at the end of an area.',
+      'Move constantly, because standing still lets enemies close in from both sides.',
+    ],
+    faq: [
+      { question: 'Can I change fighter during a match?', answer: 'No. Your fighter is chosen at the start, so look at the specials before you commit to one.' },
+      { question: 'What are the special attacks for?', answer: 'They deal heavy damage to a single enemy and cost energy, so they work best against the tougher opponents.' },
+      { question: 'Is it difficult?', answer: 'It gets busy later on, when several opponents attack together. Learning one combo and one special makes it manageable.' },
+    ],
+    tips: [
+      'Learn your chosen fighter\'s special early; it makes the later battles far shorter.',
+      'Keep enemies in front of you instead of letting them surround your character.',
+      'Save energy in the opening waves and empty it when the tougher foe arrives.',
+    ],
+  },
   'xiangqi-traveler-html5-2026': {
     howToPlay: [
       'Roll the die to move your traveller across the seasonal map and choose which fork to take.',
@@ -3745,6 +4411,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the first master properly, because his timing sets the rhythm for the rest.',
       'Use the jump-in after a block rather than walking into a punch.',
       'Save a full combo for when the opponent is already off balance.',
+    ],
+  },
+  'yoshi-s-island-ds-nds-2006': {
+    howToPlay: [
+      'Guide the dinosaur through the stage, using jumps to clear gaps and enemies.',
+      'Hold the action to swallow an egg, then throw it in the direction you aim.',
+      'Collect the hidden eggs in each area before you reach the exit.',
+      'Keep the passenger safe, since a hit makes you lose the run.',
+    ],
+    faq: [
+      { question: 'What do the eggs in each level do?', answer: 'Each stage hides a set number of them, and the number you carry out decides the score you are given.' },
+      { question: 'What happens if an enemy catches me?', answer: 'The passenger is knocked off and you lose a life, so the stage restarts and the eggs you gathered go with it.' },
+      { question: 'Can I throw eggs at enemies?', answer: 'Yes. Eggs are the main way to deal with opponents, and they can also be caught and thrown back at whoever threw them.' },
+    ],
+    tips: [
+      'Tap the throw button for a quick egg and hold it for a longer arc.',
+      'Search the background of each small stage; the hidden eggs sit off the main path.',
+      'Do not rush past a hazard; a hit costs the whole stage, not one life.',
     ],
   },
 }
