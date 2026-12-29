@@ -1,5 +1,29 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-29: Gave eighty-three more English game pages a copy of their own,
+  the largest batch so far. The batch reaches the shelves that were still
+  bare: the Sega Genesis with its two beat 'em ups, its turrets, its
+  light-gun and sports games, the arcade cabinets with their scrolling
+  shooters, their wrestlers and their pinball, the HTML5 and Flash titles
+  with their match three puzzles, their one-button platformers and their
+  pinball tables, and a handful of Game Boy Advance, NES, DOS and SNES
+  titles. The line that a search result shows now stands on 372 English
+  pages, up from 289, and the paragraph of the overview, the steps, the
+  questions and the tips stand on 374 of them, up from 291. The copy keeps
+  the facts of the record as the record states them, so the pages that
+  describe a fighter, a brawler or a sports game say that the result rests
+  on what the player does, and the pages of the pinball tables and the
+  chance-driven mini-games say plainly that no money changes hands and that
+  the outcome is not decided by skill. The pages the upstream dates
+  differently from their own history, such as the Punisher coin-op of 1993
+  that this listing shows as 2005, name both years instead of picking one.
+  Every paragraph was written for the game in front of the visitor, no
+  sentence of the English pages stands on two pages, no two of the new
+  pages share even a phrase of six words, and no paragraph repeats a
+  sentence of the upstream record it was written from. The index holds the
+  same one thousand four hundred and twenty-two pages and the sitemap is
+  unchanged.
+
 - 2026-12-29: Gave forty-five more English game pages a copy of their own,
   and kept the shared paragraph of the upstream out of the page. The batch
   reaches the two shelves that were still bare: the Neo Geo Pocket Color
