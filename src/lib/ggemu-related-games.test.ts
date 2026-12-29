@@ -157,4 +157,34 @@ describe('related game loading', () => {
 
     expect(fetchMock).toHaveBeenCalledTimes(6)
   })
+
+  it('drops the filler paragraph that the upstream pads its guides with', async () => {
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({
+      success: true,
+      data: [
+        {
+          _id: '1',
+          url_slug: 'metal-slug-arcade-1996',
+          name: 'Metal Slug',
+          platform: 'Arcade',
+          categories: ['Shooter'],
+          developer: 'SNK',
+          how_to_play: 'Run forward and shoot the tank. Start each session by identifying what the game is really asking from you.',
+        },
+      ],
+      pagination: { total: 1, page: 1, limit: 8, pages: 1 },
+    })))
+    const { getRelatedGamePageData } = await import('./ggemu')
+    const result = await getRelatedGamePageData({
+      data: {
+        category: 'Shooter',
+        currentId: 'metal-slug-4-arcade-2002',
+        developer: 'SNK',
+        locale: 'en',
+        name: 'Metal Slug 4',
+      },
+    })
+
+    expect(result.relatedByCategory[0].how_to_play).toBe('Run forward and shoot the tank.')
+  })
 })

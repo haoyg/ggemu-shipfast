@@ -3,6 +3,7 @@ import { getGameLocaleBodyDescription } from './game-locale-body-descriptions'
 import { getGameLocaleSection } from './game-locale-sections'
 import { getChanceGameNotice } from './game-chance-notices'
 import { getCanonicalGameRouteId } from './game-route-id'
+import { stripUpstreamFiller } from './game-upstream-filler'
 import { isBrowserNativePlatform } from './platform-aliases'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import {
@@ -94,19 +95,6 @@ export function getGameHowToPlayParagraphs(game: PublicGame, locale: Locale, edi
   }
 
   return groupSentences(guide)
-}
-
-// The upstream closes many guides with the same paragraph about identifying
-// what the game asks from the player. It says nothing about the game, so it
-// stays off the page instead of being published on dozens of titles.
-const upstreamFillerMarker = 'Start each session by identifying what the game'
-
-function stripUpstreamFiller(value: string | undefined) {
-  if (!value) return ''
-
-  const marker = value.indexOf(upstreamFillerMarker)
-
-  return marker < 0 ? value : value.slice(0, marker)
 }
 
 // The HowTo schema needs real steps. The generic "press play" line that

@@ -7,6 +7,7 @@ import { getPs1CoverFallback } from '#/lib/ps1-cover-fallbacks'
 import { localizePublicGame, localizePublicGames } from '#/lib/game-localization'
 import { resolveChineseGameSearchQuery } from '#/lib/game-name-aliases'
 import { getCanonicalGameRouteId } from '#/lib/game-route-id'
+import { stripUpstreamFiller } from '#/lib/game-upstream-filler'
 import { getCanonicalPlatformName } from '#/lib/platform-aliases'
 import { GgemuApiError, isMissingGameError, requestGameDetail } from '#/lib/game-detail-request'
 import {
@@ -534,6 +535,19 @@ function isSameGame(game: PublicGame, id: string) {
   return getGameId(game) === id
 }
 
+// The upstream closes many guides with the same paragraph about identifying
+// what the game asks of the player. It says nothing about the game, so it is
+// dropped before the record travels with the page.
+function withoutUpstreamFiller(games: Array<PublicGame>) {
+  return games.map((game) => {
+    if (!game.how_to_play) return game
+
+    const guide = stripUpstreamFiller(game.how_to_play).trimEnd()
+
+    return guide === game.how_to_play ? game : { ...game, how_to_play: guide }
+  })
+}
+
 function dedupeGames(games: Array<PublicGame>) {
   const seen = new Set<string>()
 
@@ -1016,7 +1030,7 @@ export const getGameDetailPageData = createServerFn({ method: 'GET' })
     const origin = getCanonicalOrigin(getRequestUrl({ xForwardedHost: false }))
 
     if (localGame) {
-      const [game] = markIndexableGames([localizePublicGame(localGame, data.locale)], data.locale)
+      const [game] = markIndexableGames(withoutUpstreamFiller([localizePublicGame(localGame, data.locale)]), data.locale)
 
       return {
         kind: 'ready' as const,
@@ -1031,7 +1045,7 @@ export const getGameDetailPageData = createServerFn({ method: 'GET' })
     )
     if (outcome.kind !== 'ready') return outcome
     const result = outcome.value
-    const [game] = markIndexableGames([localizePublicGame(normalizePublicGame(result.data), data.locale)], data.locale)
+    const [game] = markIndexableGames(withoutUpstreamFiller([localizePublicGame(normalizePublicGame(result.data), data.locale)]), data.locale)
     return {
       kind: 'ready' as const,
       canonicalUrl: getAbsoluteGameUrl(origin, data.locale, game, data.id),
@@ -1052,9 +1066,9 @@ export const getRelatedGamePageData = createServerFn({ method: 'GET' })
     const result = getLocalRelatedGames(data.currentId) ?? await fetchRelatedGames(data)
 
     return {
-      relatedByCategory: markIndexableGames(localizePublicGames(result.relatedByCategory, data.locale), data.locale),
-      relatedByDeveloper: markIndexableGames(localizePublicGames(result.relatedByDeveloper, data.locale), data.locale),
-      relatedByTitle: markIndexableGames(localizePublicGames(result.relatedByTitle ?? [], data.locale), data.locale),
+      relatedByCategory: markIndexableGames(withoutUpstreamFiller(localizePublicGames(result.relatedByCategory, data.locale)), data.locale),
+      relatedByDeveloper: markIndexableGames(withoutUpstreamFiller(localizePublicGames(result.relatedByDeveloper, data.locale)), data.locale),
+      relatedByTitle: markIndexableGames(withoutUpstreamFiller(localizePublicGames(result.relatedByTitle ?? [], data.locale)), data.locale),
     } satisfies RelatedGamesData
   })
 
