@@ -1,4 +1,10 @@
 const localVectorCovers: Record<string, string> = {
+  'https://pokopie.com/game-covers/commandos-dos-1998.svg':
+    'https://pokopie.com/game-covers/commandos-dos-1998.png',
+  'https://pokopie.com/game-covers/contra-nes-1988.svg':
+    'https://pokopie.com/game-covers/contra-nes-1988.png',
+  'https://pokopie.com/game-covers/geometry-dash-advance-gba-2025.svg':
+    'https://pokopie.com/game-covers/geometry-dash-advance-gba-2025.png',
   'https://pokopie.com/game-covers/double-dragon-ii.svg':
     'https://pokopie.com/game-covers/double-dragon-ii.png',
   'https://pokopie.com/game-covers/lilo-stitch.svg':

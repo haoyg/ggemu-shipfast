@@ -78,6 +78,27 @@ describe('local game catalog', () => {
     )
   })
 
+  it('gives every local game a cover so no page falls back to the drawn placeholder', () => {
+    const games = getLocalGames()
+
+    expect(games.every((game) => Boolean(game.game_cover?.trim()))).toBe(true)
+  })
+
+  it('uses the vector covers of the site instead of the generated blog illustrations', () => {
+    const games = getLocalGames()
+    const coverFor = (slug: string) => games.find((game) => game.url_slug === slug)?.game_cover
+
+    expect(coverFor('contra-nes-1988')).toBe(
+      'https://pokopie.com/game-covers/contra-nes-1988.svg',
+    )
+    expect(coverFor('geometry-dash-advance-gba-2025')).toBe(
+      'https://pokopie.com/game-covers/geometry-dash-advance-gba-2025.svg',
+    )
+    expect(coverFor('commandos-dos-1998')).toBe(
+      'https://pokopie.com/game-covers/commandos-dos-1998.svg',
+    )
+  })
+
   it('searches names and keyword variants from local data', () => {
     const result = searchLocalGames({
       limit: 20,

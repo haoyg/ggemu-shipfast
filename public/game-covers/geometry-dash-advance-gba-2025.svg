@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Geometry Dash Advance</title>
+  <desc id="desc">Original POKOPIE pixel rhythm poster for the community made Game Boy Advance platformer</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#241b4d"/><stop offset="1" stop-color="#5b2a86"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0v60" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="3"/></pattern>
+  </defs>
+  <rect width="800" height="600" rx="32" fill="url(#sky)"/>
+  <rect width="800" height="600" rx="32" fill="url(#grid)"/>
+  <g fill="#ffd75e" stroke="#7a4a12" stroke-width="6">
+    <path d="M180 430l46-78 46 78z"/>
+    <path d="M300 430l46-78 46 78z"/>
+    <path d="M560 430l46-78 46 78z"/>
+  </g>
+  <rect y="430" width="800" height="170" fill="#2b2140"/>
+  <rect y="430" width="800" height="14" fill="#8c6bd6"/>
+  <g transform="translate(430 236)">
+    <rect x="0" y="0" width="112" height="112" rx="14" fill="#4ce05a" stroke="#123d1c" stroke-width="8"/>
+    <rect x="26" y="36" width="20" height="26" fill="#123d1c"/>
+    <rect x="66" y="36" width="20" height="26" fill="#123d1c"/>
+    <path d="M38 74h36" stroke="#123d1c" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffffff" opacity=".55"><circle cx="140" cy="140" r="8"/><circle cx="700" cy="180" r="12"/><circle cx="560" cy="90" r="7"/><circle cx="260" cy="200" r="9"/></g>
+  <text x="400" y="104" text-anchor="middle" fill="#fff" stroke="#2a1447" stroke-width="9" paint-order="stroke" font-family="system-ui,sans-serif" font-size="56" font-weight="950">GEOMETRY DASH</text>
+  <text x="400" y="152" text-anchor="middle" fill="#ffd75e" font-family="system-ui,sans-serif" font-size="30" font-weight="800" letter-spacing="7">ADVANCE</text>
+  <text x="400" y="546" text-anchor="middle" fill="#fff" stroke="#2a1447" stroke-width="8" paint-order="stroke" font-family="system-ui,sans-serif" font-size="34" font-weight="900" letter-spacing="3">GBA · 2025</text>
+</svg>

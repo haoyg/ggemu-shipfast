@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Commandos</title>
+  <desc id="desc">Original POKOPIE pixel strategy poster for the 1998 DOS tactics game</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1b2a4a"/><stop offset="1" stop-color="#45608f"/></linearGradient>
+    <pattern id="grass" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M24 48V20M24 30l-12-10M24 34l12-12" fill="none" stroke="#8fbf6a" stroke-width="4" stroke-linecap="round"/></pattern>
+  </defs>
+  <rect width="800" height="600" rx="32" fill="url(#sky)"/>
+  <circle cx="660" cy="120" r="58" fill="#f4f1c9" opacity=".85"/>
+  <g fill="#31456b"><path d="M0 380l120-90 90 60 110-120 130 130 100-70 90 60 160-110v360H0z"/></g>
+  <rect y="430" width="800" height="170" fill="#3d5a35"/>
+  <rect y="430" width="800" height="170" fill="url(#grass)"/>
+  <g stroke="#c9d6ef" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M90 500l120-70 90 40"/>
+    <path d="M520 540l110-90 90 30"/>
+  </g>
+  <g transform="translate(330 250)">
+    <rect x="24" y="0" width="52" height="40" fill="#e8c48a" stroke="#33302c" stroke-width="6"/>
+    <rect x="14" y="-14" width="72" height="22" rx="5" fill="#4a5d3a" stroke="#33302c" stroke-width="6"/>
+    <rect x="12" y="44" width="32" height="72" fill="#5a4632" stroke="#33302c" stroke-width="6"/>
+    <rect x="52" y="44" width="32" height="72" fill="#5a4632" stroke="#33302c" stroke-width="6"/>
+    <rect x="6" y="116" width="38" height="70" fill="#4a5d3a" stroke="#33302c" stroke-width="6"/>
+    <rect x="54" y="116" width="38" height="70" fill="#4a5d3a" stroke="#33302c" stroke-width="6"/>
+    <rect x="84" y="52" width="34" height="12" fill="#33302c"/>
+  </g>
+  <g fill="#ffd75e" stroke="#7a4a12" stroke-width="5"><rect x="470" y="392" width="44" height="44" rx="8"/></g>
+  <text x="400" y="104" text-anchor="middle" fill="#fff" stroke="#16233c" stroke-width="9" paint-order="stroke" font-family="system-ui,sans-serif" font-size="70" font-weight="950">COMMANDOS</text>
+  <text x="400" y="146" text-anchor="middle" fill="#cfe0ff" font-family="system-ui,sans-serif" font-size="26" font-weight="700" letter-spacing="6">DOS · 1998</text>
+  <text x="400" y="548" text-anchor="middle" fill="#fff" stroke="#23331f" stroke-width="8" paint-order="stroke" font-family="system-ui,sans-serif" font-size="36" font-weight="900" letter-spacing="3">TACTICAL INFILTRATION</text>
+</svg>

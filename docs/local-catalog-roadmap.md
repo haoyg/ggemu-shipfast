@@ -1,5 +1,23 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-29: Gave every local game a cover of its own, and looked at where
+  the pictures of the catalogue come from. The thumbnails of the game pages
+  are not made by the site: they are the covers of the upstream catalogue,
+  read from its own storage, and the site shows them as they are. The
+  upstream keeps one picture per game, and for many of its titles that
+  picture is a drawn copy of a box with garbled lettering, so the site keeps
+  it rather than replacing it with a picture of its own. The eight local
+  games that had no cover at all now have one: seven take the cover of the
+  same game in the upstream catalogue, and Commandos gets a vector cover of
+  the same style as the covers the site draws for its own games. The two
+  local games whose cover was a picture made for a blog article, Contra and
+  Geometry Dash Advance, now use vector covers too, so no picture made for
+  another purpose is used as a game cover. The fallback that reads real box
+  art for the PlayStation games whose upstream image is blocked was checked
+  against the source: four of its sixteen entries named a file that is not
+  there any more and were dropped, and Tenchu 2 was added, so every entry of
+  the table now points at a picture that exists.
+
 - 2026-12-29: Gave eighty-three more English game pages a copy of their own,
   the largest batch so far. The batch reaches the shelves that were still
   bare: the Sega Genesis with its two beat 'em ups, its turrets, its

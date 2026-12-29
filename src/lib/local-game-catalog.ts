@@ -44,7 +44,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
-    game_cover: 'https://pokopie.com/blog-art/contra-games-guide.jpg',
+    game_cover: 'https://pokopie.com/game-covers/contra-nes-1988.svg',
   },
   {
     url_slug: 'vice-city-html5-2002',
@@ -81,7 +81,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
-    game_cover: 'https://pokopie.com/blog-art/geometry-dash-advance-guide.jpg',
+    game_cover: 'https://pokopie.com/game-covers/geometry-dash-advance-gba-2025.svg',
   },
   {
     url_slug: 'gals-panic-arcade',
@@ -99,6 +99,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69c8b7ab5060110bbb3d889a/game_cover.jpg',
   },
   {
     url_slug: 'commandos-dos-1998',
@@ -116,6 +117,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://pokopie.com/game-covers/commandos-dos-1998.svg',
   },
   {
     url_slug: 'paperboy-n64-1999',
@@ -133,6 +135,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69d192b5eb21396d61959851/game_cover.webp',
   },
   {
     url_slug: 'donkey-kong-nes-1983',
@@ -150,6 +153,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69cb87b39330942a192cf4ea/game_cover.jpg',
   },
   {
     url_slug: 'tekken-ps1-1995',
@@ -167,6 +171,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69d19040eb21396d61959494/game_cover.jpg',
   },
   {
     url_slug: 'pok-mon-heartgold-version-nds-2009',
@@ -184,6 +189,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69d19a55eb21396d6195a07b/game_cover.webp',
   },
   {
     url_slug: 'super-mario-bros-the-lost-levels-enhanced-snes-1993',
@@ -201,6 +207,7 @@ const localGames = [
     play_online: 1,
     play_device: 0,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/69ce92cf82fc0d493a9f6b5c/game_cover.jpg',
   },
   {
     url_slug: 'murdoku-html5-2026',
@@ -218,6 +225,7 @@ const localGames = [
     play_online: 1,
     play_device: 1,
     downloadable: 0,
+    game_cover: 'https://storage.ggemu.com/games/6a476087b56a702d9d264783/game_cover.jpg',
   },
   {
     url_slug: 'three-wonders-arcade-1991',

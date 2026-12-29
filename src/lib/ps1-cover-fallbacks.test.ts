@@ -4,7 +4,7 @@ import { getPs1CoverFallback, PS1_COVER_FILE_BY_SLUG } from './ps1-cover-fallbac
 
 describe('PS1 cover fallbacks', () => {
   it('covers all PS1 games whose upstream images are blocked', () => {
-    expect(Object.keys(PS1_COVER_FILE_BY_SLUG)).toHaveLength(16)
+    expect(Object.keys(PS1_COVER_FILE_BY_SLUG)).toHaveLength(13)
   })
 
   it('returns an encoded Libretro box-art URL for a mapped game', () => {

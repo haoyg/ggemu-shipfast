@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Contra</title>
+  <desc id="desc">Original POKOPIE pixel action poster for the 1988 NES run-and-gun game</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0d2b1e"/><stop offset="1" stop-color="#1d5a33"/></linearGradient>
+    <pattern id="brick" width="56" height="36" patternUnits="userSpaceOnUse"><rect width="56" height="36" fill="#8a5a2b"/><path d="M0 0h56v36H0zm0 18h56M28 0v18M14 18v18M42 18v18" fill="none" stroke="#4d2f13" stroke-width="4"/></pattern>
+  </defs>
+  <rect width="800" height="600" rx="32" fill="url(#sky)"/>
+  <g fill="#2f7a45" opacity=".85"><rect x="40" y="250" width="90" height="200" rx="18"/><rect x="160" y="300" width="70" height="150" rx="16"/><rect x="600" y="260" width="80" height="190" rx="18"/><rect x="710" y="320" width="60" height="130" rx="14"/></g>
+  <g fill="#61c07a" opacity=".55"><circle cx="70" cy="200" r="46"/><circle cx="640" cy="210" r="38"/><circle cx="185" cy="255" r="30"/></g>
+  <rect y="450" width="800" height="150" fill="url(#brick)"/>
+  <g transform="translate(300 236)">
+    <rect x="26" y="0" width="58" height="46" fill="#e8c48a" stroke="#6b4423" stroke-width="6"/>
+    <rect x="16" y="-16" width="78" height="24" rx="6" fill="#c8402f" stroke="#6b4423" stroke-width="6"/>
+    <rect x="40" y="16" width="30" height="10" fill="#3b2a1c"/>
+    <rect x="16" y="52" width="34" height="76" fill="#d8483a" stroke="#6b4423" stroke-width="6"/>
+    <rect x="60" y="52" width="34" height="76" fill="#d8483a" stroke="#6b4423" stroke-width="6"/>
+    <rect x="8" y="128" width="42" height="76" fill="#2f5fae" stroke="#20395f" stroke-width="6"/>
+    <rect x="60" y="128" width="42" height="76" fill="#2f5fae" stroke="#20395f" stroke-width="6"/>
+    <rect x="90" y="58" width="96" height="16" rx="6" fill="#20242c"/>
+    <rect x="168" y="50" width="34" height="14" fill="#20242c"/>
+  </g>
+  <g fill="#ffd75e" stroke="#7a4a12" stroke-width="7">
+    <circle cx="520" cy="300" r="26"/>
+    <circle cx="596" cy="332" r="18"/>
+  </g>
+  <text x="400" y="96" text-anchor="middle" fill="#fff" stroke="#16301f" stroke-width="9" paint-order="stroke" font-family="system-ui,sans-serif" font-size="76" font-weight="950">CONTRA</text>
+  <text x="400" y="140" text-anchor="middle" fill="#cdeccd" font-family="system-ui,sans-serif" font-size="26" font-weight="700" letter-spacing="6">NES · 1988</text>
+  <text x="400" y="548" text-anchor="middle" fill="#fff" stroke="#4d2f13" stroke-width="8" paint-order="stroke" font-family="system-ui,sans-serif" font-size="38" font-weight="900" letter-spacing="3">RUN AND GUN</text>
+</svg>
