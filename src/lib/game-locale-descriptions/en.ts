@@ -9,8 +9,12 @@ export const en: Record<string, string> = {
     'HTML5 "3D Pinball: Space Cadet" can be played in the browser. This is the space-themed pinball table Maxis built for Windows, now running as a web version. Flippers feed ramps, targets and bumpers, and the yellow mission targets light up one after another. The left ramp opens a warp hole mini-game, and a long rally can win multiball.',
   '3d-tetris-vb-1996':
     'Virtual Boy "3D Tetris" can be played in the browser. This 1996 T&E Soft puzzle game puts the familiar falling blocks into a cylindrical well seen in perspective. Pieces called tetratoids fall and rotate on several axes, and you fill rings of the cylinder to clear them. Work from the bottom layers up, since the well never gets taller.',
+  'amazing-spider-man-the-web-of-fire-32x-1996':
+    'Sega 32X "Amazing Spider-Man: The - Web of Fire" can be played in the browser. A scrolling action platformer where the wall-crawling hero swings on web lines, fights costumed enemies and climbs a burning city.',
   'amazing-spider-man-vs-kingpin-segacd-1993':
     'Sega CD "Amazing Spider Man vs Kingpin" can be played in the browser. A 1993 side-scrolling action game from Sega, set in the world of the Spider-Man comics. Swing between the buildings of New York, clear rooms of the Kingpin\'s men, and use web shooters and a spider-sense warning to reach him.',
+  'android-assault-segacd-1994':
+    'Sega CD "Android Assault" can be played in the browser. A side-scrolling shooter where one machine flies, walks, and changes form as the stage gets meaner.',
   'angry-birds-2-html5-2015':
     'HTML5 "Angry Birds 2" can be played in the browser. The 2015 sequel to Rovio\'s slingshot puzzler, converted to HTML5. You pull a bird back on the sling, launch it at a tower of pigs, then tap to trigger that bird\'s special move. Pick the team before the level starts.',
   'angry-birds-html5-2009':
@@ -51,6 +55,8 @@ export const en: Record<string, string> = {
     'Sega 32X "Chaotix - Knuckles\'s Chaotix" can be played in the browser. Sega\'s 1995 platformer ties two Chaotix members together with a stretchy band, so every jump becomes a two-body problem. Slingshot across gaps, gather Chaos Rings and find the routes that only the tether can reach.',
   'circus-charlie-nes-1984':
     'NES "Circus Charlie" can be played in the browser. Konami\'s 1984 game about an acrobat getting through five circus acts without falling. Jump the rolling balls, ride the lions, vault the horses and swing from the trapeze to the finish. Learn the timing of each act, since one missed jump costs a life.',
+  'city-hunter-pce':
+    'PC Engine "City Hunter" can be played in the browser. A side-scrolling brawler in which a private detective punches and kicks his way through the thugs who block the street.',
   'coin-pusher-html5-2024':
     'HTML5 "Coin Pusher" can be played in the browser. A 2024 browser version of the arcade coin machine, where drops on a shelf push prizes towards the edge. Watch the pile settle, then drop a coin where it can shift the most. The prizes nearest the edge are the ones worth aiming at.',
   'command-conquer-red-alert-dos-1996':
@@ -87,6 +93,8 @@ export const en: Record<string, string> = {
     'Atari Jaguar "Double Dragon V: The Shadow Falls" can be played in the browser. This 1994 Atari Jaguar fighting game closes the Double Dragon series with a one-on-one tournament against the Shadow Master. Learn two or three reliable combos, block what you cannot dodge and punish the openings your opponent gives you instead of attacking at random.',
   'dragon-ball-gt-transformation-cn-gba-2005':
     'GBA "Dragon Ball GT Transformation CN" can be played in the browser. Webfoot Technologies\' 2005 Game Boy Advance title is tied to the Dragon Ball GT anime, and the CN in the catalogue name marks the Chinese release of the cartridge. Choose a fighter from the cast, work through waves of enemies with punches, kicks and jumps, and hold a ki attack back for the boss at the end of the stage.',
+  'earthworm-jim-segacd-1994':
+    'Sega CD "Earthworm Jim" can be played in the browser. A fast run-and-gun platformer where a worm in a power suit fights through alien worlds that bend the rules.',
   'echochrome-psp-2008':
     'PlayStation Portable "Echochrome" can be played in the browser. This 2008 puzzle game from Sony Computer Entertainment gives you a rotatable 3D stage and one mannequin that walks on its own, so the camera is your only control. Turn the view until two ledges appear to meet, and the figure keeps walking.',
   'final-fantasy-iv-wsc-2002':
@@ -161,6 +169,8 @@ export const en: Record<string, string> = {
     'Flash "Left 4 Dead: Flash" can be played in the browser. A fan-made browser shooter from 2011 that borrows the zombie survival setup of the Left 4 Dead series rather than being part of it. You work through infected-filled areas with a mouse and keyboard, aiming and firing as you push toward a safe room. Ammunition runs short, so a shot you do not need is a shot you miss later.',
   'life-force-nes-1988':
     'NES "Life Force" can be played in the browser. This Konami shooter, known as Salamander outside Japan, pilots the Vic Viper through horizontal and vertical stages of organic alien scenery. Collect the power-ups, keep an eye on the life force meter and reach the boss ships.',
+  'loco-roco-psp-2006':
+    'PlayStation Portable "LocoRoco" can be played in the browser. A puzzle platformer where you tilt the whole screen, rolling singing creatures across soft, candy-coloured landscapes.',
   'lode-runner-nes-1984':
     'NES "Lode Runner" can be played in the browser. Hudson Soft\'s 1984 puzzle platformer, where the runner must empty every screen of gold while guards walk the floor. The trick is digging: take a brick out of the ground and a pursuing guard falls in. The clock is short, so a route that gathers all the gold and keeps you free is the one that counts.',
   'mahjong-chao-ji-man-guan-2-arcade-2002':
@@ -171,10 +181,14 @@ export const en: Record<string, string> = {
     'Virtual Boy "Mario Clash" can be played in the browser. Nintendo\'s 1995 action game, set in a spiral tower that Mario climbs floor by floor. Enemies drop Koopa shells, and a shell is the weapon: throw it ahead to knock others down, or angle it upward at the floor above. Every floor has to be cleared before the climb continues.',
   'mario-kart-ds-nds-2005':
     'Nintendo DS "Mario Kart DS" can be played in the browser. Nintendo\'s 2005 kart racer, with the Mario cast on short tracks built for two screens. Drift through a corner and you get a mini-turbo for a burst of speed. Item boxes hand out shells, bananas and mushrooms, and the item you keep decides how the last lap goes.',
+  'mario-s-tennis-vb-1995':
+    'Virtual Boy "Mario\'s Tennis" can be played in the browser. A tennis contest between familiar characters, played in stereoscopic 3D, where the timing of each return decides the game.',
   'mario-teaches-typing-dos-1992':
     'DOS "Mario Teaches Typing" can be played in the browser. Interplay\'s 1992 typing course turns the Mario stages into a keyboard drill. Letters first, then words, then full sentences, with on-screen hands showing which finger to use for every key.',
   'max-payne-html5-2001':
     'HTML5 "Max Payne" can be played in the browser. Remedy\'s 2001 third-person shooter, in which a detective framed for murder digs into a conspiracy involving a designer drug. Aim with the mouse, fire with the action button, and drop into Bullet Time when the room turns hostile. Painkillers are scattered through the level, and the health bar never fills on its own.',
+  'metal-gear-2030-cn-gbc':
+    'Game Boy Color "Metal Gear 2030 — Unofficial Chinese Version" can be played in the browser. A Chinese translation of a handheld stealth adventure, published by a translation team in April 2024 rather than by its original maker.',
   'metal-gear-solid-gbc-2000':
     'Game Boy Color "Metal Gear Solid" can be played in the browser. Konami\'s portable stealth game puts Solid Snake inside guarded facilities seen from above. Stay out of patrol lines and camera arcs, use vents and walls to move unseen, and keep the codec tuned.',
   'metal-slug-1st-mission-ngpc-1999':
@@ -205,6 +219,8 @@ export const en: Record<string, string> = {
     'Flash "My Friend Pedro" can be played in the browser. DEADTOAST\'s 2014 action platformer pairs a silent gunman with a talking banana. Pedro barks out the moves the level needs, and you flip, dive and shoot on cue. Answer him quickly and each stage ends without a scratch.',
   'naruto-shippuden-ninja-council-4-nds-2009':
     'Nintendo DS "Naruto Shippuden: Ninja Council 4" can be played in the browser. Tomy\'s 2009 side-scrolling action game follows the anime cast through ninja missions. Swap between Naruto and his friends, chain the basic attacks and spend jutsu on the bosses.',
+  'naruto-shippuden-ultimate-impact-psp-2011':
+    'PSP "Naruto Shippuden: Ultimate Ninja Impact" can be played in the browser. A three-dimensional fighter built on a long-running ninja anime, with big battles, a big cast and a story mode.',
   'need-for-speed-most-wanted-nds-2005':
     'Nintendo DS "Need for Speed: Most Wanted" can be played in the browser. EA Canada\'s 2005 handheld racer puts you on a Blacklist of street racers and in reach of the police. Race sprints, circuits and drags, spend the cash on upgrades and shake the heat.',
   'need-for-speed-prostreet-nds-2007':
@@ -213,8 +229,12 @@ export const en: Record<string, string> = {
     'NES "Nekketsu Kakutou Densetsu" can be played in the browser. TECHNOS JAPAN\'s 1992 Famicom fighter puts the Kunio-kun cast into one-on-one bouts. Every match turns on spacing and the timing of a special move, so learn one fighter well before you switch.',
   'nettou-the-king-of-fighters-96-gb-1997':
     'Game Boy "Nettou The King of Fighters \'96" can be played in the browser. TAKARA\'s 1997 Game Boy fighter turns the SNK team format into a run of short one-on-one bouts. Chibi fighters, dodge rolls and a power gauge that opens up Desperation Moves when it fills.',
+  'new-adventure-island-pce-1992':
+    'PC Engine "New Adventure Island" can be played in the browser. A left-to-right platformer where you run, jump and throw axes across island stages under a ticking clock.',
   'new-super-mario-bros-nds-2006':
     'Nintendo DS "New Super Mario Bros." can be played in the browser. This 2006 Nintendo DS entry modernises the classic Mario formula with new power-ups and multiplayer. Stomp the enemies, collect the star coins and use the giant mushroom to reach the flagpole.',
+  'ninja-gaiden-gg-1991':
+    'Game Gear "Ninja Gaiden" can be played in the browser. A side-on action platformer where a ninja in red leaps between screens and fights his way through hostile territory.',
   'ninja-ryuuken-den-pce-1990':
     'PC Engine "Ninja Ryuuken Den" can be played in the browser. Hudson Soft\'s PC Engine action game follows Ryu Hayabusa through ninja-infested stages built around the sword and the ninja arts. Learn the jump-and-strike rhythm early, because the health bar does not refill.',
   'nintendogs-labrador-friends-nds-2005':
@@ -223,6 +243,8 @@ export const en: Record<string, string> = {
     'Arcade "Out Zone" can be played in the browser. Toaplan\'s 1990 run-and-gun shooter puts one soldier in an alien factory and keeps pushing him forward. An energy meter drains the whole time, so the generators you break refill it, and the capsules you collect upgrade the gun from a single shot into a spread gun, a laser or homing missiles.',
   'parasite-eve-ps1-1998':
     'PS1 "Parasite Eve" can be played in the browser. This 1998 Square survival horror role-playing game follows the NYPD rookie Aya Brea as she investigates a theatre in New York where people are combusting. Explore the city, fight with the turn-based combat and gather the items the story needs.',
+  'patapon-2-don-chaka-psp-2009':
+    'PlayStation Portable "Patapon 2 - Don-Chaka" can be played in the browser. A rhythm action game where you tap a drum pattern and a marching army of one-eyed soldiers obeys every beat.',
   'patapon-psp-2007':
     'PlayStation Portable "PATAPON" can be played in the browser. The 2007 rhythm strategy game from Japan Studio and Pyramid hands you a tribe of small one-eyed soldiers and asks you to lead them with drums. Every command is a sequence of the four face buttons played on the beat, and a long clean streak fills Fever mode, which turns the same commands into a much stronger army.',
   'pepsiman-ps1-1999':
@@ -231,6 +253,8 @@ export const en: Record<string, string> = {
     'Famicom Disk System "Pinball" can be played in the browser. Nintendo\'s 1983 disk release puts a small pinball table on the Famicom, with two flippers, a plunger and a set of bumpers and scoring targets. The ball has to be kept alive at the bottom of the screen, and the score climbs every time a bumper or a target is hit.',
   'pokemon-gold-gbc-1999':
     'Game Boy Color "Pokemon Gold" can be played in the browser. The 1999 Game Boy Color adventure sends you across Johto for eight badges and a place at the Elite Four table. Wild creatures give the team its levels, the type chart decides most fights, and the clock in the cartridge follows the real time of day, so the routes change as the hours pass.',
+  'pokemon-silver-gbc-1999':
+    'Game Boy Color "Pokemon Silver" can be played in the browser. A monster-catching role-playing adventure across a colder region, where every route hides a new creature and every gym tests your team.',
   'pokemon-unbound-gba-2020':
     'GBA "Pokemon Unbound" can be played in the browser. This 2020 fan-made adventure by SKELI invents a region called Borrius and a story built around a curse tied to Darkrai. It plays the Game Boy Advance way, with wild creatures, Gym Leaders and a difficulty setting you can turn down when the fights get sharp.',
   'pokemon-white-2-nds-2012':
@@ -245,6 +269,8 @@ export const en: Record<string, string> = {
     'Arcade "Raiden" can be played in the browser. Seibu Kaihatsu\'s 1990 vertical shooter sends the Raiden fighter jet through waves of aircraft, tanks and bosses. The Vulcan cannon and the charged laser cover different ranges. Take the power-ups from the carriers you destroy and keep the Mega Bomb for the tight moments.',
   'rainbow-six-rogue-spear-gba-2002':
     'GBA "Rogue Spear" can be played in the browser. This Game Boy Advance adaptation of the Rainbow Six tactical shooter turns the missions into turn-based operations. Plan the entry, move your squad through the building and clear the objectives one by one.',
+  'rambo-first-blood-part-ii-sms-1986':
+    'Master System "Rambo - First Blood Part II" can be played in the browser. A jungle-based action game where a lone soldier fights through an enemy camp to reach prisoners held behind enemy lines.',
   'rayman-jaguar-1995':
     'Atari Jaguar "Rayman" can be played in the browser. Ubisoft\'s 1995 release of its limbless hero puts a side-scrolling platformer on the Jaguar cartridge. Run, jump and throw your hands at the enemies while you search the stages for the Electoons. The Helicopter Hair opens the high routes once you have found it.',
   'resident-evil-3-nemesis-ps1-1999':
@@ -309,6 +335,8 @@ export const en: Record<string, string> = {
     'NES "Super Contra" can be played in the browser. Konami\'s 1988 sequel sends two commandos through eight stages of alien bases, alternating between side-scrolling runs and pseudo-3D pushes into the screen. The Spread Gun and the Laser change how a fight goes, and the continues are few. Learn the boss patterns before you spend a life.',
   'super-double-dragon-snes-1992':
     'SNES "Super Double Dragon" can be played in the browser. Technos Japan\'s 1992 beat \'em up puts Billy and Jimmy Lee on a street full of Black Shadow Gang members, and the goal is to get to Marian. Blocking with the L or R button is the defence, while punches, kicks and jump attacks clear the crowds. Two players can take the fight together.',
+  'super-fighters-99-gbc-1999':
+    'Game Boy Color "Super Fighters 99" can be played in the browser. An unofficial crossover brawler where fighters borrowed from other companies\' games trade blows in short, punchy rounds.',
   'super-mario-3d-world-64-n64-2017':
     'N64 "Super Mario 3D World 64" can be played in the browser. This 2017 project by Kaze Emanuar is a modification of Super Mario 64 rather than a Nintendo release, and it adds five playable characters with their own moves and voices. Mario, Luigi, Toad, Peach and Rosalina each handle the castle differently. Choose one on the file and act select screens.',
   'super-mario-64-n64-1996':
@@ -365,6 +393,8 @@ export const en: Record<string, string> = {
     'WonderSwan Color "Ultraman: Messenger of the Land of Light" can be played in the browser. Bandai\'s 2001 WonderSwan Color action game sends you through scrolling stages as Ultraman, clearing monsters with punches, kicks and an energy beam. Keep your distance while platforming and save the special move for the larger enemies.',
   'vice-city-html5-2002':
     'HTML5 "GTA: Vice City" can be played in the browser. This entry is the WebAssembly port built on the reverse-engineered reVC codebase, so the 1986 Miami streets and every original mission load with no installer. Steal cars, take the jobs and watch the wanted stars climb.',
+  'virtual-boy-wario-land-vb-1995':
+    'Virtual Boy "Virtual Boy Wario Land" can be played in the browser. A side-scrolling platform run where you guide Wario through themed stages, gathering treasure and beating the bosses that guard them.',
   'vs-mahjong-otome-ryouran-arcade-1998':
     'Arcade "VS Mahjong Otome Ryouran" can be played in the browser. Mitchell\'s 1998 mahjong cabinet pits you against anime-styled opponents under Japanese riichi rules. Draw, discard and call tiles to build a winning hand and take the round. Watch the pond for the tile your opponent is waiting on.',
   'warriors-of-fate-ii-arcade-1992':
@@ -375,6 +405,8 @@ export const en: Record<string, string> = {
     'Flash "Watch Out Your Behind Hunter" can be played in the browser. This 2007 action game by Uzinagaz asks you to keep your back covered, aiming and firing at threats that close in from several sides. Ammunition is finite, so the order in which you pick targets matters.',
   'wow-new-fantasia-arcade-2002':
     'Arcade "WOW New Fantasia" can be played in the browser. This Qix-style arcade puzzler from Comad asks you to fill in 80 percent of a hidden silhouette before the clock runs out. A meter above the field slides toward the second portrait when you hesitate, and finishing there forces a replay.',
+  'wwf-wrestlemania-32x-1995':
+    'Sega 32X "WWF WrestleMania" can be played in the browser. A side-view wrestling match where punches, kicks and grapples wear down your rival before you pin them for the count.',
   'xiangqi-traveler-html5-2026':
     'HTML5 "XiangQi Traveler" can be played in the browser. This 2026 GGEMU STUDIO trial build mixes Chinese chess with a roguelike run: dice over a seasonal map, 36 passive strategies and rules bent by every pick. Single player, offline, no ads, no purchases.',
   'yeti-sport-pingu-throw-flash-2004':

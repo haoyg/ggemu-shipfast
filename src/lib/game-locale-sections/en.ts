@@ -75,6 +75,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Clear one ring at a time when the well is nearly full.',
     ],
   },
+  'amazing-spider-man-the-web-of-fire-32x-1996': {
+    howToPlay: [
+      'Hold the action button to charge a jump, release it, and keep moving to clear wide gaps.',
+      'Fire a web line at a wall to swing across chasms and reach ledges that jumps cannot reach.',
+      'Chase down the small red health icons left behind by defeated enemies to refill your meter.',
+      'Learn the layout of a stage before you chase speed; the enemy waves arrive on a set route.',
+    ],
+    faq: [
+      { question: 'How do I refill health?', answer: 'Defeated enemies drop small red icons that refill the meter, so clearing a wave is also the way to stay alive for the next one.' },
+      { question: 'Is the web swing free to use?', answer: 'Yes, it costs nothing and can be used mid-jump, but the line needs a nearby wall or ledge to anchor to.' },
+      { question: 'Should I chase a high score?', answer: 'The stages are short enough that replaying one route until it is clean works better than chasing variety, since every run follows the same order.' },
+    ],
+    tips: [
+      'Web-swing over enemies you cannot reach; a shot taken from above often ends a fight in one hit.',
+      'Keep moving between stages, because the meter refills only when you collect the drops.',
+      'Learn the layout first; backtracking for a missed item costs more time than a cautious pass.',
+    ],
+  },
   'amazing-spider-man-vs-kingpin-segacd-1993': {
     howToPlay: [
       'Swing on web lines to cross the gaps between buildings and land on the next ledge.',
@@ -91,6 +109,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Swing high to keep rooftops between you and ranged guards for most of a room.',
       'Use webbing on the tougher henchmen first, then close in on what is left.',
       'Check the corners of an interior; items are rarely in the middle of the path.',
+    ],
+  },
+  'android-assault-segacd-1994': {
+    howToPlay: [
+      'Fly the jet across the opening stretch and shoot down the first formations.',
+      'Shift into the ground form when the stage slows and cover starts.',
+      'Pick up spread fire and homing missiles from the machines you drop.',
+      'Dodge the boss pattern first, then punish it in the walker form.',
+    ],
+    faq: [
+      { question: 'How do I switch between the two forms?', answer: 'Transformation happens during play, and each form suits a different stretch: reach and speed in the air, strength and staying power on the ground.' },
+      { question: 'What do the power-ups add?', answer: 'Spread shots widen your coverage, and homing missiles chase enemies on their own, which helps against the dense formations in later stages.' },
+      { question: 'Is the action the same the whole way through?', answer: 'Fast aerial shooting gives way to slower ground passages, where your position matters more than how quickly you move.' },
+    ],
+    tips: [
+      'Stay in the jet over open ground, then switch before the ground section starts.',
+      'Save the homing missiles for packed formations instead of single enemies.',
+      'Use the walker\'s extra health to trade hits with the boss rather than dodge forever.',
     ],
   },
   'angry-birds-2-html5-2015': {
@@ -471,6 +507,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Use the pole early on the horses, since the timing there is tight.',
     ],
   },
+  'city-hunter-pce': {
+    howToPlay: [
+      'Walk right along the street and stop when thugs appear, since the screen will not move on.',
+      'Use punches and kicks against the group, and the special attack to break through the thickest fights.',
+      'Jump over or onto an enemy with the jumping kick when the crowd pushes you back.',
+      'Knock enemies away to make space, then take them one at a time.',
+    ],
+    faq: [
+      { question: 'Why can\'t I move to the next screen?', answer: 'Each section has to be cleared of its enemies first, so finish the fight before the street opens up.' },
+      { question: 'What is the jumping kick for?', answer: 'It covers more ground than a standing kick and helps when enemies keep their distance or stand above you.' },
+      { question: 'Is it only punching?', answer: 'No, there are close range techniques and a special move as well, and every stage ends with a boss waiting for you.' },
+    ],
+    tips: [
+      'Clear one section completely before moving on; the screen stays put until the last thug is down.',
+      'When you are surrounded, knock one enemy away and use the gap to fight the rest.',
+      'Save the special attack for a crowd rather than spending it on the first opponent you meet.',
+    ],
+  },
   'coin-pusher-html5-2024': {
     howToPlay: [
       'Drop a coin onto the playfield and watch the pile shift forward.',
@@ -793,6 +847,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Learn the enemy pattern before you spend the power meter on an early wave.',
       'Hold the ki attack back for the boss instead of clearing early waves with it.',
       'Watch the stage before you jump in, since the groups arrive in fixed places.',
+    ],
+  },
+  'earthworm-jim-segacd-1994': {
+    howToPlay: [
+      'Run and jump through the stage, firing in eight directions as you go.',
+      'Use the head whip to swing across gaps and climb to high ledges.',
+      'Search the edges of levels for hidden rooms and extra health.',
+      'Hold the super launcher back for crowded groups and for bosses.',
+    ],
+    faq: [
+      { question: 'How do I reach the higher platforms?', answer: 'The whip swing is the answer. It carries you over gaps and up to ledges that sit out of reach of an ordinary jump.' },
+      { question: 'What changes in the underwater and zero-gravity stages?', answer: 'The physics change in both, so jumps carry further or fall differently, and the timing that works elsewhere has to be relearned for those sections.' },
+      { question: 'Is the suit just decoration?', answer: 'It gives the worm the strength to move, fight and survive at all, and it is the reason he can face the things waiting in the levels.' },
+    ],
+    tips: [
+      'Learn the whip swing early, since it opens routes through most of the levels.',
+      'Keep the super launcher for enemy clusters and for boss fights.',
+      'Shoot diagonally while jumping to cover more of the space ahead.',
     ],
   },
   'echochrome-psp-2008': {
@@ -1461,6 +1533,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Take the option satellites even with a good gun, because the extra shots clear the bosses.',
     ],
   },
+  'loco-roco-psp-2006': {
+    howToPlay: [
+      'Press the direction keys to tilt the ground, then watch your creature slide with the slope.',
+      'Wake sleeping creatures by touching them, since some only move once they are disturbed.',
+      'Use one creature\'s weight to hold a switch or a door open for another to pass.',
+      'Follow the music; a faster roll brings a different tune, which hints at a hidden route.',
+    ],
+    faq: [
+      { question: 'How do the puzzles work?', answer: 'You tilt the world and the landscape rolls, so the solution is usually about using one creature to hold something while another crosses.' },
+      { question: 'What happens if I fall off?', answer: 'Nothing bad. The scenery scrolls back to the start of the room and you can try again, so a mistake costs only a little time.' },
+      { question: 'Is there a story?', answer: 'A light one. The creatures are searching for their forest, and the ending follows from how many of them you manage to wake and guide home.' },
+    ],
+    tips: [
+      'Learn which creature does what before you solve a room; half the difficulty is knowing the cast.',
+      'Tilt in small steps when you need precision, since a hard roll sends everything flying.',
+      'Listen for the tempo change; a new tune usually means a new route has opened up.',
+    ],
+  },
   'lode-runner-nes-1984': {
     howToPlay: [
       'Run and climb the ladders with the D-pad, and collect every piece of gold on the screen.',
@@ -1551,6 +1641,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Save the strongest item for the last stretch, when the field is bunched together.',
     ],
   },
+  'mario-s-tennis-vb-1995': {
+    howToPlay: [
+      'Move left and right along the baseline to get under the ball before it bounces.',
+      'Press the swing button as the ball reaches you to send it back over the net.',
+      'Hold the other button on contact for a lob that drops near your opponent\'s feet.',
+      'Aim for the open side of the far court and keep the rally going with steady returns.',
+    ],
+    faq: [
+      { question: 'Does the 3D make the ball easier to track?', answer: 'Yes, the court is drawn in stereoscopic 3D, so you can judge the height and the landing spot before the ball arrives.' },
+      { question: 'How do I hit a smash?', answer: 'Press the smash button at the moment of contact with the ball; mistime it and the shot goes long.' },
+      { question: 'How are sets won?', answer: 'You win games by taking more points than your opponent, and the set by taking more games than they do.' },
+    ],
+    tips: [
+      'Return the ball deep and often; forcing errors is easier than trying to win every point outright.',
+      'Move early to the ball instead of swinging late, since late contact sends the shot out.',
+      'Use lobs to push your opponent back, then look for the smash when they are off balance.',
+    ],
+  },
   'mario-teaches-typing-dos-1992': {
     howToPlay: [
       'Pick a lesson level and start typing the characters shown in the box at the top of the screen.',
@@ -1585,6 +1693,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Use Bullet Time to step out of the firing line, not to shoot faster than you need to.',
       'Look for the painkillers before you clear a room, since a fight may cost a whole bar.',
       'Keep moving between cover, because the camera swing gives the shooters a clear line.',
+    ],
+  },
+  'metal-gear-2030-cn-gbc': {
+    howToPlay: [
+      'Pick the name language you prefer in the settings before you start.',
+      'Read the translated story and radio conversations as you play through.',
+      'Use the VR training and the special training sections to learn the systems.',
+      'Link with or trade a save file against the western release.',
+    ],
+    faq: [
+      { question: 'Is this an official release?', answer: 'It is a fan translation made by a translation team, and nothing in it was published or approved by the company named in the title.' },
+      { question: 'What has actually been translated?', answer: 'The story, the radio conversations, the VR training and the special training are all in Chinese, and character names can be shown in either language.' },
+      { question: 'Can I trade saves with the western release?', answer: 'Yes. Save files can be traded, and the game can be linked for a battle with the Japanese, European and western versions.' },
+    ],
+    tips: [
+      'Look for the hidden radio drama content, which the western release had left out.',
+      'Check the settings for the character name toggle before starting a new file.',
+      'Link with someone on the western release to trade files or battle.',
     ],
   },
   'metal-gear-solid-gbc-2000': {
@@ -1857,6 +1983,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Take the items from breakable scenery, because the next room rarely gives you time to stop.',
     ],
   },
+  'naruto-shippuden-ultimate-impact-psp-2011': {
+    howToPlay: [
+      'Learn the dash and the jump first, because movement is what makes the combo strings land.',
+      'Chain light into heavy to build a combo, and keep the pressure on from the start.',
+      'Read the opponent\'s guard before you commit to a heavy attack, and punish the gap.',
+      'Clear the story fights in order, since the roster unlocks as the mode progresses.',
+    ],
+    faq: [
+      { question: 'Is it an official game?', answer: 'Yes, it is a licensed release based on the anime, made by a studio that built other games in the same franchise.' },
+      { question: 'How is the winner decided?', answer: 'By the fight itself. Damage comes from what you land and what your opponent blocks, so a better read decides the match and no randomness is involved.' },
+      { question: 'Can I play it one on one?', answer: 'The campaign is the main course and runs through several story arcs. Whether the browser build carries the versus and team battles depends on the player you use.' },
+    ],
+    tips: [
+      'Approach with dashes rather than walking, since the forward input is where most combos start.',
+      'Save your heavy finish for the moment the opponent is already reeling.',
+      'Spend a little time on the roster screen; knowing each fighter\'s best string pays off fast.',
+    ],
+  },
   'need-for-speed-most-wanted-nds-2005': {
     howToPlay: [
       'Pick a car, then race sprints, circuits and drags to earn cash and move up the Blacklist.',
@@ -1929,6 +2073,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Pick three fighters with different speeds, since a slow fighter covers the gap a fast one leaves.',
     ],
   },
+  'new-adventure-island-pce-1992': {
+    howToPlay: [
+      'Run right, jumping the gaps and throwing axes at the enemies ahead.',
+      'Grab the fruit that beaten enemies drop and use it to change your throw.',
+      'Keep an eye on the timer and never settle on one platform.',
+      'Watch the boss pattern through one full cycle, then strike.',
+    ],
+    faq: [
+      { question: 'What does the fruit actually change?', answer: 'Different fruit upgrades your axes or swaps them briefly for a boomerang or a fireball, so one fight can be handled in more than one way.' },
+      { question: 'Do bad jumps cost me a life?', answer: 'Falls and enemy hits both take a life away, and you only get a handful of them to spend across the whole stage.' },
+      { question: 'How do I get past a boss?', answer: 'Each boss repeats a set pattern, and it can only be hurt during the short window when it stops and recovers.' },
+    ],
+    tips: [
+      'Collect fruit early, so the stronger weapon is ready for the harder later stages.',
+      'Throw axes from a distance instead of walking into an enemy to reach it.',
+      'Stand still and watch a boss for one whole cycle before you commit.',
+    ],
+  },
   'new-super-mario-bros-nds-2006': {
     howToPlay: [
       'Run and jump through the level, stomping the enemies that stand in your way.',
@@ -1945,6 +2107,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Shrink before the pipe rather than afterwards, since only the small Mario fits inside.',
       'Keep the reserve mushroom for the second half of a level, when the enemies are heavier.',
       'Try the secret exit at the end of a level, because it often skips the hardest stretch.',
+    ],
+  },
+  'ninja-gaiden-gg-1991': {
+    howToPlay: [
+      'Use the jump and attack buttons together to clear a whole row of enemies in one swing.',
+      'Watch the next screen before you jump, because the gaps are placed to punish blind leaps.',
+      'Grab the food pickups to refill the health bar, since a single hit takes a large chunk.',
+      'Learn the moving platforms first, since most of the hard jumps come down to timing.',
+    ],
+    faq: [
+      { question: 'Is it the same game as the larger console versions?', answer: 'It is a separate handheld entry with its own stage design, built around short screens and a smaller health bar rather than a port of the arcade board.' },
+      { question: 'What are the enemies like?', answer: 'They are ordinary soldiers in most stages, but the difference is the count and the spacing, so one careless leap can land you in a crowd.' },
+      { question: 'How hard does it get?', answer: 'It is one of the harder games in the series, and death is common early on. The stages are short enough to learn one screen at a time.' },
+    ],
+    tips: [
+      'Practise the first screen of a stage until it is automatic, because the rest builds on it.',
+      'Take food even on a safe run; you will want the health later in the same stage.',
+      'Slash on the way down rather than on the way up, and you clear enemies you would otherwise miss.',
     ],
   },
   'ninja-ryuuken-den-pce-1990': {
@@ -2019,6 +2199,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Upgrade at a terminal while you are in the area, since the next one may be a long way off.',
     ],
   },
+  'patapon-2-don-chaka-psp-2009': {
+    howToPlay: [
+      'Tap the buttons in time with the drum; each tap is one order for the army to carry out.',
+      'Chain the same order several times to build a stronger version of that move.',
+      'Watch the beat meter closely, since a broken rhythm makes the tribe stumble and lose ground.',
+      'Pick your route on the map before the march, because a detour costs many steps.',
+    ],
+    faq: [
+      { question: 'Do I need to be musical?', answer: 'Timing is what matters, not musical skill. The beat is clear and steady, so anyone who can follow a rhythm can keep the chain going.' },
+      { question: 'How does the map work?', answer: 'Between fights you move a short distance at a time and pick your direction, so the campaign is a chain of small routing decisions.' },
+      { question: 'What is the goal?', answer: 'Reach the end of the world by marching there, and the score at the finish reflects how much of the chain you kept clean.' },
+    ],
+    tips: [
+      'Play the tutorial first; the order of the buttons matters more than it looks written down.',
+      'Save a long chain for the moment you need one, and do not waste it early.',
+      'Keep the rhythm even when the screen gets busy; the beat, not the action, decides the fight.',
+    ],
+  },
   'patapon-psp-2007': {
     howToPlay: [
       'Press the four face buttons in the order of the chant to send the tribe forward.',
@@ -2089,6 +2287,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Keep a type spread in the party, six of the same idea loses to one Gym Leader.',
       'Heal at the Center rather than carrying a stack of Potions for the whole route.',
       'Check the hour before you pick a route, some creatures only appear at night.',
+    ],
+  },
+  'pokemon-silver-gbc-1999': {
+    howToPlay: [
+      'Read the town guide before you leave, since many creatures only appear at night or in water.',
+      'Weaken a wild creature first, then throw a ball when its health bar is nearly empty.',
+      'Pick the right type for each gym leader by checking the chart in the menu.',
+      'Keep a capture-ready team in the first slot and swap when a type matchup turns bad.',
+    ],
+    faq: [
+      { question: 'Is this the first game in the series?', answer: 'Not the first one. It is the second generation entry, and the new region, the new creature families and the darker styling show that later step.' },
+      { question: 'Do I need to trade to finish it?', answer: 'The eight badges can be earned without trading, though a few creatures appear only in one version, so a complete chart needs another copy.' },
+      { question: 'How long does a full run take?', answer: 'A first playthrough runs to roughly thirty hours if you explore most of the routes and catch what you meet along the way.' },
+    ],
+    tips: [
+      'Stock up on potions before a gym; those fights are tuned tighter than anything on the route.',
+      'Trade only after you have the eight badges, so a gap in the chart never stalls the main quest.',
+      'Level a second team deliberately, since the late gyms punish a roster carried at one level throughout.',
     ],
   },
   'pokemon-unbound-gba-2020': {
@@ -2215,6 +2431,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Send one member forward and keep the others at the door behind him.',
       'Quiet a guard before you open the next room, since the noise spreads.',
       'Read the patrol pattern on the map before you commit a whole squad.',
+    ],
+  },
+  'rambo-first-blood-part-ii-sms-1986': {
+    howToPlay: [
+      'Move through the treeline in a crouch to stay out of the patrol\'s line of sight.',
+      'Use the knife for close work, since the rifle attracts every nearby soldier to the shot.',
+      'Pick up food to restore health, given that a single burst can take a large share.',
+      'Move inward until the section ends at a checkpoint, then continue on toward the prisoners.',
+    ],
+    faq: [
+      { question: 'Is it based on the film?', answer: 'Yes, it follows the second film of the series, with the jungle camp setting and the mission to reach the prisoners the soldiers have captured.' },
+      { question: 'How do I stay alive?', answer: 'Move between bursts of fire, hide in the grass when a patrol turns your way, and take the food you find to keep the health bar full.' },
+      { question: 'Is there a boss fight?', answer: 'Not really. The sections end at checkpoints, so the difficulty comes from the number of soldiers you meet rather than from one large enemy.' },
+    ],
+    tips: [
+      'Stay in the grass and move only when the patrol passes; the quiet route costs less health.',
+      'Save the rifle for enemies you cannot reach on foot, because the noise brings company.',
+      'Take the food on the way out rather than the way back, since the return trip is the harder one.',
     ],
   },
   'rayman-jaguar-1995': {
@@ -2793,6 +3027,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Use the knife when you are surrounded, since it reaches further than a punch.',
     ],
   },
+  'super-fighters-99-gbc-1999': {
+    howToPlay: [
+      'Choose a fighter from the roster and read their stat bars before you commit to a fight.',
+      'Learn the special move input for that character; it triggers from a motion plus a button.',
+      'Drain the opponent\'s health bar, or take the round on points when the timer expires.',
+      'Work through the single-player ladder one opponent at a time to unlock the next.',
+    ],
+    faq: [
+      { question: 'Was this put out by the rights holders?', answer: 'Not at all. It is an unlicensed fan release assembled from characters owned by other companies and sold without permission from any of them.' },
+      { question: 'How is a winner decided?', answer: 'Purely by what happens in the ring. Health bars drain with each landed hit and the round goes to whoever is still standing, so luck plays no part.' },
+      { question: 'Can two players fight?', answer: 'The single-player ladder is the main mode. Whether the browser build carries a versus mode depends on the player you use.' },
+    ],
+    tips: [
+      'Memorise one combo per character rather than all of them; a single reliable move wins rounds.',
+      'Keep the round timer in mind; points can carry you a match you were losing on health.',
+      'Expect rough edges, since an unlicensed release rarely carries the polish of the games it borrows from.',
+    ],
+  },
   'super-mario-3d-world-64-n64-2017': {
     howToPlay: [
       'Choose a character on the file select or act select screen with the D-pad.',
@@ -3315,6 +3567,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Save from the pause menu after each mission so a browser crash does not cost the whole run.',
     ],
   },
+  'virtual-boy-wario-land-vb-1995': {
+    howToPlay: [
+      'Run and jump across the stage, using the shoulder-bash to smash blocks and stun enemies.',
+      'Collect keys on the way and open the doors that lead deeper into the area.',
+      'Search the edges of each screen for coins and power-ups before you head for the exit.',
+      'Beat the mini-boss or solve the puzzle at the end to open the way onward.',
+    ],
+    faq: [
+      { question: 'How do I break blocks?', answer: 'Walk into them with a shoulder-bash, which also knocks down any enemy standing close enough.' },
+      { question: 'What does the jet hat do?', answer: 'It raises your jump height while it lasts, which clears some of the higher gaps in the later stages.' },
+      { question: 'How do I fight the bosses?', answer: 'Watch for the sign of an incoming attack and strike with a ground pound or a dash when the boss opens up.' },
+    ],
+    tips: [
+      'Explore the sides of each screen; coins and power-ups are usually tucked just off the main path.',
+      'Hold the extra power-up for the final boss rather than spending it on ordinary enemies.',
+      'Watch for a boss\'s tell before it attacks, then move in only after it has committed to the blow.',
+    ],
+  },
   'vs-mahjong-otome-ryouran-arcade-1998': {
     howToPlay: [
       'Take your drawn tile and discard from the hand you want to keep, watching the pond as you go.',
@@ -3403,6 +3673,24 @@ export const en: Record<string, GameLocaleSection> = {
       'Plan the shape of your next block before committing, since a rushed square loses more than a small one.',
       'Fill wide areas in a single move, that pulls the pointer back faster than several small blocks.',
       'Never let a block overlap an enemy, the whole shape disappears and the clock keeps running.',
+    ],
+  },
+  'wwf-wrestlemania-32x-1995': {
+    howToPlay: [
+      'Move around the ring with the D-pad until you are close enough to attack.',
+      'Land punches and kicks to drain the health bar above your opponent.',
+      'Grab from close range, then press a direction and an attack button to slam.',
+      'Build momentum with repeated hits, then enter the button combination for a special move.',
+    ],
+    faq: [
+      { question: 'How do I win a match?', answer: 'Empty your opponent\'s health bar and then pin them, holding them down while the referee counts to three.' },
+      { question: 'How do I reverse a grapple?', answer: 'Press the right button at the moment your opponent grabs you, and the hold turns around in your favour.' },
+      { question: 'How do special moves happen?', answer: 'They need the exact button combination, plus the momentum you build by landing several hits in a row.' },
+    ],
+    tips: [
+      'Keep throwing punches in short bursts; the momentum you build is what unlocks the special attacks.',
+      'Grapples need close range, so close the gap before you try a direction plus an attack button.',
+      'When the health bar is nearly empty, stop trading blows and go for the pin instead.',
     ],
   },
   'xiangqi-traveler-html5-2026': {

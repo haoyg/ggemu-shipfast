@@ -1,5 +1,27 @@
 # POKOPIE local catalog roadmap
 
+- 2026-12-29: Gave sixteen more English game pages a copy of their own, on
+  the platforms the catalogue had barely touched. The line that a search
+  result shows now stands on 206 English pages, up from 190, and the
+  paragraph of the overview, the steps, the questions and the tips stand on
+  208 of them, up from 192. The titles of the batch reach the Sega 32X, the
+  Virtual Boy, the PC Engine, the Sega CD, the Game Boy Color, the PlayStation
+  Portable, the Game Gear and the Master System, so the batch reads as a
+  sweep of the shelves that were still empty instead of another run at the
+  same titles. Four of the pages needed a decision about what they really
+  are, and the copy says it plainly: the unlicensed crossover fighter is
+  called an unlicensed fan release built from characters owned by other
+  companies, and the Chinese build of the stealth adventure says that it
+  was published by a translation team rather than by the company named in
+  its record. Where the upstream did not say whether the browser build
+  carries a mode for two players, the answers now say that it depends on
+  the player in use, which is what the site already says about the other
+  titles of the catalogue. Every paragraph was written for the game in front
+  of the visitor, no sentence of the English pages stands on two pages, and
+  no paragraph repeats a sentence of the upstream record it was written
+  from. The index holds the same one thousand four hundred and twenty-two
+  pages and the sitemap is unchanged.
+
 - 2026-12-28: Gave a hundred and fifty-one more English game pages a copy of
   their own. The English pages of the catalogue still showed the description
   of the upstream record on most of their pages, and the steps, the questions
