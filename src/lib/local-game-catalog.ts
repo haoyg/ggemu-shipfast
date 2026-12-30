@@ -5,6 +5,7 @@ import type {
   PublicGame,
   RelatedGamesData,
 } from '#/lib/ggemu'
+import { getCuratedCover } from '#/lib/cover-artwork'
 
 type LocalGameSearchOptions = {
   category?: string
@@ -596,6 +597,9 @@ const gameBySlug = new Map(
 function cloneGame(game: PublicGame): PublicGame {
   return {
     ...game,
+    // A local game that carries the artwork of the upstream shows the box art
+    // of the printed box instead, the same as every other game of the catalog.
+    game_cover: getCuratedCover(game.url_slug) ?? game.game_cover,
     categories: game.categories ? [...game.categories] : undefined,
     languages: game.languages ? [...game.languages] : undefined,
   }

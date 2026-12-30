@@ -1,6 +1,7 @@
 import type { GtaHubLocale } from '#/lib/gta/routes'
 import type { GtaHubCopy, GtaHubGame } from '#/lib/gta/types'
 import { secondaryGtaHubCopies } from '#/lib/gta/locale-copies'
+import { getCuratedCover } from '#/lib/cover-artwork'
 
 export type { GtaHubCopy, GtaHubGame } from '#/lib/gta/types'
 
@@ -22,7 +23,7 @@ export const gtaHubGames: Array<GtaHubGame> = [
     platformLabel: 'PS1',
     year: '1997',
     developer: 'DMA Design',
-    cover: 'https://storage.ggemu.com/games/69d1903feb21396d6195948b/game_cover.webp',
+    cover: getCuratedCover('grand-theft-auto-ps1-1997') ?? 'https://storage.ggemu.com/games/69d1903feb21396d6195948b/game_cover.webp',
   },
   {
     slug: 'grand-theft-auto-2-ps1-1999',
@@ -30,7 +31,7 @@ export const gtaHubGames: Array<GtaHubGame> = [
     platformLabel: 'PS1',
     year: '1999',
     developer: 'Rockstar Games',
-    cover: 'https://storage.ggemu.com/games/69d1902ceb21396d6195942e/game_cover.jpg',
+    cover: getCuratedCover('grand-theft-auto-2-ps1-1999') ?? 'https://storage.ggemu.com/games/69d1902ceb21396d6195942e/game_cover.jpg',
   },
   {
     slug: 'grand-theft-auto-london-1969-ps1-1999',
@@ -38,7 +39,7 @@ export const gtaHubGames: Array<GtaHubGame> = [
     platformLabel: 'PS1',
     year: '1999',
     developer: 'Rockstar Canada',
-    cover: 'https://storage.ggemu.com/games/69d19055eb21396d61959501/game_cover.jpg',
+    cover: getCuratedCover('grand-theft-auto-london-1969-ps1-1999') ?? 'https://storage.ggemu.com/games/69d19055eb21396d61959501/game_cover.jpg',
   },
   {
     slug: 'grand-theft-auto-chinatown-wars-nds-2009',
@@ -46,7 +47,7 @@ export const gtaHubGames: Array<GtaHubGame> = [
     platformLabel: 'NDS',
     year: '2009',
     developer: 'Rockstar Leeds, Rockstar North',
-    cover: 'https://storage.ggemu.com/games/69d19a47eb21396d6195a036/game_cover.webp',
+    cover: getCuratedCover('grand-theft-auto-chinatown-wars-nds-2009') ?? 'https://storage.ggemu.com/games/69d19a47eb21396d6195a036/game_cover.webp',
   },
 ]
 

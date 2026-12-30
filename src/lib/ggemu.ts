@@ -4,6 +4,7 @@ import { getRequestUrl } from '@tanstack/react-start/server'
 
 import { TimedAsyncCache } from '#/lib/timed-async-cache'
 import { getPs1CoverFallback } from '#/lib/ps1-cover-fallbacks'
+import { getCuratedCover } from '#/lib/cover-artwork'
 import { localizePublicGame, localizePublicGames } from '#/lib/game-localization'
 import { resolveChineseGameSearchQuery } from '#/lib/game-name-aliases'
 import { getCanonicalGameRouteId } from '#/lib/game-route-id'
@@ -471,7 +472,10 @@ function normalizePublicGame(game: PublicGame) {
     // A few games of the upstream catalog have no address of their own, so
     // every link of the site uses the address that the catalog gives them.
     url_slug: getCanonicalGameRouteId(game),
-    game_cover: normalizeImageUrl(game.game_cover) ?? getPs1CoverFallback(game.url_slug),
+    game_cover:
+      getCuratedCover(game.url_slug) ??
+      normalizeImageUrl(game.game_cover) ??
+      getPs1CoverFallback(game.url_slug),
   }
 }
 
@@ -481,7 +485,9 @@ function normalizeLiveRoom(room: PublicLiveRoom) {
     game: {
       ...room.game,
       game_cover:
-        normalizeImageUrl(room.game.game_cover) ?? getPs1CoverFallback(room.game.url_slug) ?? '',
+        getCuratedCover(room.game.url_slug) ??
+        normalizeImageUrl(room.game.game_cover) ??
+        getPs1CoverFallback(room.game.url_slug) ?? '',
     },
   }
 }

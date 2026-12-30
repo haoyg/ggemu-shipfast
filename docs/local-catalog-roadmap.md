@@ -898,3 +898,28 @@ replacement must be recorded in the change log with a short reason.
   the card. A game without artwork still shows the placeholder, and a cover
   that fails to load still falls back to it. The index, the sitemap and the
   catalog count are unchanged.
+- 2026-12-30: Give the busiest games the box art of the printed box. The
+  cover of a game comes from the upstream catalog, and that artwork is drawn
+  by a machine: the logo of a third of the catalog is a row of letters that
+  spells nothing, the ratio of the picture is not the ratio of a box, and the
+  card shows a picture of a game that was never printed. The games that carry
+  the traffic are the ones that suffer most, because they are the ones a
+  visitor sees first. Forty-seven of them now show the scan of the printed
+  box that the Libretro thumbnail archive holds, where the box of the printed
+  game is scanned as it was sold, so the card shows the game a collector would
+  put on a shelf. The archive holds one folder per console and one file per
+  game, and every name in the table was read out of the listing of its folder
+  and fetched once, so no card points at a file that does not exist. The scans
+  are copied into the site as WebP pictures of at most 512 pixels wide, because
+  a scan of 165 to 840 kilobytes would have to be downloaded one per card by a
+  page of games, and the archive answers this side of the world so slowly that
+  a visitor would wait minutes for one picture. Three of the fifty titles
+  chosen at first are not held by the archive any more, Metal Slug Advance,
+  Mario Kart Super Circuit and Kirby's Nightmare in Dream Land, and they keep
+  the artwork of the upstream, because a guess that misses would leave the
+  card without a picture. The games that the site drew
+  itself keep their own cover, and the games that no scan of a box names keep
+  the artwork of the upstream. The Grand Theft Auto page uses the same art for its
+  games, the cover of the page picture of a game and the picture that the
+  page shares follow the cover of the game, and the index, the sitemap and the
+  catalog count are unchanged.

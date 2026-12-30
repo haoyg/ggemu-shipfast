@@ -65,7 +65,7 @@ describe('local game catalog', () => {
       'https://storage.ggemu.com/games/69be85146d8635af26570216/game_cover.jpg',
     )
     expect(coverFor('three-wonders-arcade-1991')).toBe(
-      'https://storage.ggemu.com/games/69be82146d8635af2657019b/game_cover.jpg',
+      'https://pokopie.com/box-art/three-wonders-arcade-1991.webp',
     )
     expect(coverFor('rhythm-heaven-nds-2008')).toBe(
       'https://emulatorgamer.com/covers/nds/rhythm-heaven.webp',
