@@ -6,6 +6,7 @@ import { gtaHubFeaturedSlug, gtaHubGames } from '#/lib/gta/collection'
 import { getGtaPs1Label, gtaHubLocales, gtaHubPath } from '#/lib/gta/routes'
 import type { Locale } from '#/lib/ggemu'
 import { getPlatformCollectionPath } from '#/lib/platform-routes'
+import { GameCoverImage } from '#/components/game-cover-image'
 
 export function GtaGamesPage({
   copy,
@@ -63,15 +64,15 @@ export function GtaGamesPage({
             search={{}}
             to="/$locale/games/$gameId"
           >
-            <img
-              alt={copy.gameNames[featured.slug]}
-              className="aspect-[4/3] w-full object-cover"
-              decoding="async"
-              height="660"
-              loading="eager"
-              src={featured.cover}
-              width="880"
-            />
+            <div className="aspect-[4/3] w-full overflow-hidden">
+              <GameCoverImage
+                alt={copy.gameNames[featured.slug]}
+                cover={featured.cover}
+                height={660}
+                loading="eager"
+                width={880}
+              />
+            </div>
           </Link>
           <div>
             <h2 className="text-3xl font-black text-white">{copy.featuredTitle}</h2>
@@ -223,14 +224,11 @@ function GameCard({
         search={{}}
         to="/$locale/games/$gameId"
       >
-        <img
+        <GameCoverImage
           alt={name}
-          className="h-full w-full object-cover"
-          decoding="async"
-          height="660"
-          loading="lazy"
-          src={game.cover}
-          width="880"
+          cover={game.cover}
+          height={660}
+          width={880}
         />
       </Link>
       <div className="flex flex-1 flex-col p-4">

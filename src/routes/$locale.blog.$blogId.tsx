@@ -8,6 +8,7 @@ import {
   gameCardPreviewHandlers,
 } from '#/components/game-card-preview'
 import { SiteLayout } from '#/components/site-layout'
+import { GameCoverImage } from '#/components/game-cover-image'
 import {
   UnavailablePage,
   getUnavailableCopy,
@@ -691,12 +692,10 @@ function LinkedGameCard({
     >
       <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-white/5">
         {game?.game_cover ? (
-          <img
+          <GameCoverImage
             alt={title}
-            className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-            decoding="async"
-            loading="lazy"
-            src={game.game_cover}
+            className="transition duration-300 group-hover:scale-105"
+            cover={game.game_cover}
           />
         ) : (
           <div className="flex h-full items-center justify-center text-sm text-white/45">

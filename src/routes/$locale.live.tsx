@@ -10,6 +10,7 @@ import { useServerFn } from '@tanstack/react-start'
 import { useEffect, useId, useRef, useState } from 'react'
 
 import { SiteLayout } from '#/components/site-layout'
+import { GameCoverImage } from '#/components/game-cover-image'
 import {
   searchLiveRooms,
   type Locale,
@@ -296,12 +297,10 @@ function LiveRoomCard({
       type="button"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-base-300">
-        <img
+        <GameCoverImage
           alt={room.game.name}
-          className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-          decoding="async"
-          loading="lazy"
-          src={room.game.game_cover}
+          className="transition duration-300 group-hover:scale-105"
+          cover={room.game.game_cover}
         />
         <span className="badge badge-error absolute left-3 top-3 gap-1 font-semibold text-error-content">
           <span className="h-1.5 w-1.5 rounded-full bg-current" />

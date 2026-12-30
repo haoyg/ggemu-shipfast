@@ -13,6 +13,7 @@ import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getPlatformCollectionPagePath } from '#/lib/platform-collection-route'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getCollectionPriorityGames } from '#/lib/seo-priority-games'
+import { GameCoverImage } from '#/components/game-cover-image'
 
 export type GameCollectionFaq = {
   question: string
@@ -406,18 +407,15 @@ function HeroGameCovers({
           locale={locale}
         >
           <div className="aspect-[4/3] overflow-hidden bg-white/5">
-            {game.game_cover ? (
-              <img
-                alt={game.name ?? label}
-                className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                decoding="async"
-                fetchPriority={index === 0 ? 'high' : 'auto'}
-                height="300"
-                loading={index === 0 ? 'eager' : 'lazy'}
-                src={game.game_cover}
-                width="400"
-              />
-            ) : null}
+            <GameCoverImage
+              alt={game.name ?? label}
+              className="transition duration-300 group-hover:scale-105"
+              cover={game.game_cover}
+              fetchPriority={index === 0 ? 'high' : 'auto'}
+              height={300}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              width={400}
+            />
           </div>
           <p className="line-clamp-1 px-3 py-2 text-sm font-semibold text-white">{game.name}</p>
         </CollectionGameLink>
@@ -490,18 +488,14 @@ export function GameCollectionCard({
     <article className="arcade-card arcade-game-card group relative overflow-hidden transition hover:-translate-y-1">
       <CollectionGameLink className="block" game={game} locale={locale} withPreview>
         <div className="relative aspect-[4/3] overflow-hidden bg-white/5">
-          {game.game_cover ? (
-            <img
-              alt={`${game.name ?? 'Game'} ${coverAlt}`}
-              className="h-full w-full object-cover"
-              decoding="async"
-              fetchPriority={isPriority ? 'high' : 'auto'}
-              height="300"
-              loading={isPriority ? 'eager' : 'lazy'}
-              src={game.game_cover}
-              width="400"
-            />
-          ) : null}
+          <GameCoverImage
+            alt={`${game.name ?? 'Game'} ${coverAlt}`}
+            cover={game.game_cover}
+            fetchPriority={isPriority ? 'high' : 'auto'}
+            height={300}
+            loading={isPriority ? 'eager' : 'lazy'}
+            width={400}
+          />
           <GameCardPreviewVideo src={game.game_video} />
           {locale === 'en' && game.play_device === 1 ? (
             <span className="absolute left-2 top-2 rounded-full border border-amber-300/30 bg-neutral/90 px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-amber-200">

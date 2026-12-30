@@ -19,7 +19,7 @@ export function GameCoverFallback({
   return (
     <div
       aria-label={`${title} cover placeholder`}
-      className={`relative flex h-full w-full flex-col overflow-hidden bg-slate-950 text-white ${compact ? 'p-2' : 'p-5 sm:p-7'} ${className}`}
+      className={`flex h-full w-full flex-col overflow-hidden bg-slate-950 text-white ${compact ? 'p-2' : 'p-5 sm:p-7'} ${className}`}
       role="img"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_18%_12%,rgba(34,211,238,0.34),transparent_30%),radial-gradient(circle_at_85%_86%,rgba(168,85,247,0.30),transparent_32%),linear-gradient(145deg,#0f172a,#111827_48%,#020617)]" />

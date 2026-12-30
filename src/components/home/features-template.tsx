@@ -10,6 +10,7 @@ import type { Locale, PublicGame } from '#/lib/ggemu'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getGameDetailKeywordText } from '#/lib/i18n'
 import { getRetroCoverFallbackLabel } from '#/lib/locale-labels'
+import { GameCoverImage } from '#/components/game-cover-image'
 
 import { HomeFaqSection, HomeLatestBlogPostsSection } from './shared'
 import { RecentPlayedGamesSection } from './recent-played-games'
@@ -224,14 +225,11 @@ function FeatureGameCard({
       to={canOpenGameDetailPage(game) ? '/$locale/games/$gameId' : '/$locale/games/$gameId/play'}
     >
       {game.game_cover ? (
-        <img
+        <GameCoverImage
           alt={gameName}
-          className="h-full w-full object-cover"
-          decoding="async"
-          height="300"
-          loading="lazy"
-          src={game.game_cover}
-          width="400"
+          cover={game.game_cover}
+          height={300}
+          width={400}
         />
       ) : (
         <div className="grid h-full w-full place-items-center bg-base-300 text-sm font-semibold text-base-content/50">

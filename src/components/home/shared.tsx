@@ -22,6 +22,7 @@ import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getGtaHomeIntro, getGtaHubLabel, getGtaHubPath, isGtaHubLocale } from '#/lib/gta/routes'
 import { getBlogCoverFallbackLabel } from '#/lib/locale-labels'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
+import { GameCoverImage } from '#/components/game-cover-image'
 
 import { HOME_BLOG_POST_LIMIT } from './constants'
 import type { GamesSectionProps, HomeCopy, SearchFormProps } from './types'
@@ -528,18 +529,13 @@ function GameCard({ game, lang }: { game: PublicGame; lang: Locale }) {
     >
       <figure className="relative aspect-[4/3] bg-base-300">
         <GameCoverFallback compact lang={lang} name={game.name} platform={game.platform ? getLocalizedPlatformLabel(game.platform, lang) : undefined} />
-        {game.game_cover ? (
-          <img
-            alt={game.name ?? 'Game cover'}
-            className="h-full w-full object-cover"
-            decoding="async"
-            height="300"
-            loading="lazy"
-            onError={(event) => { event.currentTarget.hidden = true }}
-            src={game.game_cover}
-            width="400"
-          />
-        ) : null}
+        <GameCoverImage
+          alt={game.name ?? 'Game cover'}
+          cover={game.game_cover}
+          height={300}
+          matClassName="bg-base-300"
+          width={400}
+        />
         <GameCardPreviewVideo src={game.game_video} />
         {platformBadge ? (
           <span className="badge badge-primary badge-sm absolute left-2 top-2 max-w-[calc(100%-1rem)] truncate border-0 shadow">

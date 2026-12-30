@@ -880,3 +880,21 @@ replacement must be recorded in the change log with a short reason.
   has no skill. The notices were written per language and no sentence of
   one language is shared by two pages. The index, the sitemap and the
   local catalog entries and count are unchanged.
+- 2026-12-30: Let every game cover show the whole artwork. The card of a game
+  carries a placeholder behind the cover, so that a game without artwork still
+  looks like a card, and the placeholder was meant to lie behind the picture.
+  It did not: it carried both the class that takes a box out of the flow and
+  the class that keeps it in, and the second one won, so the placeholder
+  filled the frame and pushed the picture below it. The picture was clipped
+  away in the lobby of the home page, in the picture of a game page, in the
+  related games of a guide page and in the search suggestions, and the card
+  showed the placeholder while the artwork never reached the visitor. The
+  placeholder lies behind the picture now, as it was meant to, and the picture
+  lies above it. The covers of the upstream are not all of one shape either:
+  two thirds of them are 4:3, a fifth are square and a few are taller than
+  they are wide, and a cropping picture cut the logo off the square ones and
+  the tall ones. The picture is fitted into the frame now, so the whole
+  artwork shows and the space around it takes the colour of the surface of
+  the card. A game without artwork still shows the placeholder, and a cover
+  that fails to load still falls back to it. The index, the sitemap and the
+  catalog count are unchanged.

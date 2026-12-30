@@ -13,3 +13,12 @@ it('uses the game title and platform in a branded cover placeholder', () => {
   expect(screen.getByText('Nintendo 64')).not.toBeNull()
   expect(screen.getByText('POKOPIE')).not.toBeNull()
 })
+
+it('sits behind the artwork as an absolute layer', () => {
+  render(<GameCoverFallback lang="en" name="Paperboy" />)
+
+  const placeholder = screen.getByRole('img', { name: 'Paperboy cover placeholder' })
+
+  expect(placeholder.className).toContain('absolute')
+  expect(placeholder.className).not.toContain('relative')
+})

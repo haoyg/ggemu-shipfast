@@ -14,6 +14,7 @@ import { searchGames } from '#/lib/ggemu'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getLocalizedPlatformLabel } from '#/lib/i18n'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
+import { GameCoverImage } from '#/components/game-cover-image'
 import { useModalAccessibility } from '#/lib/use-modal-accessibility'
 
 import { FilterSelects, getSearchPlaceholder } from './shared'
@@ -255,16 +256,11 @@ function SearchResultCard({
     >
       <div className="relative aspect-square overflow-hidden bg-base-200">
         <GameCoverFallback compact lang={lang} name={game.name} platform={game.platform ? getLocalizedPlatformLabel(game.platform, lang) : undefined} />
-        {game.game_cover ? (
-          <img
-            alt={game.name ?? 'Game cover'}
-            className="h-full w-full object-cover"
-            decoding="async"
-            loading="lazy"
-            onError={(event) => { event.currentTarget.hidden = true }}
-            src={game.game_cover}
-          />
-        ) : null}
+        <GameCoverImage
+          alt={game.name ?? 'Game cover'}
+          cover={game.game_cover}
+          matClassName="bg-base-200"
+        />
         <GameCardPreviewVideo src={game.game_video} />
       </div>
       <div className="p-2 text-[12px] font-medium leading-tight">

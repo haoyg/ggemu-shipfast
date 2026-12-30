@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import type { Locale, PublicGame } from '#/lib/ggemu'
 import { getI18n } from '#/lib/i18n'
 import { getRetroCoverFallbackLabel } from '#/lib/locale-labels'
+import { GameCoverImage } from '#/components/game-cover-image'
 
 const RECENT_PLAYED_GAMES_KEY = 'ggemu-recent-played-games'
 const RECENT_PLAYED_GAMES_LIMIT = 4
@@ -93,13 +94,7 @@ function RecentPlayedGameCard({
     >
       <div className="h-14 w-14 shrink-0 overflow-hidden rounded-md bg-base-300">
         {game.cover ? (
-          <img
-            alt={game.name}
-            className="h-full w-full object-cover"
-            decoding="async"
-            loading="lazy"
-            src={game.cover}
-          />
+          <GameCoverImage alt={game.name} cover={game.cover} />
         ) : (
           <div className="grid h-full w-full place-items-center text-[11px] font-semibold text-base-content/40">
             {getRetroCoverFallbackLabel(lang)}

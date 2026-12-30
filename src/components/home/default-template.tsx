@@ -17,6 +17,7 @@ import {
 } from '#/lib/i18n'
 import { getGamePlayLabel, getPlatformBrowseLabel, getRetroCoverFallbackLabel } from '#/lib/locale-labels'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
+import { GameCoverImage } from '#/components/game-cover-image'
 import { prioritizeClassicGames } from '#/lib/home-game-priority'
 import { seoPriorityGames } from '#/lib/seo-priority-games'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
@@ -1030,13 +1031,7 @@ function SearchSuggestionItem({
       >
         <div className="h-12 w-12 shrink-0 overflow-hidden rounded-md bg-white/10">
           {game.game_cover ? (
-            <img
-              alt={game.name ?? 'Game cover'}
-              className="h-full w-full object-cover"
-              decoding="async"
-              loading="lazy"
-              src={game.game_cover}
-            />
+            <GameCoverImage alt={game.name ?? 'Game cover'} cover={game.game_cover} />
           ) : (
             <div className="grid h-full w-full place-items-center text-[10px] text-white/45">
               {getRetroCoverFallbackLabel(lang)}
@@ -1178,19 +1173,16 @@ function ArcadeCover({
       className={`relative w-full overflow-hidden bg-[linear-gradient(135deg,rgba(244,63,94,0.22),rgba(34,211,238,0.14)),radial-gradient(circle_at_35%_30%,rgba(255,255,255,0.16),transparent_32%)] ${className}`}
     >
       <GameCoverFallback compact lang={lang} name={alt} />
-      {cover?.trim() ? (
-        <img
-          alt={alt}
-          className="relative h-full w-full object-cover transition duration-300 group-hover:scale-105"
-          decoding="async"
-          fetchPriority={isPriority ? 'high' : 'auto'}
-          loading={isPriority ? 'eager' : 'lazy'}
-          onError={(event) => { event.currentTarget.hidden = true }}
-          src={cover}
-          height={640}
-          width={480}
-        />
-      ) : null}
+      <GameCoverImage
+        alt={alt}
+        className="transition duration-300 group-hover:scale-105"
+        cover={cover}
+        fetchPriority={isPriority ? 'high' : 'auto'}
+        height={640}
+        loading={isPriority ? 'eager' : 'lazy'}
+        matClassName="bg-base-200"
+        width={480}
+      />
       {children}
     </div>
   )

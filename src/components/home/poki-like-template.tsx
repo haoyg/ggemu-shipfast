@@ -10,6 +10,7 @@ import type { Locale, PublicGame } from '#/lib/ggemu'
 import { canOpenGameDetailPage } from '#/lib/game-detail-link'
 import { getI18n } from '#/lib/i18n'
 import { getRetroCoverFallbackLabel } from '#/lib/locale-labels'
+import { GameCoverImage } from '#/components/game-cover-image'
 import { siteConfig } from '#/lib/site-config'
 import { getSiteThemes, normalizeSiteTheme } from '#/lib/site-themes'
 
@@ -494,12 +495,10 @@ function PokiTileCover({
   return (
     <span className="relative block h-full w-full overflow-hidden bg-[linear-gradient(135deg,rgba(244,63,94,0.2),rgba(34,211,238,0.16)),radial-gradient(circle_at_35%_30%,rgba(255,255,255,0.18),transparent_34%)]">
       {cover?.trim() ? (
-        <img
+        <GameCoverImage
           alt={alt}
-          className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-          decoding="async"
-          loading="lazy"
-          src={cover}
+          className="transition duration-300 group-hover:scale-105"
+          cover={cover}
         />
       ) : (
         <span className="grid h-full w-full place-items-center px-2 text-center text-xs font-black uppercase tracking-wide text-base-content/45">

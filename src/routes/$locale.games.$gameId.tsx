@@ -2,6 +2,7 @@ import { isPspGame } from '#/lib/game-embed'
 import type { GameEditorial } from '#/lib/game-editorial'
 import { GameDetailLoadError, getGameDetailLoadErrorCopy } from '#/components/game-detail-load-error'
 import { GameCoverFallback } from '#/components/game-cover-fallback'
+import { GameCoverImage } from '#/components/game-cover-image'
 import { relatedGuideHeadings } from '#/components/game-collection-page'
 import { temporaryGameDetailHeaders } from '#/lib/game-detail-request'
 import { useState } from 'react'
@@ -609,18 +610,15 @@ function LocalizedGameDetailPage() {
                 className="group relative aspect-[4/3] w-full self-start overflow-hidden rounded-xl border border-white/10 bg-white/5 shadow-xl"
               >
                 <GameCoverFallback lang={lang} name={game.name} platform={platformLabel} />
-                {game.game_cover ? (
-                  <img
-                    alt={game.name ?? 'Game cover'}
-                    className="relative h-full w-full object-cover"
-                    decoding="async"
-                    fetchPriority="high"
-                    height="660"
-                    onError={(event) => { event.currentTarget.hidden = true }}
-                    src={game.game_cover}
-                    width="880"
-                  />
-                ) : null}
+                <GameCoverImage
+                  alt={game.name ?? 'Game cover'}
+                  cover={game.game_cover}
+                  fetchPriority="high"
+                  height={660}
+                  loading="eager"
+                  matClassName="bg-base-200"
+                  width={880}
+                />
               </div>
 
               {!editorial ? <ArticlePanel paragraphs={descriptionParagraphs.filter((paragraph) => paragraph !== summary)} title={t.overview} /> : null}
@@ -1233,18 +1231,13 @@ function RelatedGameCard({ game, lang }: { game: PublicGame; lang: Locale }) {
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-white/5">
         <GameCoverFallback compact lang={lang} name={game.name} platform={getLocalizedPlatformLabel(game.platform, lang)} />
-        {game.game_cover ? (
-          <img
-            alt={game.name ?? 'Game cover'}
-            className="relative h-full w-full object-cover"
-            decoding="async"
-            height="660"
-            loading="lazy"
-            onError={(event) => { event.currentTarget.hidden = true }}
-            src={game.game_cover}
-            width="880"
-          />
-        ) : null}
+        <GameCoverImage
+          alt={game.name ?? 'Game cover'}
+          cover={game.game_cover}
+          height={660}
+          matClassName="bg-base-200"
+          width={880}
+        />
       </div>
       <div className="p-3">
         <h3 className="line-clamp-2 min-h-10 text-sm font-semibold leading-snug text-white">
